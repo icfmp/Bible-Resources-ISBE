@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave03_issue": 111,
   "previous_wave_issue": 110,
-  "status": "930_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "933_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_2001_3000": {
     "total": 1000,
     "previous_pilot_drafts": 4,
-    "new_complete_drafts_on_branch": 930,
-    "complete_first_drafts": 934,
-    "remaining_undrafted": 66
+    "new_complete_drafts_on_branch": 933,
+    "complete_first_drafts": 937,
+    "remaining_undrafted": 63
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 2973
+    "complete_first_drafts_across_main_and_current_branch": 2976
   },
   "source_queue": {
     "rounds_completed": [
@@ -40,8 +40,8 @@
     ],
     "current_round": "round-005",
     "requested_templates": 96,
-    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 14–19 canonical CI passed. Lines 20–22 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 23–24 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 25 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 26–27 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 28–29 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 30 exact JSONL and staged Markdown source parity and source slots verified; CI pending.",
-    "current_round_processed_templates": 30
+    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 14–19 canonical CI passed. Lines 20–22 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 23–24 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 25 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 26–27 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 28–29 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 30 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 31–33 exact JSONL and staged Markdown source parity and source slots verified; CI pending.",
+    "current_round_processed_templates": 33
   },
   "batch_files": [
     "0291-wave03-round001-redirects.json",
@@ -107,7 +107,10 @@
     "0351-wave03-round005-027.json",
     "0352-wave03-round005-028.json",
     "0353-wave03-round005-029.json",
-    "0354-wave03-round005-030.json"
+    "0354-wave03-round005-030.json",
+    "0355-wave03-round005-031.json",
+    "0356-wave03-round005-032.json",
+    "0357-wave03-round005-033.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -334,9 +337,24 @@
       "key": "COMPARATIVE RELIGION",
       "kind": "editorial_review",
       "detail": "Historical confessional apologetics, generalizations about religions and cultures, and dated scholarly claims retained as author's opinions, not contemporary assertions. Apparent OCR Cuffiism, ultimr~te, goals, stud interpreted contextually (Sufism, ultimate, gods, and). Bibliographic spellings retained. Independent historical and editorial review required before publication."
+    },
+    {
+      "key": "CONCORDANCE",
+      "kind": "source_witness_review",
+      "detail": "Historical bibliographic details, dates, source abbreviations and doubled encyclopedia title retained; obvious OCR in prose rendered contextually. No modernization of bibliographic advice."
+    },
+    {
+      "key": "CONSCIENCE",
+      "kind": "editorial_review",
+      "detail": "Author's philosophical, confessional, psychological and historical assessments retained. Apparent OCR 'or self-interest' interpreted as 'of self-interest'; source references preserved."
+    },
+    {
+      "key": "CONVERSION",
+      "kind": "editorial_review",
+      "detail": "Author's distinction between divine acts and human response, gradual and sudden conversion, and historical psychology retained. English lexical terms maintained; unusual ':shubh' retained."
     }
   ],
-  "previous_translation_commit": "7910411ae4cec82c74a3f5aa75faf3a026277f0e",
+  "previous_translation_commit": "e892d3fa27374880d374ec73d838fb0e9659c5a5",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -344,7 +362,7 @@
     "oversized_single_article": "Standalone cohort",
     "commit_policy": "One commit and incremental validation per completed cohort"
   },
-  "next_action": "Continue the partial 60,000-word cohort at round-005 SOURCE.jsonl line 31 (CONCORDANCE). 44088 words completed; 66 undrafted articles remain in wave 03. Preserve source order and complete articles.",
+  "next_action": "Continue the partial 60,000-word cohort at round-005 SOURCE.jsonl line 34 (COPTIC VERSIONS). 49951 words completed; 63 undrafted articles remain in wave 03. Preserve source order and complete articles.",
   "last_translation_tree": "da5b0af1187b93df97b4ea906c5038376f12be13",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
@@ -386,20 +404,20 @@
         "round": "round-005",
         "range": [
           13,
-          30
+          33
         ]
       }
     ],
-    "new_articles": 18,
-    "source_words_whitespace_count": 44088,
+    "new_articles": 21,
+    "source_words_whitespace_count": 49951,
     "word_limit": 60000,
-    "source_mutable_units": 1522,
-    "translated_units": 1449,
-    "preserved_units": 73,
-    "source_blocks": 879,
-    "protected_keep_markers": 1023,
-    "protected_structure_markers_total": 1841,
-    "validation": "Lines 13–19 canonical CI passed; lines 20–30 ordered JSONL slots matched staged Markdown, all target slots and immutable markers reconstructed; canonical CI pending.",
+    "source_mutable_units": 1650,
+    "translated_units": 1565,
+    "preserved_units": 85,
+    "source_blocks": 979,
+    "protected_keep_markers": 1098,
+    "protected_structure_markers_total": 2000,
+    "validation": "Lines 13–19 canonical CI passed; lines 20–33 ordered JSONL slots matched staged Markdown, all target slots and immutable markers reconstructed; canonical CI pending.",
     "editorial_approvals": 0
   }
 }
