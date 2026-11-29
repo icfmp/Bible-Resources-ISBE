@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave03_issue": 111,
   "previous_wave_issue": 110,
-  "status": "924_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "925_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_2001_3000": {
     "total": 1000,
     "previous_pilot_drafts": 4,
-    "new_complete_drafts_on_branch": 924,
-    "complete_first_drafts": 928,
-    "remaining_undrafted": 72
+    "new_complete_drafts_on_branch": 925,
+    "complete_first_drafts": 929,
+    "remaining_undrafted": 71
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 2967
+    "complete_first_drafts_across_main_and_current_branch": 2968
   },
   "source_queue": {
     "rounds_completed": [
@@ -40,8 +40,8 @@
     ],
     "current_round": "round-005",
     "requested_templates": 96,
-    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 14–19 canonical CI passed. Lines 20–22 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 23–24 exact JSONL and staged Markdown source parity and source slots verified; CI pending.",
-    "current_round_processed_templates": 24
+    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 14–19 canonical CI passed. Lines 20–22 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 23–24 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 25 exact JSONL and staged Markdown source parity and source slots verified; CI pending.",
+    "current_round_processed_templates": 25
   },
   "batch_files": [
     "0291-wave03-round001-redirects.json",
@@ -101,7 +101,8 @@
     "0345-wave03-round005-021.json",
     "0346-wave03-round005-022.json",
     "0347-wave03-round005-023.json",
-    "0348-wave03-round005-024.json"
+    "0348-wave03-round005-024.json",
+    "0349-wave03-round005-025.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -298,9 +299,14 @@
       "key": "COLOSSIANS, EPISTLE TO THE",
       "kind": "editorial_review",
       "detail": "Author's historical arguments about Pauline authorship, dating and Colossian heresy retained. English book titles retained; French section reference labels translated without changing anchors."
+    },
+    {
+      "key": "COMMENTARIES",
+      "kind": "source_witness_review",
+      "detail": "Historical evaluations of commentators and chronology, bibliographic spellings and repeated Philemon in Lightfoot list retained. Heading Calmer vs Calmet, Lighfoot and G. H. vs C. H. Spurgeon retained; obvious OCR Antiochinn, obtainea, censervative interpreted contextually. No modernization or supplementation of bibliography."
     }
   ],
-  "previous_translation_commit": "279f748db4c4ae0d38c7d35fab32857926240cfa",
+  "previous_translation_commit": "5fcac5e8190e1a48efdce63e9cbbf00f98d14dcb",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -308,7 +314,7 @@
     "oversized_single_article": "Standalone cohort",
     "commit_policy": "One commit and incremental validation per completed cohort"
   },
-  "next_action": "Continue the partial 60,000-word cohort at round-005 SOURCE.jsonl line 25 (COMMENTARIES). 28714 words completed; 72 undrafted articles remain in wave 03. Preserve source order and complete articles.",
+  "next_action": "Continue the partial 60,000-word cohort at round-005 SOURCE.jsonl line 26 (COMMENTARIES, HEBREW). 34164 words completed; 71 undrafted articles remain in wave 03. Preserve source order and complete articles.",
   "last_translation_tree": "da5b0af1187b93df97b4ea906c5038376f12be13",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
@@ -350,20 +356,20 @@
         "round": "round-005",
         "range": [
           13,
-          24
+          25
         ]
       }
     ],
-    "new_articles": 12,
-    "source_words_whitespace_count": 28714,
+    "new_articles": 13,
+    "source_words_whitespace_count": 34164,
     "word_limit": 60000,
-    "source_mutable_units": 1060,
-    "translated_units": 1031,
-    "preserved_units": 29,
-    "source_blocks": 510,
-    "protected_keep_markers": 892,
-    "protected_structure_markers_total": 1526,
-    "validation": "Lines 13–19 canonical CI passed; lines 20–24 ordered JSONL slots matched staged Markdown, all target slots and immutable markers reconstructed; canonical CI pending.",
+    "source_mutable_units": 1188,
+    "translated_units": 1144,
+    "preserved_units": 44,
+    "source_blocks": 624,
+    "protected_keep_markers": 895,
+    "protected_structure_markers_total": 1554,
+    "validation": "Lines 13–19 canonical CI passed; lines 20–25 ordered JSONL slots matched staged Markdown, all target slots and immutable markers reconstructed; canonical CI pending.",
     "editorial_approvals": 0
   }
 }
