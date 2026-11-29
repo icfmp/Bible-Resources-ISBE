@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "COMMENTARIES, HEBREW",
+      "article_id": "isbe-62a672963dc62c95fac3",
+      "source_article_sha256": "e6d3b27effe24e0c0d3dd373059375ac66b37efdf7bd4c0a80f53216e43da3c4",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "COMMENTARIES, HEBREW",
+          "target": "COMMENTAIRES HÉBRAÏQUES",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "he'-broo:",
+          "target": "he'-broo:",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "1. Philo Judaeus",
+          "target": "1. Philon le Juif",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "2. Targum",
+          "target": "2. Targum",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "3. Midrash",
+          "target": "3. Midrash",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "4. Talmud",
+          "target": "4. Talmud",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 12,
+          "part": "text",
+          "source": "5. Karaites",
+          "target": "5. Karaïtes",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "text",
+          "source": "6. Middle Ages",
+          "target": "6. Moyen Âge",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "text",
+          "source": "(1) Saadia ben Joseph",
+          "target": "(1) Saadia ben Joseph",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 16,
+          "part": "text",
+          "source": "(2) Rashi",
+          "target": "(2) Rachi",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "text",
+          "source": "(3) Joseph Kara",
+          "target": "(3) Joseph Kara",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 18,
+          "part": "text",
+          "source": "(4) Abraham ibn Ezra",
+          "target": "(4) Abraham ibn Ezra",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 19,
+          "part": "text",
+          "source": "(5) Qimchis",
+          "target": "(5) Les Qimhi",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "text",
+          "source": "(6) Maimonides",
+          "target": "(6) Maïmonide",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "text",
+          "source": "(7) Maimunists",
+          "target": "(7) Maïmonidiens",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "text",
+          "source": "(8) Kabbalists",
+          "target": "(8) Kabbalistes",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "text",
+          "source": "(9) The \"Zohar\"",
+          "target": "(9) Le « Zohar »",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "text",
+          "source": "(10) Isaac Arama",
+          "target": "(10) Isaac Arama",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "7. Modern Times",
+          "target": "7. Temps modernes",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "text",
+          "source": "Abarbanel",
+          "target": "Abarbanel",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 29,
+          "part": "text",
+          "source": "8. The Bi'urists",
+          "target": "8. Les biouristes",
+          "action": "translate"
+        },
+        {
+          "node": 30,
+          "part": "text",
+          "source": "(1) Mendelssohn",
+          "target": "(1) Mendelssohn",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 31,
+          "part": "text",
+          "source": "(2) Zunz, etc.",
+          "target": "(2) Zunz, etc.",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 32,
+          "part": "text",
+          "source": "(3) Malbim, Ehrlich, etc.",
+          "target": "(3) Malbim, Ehrlich, etc.",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 33,
+          "part": "text",
+          "source": "(4) Halevy, Hoffmann, Mueller",
+          "target": "(4) Halevy, Hoffmann, Mueller",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 34,
+          "part": "text",
+          "source": "(5) Geiger, Graetz, Kohler",
+          "target": "(5) Geiger, Graetz, Kohler",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 35,
+          "part": "text",
+          "source": "LITERATURE",
+          "target": "BIBLIOGRAPHIE",
+          "action": "translate"
+        },
+        {
+          "node": 36,
+          "part": "text",
+          "source": "The following outline alludes to the leading Jewish commentators and their works in chronological order. However widely the principles which guided the various Jewish schools of exegesis, or the individual commentatom, differ from those of the modern school, the latter will find a certain suggestiveness in the former's interpretation which well merits attention.",
+          "target": "L’aperçu suivant mentionne, dans l’ordre chronologique, les principaux commentateurs juifs et leurs ouvrages. Si éloignés que soient des principes de l’école moderne ceux qui guidaient les diverses écoles juives d’exégèse ou les commentateurs individuels, l’école moderne trouvera dans leur interprétation des suggestions qui méritent assurément son attention.",
+          "action": "translate"
+        },
+        {
+          "node": 38,
+          "part": "text",
+          "source": "1. Philo Judaeus:",
+          "target": "1. Philon le Juif :",
+          "action": "translate"
+        },
+        {
+          "node": 39,
+          "part": "text",
+          "source": "Philo Judaeus: A Hellenistic Jew of Alexandria, Egypt. Born about 20 BC; died after 40 AD. By his allegorical method of exegesis (a method he learned from the Stoics), Philo exercised a far-reaching influence not only on Jewish thought, but even more so on the Christian church. We have but to mention his influence on Origen and other Alexandrian Christian writers. His purpose in employing his allegorical method was, mainly, to reconcile Greek philosophy with the Old Testament.",
+          "target": "Philon le Juif : un Juif hellénistique d’Alexandrie, en Égypte. Né vers 20 av. J.-C., mort après 40 apr. J.-C. Par sa méthode allégorique d’exégèse (qu’il avait apprise des stoïciens), Philon exerça une influence considérable non seulement sur la pensée juive, mais plus encore sur l’Église chrétienne. Il suffit de mentionner son influence sur Origène et d’autres écrivains chrétiens alexandrins. En employant sa méthode allégorique, il cherchait principalement à réconcilier la philosophie grecque avec l’Ancien Testament.",
+          "action": "translate"
+        },
+        {
+          "node": 40,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 41,
+          "part": "text",
+          "source": "PHILO, JUDAEUS",
+          "target": "PHILON LE JUIF",
+          "action": "translate"
+        },
+        {
+          "node": 42,
+          "part": "text",
+          "source": "Josephus cannot be called a Bible commentator in the proper sense of the term.",
+          "target": "Josèphe ne saurait être appelé un commentateur de la Bible au sens propre du terme.",
+          "action": "translate"
+        },
+        {
+          "node": 43,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 44,
+          "part": "text",
+          "source": "JOSEPHUS",
+          "target": "JOSÈPHE",
+          "action": "translate"
+        },
+        {
+          "node": 46,
+          "part": "text",
+          "source": "2. Targum:",
+          "target": "2. Targum :",
+          "action": "translate"
+        },
+        {
+          "node": 47,
+          "part": "text",
+          "source": "Targum (plural Targumim): The Aramaic translation of the Old Testament. Literally, the word designates a translation in general; its use, however, has been restricted to the Aramaic version of the Old Testament, as contrasted with the Hebrew text which was called miqra'. The Targum includes all the books of the Old Testament except Daniel and Ezra-Nehemiah, which are written in part in Aramaic. Its inception dates back to the time of the Second Temple, and it is considered a first approach to a commentary before the time of Jesus. For the Targum is not a mere translation, but rather a combination of a translation with a commentary, resulting in a paraphrase, or an interpretative translation--having its origin in exegesis. The language of this paraphrase is the vernacular tongue of Syria, which began to reassert itself throughout Palestine as the language of common intercourse and trade, as soon as a familiar knowledge of the Hebrew tongue came to be lost. The Targumim are:",
+          "target": "Targum (pluriel Targumim) : traduction araméenne de l’Ancien Testament. Littéralement, le mot désigne une traduction en général ; son emploi, toutefois, s’est restreint à la version araméenne de l’Ancien Testament, par opposition au texte hébreu, appelé miqra'. Le Targum comprend tous les livres de l’Ancien Testament, excepté Daniel et Esdras-Néhémie, qui sont en partie écrits en araméen. Son origine remonte à l’époque du second Temple, et on le considère comme une première approche du commentaire avant le temps de Jésus. Car le Targum n’est pas une simple traduction, mais plutôt la combinaison d’une traduction et d’un commentaire, aboutissant à une paraphrase, ou à une traduction interprétative, qui trouve son origine dans l’exégèse. La langue de cette paraphrase est la langue vernaculaire de Syrie, qui commença à s’imposer de nouveau dans toute la Palestine comme langue des relations courantes et du commerce, dès que la connaissance familière de la langue hébraïque se perdit. Les Targumim sont les suivants :",
+          "action": "translate"
+        },
+        {
+          "node": 48,
+          "part": "text",
+          "source": "TO THE PENTATEUCH",
+          "target": "SUR LE PENTATEUQUE",
+          "action": "translate"
+        },
+        {
+          "node": 49,
+          "part": "text",
+          "source": "(1) Targum Onkelos or Babylonian Targum (the accepted and official);",
+          "target": "(1) Targum Onkelos ou Targum babylonien (reconnu et officiel) ;",
+          "action": "translate"
+        },
+        {
+          "node": 50,
+          "part": "text",
+          "source": "(2) Targum yerushalmi or Palestinian Targum (\"Pseudo-Jonathan\"; aside from this (complete) Targum there are fragments of the Palestinian Targum termed \"Fragment Targrim\").",
+          "target": "(2) Targum yerushalmi ou Targum palestinien (« Pseudo-Jonathan » ; outre ce Targum complet, il existe des fragments du Targum palestinien appelés « Fragment Targrim »).",
+          "action": "translate"
+        },
+        {
+          "node": 51,
+          "part": "text",
+          "source": "TO THE PROPHETS",
+          "target": "SUR LES PROPHÈTES",
+          "action": "translate"
+        },
+        {
+          "node": 52,
+          "part": "text",
+          "source": "(1) Targrim Jonathan ben Uzziel (being the official one; originated in Palestine and was then adapted to the vernacular of Babylonia);",
+          "target": "(1) Targrim Jonathan ben Uzziel (le targum officiel ; originaire de Palestine, puis adapté à la langue vernaculaire de Babylonie) ;",
+          "action": "translate"
+        },
+        {
+          "node": 53,
+          "part": "text",
+          "source": "(2) A Palestinian Targrim, called Targum yerushalmi (Palestinian in origin; edition Lagarde, \"Prophetae Chaldaice\"). Other Targumim (not officially recognized):",
+          "target": "(2) Un Targrim palestinien, appelé Targum yerushalmi (d’origine palestinienne ; édition Lagarde, « Prophetae Chaldaice »). Autres Targumim (non officiellement reconnus) :",
+          "action": "translate"
+        },
+        {
+          "node": 54,
+          "part": "text",
+          "source": "(1) To the Psalms and Job;",
+          "target": "(1) Sur les Psaumes et Job ;",
+          "action": "translate"
+        },
+        {
+          "node": 55,
+          "part": "text",
+          "source": "(2) to Proverbs;",
+          "target": "(2) sur les Proverbes ;",
+          "action": "translate"
+        },
+        {
+          "node": 56,
+          "part": "text",
+          "source": "(3) to the Five Rolls;",
+          "target": "(3) sur les cinq rouleaux ;",
+          "action": "translate"
+        },
+        {
+          "node": 57,
+          "part": "text",
+          "source": "(4) to Chronicles--all Palestinian.",
+          "target": "(4) sur les Chroniques — tous palestiniens.",
+          "action": "translate"
+        },
+        {
+          "node": 58,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 59,
+          "part": "text",
+          "source": "TARGUM",
+          "target": "TARGUM",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 61,
+          "part": "text",
+          "source": "3. Midrash:",
+          "target": "3. Midrash :",
+          "action": "translate"
+        },
+        {
+          "node": 62,
+          "part": "text",
+          "source": "Midhrash: Apparently the practice of commenting upon and explaining the meaning of the Scriptures originated in the synagogues (in the time of Ezra), from the necessity of an exposition of the Law to a congregation many of whom did not or might not understand the language in which it was read. Such commentaries, however, were oral and extempore; they were not until much later crystallized into a definite form. When they assumed a definite and, still later, written shape, the name Midhrash (meaning \"investigation,\" \"interpretation,\" from darash, \"to investigate\" a scriptural passage) was given. The word occurs in ",
+          "target": "Midhrash : la pratique consistant à commenter et à expliquer le sens des Écritures prit apparemment naissance dans les synagogues (au temps d’Esdras), du fait de la nécessité d’exposer la Loi à une assemblée dont beaucoup de membres ne comprenaient pas, ou risquaient de ne pas comprendre, la langue dans laquelle elle était lue. Ces commentaires étaient toutefois oraux et improvisés ; ce n’est que beaucoup plus tard qu’ils se cristallisèrent en une forme définie. Lorsqu’ils prirent une forme définie, puis, plus tard encore, écrite, on leur donna le nom de Midhrash (signifiant « recherche », « interprétation », de darash, « rechercher » dans un passage scripturaire). Le mot figure en ",
+          "action": "translate"
+        },
+        {
+          "node": 63,
+          "part": "tail",
+          "source": " where the Revised Version (British and American) translates \"commentary.\" From this fact some have drawn the inference that such Midhrashim were recognized and extant before the time of the Chronicler. They are: Midhrash Rabba' on the Pentateuch and the Five Rolls (the one on Ge occupies a first position among the various exegetical Midhrashim, both on account of its age and importance). Next comes the one on Lamentations. (Zunz pointed out that the Midhrash Rabba' consists of ten entirely different Midhrashim.) On the same ten books there is a similar collection, called ha-Midhrash ha-gadhol (the \"Great Midrash\"), being a collection of quotations from a good many works including the Midhrash Rabba'. Other Midhrashim are: The Midhrash Tanchuma' on the Pentateuch; the Mekhilta' on Exodus (this has been (Leipzig, 1909) translated into German by Winter and Wuensche; the latter also published, under the main title Bibliotheca Rabbinica, a collection of the old Midhrashim in a German translation with introductions and notes). Further, Ciphra' on Leviticus; Ciphre on Numbers and Dr; peciqta', which comments on sections taken from the entire range of Scriptures for various festivals. There are also extant separate Midhrashim on the Psalms, Proverbs, etc.",
+          "target": ", où la Revised Version britannique et américaine traduit par « commentaire ». De ce fait, certains ont tiré la conclusion que de tels Midhrashim étaient reconnus et existaient avant l’époque du Chroniste. Ce sont : le Midhrash Rabba' sur le Pentateuque et les cinq rouleaux (celui sur la Genèse occupe la première place parmi les divers Midhrashim exégétiques, tant en raison de son ancienneté que de son importance). Vient ensuite celui sur les Lamentations. (Zunz a fait remarquer que le Midhrash Rabba' se compose de dix Midhrashim entièrement différents.) Sur les mêmes dix livres existe un recueil semblable appelé ha-Midhrash ha-gadhol (le « Grand Midrash »), qui rassemble des citations tirées d’un grand nombre d’ouvrages, y compris le Midhrash Rabba'. D’autres Midhrashim sont le Midhrash Tanchuma' sur le Pentateuque ; la Mekhilta' sur l’Exode (celle-ci a été traduite en allemand par Winter et Wuensche, Leipzig, 1909 ; ce dernier a également publié, sous le titre général Bibliotheca Rabbinica, un recueil des anciens Midhrashim en traduction allemande, avec introductions et notes). En outre, Ciphra' sur le Lévitique ; Ciphre sur les Nombres et le Deutéronome ; peciqta', qui commente des sections prises dans l’ensemble des Écritures pour diverses fêtes. Il existe aussi des Midhrashim distincts sur les Psaumes, les Proverbes, etc.",
+          "action": "translate"
+        },
+        {
+          "node": 64,
+          "part": "text",
+          "source": "In this connection we have yet to mention the YalquT Shim`oni, a haggadic compilation attributed to the 11th or, according to Zunz, the 13th century. The YalquT extends over the whole of the Old Testament and is arranged according to the sequence of those portions of the Bible to which reference is made. Further, the YalquT ha-Maqiri, a work similar in contents to the YalquT Shim`oni, edition Greenup.",
+          "target": "À ce propos, il nous reste à mentionner le YalquT Shim`oni, compilation haggadique attribuée au XIe siècle ou, selon Zunz, au XIIIe siècle. Le YalquT s’étend à tout l’Ancien Testament et suit l’ordre des portions de la Bible auxquelles il se réfère. En outre, le YalquT ha-Maqiri, ouvrage de contenu semblable au YalquT Shim`oni, édition Greenup.",
+          "action": "translate"
+        },
+        {
+          "node": 65,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 66,
+          "part": "text",
+          "source": "COMMENTARIES",
+          "target": "COMMENTAIRES",
+          "action": "translate"
+        },
+        {
+          "node": 67,
+          "part": "text",
+          "source": "MIDRASH",
+          "target": "MIDRASH",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 69,
+          "part": "text",
+          "source": "4 Talmud:",
+          "target": "4 Talmud :",
+          "action": "translate"
+        },
+        {
+          "node": 70,
+          "part": "text",
+          "source": "Talmud (Talmudh): This term is used here to designate the entire body of literature exclusive of the Midhrash. Ample exegetical material abounds in the Talmud as it does in the Midhrashim. The critical notes on the Bible by some Talmudists are very characteristic of their intellectual temper. Some of them were extremely radical, and expressed freely their opinions on important problems of Bible criticism, such as on the integrity of the text, on doubtful authorship, etc. An Amora' of the 3rd century AD held the opinion that the story of Job is purely fictitious, both as to the name of the hero and as to his fate. The Talmudists also generalized, and set up critical canons. The \"Baraitha', of the Thirty-two Rules\" is the oldest work on Biblical hermeneutics (Philo's hermeneutical rules being rather fantastic), and contains exegetical notices valid to this very day. Hermeneutics, of course, is not exegesis proper, but theory of exegesis; one results from the other, however. This Baraitha' calls attention, for instance, to the fact that words occur in the Old Testament in an abbreviated form--a thing now generally accepted.",
+          "target": "Talmud (Talmudh) : ce terme sert ici à désigner l’ensemble de la littérature à l’exclusion du Midhrash. Les matériaux exégétiques abondent dans le Talmud comme dans les Midhrashim. Les notes critiques sur la Bible de certains talmudistes sont très caractéristiques de leur tempérament intellectuel. Certains étaient extrêmement radicaux et exprimaient librement leurs opinions sur d’importants problèmes de critique biblique, tels que l’intégrité du texte, les attributions douteuses, etc. Un Amora' du IIIe siècle apr. J.-C. était d’avis que l’histoire de Job était purement fictive, tant pour le nom du héros que pour son destin. Les talmudistes généralisèrent également et établirent des règles critiques. La « Baraitha' des trente-deux règles » est le plus ancien ouvrage d’herméneutique biblique (les règles herméneutiques de Philon étant plutôt fantaisistes) et contient des observations exégétiques encore valables aujourd’hui. L’herméneutique, bien entendu, n’est pas l’exégèse proprement dite, mais la théorie de l’exégèse ; l’une résulte toutefois de l’autre. Cette Baraitha' attire par exemple l’attention sur le fait que des mots figurent sous forme abrégée dans l’Ancien Testament, chose aujourd’hui généralement admise.",
+          "action": "translate"
+        },
+        {
+          "node": 71,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 72,
+          "part": "text",
+          "source": "TALMUD",
+          "target": "TALMUD",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        },
+        {
+          "node": 74,
+          "part": "text",
+          "source": "5. Karaites:",
+          "target": "5. Karaïtes :",
+          "action": "translate"
+        },
+        {
+          "node": 75,
+          "part": "text",
+          "source": "Karaites: \"Followers of the Bible.\" They are sometimes referred to as the \"Protestants of the Jews,\" professing to follow the Old Testament to the exclusion of the rabbinical tradition. The founder of this Jewish sect was a Bah Jew in the 8th century, Anan ben David, by name; hence, they were first called Ananites. The principal Karaite commentators of the 9th, 10th and 11th centuries are: Benjamin Al-Nahawendi (he was the first to use the term \"Karaites,\" \"Ba`ale Miqra'\"), Solomon ben Jeroham, Sahl ibn Mazliah, Yusuf al-Basir, Yafith ibn Ali (considered the greatest of this period), and Abu al- Faraij Harum. Of a later date we will mention Aaron ben Joseph and Aaron ben Elijah (14th century).",
+          "target": "Karaïtes : « adeptes de la Bible ». On les appelle parfois les « protestants des Juifs », parce qu’ils professent suivre l’Ancien Testament à l’exclusion de la tradition rabbinique. Le fondateur de cette secte juive fut un Juif Bah du VIIIe siècle, nommé Anan ben David ; d’où le nom d’ananites qu’on leur donna d’abord. Les principaux commentateurs karaïtes des IXe, Xe et XIe siècles sont Benjamin Al-Nahawendi (le premier à employer les termes « karaïtes », « Ba`ale Miqra' »), Salomon ben Jeroham, Sahl ibn Mazliah, Yusuf al-Basir, Yafith ibn Ali (considéré comme le plus grand de cette période) et Abu al-Faraij Harum. Pour une époque plus tardive, nous mentionnerons Aaron ben Joseph et Aaron ben Elijah (XIVe siècle).",
+          "action": "translate"
+        },
+        {
+          "node": 76,
+          "part": "text",
+          "source": "The struggle between the Rabbinites and the Karaites undoubtedly gave the impetus to the great exegetical activity among the Jews in Arabic speaking countries during the 10th and 11th centuries. The extant fragments of Saadia's commentary on the Pentateuch (not less than his polemical writings proper) are full of polemics against the Karaite interpretation. And the same circumstance aroused Karaites to like efforts.",
+          "target": "La lutte entre les rabbanites et les karaïtes donna sans aucun doute l’impulsion à la grande activité exégétique des Juifs des pays de langue arabe aux Xe et XIe siècles. Les fragments conservés du commentaire de Saadia sur le Pentateuque (tout autant que ses écrits proprement polémiques) sont remplis de polémiques contre l’interprétation karaïte. La même circonstance incita les karaïtes à des efforts semblables.",
+          "action": "translate"
+        },
+        {
+          "node": 78,
+          "part": "text",
+          "source": "6. Middle Ages:",
+          "target": "6. Moyen Âge :",
+          "action": "translate"
+        },
+        {
+          "node": 79,
+          "part": "text",
+          "source": "Middle Ages: In the old Midhrashim as well as elsewhere the consciousness of a simple meaning of a text was never entirely lost. The principal tendencies in exegesis were four; these were afterward designated by the acrostic \"PARDEC\": i.e. PeshaT (or the simple philological explanation of words); Remez (or the allegorical); Derash (or the ethicohomiletical); and Codh (or the mystical). Naturally enough this division could never be strictly carried out; hence, variations and combinations are to be found.",
+          "target": "Moyen Âge : dans les anciens Midhrashim comme ailleurs, la conscience d’un sens simple du texte ne se perdit jamais entièrement. Les principales tendances de l’exégèse étaient au nombre de quatre ; elles furent ensuite désignées par l’acrostiche « PARDEC », c’est-à-dire PeshaT (ou explication philologique simple des mots), Remez (ou allégorique), Derash (ou éthico-homilétique) et Codh (ou mystique). Tout naturellement, cette division ne put jamais être rigoureusement appliquée ; d’où les variantes et les combinaisons que l’on rencontre.",
+          "action": "translate"
+        },
+        {
+          "node": 80,
+          "part": "text",
+          "source": "(1) Saadia ben Joseph:",
+          "target": "(1) Saadia ben Joseph :",
+          "action": "translate"
+        },
+        {
+          "node": 81,
+          "part": "text",
+          "source": "Saadia ben Joseph (892-942), the severest antagonist of the Karaites, translated the Old Testament into Arabic with notes. The parts published are: Pentateuch, Isa, Pr and Job.",
+          "target": "Saadia ben Joseph (892-942), le plus sévère adversaire des karaïtes, traduisit l’Ancien Testament en arabe, avec des notes. Les parties publiées sont le Pentateuque, Ésaïe, les Proverbes et Job.",
+          "action": "translate"
+        },
+        {
+          "node": 82,
+          "part": "text",
+          "source": "Moses ha-Darshan (the Preacher) of Narbonne, France, and Tobiah ben Eliezer in Castoria, Bulgaria (11th century), are the most prominent representatives of midrashic-symbolic Bible exegesis. The former's work is known only by quotations, and contained Christian theological conceptions; the latter is the author of \"Leqach Tobh\" or \"Peciqta' ZuTarta'\" on the Pentateuch and the five Meghilloth.",
+          "target": "Moïse ha-Darshan (le Prédicateur), de Narbonne, en France, et Tobiah ben Eliezer, à Castoria, en Bulgarie (XIe siècle), sont les représentants les plus marquants de l’exégèse biblique midrashique et symbolique. L’ouvrage du premier n’est connu que par des citations et contenait des conceptions théologiques chrétiennes ; le second est l’auteur du « Leqach Tobh » ou « Peciqta' ZuTarta' » sur le Pentateuque et les cinq Meghilloth.",
+          "action": "translate"
+        },
+        {
+          "node": 83,
+          "part": "text",
+          "source": "(2) Rashi:",
+          "target": "(2) Rachi :",
+          "action": "translate"
+        },
+        {
+          "node": 84,
+          "part": "text",
+          "source": "Rashi (Solomon ben Isaac, of Troyes; born 1040, died 1105) wrote a very popular commentary, which extends over the whole of the Old Testament, with the exception of Chronicles, Ezra-Nehemiah, and the last part of Job. He strives for the PeshaT, i.e. for a sober, natural and rational interpretation of the Bible. His is still a commentary both for the boy and the man among the Jews. Christian exegetes of the Middle Ages as well as of more modern times made Use of his Bible commentary. Nicolas de Lyra (see ",
+          "target": "Rachi (Salomon ben Isaac, de Troyes ; né en 1040, mort en 1105) écrivit un commentaire très populaire, qui s’étend à tout l’Ancien Testament à l’exception des Chroniques, d’Esdras-Néhémie et de la dernière partie de Job. Il s’efforce d’atteindre le PeshaT, c’est-à-dire une interprétation sobre, naturelle et rationnelle de la Bible. Son commentaire reste, chez les Juifs, un ouvrage destiné aussi bien à l’enfant qu’à l’adulte. Les exégètes chrétiens du Moyen Âge comme des temps plus modernes utilisèrent son commentaire biblique. Nicolas de Lyre (voir ",
+          "action": "translate"
+        },
+        {
+          "node": 85,
+          "part": "text",
+          "source": "COMMENTARIES",
+          "target": "COMMENTAIRES",
+          "action": "translate"
+        },
+        {
+          "node": 85,
+          "part": "tail",
+          "source": ") followed Rashi closely; and it is a known fact that Luther's translation of the Bible is dependent upon Nicolas de Lyra. Rashi's commentary has called forth numerous supercommentaries.",
+          "target": ") suivit Rachi de près ; et il est notoire que la traduction de la Bible par Luther dépend de Nicolas de Lyre. Le commentaire de Rachi a suscité de nombreux supercommentaires.",
+          "action": "translate"
+        },
+        {
+          "node": 86,
+          "part": "text",
+          "source": "(3) Joseph Kara:",
+          "target": "(3) Joseph Kara :",
+          "action": "translate"
+        },
+        {
+          "node": 87,
+          "part": "text",
+          "source": "An independent and important exegete was Joseph Kara' (about 1100). He edited and partly completed Rashi's commentary, particularly the part on the Pentateuch",
+          "target": "Joseph Kara' (vers 1100) fut un exégète indépendant et important. Il édita et compléta en partie le commentaire de Rachi, particulièrement la partie sur le Pentateuque",
+          "action": "translate"
+        },
+        {
+          "node": 88,
+          "part": "text",
+          "source": "(4) Abraham ibn Ezra:",
+          "target": "(4) Abraham ibn Ezra :",
+          "action": "translate"
+        },
+        {
+          "node": 89,
+          "part": "text",
+          "source": "Abraham ibn Ezra's (1092-1168) commentary on the Pentateuch, like Rashi's commentaries, has produced many supercommentaries. His is very scholarly. He was the first to maintain that Isa contains the work of two authors; and his doubts respecting the authenticity of the Pentateuch were noticed by Spinoza.",
+          "target": "Le commentaire d’Abraham ibn Ezra (1092-1168) sur le Pentateuque, comme les commentaires de Rachi, a produit de nombreux supercommentaires. Le sien est très savant. Il fut le premier à soutenir qu’Ésaïe contient l’œuvre de deux auteurs ; et ses doutes concernant l’authenticité du Pentateuque furent relevés par Spinoza.",
+          "action": "translate"
+        },
+        {
+          "node": 90,
+          "part": "text",
+          "source": "(5) Qimchis:",
+          "target": "(5) Les Qimhi :",
+          "action": "translate"
+        },
+        {
+          "node": 91,
+          "part": "text",
+          "source": "The grammarians and the lexicographers were not merely exegetical expounders of words, but many of them were likewise authors of actual commentaries. Such were the Qimchis, Joseph (father), Moses and David (his sons); especially the latter. The Qimchis were the most brilliant contributors to Bible exegesis and Hebrew philology (like Ibn Ezra) in medieval times.",
+          "target": "Les grammairiens et les lexicographes n’étaient pas simplement des interprètes exégétiques des mots ; beaucoup d’entre eux étaient aussi auteurs de véritables commentaires. Tels étaient les Qimhi : Joseph (le père), Moïse et David (ses fils), particulièrement ce dernier. Les Qimhi furent les plus brillants contributeurs à l’exégèse biblique et à la philologie hébraïque (comme Ibn Ezra) au Moyen Âge.",
+          "action": "translate"
+        },
+        {
+          "node": 92,
+          "part": "text",
+          "source": "(6) Maimonides:",
+          "target": "(6) Maïmonide :",
+          "action": "translate"
+        },
+        {
+          "node": 93,
+          "part": "text",
+          "source": "Maimonides (1135-1204): Philo employed his allegorical method for the purpose of bringing about a reconciliation of Plato with the Old Testament. Maimonides had something similar in view. To him Aristotle was the representative of natural knowledge and the Bible of supernatural--and he sought for a reconciliation between the two in his religious philosophy. Exegesis proper was the one field, however, to which this great genius made no contribution of first-class importance.",
+          "target": "Maïmonide (1135-1204) : Philon employa sa méthode allégorique pour parvenir à une réconciliation de Platon avec l’Ancien Testament. Maïmonide avait en vue quelque chose d’analogue. Pour lui, Aristote était le représentant de la connaissance naturelle et la Bible celui de la connaissance surnaturelle ; et il cherchait dans sa philosophie religieuse à réconcilier les deux. L’exégèse proprement dite fut cependant le seul domaine auquel ce grand génie n’apporta aucune contribution de première importance.",
+          "action": "translate"
+        },
+        {
+          "node": 94,
+          "part": "text",
+          "source": "(7) Maimunist:",
+          "target": "(7) Maïmonidiens :",
+          "action": "translate"
+        },
+        {
+          "node": 95,
+          "part": "text",
+          "source": "The Maimunist, those exegetes of a philosophical turn, are: Joseph ibn Aknin, Samuel ibn Tibbon, his son Moses, and his son-in-law, Jacob ben Abba Mari Anatolio, whose Malmadh ha-Talmidhim is the most important work of philosophical exegesis of the period.",
+          "target": "Les maïmonidiens, ces exégètes d’esprit philosophique, sont Joseph ibn Aknin, Samuel ibn Tibbon, son fils Moïse et son gendre Jacob ben Abba Mari Anatolio, dont le Malmadh ha-Talmidhim est le plus important ouvrage d’exégèse philosophique de la période.",
+          "action": "translate"
+        },
+        {
+          "node": 96,
+          "part": "text",
+          "source": "Joseph ibn Kacpi, chiefly known as a philosopher of the Maimunist type, deserves attention. Ibn Kacpi is an exegete of the first quality. His exposition of ",
+          "target": "Joseph ibn Kacpi, surtout connu comme philosophe de type maïmonidien, mérite l’attention. Ibn Kacpi est un exégète de première qualité. Son exposition de ",
+          "action": "translate"
+        },
+        {
+          "node": 97,
+          "part": "tail",
+          "source": " might be the work of the most modern scholar. He refers the prophecy to Israel, not to an individual, and in this his theory is far superior to that of some other famous Jewish expositors who interpret the chapter as referring to Hezekiah.",
+          "target": " pourrait être l’œuvre du savant le plus moderne. Il rapporte la prophétie à Israël et non à un individu, et sa théorie est à cet égard bien supérieure à celle de certains autres célèbres exégètes juifs qui interprètent le chapitre comme se rapportant à Ézéchias.",
+          "action": "translate"
+        },
+        {
+          "node": 98,
+          "part": "text",
+          "source": "Through the philosophical homily, which began to be used after the death of Maimonides, Aristotle was popularized from the pulpit. The pulpit changed to a chair of philosophy. Aristotle's concepts--as Matter and Form, the Four Causes, Possibility and Reality--were then something ordinary in the sermon, and were very popular.",
+          "target": "Par l’homélie philosophique, dont l’usage commença après la mort de Maïmonide, Aristote fut popularisé du haut de la chaire. La chaire de prédication devint une chaire de philosophie. Les concepts d’Aristote, comme la matière et la forme, les quatre causes, la possibilité et la réalité, devinrent alors chose ordinaire dans le sermon et connurent une grande popularité.",
+          "action": "translate"
+        },
+        {
+          "node": 99,
+          "part": "text",
+          "source": "(8) Kabbalists:",
+          "target": "(8) Kabbalistes :",
+          "action": "translate"
+        },
+        {
+          "node": 100,
+          "part": "text",
+          "source": "The principal commentators with a Kabbalistic tendency are: Nachmanides (1194-1270?) whose great work is his commentary on the Pentateuch; Immanuel of Rome (1270?-1330?) who does, however, not disregard the literal meaning of the Scriptures; Bahya ben Asher (died 1340) who formulated the four methods of exegesis of \"PaRDeC.\" referred to above; he took Nachmanides as his model; many supercommentaries were written on his commentary on the Pentateuch; and Gersonides (1288-1334), a maternal grandson of Nachmanides, who sees symbols in many Biblical passages; on account of some of his heretical ideas expressed in his philosophy, some rabbis forbade the study of his commentaries.",
+          "target": "Les principaux commentateurs de tendance kabbalistique sont Nachmanide (1194-1270 ?), dont la grande œuvre est son commentaire sur le Pentateuque ; Emmanuel de Rome (1270 ?-1330 ?), qui ne néglige toutefois pas le sens littéral des Écritures ; Bahya ben Asher (mort en 1340), qui formula les quatre méthodes d’exégèse du « PaRDeC » mentionnées plus haut, prit Nachmanide pour modèle et dont le commentaire sur le Pentateuque suscita de nombreux supercommentaires ; et Gersonide (1288-1334), petit-fils de Nachmanide par sa mère, qui voit des symboles dans de nombreux passages bibliques ; en raison de certaines de ses idées hérétiques exprimées dans sa philosophie, certains rabbins interdirent l’étude de ses commentaires.",
+          "action": "translate"
+        },
+        {
+          "node": 101,
+          "part": "text",
+          "source": "(9) The \"Zohar\":",
+          "target": "(9) Le « Zohar » :",
+          "action": "translate"
+        },
+        {
+          "node": 102,
+          "part": "text",
+          "source": "We must not fail to make mention of the Zohar (the \"Bible of the Kabbalists\"), the book of all others in the Middle Ages that dominated the thinking and feeling of the Jews for almost 500 years, and which was in favor with many Christian scholars. This work is pseudepigraphic, written partly in Aramaic and partly in Hebrew. It first appeared in Spain in the 131h century, and was made known through Moses de Leon, to whom many historians attribute it.",
+          "target": "Il ne faut pas manquer de mentionner le Zohar (la « Bible des kabbalistes »), le livre entre tous qui, au Moyen Âge, domina la pensée et les sentiments des Juifs pendant près de 500 ans et qui fut en faveur auprès de nombreux savants chrétiens. Cet ouvrage est pseudépigraphique, écrit en partie en araméen et en partie en hébreu. Il parut pour la première fois en Espagne au XIIIe siècle et fut connu grâce à Moïse de Léon, auquel de nombreux historiens l’attribuent.",
+          "action": "translate"
+        },
+        {
+          "node": 103,
+          "part": "text",
+          "source": "(10) Isaac Arama:",
+          "target": "(10) Isaac Arama :",
+          "action": "translate"
+        },
+        {
+          "node": 104,
+          "part": "text",
+          "source": "Mention must also be made of Isaac Arama (1430-94), whose 'Aqedhah, his commentary on the Pentateuch (homiletical in style), was the standard book for the Jewish pulpit for centuries, much esteemed by the Christian world, and is still much read by the Jews, especially in Russia and Poland.",
+          "target": "Il faut aussi mentionner Isaac Arama (1430-94), dont la 'Aqedhah, son commentaire sur le Pentateuque (de style homilétique), fut pendant des siècles l’ouvrage de référence de la prédication juive, très estimé du monde chrétien et encore beaucoup lu par les Juifs, particulièrement en Russie et en Pologne.",
+          "action": "translate"
+        },
+        {
+          "node": 106,
+          "part": "text",
+          "source": "7. Modern Times:",
+          "target": "7. Temps modernes :",
+          "action": "translate"
+        },
+        {
+          "node": 107,
+          "part": "text",
+          "source": "Abarbanel:",
+          "target": "Abarbanel :",
+          "action": "translate"
+        },
+        {
+          "node": 108,
+          "part": "text",
+          "source": "Isaac Abravanel (or Abarbanel; 1437-1508): A statesman and scholar who came nearest to the modern idea of a Bible commentator by considering not only the literary elements of the Bible but the political and social life of the people as well. He wrote a general introduction to each book of the Bible, setting forth its character; and he was the first to make use of Christian commentaries which he quotes without the least prejudice. Moses Alshech (second half of 16th century) wrote commentaries, all of which are of a homiletical character. In the main the Jewish exegesis of the 16th and 17th centuries branched out into homileties.",
+          "target": "Isaac Abravanel (ou Abarbanel ; 1437-1508) : homme d’État et savant qui se rapprocha le plus de la conception moderne du commentateur biblique en considérant non seulement les éléments littéraires de la Bible, mais également la vie politique et sociale du peuple. Il écrivit une introduction générale à chaque livre de la Bible, en présentant le caractère ; et il fut le premier à utiliser les commentaires chrétiens, qu’il cite sans le moindre préjugé. Moïse Alshech (seconde moitié du XVIe siècle) écrivit des commentaires, tous de caractère homilétique. Dans l’ensemble, l’exégèse juive des XVIe et XVIIe siècles se développa dans la voie de l’homilétique.",
+          "action": "translate"
+        },
+        {
+          "node": 109,
+          "part": "text",
+          "source": "We will pass over the critical annotations connected with the various editions of the Hebrew Bible, based upon the comparison of manuscripts, on grammatical and Massoretic studies, ete, such as those of Elijah Levita, Jacob ben Hayyim of Tunis (afterward a convert to Christianity), etc.",
+          "target": "Nous passerons sur les annotations critiques liées aux diverses éditions de la Bible hébraïque, fondées sur la comparaison des manuscrits, sur des études grammaticales et massorétiques, etc., telles que celles d’Élie Lévita, de Jacob ben Hayyim de Tunis (converti plus tard au christianisme), etc.",
+          "action": "translate"
+        },
+        {
+          "node": 111,
+          "part": "text",
+          "source": "8. The \"Bi'urists\":",
+          "target": "8. Les « biouristes » :",
+          "action": "translate"
+        },
+        {
+          "node": 112,
+          "part": "text",
+          "source": "(1) Mendelssohn:",
+          "target": "(1) Mendelssohn :",
+          "action": "translate"
+        },
+        {
+          "node": 113,
+          "part": "text",
+          "source": "The \"Bi'urists\" (\"Commentators\"): A school of exegetes which had its origin with Mendelssohn's (1729-86) literal German translation of the Bible, at a time when Christian Biblical studies of a modern nature had made some progress, and under whose influence the Bi'urists wrote. They are: Dubno, Wessely, Jaroslav, tt. Homberg, J. Euchel, etc. They laid a foundation for a critieo-historical study of the Bible among modern Jews. It bore its fruit in the 19th century in the writings of Philippson, Munk, Fuerst, etc.",
+          "target": "Les « biouristes » (« commentateurs ») : école d’exégètes née de la traduction allemande littérale de la Bible par Mendelssohn (1729-86), à une époque où les études bibliques chrétiennes de caractère moderne avaient accompli quelques progrès et sous l’influence desquelles les biouristes écrivirent. Ce sont Dubno, Wessely, Jaroslav, tt. Homberg, J. Euchel, etc. Ils posèrent le fondement d’une étude historico-critique de la Bible chez les Juifs modernes. Elle porta ses fruits au XIXe siècle dans les écrits de Philippson, Munk, Fuerst, etc.",
+          "action": "translate"
+        },
+        {
+          "node": 114,
+          "part": "text",
+          "source": "(2) Zunz, etc.:",
+          "target": "(2) Zunz, etc. :",
+          "action": "translate"
+        },
+        {
+          "node": 115,
+          "part": "text",
+          "source": "The same century produced Zunz's (1794-1886) Gottesdienstlichen Vortraege der Juden, the book of \"Jewish science.\"",
+          "target": "Le même siècle produisit les Gottesdienstlichen Vortraege der Juden de Zunz (1794-1886), le livre de la « science juive ».",
+          "action": "translate"
+        },
+        {
+          "node": 116,
+          "part": "text",
+          "source": "(3) Malbim, Ehrlich, etc.:",
+          "target": "(3) Malbim, Ehrlich, etc. :",
+          "action": "translate"
+        },
+        {
+          "node": 117,
+          "part": "text",
+          "source": "It also produced three Jewish exegetes, Luzzatto in Italy, Malbim and Ehrlich in Russia (the latter since 1878 residing in New York); he published, in Hebrew a commentary on the Old Testament, entitled Miqra' ki-PeshuTah (Berlin, 1899-1901, 3 volumes), and, in German, Randglossen z. hebr. Bibel, two scholarly works written from the conservative standpoint (Leipzig, 1908-). Malbim was highly esteemed by the Christian commentators Franz Delitzsch and Muehlau, who studied under him.",
+          "target": "Il produisit aussi trois exégètes juifs, Luzzatto en Italie, Malbim et Ehrlich en Russie (ce dernier résidant depuis 1878 à New York) ; il publia en hébreu un commentaire de l’Ancien Testament intitulé Miqra' ki-PeshuTah (Berlin, 1899-1901, 3 volumes), et en allemand Randglossen z. hebr. Bibel, deux ouvrages savants écrits d’un point de vue conservateur (Leipzig, 1908-). Malbim était très estimé des commentateurs chrétiens Franz Delitzsch et Muehlau, qui étudièrent auprès de lui.",
+          "action": "translate"
+        },
+        {
+          "node": 118,
+          "part": "text",
+          "source": "(4) Halevy, Hoffmann, Mueller:",
+          "target": "(4) Halevy, Hoffmann, Mueller :",
+          "action": "translate"
+        },
+        {
+          "node": 119,
+          "part": "text",
+          "source": "Others are Joseph Halevy, a French Jew, a most original Bible investigator, and D. Hoffmann (the last two named are adversaries of \"higher criticism\") and D. H. Mueller. M. Heilprin wrote a collection of Bibelkritische Notizen (Baltimore, 1893), containing comparisons of various passages of the Bible, and The Historical Poetry of the Ancient Hebrews (N. Y., 1879-80, 2 volumes), and the American rabbi B, Szold, a Commentary on Job (Baltimore, 1886), written in classic Hebrew, and with accurate scholarship and in which full account is taken of the work of the Massorites. A new Hebrew commentary on the whole of the Old Testament has been since 1903 in progress under the editorship of A. Kahana. This is the first attempt since Mendelssohn's Bi'ur to approach the Bible from the Jewish side with the latest philological and archaeological equipment. Among the authors are Kahana on Genesis and Jonah, Krauss on Isaiah, Chajes on Psalms and Amos, Wynkoop on Hosea and Joel, and Lambert on Daniel. This attempt well deserves attention and commendation.",
+          "target": "Il y a encore Joseph Halevy, Juif français, chercheur biblique très original, et D. Hoffmann (les deux derniers nommés sont adversaires de la « haute critique »), ainsi que D. H. Mueller. M. Heilprin écrivit un recueil de Bibelkritische Notizen (Baltimore, 1893), contenant des comparaisons de divers passages de la Bible, ainsi que The Historical Poetry of the Ancient Hebrews (N. Y., 1879-80, 2 volumes) ; le rabbin américain B, Szold écrivit un Commentary on Job (Baltimore, 1886), en hébreu classique, avec une érudition précise et en tenant pleinement compte du travail des massorètes. Un nouveau commentaire hébraïque de tout l’Ancien Testament est en cours depuis 1903 sous la direction d’A. Kahana. C’est la première tentative depuis le Bi'ur de Mendelssohn d’aborder la Bible du côté juif avec les ressources philologiques et archéologiques les plus récentes. Parmi les auteurs figurent Kahana sur la Genèse et Jonas, Krauss sur Ésaïe, Chajes sur les Psaumes et Amos, Wynkoop sur Osée et Joël, et Lambert sur Daniel. Cette tentative mérite amplement l’attention et les éloges.",
+          "action": "translate"
+        },
+        {
+          "node": 120,
+          "part": "text",
+          "source": "There is still to be mentioned the work of M. M. Kalisch (1828-85), whose special object was to write a full and critical commentary on the Old Testament. Of his Historical and Critical Commentary on the Old Testament, with a New Tr, only the following parts were published: Exodus, 1855; Genesis, 1858; Leviticus (pts 1-2), 1867-72. They contain a resume of all that Jewish and Christian learning had accumulated on the subject up to the dates of their publication. In his Le he anticipated Wellhausen to a large extent.",
+          "target": "Il reste à mentionner l’ouvrage de M. M. Kalisch (1828-85), dont le but particulier était d’écrire un commentaire complet et critique de l’Ancien Testament. De son Historical and Critical Commentary on the Old Testament, with a New Tr, seules les parties suivantes furent publiées : Exode, 1855 ; Genèse, 1858 ; Lévitique (parties 1-2), 1867-72. Elles contiennent un résumé de tout ce que l’érudition juive et chrétienne avait accumulé sur le sujet jusqu’aux dates de leur publication. Dans son Lévitique, il anticipa largement Wellhausen.",
+          "action": "translate"
+        },
+        {
+          "node": 121,
+          "part": "text",
+          "source": "(5) Geiger, Graetz, Kohler:",
+          "target": "(5) Geiger, Graetz, Kohler :",
+          "action": "translate"
+        },
+        {
+          "node": 122,
+          "part": "text",
+          "source": "We conclude with some names of the liberals: Geiger (whose Urschrift is extremely radical), Graetz, the great Jewish historian, and Kohler (president of the Hebrew Union College, Cincinnati, O.) whose Der Segen Jacobs is one of the earliest essays of \"higher criticism\" written by a Jew.",
+          "target": "Nous concluons par quelques noms de libéraux : Geiger (dont l’Urschrift est extrêmement radicale), Graetz, le grand historien juif, et Kohler (président du Hebrew Union College, Cincinnati, Ohio), dont Der Segen Jacobs est l’un des premiers essais de « haute critique » écrits par un Juif.",
+          "action": "translate"
+        },
+        {
+          "node": 123,
+          "part": "text",
+          "source": "LITERATURE.",
+          "target": "BIBLIOGRAPHIE.",
+          "action": "translate"
+        },
+        {
+          "node": 124,
+          "part": "text",
+          "source": "Steinschneider, Jewish Literature, London. 1857; Zunz. Gottesdienstlichen Vortraege der Juden, 2nd edition, Frankfurt a. M., 1892; Jew Encyclopedia (articles by Bacher and Ginzberg); Catholic Encyclopedia (article \"Commentaries\"); Rosenau, Jewish Biblical Commentators, Baltimore, 1906 (popular); Winter-Wuensche, Geschichte der Juedischen Literatur, Leipzig. 1892-95, 3 volumes (the best existing anthology of Jewish literature in a modern language; it contains very valuable introductions); Wogue, Histoire de la Bible et l'exegese biblique jusqu' a nos jours. Paris, 1881.",
+          "target": "Steinschneider, Jewish Literature, Londres, 1857 ; Zunz, Gottesdienstlichen Vortraege der Juden, 2e édition, Francfort-sur-le-Main, 1892 ; Jew Encyclopedia (articles de Bacher et Ginzberg) ; Catholic Encyclopedia (article « Commentaries ») ; Rosenau, Jewish Biblical Commentators, Baltimore, 1906 (ouvrage populaire) ; Winter-Wuensche, Geschichte der Juedischen Literatur, Leipzig, 1892-95, 3 volumes (la meilleure anthologie existante de la littérature juive dans une langue moderne ; elle contient de très précieuses introductions) ; Wogue, Histoire de la Bible et l'exegese biblique jusqu' a nos jours, Paris, 1881.",
+          "action": "translate"
+        },
+        {
+          "node": 125,
+          "part": "text",
+          "source": "Adolph S. Oko",
+          "target": "Adolph S. Oko",
+          "action": "preserve",
+          "reason": "Historical pronunciation, cross-reference or author signature retained"
+        }
+      ]
+    }
+  ]
+}
