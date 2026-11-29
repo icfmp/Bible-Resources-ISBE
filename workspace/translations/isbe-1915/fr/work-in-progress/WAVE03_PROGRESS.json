@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave03_issue": 111,
   "previous_wave_issue": 110,
-  "status": "916_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "919_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_2001_3000": {
     "total": 1000,
     "previous_pilot_drafts": 4,
-    "new_complete_drafts_on_branch": 916,
-    "complete_first_drafts": 920,
-    "remaining_undrafted": 80
+    "new_complete_drafts_on_branch": 919,
+    "complete_first_drafts": 923,
+    "remaining_undrafted": 77
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 2959
+    "complete_first_drafts_across_main_and_current_branch": 2962
   },
   "source_queue": {
     "rounds_completed": [
@@ -40,8 +40,8 @@
     ],
     "current_round": "round-005",
     "requested_templates": 96,
-    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending.",
-    "current_round_processed_templates": 16
+    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending.",
+    "current_round_processed_templates": 19
   },
   "batch_files": [
     "0291-wave03-round001-redirects.json",
@@ -93,7 +93,10 @@
     "0337-wave03-round005-013.json",
     "0338-wave03-round005-014.json",
     "0339-wave03-round005-015.json",
-    "0340-wave03-round005-016.json"
+    "0340-wave03-round005-016.json",
+    "0341-wave03-round005-017.json",
+    "0342-wave03-round005-018.json",
+    "0343-wave03-round005-019.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -250,9 +253,24 @@
       "key": "CIRCUMCISION",
       "kind": "source_witness_review",
       "detail": "Historical source says four categories but lists five; preserved. Dated ethnological and religious-historical claims, P-code attribution and hypotheses retained, not endorsed. Apparent OCR 'religions act' rendered as religious act; print review needed."
+    },
+    {
+      "key": "CISTERN; WELL; POOL; AQUEDUCT",
+      "kind": "source_witness_review",
+      "detail": "Apparent missing text in lexical discussion (block 20, 'ally changes') marked by ellipsis in French, not reconstructed. Original measurements, source references, and historical ethnographic claims preserved. Figure references retained; verify original witness."
+    },
+    {
+      "key": "CITIES OF THE PLAIN; CICCAR",
+      "kind": "source_witness_review",
+      "detail": "Unusual '1ø' coordinate and duplicated bibliographic names retained. Apparent OCR 'end Sea' interpreted as Dead Sea in context. Historic derogatory language within quoted travel account retained as historical quotation."
+    },
+    {
+      "key": "CITIZENSHIP",
+      "kind": "editorial_review",
+      "detail": "Original legal/historical and ecclesiological interpretations retained; verify historical context before publication."
     }
   ],
-  "previous_translation_commit": "7e6fa678d7d2a09b31f4d0fb0caf660327e1be2f",
+  "previous_translation_commit": "2a43a9f76b2584c177f36a7c42028107d1e52151",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -260,7 +278,7 @@
     "oversized_single_article": "Standalone cohort",
     "commit_policy": "One commit and incremental validation per completed cohort"
   },
-  "next_action": "Continue the partial 60,000-word cohort at round-005 SOURCE.jsonl line 17 (CISTERN; WELL; POOL; AQUEDUCT). 15880 words completed; 80 undrafted articles remain in wave 03. Preserve source order and complete articles.",
+  "next_action": "Continue the partial 60,000-word cohort at round-005 SOURCE.jsonl line 20 (CITY). 20330 words completed; 77 undrafted articles remain in wave 03. Preserve source order and complete articles.",
   "last_translation_tree": "da5b0af1187b93df97b4ea906c5038376f12be13",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
@@ -302,20 +320,20 @@
         "round": "round-005",
         "range": [
           13,
-          16
+          19
         ]
       }
     ],
-    "new_articles": 4,
-    "source_words_whitespace_count": 15880,
+    "new_articles": 7,
+    "source_words_whitespace_count": 20330,
     "word_limit": 60000,
-    "source_mutable_units": 467,
-    "translated_units": 458,
-    "preserved_units": 9,
-    "source_blocks": 233,
-    "protected_keep_markers": 357,
-    "protected_structure_markers_total": 598,
-    "validation": "Line 13 canonical CI passed; lines 14–16 ordered JSONL slots matched staged Markdown, all target slots and immutable markers reconstructed; canonical CI pending.",
+    "source_mutable_units": 593,
+    "translated_units": 576,
+    "preserved_units": 17,
+    "source_blocks": 294,
+    "protected_keep_markers": 445,
+    "protected_structure_markers_total": 733,
+    "validation": "Line 13 canonical CI passed; lines 14–19 ordered JSONL slots matched staged Markdown, all target slots and immutable markers reconstructed; canonical CI pending.",
     "editorial_approvals": 0
   }
 }
