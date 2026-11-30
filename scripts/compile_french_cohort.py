@@ -51,7 +51,11 @@ def compact_target(record, entry):
                 raise ValueError(f"Missing translation in block {key}")
             leading = re.match(r"\s*", original).group()
             trailing = re.search(r"\s*$", original).group()
-            translated = leading + value.strip() + trailing
+            translated = value
+            if leading and not re.match(r"\s", translated):
+                translated = leading + translated
+            if trailing and not re.search(r"\s$", translated):
+                translated += trailing
             if translated == original:
                 raise ValueError(f"Unchanged text needs an explicit keep reason: {ordinal}:{part}")
             targets.append(translated)

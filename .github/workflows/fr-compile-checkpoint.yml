@@ -8,6 +8,7 @@ on:
       - 'workspace/translations/isbe-1915/fr/incoming/**'
       - 'scripts/compile_french_cohort.py'
       - 'tests/test_compile_french_cohort.py'
+      - 'tests/replay_french_checkpoint.py'
       - '.github/workflows/fr-compile-checkpoint.yml'
   workflow_dispatch:
 
@@ -42,11 +43,17 @@ jobs:
           [[ ${#requests[@]} == 1 ]] || { echo "Submit exactly one checkpoint per push"; exit 1; }
           echo "path=${requests[0]}" >> "$GITHUB_OUTPUT"
       - name: Build canonical source archive
-        if: steps.request.outputs.path != ''
         run: |
           python3 -m scripts.export_tei_markdown_corpus \
             --source sources/cleaned/encyclopedias/en/isbe-1915/ISBE.xml \
             --output /tmp/fr-source.zip --report /tmp/fr-source-report.json
+      - name: Replay latest real checkpoint without modifying the repository
+        if: steps.request.outputs.path == ''
+        run: |
+          python3 -m tests.replay_french_checkpoint \
+            --root workspace/translations/isbe-1915/fr \
+            --source sources/cleaned/encyclopedias/en/isbe-1915/ISBE.xml \
+            --archive /tmp/fr-source.zip
       - name: Compile and validate all submitted articles before recording progress
         if: steps.request.outputs.path != ''
         env:

@@ -18,6 +18,11 @@ class CompactCheckpointTests(unittest.TestCase):
         self.assertEqual(target["targets"], ["NAME", " Texte français ", " ensuite."])
         self.assertEqual(target["preserve"], {"1:text": "Proper name"})
 
+    def test_editor_supplied_whitespace_is_not_removed(self):
+        target = compact_target(record(), {"article_id": "a", "blocks": {
+            "1": "NOM ", "2": ["Texte français\u00a0", " ensuite."]}})
+        self.assertEqual(target["targets"], ["NOM ", " Texte français\u00a0", " ensuite."])
+
     def test_fails_closed(self):
         for blocks in (
             {"1": "NAME", "2": ["Texte", "ensuite."]},
