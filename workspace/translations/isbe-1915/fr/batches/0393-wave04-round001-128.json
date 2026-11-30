@@ -1,0 +1,1206 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "EPHESIANS, EPISTLE TO THE",
+      "article_id": "isbe-13a4d8b9dab5736d82d7",
+      "source_article_sha256": "cdaffd6b8031a6e666958ccd4f2e47c09579b0c57487f26b276847e4ddd0aa42",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "EPHESIANS, EPISTLE TO THE",
+          "target": "ÉPHÉSIENS, ÉPÎTRE AUX",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "Contents",
+          "target": "Sommaire",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "I. AUTHENTICITY",
+          "target": "I. AUTHENTICITÉ",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "1. External Evidence 2. Internal Evidence",
+          "target": "1. Témoignages externes 2. Témoignages internes",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "II. PLACE AND DATE OF WRITING",
+          "target": "II. LIEU ET DATE DE RÉDACTION",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "III. DESTINATION",
+          "target": "III. DESTINATION",
+          "action": "preserve",
+          "reason": "Identical French and English heading"
+        },
+        {
+          "node": 11,
+          "part": "text",
+          "source": "1. Title 2. The Inscription 3. The Evidence of the Letter Itself 4. Conclusion",
+          "target": "1. Titre 2. L'adresse 3. Le témoignage de la lettre elle-même 4. Conclusion",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "text",
+          "source": "IV. RELATION TO OTHER NEW TESTAMENT WRITINGS",
+          "target": "IV. RAPPORT AVEC LES AUTRES ÉCRITS DU NOUVEAU TESTAMENT",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "text",
+          "source": "1. Peter 2. Johannine Writings 3. Colossians",
+          "target": "1. Pierre 2. Écrits johanniques 3. Colossiens",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "text",
+          "source": "V. THE PURPOSE",
+          "target": "V. LE BUT",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "text",
+          "source": "VI. ARGUMENT",
+          "target": "VI. ARGUMENTATION",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "text",
+          "source": "VII. TEACHING",
+          "target": "VII. ENSEIGNEMENT",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "text",
+          "source": "VIII. LITERATURE",
+          "target": "VIII. BIBLIOGRAPHIE",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "text",
+          "source": "I. Authenticity.",
+          "target": "I. Authenticité.",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "1. External Evidence:",
+          "target": "1. Témoignages externes :",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "text",
+          "source": "None of the epistles which are ascribed to Paul have a stronger chain of evidence to their early and continued use than that which we know as the Epistle to the Ephesians. Leaving for the moment the question of the relation of Eph to other New Testament writings, we find that it not only colors the phraseology of the Apostolic Fathers, but is actually quoted. In Clement of Rome (circa 95 AD) the connection with Ephesians might be due to some common liturgical form in xlvi.6 (compare ",
+          "target": "Aucune des épîtres attribuées à Paul ne possède une chaîne de témoignages plus solide quant à son usage précoce et continu que celle que nous connaissons comme l'épître aux Éphésiens. Laissant pour le moment de côté la question du rapport d'Éphésiens avec les autres écrits du Nouveau Testament, nous constatons qu'elle non seulement colore la phraséologie des Pères apostoliques, mais qu'elle est effectivement citée. Chez Clément de Rome (vers 95 apr. J.-C.), le rapport avec Éphésiens pourrait tenir à quelque formule liturgique commune en xlvi.6 (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 28,
+          "part": "tail",
+          "source": "); though the resemblance is so close that we must feel that our epistle was known to Clement both here and in lxiv (compare ",
+          "target": ") ; bien que la ressemblance soit si étroite que nous devons avoir le sentiment que notre épître était connue de Clément tant ici qu'en lxiv (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 29,
+          "part": "tail",
+          "source": "); xxxviii (compare ",
+          "target": ") ; xxxviii (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 30,
+          "part": "tail",
+          "source": "); xxxvi (compare ",
+          "target": ") ; xxxvi (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 31,
+          "part": "tail",
+          "source": "); lix (compare ",
+          "target": ") ; lix (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 33,
+          "part": "tail",
+          "source": "). Ignatius (died 115) shows numerous points of contact with Ephesians, especially in his Epistle to the Ephesians. In chap. xii we read: \"Ye are associates and fellow students of the mysteries with Paul, who in every letter makes mention of you in Christ Jesus.\" It is difficult to decide the exact meaning of the phrase \"every letter,\" but in spite of the opinion of many scholars that it must be rendered \"in all his epistle,\" i.e. in every part of his epistle, it is safer to take it as an exaggeration, \"in all his epistles,\" justified to some extent in the fact that besides Ephesians, Paul does mention the Ephesian Christians in Ro (16:5); 1Co (15:32; 16:8,19); 2Co (1:8 f); 1Ti (1:3) and 2Ti (1:18). In the opening address the connection with ",
+          "target": "). Ignace (mort en 115) présente de nombreux points de contact avec Éphésiens, particulièrement dans son Épître aux Éphésiens. Au chapitre xii, nous lisons : « Vous êtes associés et compagnons d'étude des mystères avec Paul, qui dans chaque lettre fait mention de vous en Jésus-Christ. » Il est difficile de décider du sens exact de l'expression « chaque lettre », mais malgré l'opinion de beaucoup de savants selon laquelle il faut la rendre par « dans toute son épître », c'est-à-dire dans chaque partie de son épître, il est plus prudent de la prendre comme une exagération, « dans toutes ses épîtres », justifiée dans une certaine mesure par le fait qu'outre Éphésiens, Paul mentionne effectivement les chrétiens d'Éphèse en Rm (16:5) ; 1 Co (15:32 ; 16:8,19) ; 2 Co (1:8 et suiv.) ; 1 Tm (1:3) et 2 Tm (1:18). Dans l'adresse initiale, le rapport avec ",
+          "action": "translate"
+        },
+        {
+          "node": 34,
+          "part": "tail",
+          "source": " is too close to be accidental. There are echoes of our epistle in chap. i (",
+          "target": " est trop étroit pour être accidentel. Il y a des échos de notre épître au chapitre i (",
+          "action": "translate"
+        },
+        {
+          "node": 35,
+          "part": "tail",
+          "source": "); ix (",
+          "target": ") ; ix (",
+          "action": "translate"
+        },
+        {
+          "node": 36,
+          "part": "tail",
+          "source": "); xviii (oikonomia, ",
+          "target": ") ; xviii (oikonomia, ",
+          "action": "translate"
+        },
+        {
+          "node": 37,
+          "part": "tail",
+          "source": "); xx (",
+          "target": ") ; xx (",
+          "action": "translate"
+        },
+        {
+          "node": 39,
+          "part": "tail",
+          "source": "); and in Ignat. ad Polyc. v we have close identity with ",
+          "target": ") ; et dans Ignat. ad Polyc. v, nous avons une étroite identité avec ",
+          "action": "translate"
+        },
+        {
+          "node": 40,
+          "part": "tail",
+          "source": " and less certain connection with ",
+          "target": " et un rapport moins certain avec ",
+          "action": "translate"
+        },
+        {
+          "node": 41,
+          "part": "tail",
+          "source": ", and in vi with ",
+          "target": ", et en vi avec ",
+          "action": "translate"
+        },
+        {
+          "node": 43,
+          "part": "text",
+          "source": "The Epistle of Polycarp in two passages shows verbal agreement with Eph: in chap. i with ",
+          "target": "L'épître de Polycarpe présente dans deux passages un accord verbal avec Éphésiens : au chapitre i avec ",
+          "action": "translate"
+        },
+        {
+          "node": 44,
+          "part": "tail",
+          "source": ", and in xii with ",
+          "target": ", et en xii avec ",
+          "action": "translate"
+        },
+        {
+          "node": 45,
+          "part": "tail",
+          "source": ", where we have (the Greek is missing here) ut his scripturis dictum est. Hermas speaks of the grief of the Holy Spirit in such a way as to suggest Ephesians (Mand. X, ii; compare ",
+          "target": ", où nous avons (le grec manque ici) ut his scripturis dictum est. Hermas parle de la tristesse du Saint-Esprit d'une manière qui évoque Éphésiens (Mand. X, ii ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 46,
+          "part": "tail",
+          "source": "). Sim. IX, xiii, shows a knowledge of ",
+          "target": "). Sim. IX, xiii, témoigne d'une connaissance de ",
+          "action": "translate"
+        },
+        {
+          "node": 47,
+          "part": "tail",
+          "source": ", and possibly of 5:26 and 1:13. In the Didache (4) we find a parallel to ",
+          "target": ", et peut-être de 5:26 et 1:13. Dans la Didachè (4), nous trouvons un parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 48,
+          "part": "tail",
+          "source": ": \"Servants submit yourselves to your masters.\" In Barnabas there are two or three turns of phrase that are possibly due to Ephesians. There is a slightly stronger connection between II Clement and Ephesians, especially in chap. xiv, where we have the Ephesian figure of the church as the body of Christ, and the relation between them referred to in terms of husband and wife. This early evidence, slight though it is, is strengthened by the part Ephesians played in the 2nd century where, as we learn from Hippolytus, it was used by the Ophites and Basilides and Valentinus. The latter (according to Hip., Phil., VI, 29) quoted ",
+          "target": ": « Serviteurs, soumettez-vous à vos maîtres. » Chez Barnabé, deux ou trois tournures peuvent être dues à Éphésiens. Il y a un rapport un peu plus marqué entre II Clément et Éphésiens, particulièrement au chapitre xiv, où nous avons l'image éphésienne de l'Église comme corps de Christ, et de leur relation exprimée en termes d'époux et d'épouse. Ce témoignage ancien, si léger soit-il, est renforcé par le rôle qu'Éphésiens joua au IIe siècle où, comme nous l'apprend Hippolyte, elle fut employée par les ophites, Basilide et Valentin. Ce dernier (selon Hip., Phil., VI, 29) cita ",
+          "action": "translate"
+        },
+        {
+          "node": 49,
+          "part": "tail",
+          "source": ", saying, \"This is what has been written in Scripture,\" while his disciple Ptolemais is said by Irenaeus (Adv. Haer., i.8, 5) to have attributed ",
+          "target": ", en disant : « C'est ce qui a été écrit dans l'Écriture », tandis que son disciple Ptolémaïs, selon Irénée (Adv. Haer., i.8, 5), attribua ",
+          "action": "translate"
+        },
+        {
+          "node": 50,
+          "part": "tail",
+          "source": " to Paul by name. According to the addenda to the eighth book of the Stromateis of Clement of Alexandria, Theodotus, a contemporary of Valentinus, quoted ",
+          "target": " nommément à Paul. Selon les addenda au huitième livre des Stromates de Clément d'Alexandrie, Théodote, contemporain de Valentin, cita ",
+          "action": "translate"
+        },
+        {
+          "node": 51,
+          "part": "tail",
+          "source": " and 30 with the words: \"The apostle says,\" and attributes ",
+          "target": " et 30 avec ces paroles : « L'apôtre dit », et attribue ",
+          "action": "translate"
+        },
+        {
+          "node": 52,
+          "part": "tail",
+          "source": " to Paul. Marcion knew Ephesians as Tertullian tells us, identifying it with the epistle referred to in ",
+          "target": " à Paul. Marcion connaissait Éphésiens, comme nous le dit Tertullien, l'identifiant à l'épître mentionnée en ",
+          "action": "translate"
+        },
+        {
+          "node": 53,
+          "part": "tail",
+          "source": " as ad Laodicenos. We find it in the Muratorian Fragment (10b, l. 20) as the second of the epistles which \"Paul wrote following the example of his predecessor John.\" It is used in the letter from the church of Lyons and Vienne and by Irenaeus, Tertullian, Clement of Alexandria, Origen and later writers. We can well accept the dictum of Dr. Hort that it \"is all but certain on this evidence that the Epistle was in existence by 95 AD; quite certain that it was in existence by about fifteen years later or conceivably a little more\" (Hort, Judaistic Christianity, 118).",
+          "target": " sous le titre ad Laodicenos. Nous la trouvons dans le fragment de Muratori (10b, l. 20) comme la deuxième des épîtres que « Paul écrivit en suivant l'exemple de son prédécesseur Jean ». Elle est employée dans la lettre de l'Église de Lyon et de Vienne, ainsi que par Irénée, Tertullien, Clément d'Alexandrie, Origène et les écrivains ultérieurs. Nous pouvons fort bien accepter le jugement du Dr Hort : « Il est presque certain d'après ces témoignages que l'épître existait en 95 apr. J.-C. ; tout à fait certain qu'elle existait environ quinze ans plus tard, ou peut-être un peu plus » (Hort, Judaistic Christianity, 118).",
+          "action": "translate"
+        },
+        {
+          "node": 54,
+          "part": "text",
+          "source": "2. Internal Evidence:",
+          "target": "2. Témoignages internes :",
+          "action": "translate"
+        },
+        {
+          "node": 55,
+          "part": "text",
+          "source": "To this very strong chain of external evidence, reaching back to the very beginning of the 2nd century, if not into the end of the 1st, showing Ephesians as part of the original Pauline collection which no doubt Ignatius and Polycarp used, we must add the evidence of the epistle itself, testing it to see if there be any reason why the letter thus early attested should not be accredited to the apostle.",
+          "target": "À cette très solide chaîne de témoignages externes, remontant au tout début du IIe siècle, sinon à la fin du Ier, et présentant Éphésiens comme une partie de la collection paulinienne originelle qu'Ignace et Polycarpe employaient sans doute, nous devons ajouter le témoignage de l'épître elle-même, l'examinant pour voir s'il existe quelque raison pour laquelle la lettre ainsi attestée de bonne heure ne devrait pas être attribuée à l'apôtre.",
+          "action": "translate"
+        },
+        {
+          "node": 56,
+          "part": "text",
+          "source": "(1) That it claims to be written by Paul is seen not only in the greeting, \"Paul, an apostle of Christ Jesus through the will of God, to the saints that are at Ephesus,\" but also in ",
+          "target": "(1) Qu'elle prétende être écrite par Paul ressort non seulement de la salutation : « Paul, apôtre de Jésus-Christ par la volonté de Dieu, aux saints qui sont à Éphèse », mais aussi de ",
+          "action": "translate"
+        },
+        {
+          "node": 57,
+          "part": "tail",
+          "source": ", where we read: \"For this cause I Paul, the prisoner of Christ Jesus in behalf of you Gentiles,\" a phrase which is continued in 4:1: \"I therefore, the prisoner in the Lord.\" This claim is substantiated by the general character of the epistle which is written after the Pauline norm, with greeting and thanksgiving, leading on to and serving as the introduction of the special doctrinal teaching of the epistle. This is the first great division of the Pauline epistles and is regularly followed by an application of the teaching to practical matters, which in turn yields to personal greetings, or salutations, and the final benediction, commonly written by the apostle's own hand. In only one particular does Ephesians fail to answer completely to this outline. The absence of the personal greetings has always been marked as a striking peculiarity of our letter. The explanation of this peculiarity will meet us when we consider the destination of the epistle (see III below).",
+          "target": ", où nous lisons : « À cause de cela, moi, Paul, le prisonnier de Jésus-Christ pour vous, les païens », formule qui se poursuit en 4:1 : « Moi donc, le prisonnier dans le Seigneur ». Cette prétention est confirmée par le caractère général de l'épître, qui est écrite selon la norme paulinienne, avec une salutation et une action de grâce, conduisant à l'enseignement doctrinal particulier de l'épître et lui servant d'introduction. C'est la première grande division des épîtres pauliniennes et elle est régulièrement suivie d'une application de l'enseignement aux questions pratiques, qui à son tour cède la place à des salutations personnelles, et à la bénédiction finale, communément écrite de la propre main de l'apôtre. Sur un seul point Éphésiens ne répond pas complètement à ce schéma. L'absence de salutations personnelles a toujours été signalée comme une particularité frappante de notre lettre. L'explication de cette particularité se présentera à nous lorsque nous considérerons la destination de l'épître (voir III ci-dessous).",
+          "action": "translate"
+        },
+        {
+          "node": 58,
+          "part": "text",
+          "source": "(2) Further evidence for the Pauline authorship is found in the general style and language of the letter. We may agree with von Soden (Early Christ. Lit., 294) that \"every sentence contains verbal echoes of Pauline epistles, indeed except when ideas peculiar to the Epistle come to expression it is simply a mosaic of Pauline phraseology,\" without accepting his conclusion that Paul did not write it. We feel, as we read, that we have in our hands the work of one with whom the other epistles have made us familiar. Yet we are conscious none the less of certain subtle differences which give occasion for the various arguments that critics have brought against the claim that Paul is the actual author. This is not questioned until the beginning of the last century, but has been since Schleiermacher and his disciple Usteri, though the latter published his doubts before his master did his. The Tubingen scholars attacked the epistle mainly on the ground of supposed traces of Gnostic or Montanist influences, akin to those ascribed to the Colossians. Later writers have given over this claim to put forward others based on differences of style (De Wette, followed by Holtzmann, von Soden and others); dependence on Colossians (Hitzig, Holtzmann); the attitude to the Apostles (von Soden); doctrinal differences, especially those that concern Christology and the Parousia, the conception of the church (Klopper, Wrede and others). The tendency, however, seems to be backward toward a saner view of the questions involved; and most of those who do not accept the Pauline authorship would probably agree with Julicher (Encyclopedia Biblica), who ascribes it to a \"Pauline Christian intimately familiar with the Pauline epistles, especially with Colossians, writing about 90,\" who sought in Ephesians \"to put in a plea for the true catholicism in the meaning of Paul and in his name.\"",
+          "target": "(2) Un autre témoignage en faveur de la rédaction paulinienne se trouve dans le style général et le langage de la lettre. Nous pouvons convenir avec von Soden (Early Christ. Lit., 294) que « chaque phrase contient des échos verbaux des épîtres pauliniennes ; en effet, sauf lorsque s'expriment des idées particulières à l'épître, elle n'est qu'une mosaïque de phraséologie paulinienne », sans accepter sa conclusion selon laquelle Paul ne l'a pas écrite. Nous sentons en lisant que nous avons entre les mains l'œuvre de quelqu'un que les autres épîtres nous ont rendu familier. Pourtant, nous n'en sommes pas moins conscients de certaines différences subtiles qui donnent lieu aux divers arguments que les critiques ont avancés contre la prétention que Paul en soit l'auteur effectif. Cela ne fut pas mis en question avant le début du siècle dernier, mais l'a été depuis Schleiermacher et son disciple Usteri, quoique ce dernier ait publié ses doutes avant que son maître publiât les siens. Les savants de Tübingen attaquèrent principalement l'épître en raison de prétendues traces d'influences gnostiques ou montanistes, apparentées à celles attribuées à Colossiens. Les auteurs ultérieurs ont abandonné cette prétention pour en avancer d'autres, fondées sur des différences de style (De Wette, suivi de Holtzmann, von Soden et d'autres) ; la dépendance à l'égard de Colossiens (Hitzig, Holtzmann) ; l'attitude envers les apôtres (von Soden) ; des différences doctrinales, particulièrement celles qui concernent la christologie et la parousie, la conception de l'Église (Klopper, Wrede et d'autres). La tendance, toutefois, semble revenir vers une vue plus saine des questions en jeu ; et la plupart de ceux qui n'acceptent pas la rédaction paulinienne seraient probablement d'accord avec Julicher (Encyclopedia Biblica), qui l'attribue à un « chrétien paulinien intimement familiarisé avec les épîtres de Paul, surtout avec Colossiens, écrivant vers 90 », qui cherchait dans Éphésiens « à plaider pour la véritable catholicité au sens de Paul et en son nom ».",
+          "action": "translate"
+        },
+        {
+          "node": 59,
+          "part": "text",
+          "source": "(3) Certain of these positions require that we should examine the doctrinal objections. (a) First of these is the claim that Ephesians has a different conception of the person and work of Christ from the acknowledged epistles of Paul. Not only have we the exaltation of Christ which we find in ",
+          "target": "(3) Certaines de ces positions exigent que nous examinions les objections doctrinales. (a) La première est la prétention qu'Éphésiens présente une conception de la personne et de l'œuvre de Christ différente de celle des épîtres reconnues de Paul. Non seulement nous avons l'exaltation de Christ que nous trouvons en ",
+          "action": "translate"
+        },
+        {
+          "node": 60,
+          "part": "tail",
+          "source": " ff, but the still further statement that it was God's purpose from the beginning to \"sum up all things in Christ, the things in the heavens, and the things upon the earth\" (",
+          "target": " et suiv., mais encore l'affirmation que le dessein de Dieu depuis le commencement était de « récapituler toutes choses en Christ, celles qui sont dans les cieux et celles qui sont sur la terre » (",
+          "action": "translate"
+        },
+        {
+          "node": 61,
+          "part": "tail",
+          "source": "). This is no more than the natural expansion of the term, \"all things,\" which are attributed to Christ in ",
+          "target": "). Ce n'est que le développement naturel de l'expression « toutes choses », attribuées à Christ en ",
+          "action": "translate"
+        },
+        {
+          "node": 62,
+          "part": "tail",
+          "source": ", and is an idea which has at least its foreshadowing in ",
+          "target": ", et c'est une idée qui trouve du moins sa préfiguration en ",
+          "action": "translate"
+        },
+        {
+          "node": 64,
+          "part": "tail",
+          "source": " and ",
+          "target": " et ",
+          "action": "translate"
+        },
+        {
+          "node": 66,
+          "part": "tail",
+          "source": ". The relation between Christ and the church as given in ",
+          "target": ". La relation entre Christ et l'Église telle qu'elle est donnée en ",
+          "action": "translate"
+        },
+        {
+          "node": 67,
+          "part": "tail",
+          "source": " and 5:23 is in entire agreement with Paul's teaching in ",
+          "target": " et 5:23 est en entier accord avec l'enseignement de Paul en ",
+          "action": "translate"
+        },
+        {
+          "node": 68,
+          "part": "tail",
+          "source": ", and ",
+          "target": ", et ",
+          "action": "translate"
+        },
+        {
+          "node": 69,
+          "part": "tail",
+          "source": ". It is still the Pauline figure of the church as the body of Christ, in spite of the fact that Christ is not thought of as the head of that body. The argument in the epistle does not deal with the doctrine of the cross from the standpoint of the earlier epistles, but the teaching is exactly the same. There is redemption (",
+          "target": ". C'est toujours l'image paulinienne de l'Église comme corps de Christ, bien que Christ ne soit pas considéré comme la tête de ce corps. L'argumentation de l'épître ne traite pas de la doctrine de la croix du point de vue des épîtres antérieures, mais l'enseignement est exactement le même. Il y a rédemption (",
+          "action": "translate"
+        },
+        {
+          "node": 72,
+          "part": "tail",
+          "source": "); reconciliation (",
+          "target": ") ; réconciliation (",
+          "action": "translate"
+        },
+        {
+          "node": 73,
+          "part": "tail",
+          "source": "); forgiveness (",
+          "target": ") ; pardon (",
+          "action": "translate"
+        },
+        {
+          "node": 75,
+          "part": "tail",
+          "source": "). The blood of Christ shed on the cross redeems us from our sin and restores us to God. In like manner it is said that the Parousia is treated (",
+          "target": "). Le sang de Christ répandu sur la croix nous rachète de notre péché et nous ramène à Dieu. De même, on dit que la parousie est traitée (",
+          "action": "translate"
+        },
+        {
+          "node": 76,
+          "part": "tail",
+          "source": ") as something far off. But Paul has long since given up the idea that it is immediately; even in ",
+          "target": ") comme quelque chose de lointain. Mais Paul a depuis longtemps abandonné l'idée qu'elle soit immédiate ; même en ",
+          "action": "translate"
+        },
+        {
+          "node": 77,
+          "part": "tail",
+          "source": " he shows that an indeterminate interval must intervene, and in ",
+          "target": " il montre qu'un intervalle indéterminé doit intervenir, et en ",
+          "action": "translate"
+        },
+        {
+          "node": 78,
+          "part": "tail",
+          "source": " he sees a period of time yet unfulfilled before the end. (b) The doctrine of the church is the most striking contrast to the earlier epistles. We have already dealt with the relation of Christ to the church. The conception of the church universal is in advance of the earlier epistles, but it is the natural climax of the development of the apostle's conception of the church as shown in the earlier epistles. Writing from Rome with the idea of the empire set before him, it was natural that Paul should see the church as a great whole, and should use the word ekklesia absolutely as signifying the oneness of the Christian brotherhood. As a matter of fact the word is used in this absolute sense in ",
+          "target": " il voit une période de temps qui doit encore s'accomplir avant la fin. (b) La doctrine de l'Église constitue le contraste le plus frappant avec les épîtres antérieures. Nous avons déjà traité de la relation de Christ avec l'Église. La conception de l'Église universelle dépasse les épîtres antérieures, mais elle est l'aboutissement naturel du développement de la conception de l'Église chez l'apôtre telle qu'elle apparaît dans les épîtres antérieures. Écrivant de Rome, avec l'idée de l'empire placée devant lui, il était naturel que Paul considérât l'Église comme un grand tout et employât le mot ekklesia dans un sens absolu, signifiant l'unité de la fraternité chrétienne. En fait, le mot est employé dans ce sens absolu en ",
+          "action": "translate"
+        },
+        {
+          "node": 79,
+          "part": "tail",
+          "source": " before the Captivity Epistles (compare ",
+          "target": " avant les épîtres de la captivité (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 81,
+          "part": "tail",
+          "source": "). The emphasis here on the unity of Jew and Gentile in the church finds its counterpart in the argument of the Epistle to the Romans, though in Ephesians this is \"urged on the basis of God's purpose and Christian faith, rather than on the Law and the Promises.\"",
+          "target": "). L'accent mis ici sur l'unité du Juif et du païen dans l'Église trouve son pendant dans l'argumentation de l'épître aux Romains, quoique dans Éphésiens cette unité soit « mise en avant sur le fondement du dessein de Dieu et de la foi chrétienne, plutôt que sur celui de la Loi et des Promesses ».",
+          "action": "translate"
+        },
+        {
+          "node": 82,
+          "part": "text",
+          "source": "Neither is it true that in Ephesians the Law is spoken of slightingly, as some say, by the reference to circumcision (2:11). In no case is the doctrinal portion of the epistle counter to that of the acknowledged Pauline epistles, though in the matter of the church, and of Christ's relationship to it and to the universe, there is evidence of progress in the apostle's conception of the underlying truths, which none the less find echoes in the earlier writings. \"New doctrinal ideas, or a new proportion of these ideas, is no evidence of different authorship.\" (c) In the matter of organization the position of Ephesians is not in any essential different from what we have in 1 Cor.",
+          "target": "Il n'est pas vrai non plus que, dans Éphésiens, on parle de la Loi avec dédain, comme le disent certains à propos de la référence à la circoncision (2:11). En aucun cas la partie doctrinale de l'épître ne contredit celle des épîtres pauliniennes reconnues, quoique, en ce qui concerne l'Église et la relation de Christ avec elle et avec l'univers, il y ait des signes de progrès dans la conception qu'a l'apôtre des vérités sous-jacentes, qui n'en trouvent pas moins des échos dans les écrits antérieurs. « Des idées doctrinales nouvelles, ou une nouvelle proportion de ces idées, ne prouvent pas une différence d'auteur. » (c) En matière d'organisation, la position d'Éphésiens ne diffère en rien d'essentiel de ce que nous avons en 1 Corinthiens.",
+          "action": "translate"
+        },
+        {
+          "node": 83,
+          "part": "text",
+          "source": "(4) The linguistic argument is a technical matter of the use of Greek words that cannot well be discussed here. The general differences of style, the longer \"turgid\" sentences, the repetitions on the one hand; the lack of argument, the full, swelling periods on the other, find their counterpart in portions of Romans. The minute differences which show themselves in new or strange words will be much reduced in number when we take from the list those that are due to subjects which the author does not discuss elsewhere (e.g. those in the list of armor in ",
+          "target": "(4) L'argument linguistique est une question technique d'emploi des mots grecs qui ne peut guère être discutée ici. Les différences générales de style, les phrases plus longues et « ampoulées », les répétitions d'une part ; l'absence d'argumentation, les périodes pleines et amples d'autre part, trouvent leur pendant dans des parties de Romains. Les différences minutieuses qui se manifestent dans des mots nouveaux ou étranges seront fort réduites en nombre lorsque nous retrancherons de la liste ceux qui sont dus à des sujets que l'auteur n'aborde pas ailleurs (par exemple ceux de la liste des armes en ",
+          "action": "translate"
+        },
+        {
+          "node": 84,
+          "part": "tail",
+          "source": " ff). Holtzmann (Einl, 25) gives us a list of these hapax legomena (76 in all). But there are none of these which, as Lock says, Paul could not have used, though there are certain which he does not use elsewhere and others which are only found in his accepted writings and here. The following stand out as affording special ground for objection. The phrase \"heavenly places\" (ta epourania, ",
+          "target": " et suiv.). Holtzmann (Einl, 25) nous donne une liste de ces hapax legomena (76 en tout). Mais il n'y en a aucun que, comme le dit Lock, Paul n'ait pu employer, bien qu'il y en ait certains qu'il n'emploie pas ailleurs et d'autres qu'on ne trouve que dans ses écrits reconnus et ici. Les suivants se détachent comme fournissant un motif particulier d'objection. L'expression « lieux célestes » (ta epourania, ",
+          "action": "translate"
+        },
+        {
+          "node": 89,
+          "part": "tail",
+          "source": ") is peculiar to this epistle. The phrase finds a partial parallel it in ",
+          "target": ") est particulière à cette épître. L'expression trouve un parallèle partiel en ",
+          "action": "translate"
+        },
+        {
+          "node": 90,
+          "part": "tail",
+          "source": " and the thought is found in ",
+          "target": " et la pensée se trouve en ",
+          "action": "translate"
+        },
+        {
+          "node": 91,
+          "part": "tail",
+          "source": ". The devil (ho diabolos, ",
+          "target": ". Le diable (ho diabolos, ",
+          "action": "translate"
+        },
+        {
+          "node": 93,
+          "part": "tail",
+          "source": ") is used in place of the more usual Satan (satanas).",
+          "target": ") est employé à la place du plus habituel Satan (satanas).",
+          "action": "translate"
+        },
+        {
+          "node": 94,
+          "part": "text",
+          "source": "But in Ac Paul is quoted as using diabolos in 13:10 and satanas in 26:18. It is at least natural that he would have used the Greek term when writing from Rome to a Greek-speaking community. The objection to the expression \"holy\" (hagiois) apostles (",
+          "target": "Mais dans les Actes, Paul est cité comme employant diabolos en 13:10 et satanas en 26:18. Il est du moins naturel qu'il ait employé le terme grec en écrivant de Rome à une communauté de langue grecque. L'objection à l'expression « saints » (hagiois) apôtres (",
+          "action": "translate"
+        },
+        {
+          "node": 95,
+          "part": "tail",
+          "source": ") falls to the ground when we remember that the expression \"holy\" (hagios) is Paul's common word for Christian and that he uses it of himself in this very epistle (",
+          "target": ") tombe lorsque nous nous souvenons que l'expression « saint » (hagios) est le mot courant de Paul pour chrétien et qu'il l'emploie de lui-même dans cette épître même (",
+          "action": "translate"
+        },
+        {
+          "node": 96,
+          "part": "tail",
+          "source": "). In like manner \"mystery\" (musterion), \"dispensation\" (oikonomia) are found in other epistles in the same sense that we find them in here. The attack on the epistle fails, whether it is made from the point of teaching or language; and there is no ground whatever for questioning the truth of Christian tradition that Paul wrote the letter which we know as the Epistle to the Ephesians.",
+          "target": "). De même, « mystère » (musterion), « dispensation » (oikonomia), se trouvent dans d'autres épîtres au même sens que nous les trouvons ici. L'attaque contre l'épître échoue, qu'elle soit menée du point de vue de l'enseignement ou de celui du langage ; et il n'y a absolument aucun motif de mettre en question la vérité de la tradition chrétienne selon laquelle Paul écrivit la lettre que nous connaissons comme l'épître aux Éphésiens.",
+          "action": "translate"
+        },
+        {
+          "node": 98,
+          "part": "text",
+          "source": "II. Place and Date of Writing.",
+          "target": "II. Lieu et date de rédaction.",
+          "action": "translate"
+        },
+        {
+          "node": 99,
+          "part": "text",
+          "source": "The time and place of his writing Ephesians turn on the larger question of the chronology of Paul's life (see PAUL) and the relation of the Captivity Epistles to each other; and the second question whether they were written from Caesarea or Rome (for this see ",
+          "target": "Le temps et le lieu de sa rédaction d'Éphésiens dépendent de la question plus vaste de la chronologie de la vie de Paul (voir PAUL) et du rapport des épîtres de la captivité les unes avec les autres ; et de la seconde question de savoir si elles furent écrites de Césarée ou de Rome (pour cela, voir ",
+          "action": "translate"
+        },
+        {
+          "node": 100,
+          "part": "text",
+          "source": "PHILEMON, EPISTLE TO",
+          "target": "PHILÉMON, ÉPÎTRE À",
+          "action": "translate"
+        },
+        {
+          "node": 100,
+          "part": "tail",
+          "source": "). Suffice it here to say that the place was undoubtedly Rome, and that they were written during the latter part of the two years' captivity which we find recorded in ",
+          "target": "). Qu'il suffise de dire ici que le lieu était indubitablement Rome et qu'elles furent écrites durant la dernière partie des deux années de captivité que nous trouvons rapportées en ",
+          "action": "translate"
+        },
+        {
+          "node": 101,
+          "part": "tail",
+          "source": ". The date will then be, following the later chronology, 63 or 64 AD; following the earlier, which is, in many ways, to be preferred, about 58 AD.",
+          "target": ". La date sera alors, suivant la chronologie tardive, 63 ou 64 apr. J.-C. ; suivant la chronologie précoce, qui est à bien des égards préférable, vers 58 apr. J.-C.",
+          "action": "translate"
+        },
+        {
+          "node": 103,
+          "part": "text",
+          "source": "III. Destination.",
+          "target": "III. Destination.",
+          "action": "preserve",
+          "reason": "Identical French and English heading"
+        },
+        {
+          "node": 104,
+          "part": "text",
+          "source": "To whom was this letter written?",
+          "target": "À qui cette lettre fut-elle écrite ?",
+          "action": "translate"
+        },
+        {
+          "node": 105,
+          "part": "text",
+          "source": "1. Title:",
+          "target": "1. Titre :",
+          "action": "translate"
+        },
+        {
+          "node": 106,
+          "part": "text",
+          "source": "The title says to the Ephesians. With this the witness of the early church almost universally agrees. It is distinctly stated in the Muratorian Fragment (10b, 1. 20); and the epistle is quoted as to the Ephesians by Irenaeus (Adv. Haer., v.14, 3; 24, 3); Tertullian (Adv. Marc., v.11, 17; De Praesc., 36; De Monag., v); Clement of Alexandria (Strom., iv.65; Paed., i.18) and Origen (Contra Celsum, iii.20). To these must be added the evidence of the extant manuscripts and VSS, which unite in ascribing the epistle to the Ephesians. The only exception to the universal evidence is Tertullian's account of Marcion (circa 150 AD) who reads Ad Laodicenos (Adv. Marc., v.11: \"I say nothing here about another epistle which we have with the heading `to the Ephesians,' but the heretics `to the Laodiceans' .... (v.17): According to the true belief of the church we hold this epistle to have been dispatched to the Ephesians, not to the Laodiceans; but Marcion had to falsify its title, wishing to make himself out a very diligent investigator\").",
+          "target": "Le titre indique « aux Éphésiens ». Le témoignage de l'Église ancienne s'accorde presque universellement avec lui. Cela est expressément indiqué dans le fragment de Muratori (10b, 1. 20) ; et l'épître est citée comme adressée aux Éphésiens par Irénée (Adv. Haer., v.14, 3 ; 24, 3), Tertullien (Adv. Marc., v.11, 17 ; De Praesc., 36 ; De Monag., v), Clément d'Alexandrie (Strom., iv.65 ; Paed., i.18) et Origène (Contra Celsum, iii.20). À ceux-ci doit s'ajouter le témoignage des manuscrits et versions subsistants, qui s'accordent pour attribuer l'épître aux Éphésiens. La seule exception à ce témoignage universel est le récit de Tertullien concernant Marcion (vers 150 apr. J.-C.), qui lit Ad Laodicenos (Adv. Marc., v.11 : « Je ne dis rien ici d'une autre épître que nous avons avec le titre “aux Éphésiens”, mais que les hérétiques ont sous celui d'“aux Laodicéens” .... (v.17) : Selon la vraie croyance de l'Église, nous tenons que cette épître a été envoyée aux Éphésiens et non aux Laodicéens ; mais Marcion a dû falsifier son titre, voulant passer pour un investigateur très diligent »).",
+          "action": "translate"
+        },
+        {
+          "node": 107,
+          "part": "text",
+          "source": "2. The Inscription:",
+          "target": "2. L'adresse :",
+          "action": "translate"
+        },
+        {
+          "node": 108,
+          "part": "text",
+          "source": "This almost universal evidence for Ephesus as the destination of our epistle is shattered when we turn to the reading of the first verse. Here according to Textus Receptus of the New Testament we read \"Paul unto the saints which are at Ephesus (en Epheso) and to the faithful in Christ Jesus.\" When we look at the evidence for this reading we find that the two words en Epheso are lacking in Codex Sinaiticus and Codex Vaticanus, and that the corrector of the cursive known as 67 has struck them out of his copy. Besides these a recently described MS, Cod. Laura 184, giving us a text which is so closely akin to that used by Origen that the scribe suggests that it was compiled from Origen's writings, omits these words (Robinson, Ephesians, 293). To this strong manuscript evidence against the inclusion of these two words in the inscription we must add the evidence of Origen and Basil. Origen, as quoted in Cramer's Catena at the place, writes: \"In the Ephesians alone we found the expression `to the saints which are,' and we ask, unless the phrase `which are' is redundant, what it can mean. May it not be that as in Exodus He who speaks to Moses declares His name to be the Absolute One, so also those who are partakers of the Absolute become existent when they are called, as it were, from non-being into being?\" Origen evidently knows nothing here of any reading en Epheso, but takes the words \"which are\" in an absolute, metaphysical sense. Basil, a century and a half later, probably refers to this comment of Origen (Contra Eun., ii.19) saying: \"But moreover, when writing to the Ephesians, as to men who are truly united with the Absolute One through clear knowledge, he names them as existent ones in a peculiar phrase, saying `to the saints which are and faithful in Christ Jesus.' For so those who were before us have handed it down, and we also have found (this reading) in old copies.\" In Jerome's note on this verse there is perhaps a reference to this comment on Origen, but the passage is too indefinitely expressed for us to be sure what its bearing on the reading really is. The later writers quoted by Lightfoot (Biblical Essays, 384 f) cannot, as Robinson shows (Eph, 293), be used as witnesses against the Textus Receptus. We may therefore conclude that the reading en Epheso was wanting in many early manuscripts, and that there is good ground for questioning its place in the original autograph. But the explanations suggested for the passage, as it stands without the words, offend Pauline usage so completely that we cannot accept them. To take \"which are\" in the phrase \"the saints which are\" (tois ousin) as absolute, as Origen did; or as meaning \"truly,\" is impossible. It is possible to take the words with what follows, \"and faithful\" (kai pistois), and interpret this latter expression (pistois) either in the New Testament sense of \"believers\" or in the classical sense of \"steadfast.\" The clause would then read either \"to the saints who are also believers,\" or \"to the saints who are also faithful,\" i.e. steadfast. Neither of these is wholly in accord with Paul's normal usage, but they are at least possible.",
+          "target": "Ce témoignage presque universel en faveur d'Éphèse comme destination de notre épître se brise lorsque nous examinons la leçon du premier verset. Ici, selon le Textus Receptus du Nouveau Testament, nous lisons : « Paul aux saints qui sont à Éphèse (en Epheso) et aux fidèles en Jésus-Christ. » Lorsque nous examinons les témoignages en faveur de cette leçon, nous constatons que les deux mots en Epheso manquent dans le Codex Sinaiticus et le Codex Vaticanus, et que le correcteur du manuscrit cursif connu sous le numéro 67 les a rayés de son exemplaire. En outre, un manuscrit récemment décrit, le Cod. Laura 184, qui nous donne un texte si proche de celui employé par Origène que le copiste suggère qu'il a été compilé à partir des écrits d'Origène, omet ces mots (Robinson, Ephesians, 293). À ce fort témoignage manuscrit contre l'inclusion de ces deux mots dans l'adresse, il faut ajouter celui d'Origène et de Basile. Origène, cité à cet endroit dans la Catena de Cramer, écrit : « Dans les Éphésiens seuls, nous avons trouvé l'expression “aux saints qui sont”, et nous demandons, à moins que l'expression “qui sont” ne soit redondante, ce qu'elle peut signifier. Ne se pourrait-il pas que, comme dans l'Exode celui qui parle à Moïse déclare que son nom est l'Être absolu, de même ceux qui participent à l'Absolu deviennent des êtres existants lorsqu'ils sont appelés, pour ainsi dire, du non-être à l'être ? » Origène ne connaît manifestement ici aucune leçon en Epheso, mais prend les mots « qui sont » dans un sens absolu, métaphysique. Basile, un siècle et demi plus tard, se réfère probablement à ce commentaire d'Origène (Contra Eun., ii.19), disant : « Mais de plus, en écrivant aux Éphésiens comme à des hommes véritablement unis à l'Être absolu par une claire connaissance, il les appelle des êtres existants dans une expression particulière, disant “aux saints qui sont et fidèles en Jésus-Christ”. Car c'est ainsi que ceux qui nous ont précédés nous l'ont transmis, et nous avons également trouvé (cette leçon) dans de vieux exemplaires. » Dans la note de Jérôme sur ce verset, il y a peut-être une allusion à ce commentaire d'Origène, mais le passage est exprimé de manière trop indéfinie pour que nous soyons sûrs de sa portée réelle sur la leçon. Les auteurs postérieurs cités par Lightfoot (Biblical Essays, 384 et suiv.) ne peuvent, comme le montre Robinson (Eph, 293), être invoqués comme témoins contre le Textus Receptus. Nous pouvons donc conclure que la leçon en Epheso manquait dans de nombreux manuscrits anciens et qu'il y a de bonnes raisons de mettre en question sa place dans l'autographe original. Mais les explications proposées pour le passage, tel qu'il se présente sans ces mots, heurtent si complètement l'usage paulinien que nous ne pouvons les accepter. Prendre « qui sont » dans l'expression « les saints qui sont » (tois ousin) dans un sens absolu, comme le faisait Origène, ou au sens de « véritablement », est impossible. Il est possible de rattacher les mots à ce qui suit, « et fidèles » (kai pistois), et d'interpréter cette dernière expression (pistois) soit au sens néotestamentaire de « croyants », soit au sens classique de « constants ». La proposition se lirait alors soit « aux saints qui sont aussi croyants », soit « aux saints qui sont aussi fidèles », c'est-à-dire constants. Ni l'une ni l'autre ne s'accorde entièrement avec l'usage normal de Paul, mais elles sont du moins possibles.",
+          "action": "translate"
+        },
+        {
+          "node": 109,
+          "part": "text",
+          "source": "3. The Evidence of the Letter Itself:",
+          "target": "3. Le témoignage de la lettre elle-même :",
+          "action": "translate"
+        },
+        {
+          "node": 110,
+          "part": "text",
+          "source": "The determining factor in the question of the destination of the epistle lies in the epistle itself. We must not forget that, save perhaps Corinth, there was no church with which Paul was so closely associated as that in Ephesus. His long residence there, of which we read in Ac (chapters 19; 20), finds no echo in our epistle. There is no greeting to anyone of the Christian community, many of whom were probably intimate friends. The close personal ties, that the scene of ",
+          "target": "Le facteur déterminant dans la question de la destination de l'épître réside dans l'épître elle-même. Nous ne devons pas oublier que, sauf peut-être Corinthe, il n'y avait aucune Église à laquelle Paul fût aussi étroitement associé qu'à celle d'Éphèse. Son long séjour en ce lieu, dont nous lisons le récit dans les Actes (chapitres 19 ; 20), ne trouve aucun écho dans notre épître. Il n'y a aucune salutation à quiconque dans la communauté chrétienne, dont beaucoup étaient probablement des amis intimes. Les liens personnels étroits que la scène de ",
+          "action": "translate"
+        },
+        {
+          "node": 111,
+          "part": "tail",
+          "source": " shows us existed between him and his converts in Ephesus, are not even hinted at. The epistle is a calm discussion, untouched with the warmth of personal allusion beyond the bare statement that the writer is a prisoner (",
+          "target": " nous montre avoir existé entre lui et ses convertis à Éphèse ne sont même pas évoqués. L'épître est une discussion calme, dépourvue de la chaleur des allusions personnelles au-delà de la simple déclaration que l'auteur est prisonnier (",
+          "action": "translate"
+        },
+        {
+          "node": 113,
+          "part": "tail",
+          "source": "), and his commendation of Tychicus (",
+          "target": "), et de sa recommandation de Tychique (",
+          "action": "translate"
+        },
+        {
+          "node": 115,
+          "part": "tail",
+          "source": "), who was to tell them about Paul's condition in Rome. This lack of personal touch is intensified by the assumption underlying ",
+          "target": "), qui devait leur faire connaître la situation de Paul à Rome. Cette absence de caractère personnel est accentuée par la supposition qui sous-tend ",
+          "action": "translate"
+        },
+        {
+          "node": 116,
+          "part": "tail",
+          "source": " and 4 that the readers do not know his knowledge of the mysteries of Christ. In 3:2 and 4:21,22 there is a particle (eige, \"if indeed\") which suggests at least some question as to how far Paul himself was the missionary through whom they believed. All through the epistle there is a lack of those elements which are so constant in the other epistles, which mark the close personal fellowship and acquaintance between the apostle and those to whom he is writing.",
+          "target": " et 4, selon laquelle les lecteurs ne connaissent pas son intelligence des mystères de Christ. En 3:2 et 4:21,22 se trouve une particule (eige, « si du moins ») qui suggère au moins une certaine incertitude sur la mesure dans laquelle Paul lui-même était le missionnaire par lequel ils avaient cru. Dans toute l'épître, il y a une absence de ces éléments si constants dans les autres épîtres, qui marquent l'étroite communion et la connaissance personnelles entre l'apôtre et ceux auxquels il écrit.",
+          "action": "translate"
+        },
+        {
+          "node": 117,
+          "part": "text",
+          "source": "4. Conclusion:",
+          "target": "4. Conclusion :",
+          "action": "translate"
+        },
+        {
+          "node": 118,
+          "part": "text",
+          "source": "This element in the epistle, coupled with the strange fact of Marcion's attributing it to the Laodiceans, and the expression in ",
+          "target": "Cet élément de l'épître, joint au fait étrange que Marcion l'attribue aux Laodicéens et à l'expression en ",
+          "action": "translate"
+        },
+        {
+          "node": 119,
+          "part": "tail",
+          "source": " that points to a letter coming from Laodicea to Colosse, has led most writers of the present day to accept Ussher's suggestion that the epistle is really a circular letter to the churches either in Asia, or, perhaps better, in that part of Phrygia which lies near Colosse. The readers were evidently Gentiles (",
+          "target": " qui indique une lettre venant de Laodicée à Colosses, a conduit la plupart des auteurs de notre époque à accepter la suggestion d'Ussher selon laquelle l'épître est en réalité une lettre circulaire aux Églises soit d'Asie, soit, peut-être mieux, de cette partie de la Phrygie qui se trouve près de Colosses. Les lecteurs étaient manifestement des païens (",
+          "action": "translate"
+        },
+        {
+          "node": 122,
+          "part": "tail",
+          "source": ") and from the mission of Tychicus doubtless of a definite locality, though for the reasons given above this could not well be Ephesus alone. It is barely possible that the cities to whom John was bidden to write the Revelation (",
+          "target": ") et, d'après la mission de Tychique, sans doute d'une localité déterminée, quoique, pour les raisons données ci-dessus, celle-ci ne pût guère être Éphèse seule. Il est tout juste possible que les villes auxquelles Jean reçut l'ordre d'écrire l'Apocalypse (",
+          "action": "translate"
+        },
+        {
+          "node": 123,
+          "part": "tail",
+          "source": ") are the same as those to whom Paul wrote this epistle, or it may be that they were the churches of the Lycus valley and its immediate neighborhood. The exact location cannot be determined. But from the fact that Marcion attributed the epistle to Laodicea, possibly because it was so written in the first verse, and from the connection with Colossians, it is at least probable that two of these churches were at Colosse and Laodicea. On this theory the letter would seem to have been written from Rome to churches in the neighborhood of, or accessible to, Colosse, dealing with the problem of Christian unity and fellowship and the relations between Christ and the church and sent to them by the hands of Tychicus. The inscription was to be filled in by the bearer, or copies were to be made with the name of the local church written in, and then sent to or left with the different churches. It was from Ephesus, as the chief city of Asia in all probability, that copies of this circular letter reached the church in the world, and from this fact the letter came to be known in the church at large as that from Ephesus, and the title was written \"to the Ephesians,\" and the first verse was made to read to the \"saints which are in Ephesus.\"",
+          "target": ") soient les mêmes que celles auxquelles Paul écrivit cette épître, ou bien il se peut qu'il s'agisse des Églises de la vallée du Lycus et de ses environs immédiats. La situation exacte ne peut être déterminée. Mais du fait que Marcion attribuait l'épître à Laodicée, peut-être parce que cela était écrit ainsi au premier verset, et du rapport avec Colossiens, il est au moins probable que deux de ces Églises se trouvaient à Colosses et à Laodicée. Selon cette théorie, la lettre semblerait avoir été écrite de Rome à des Églises du voisinage de Colosses, ou accessibles depuis cette ville, traitant du problème de l'unité et de la communion chrétiennes et des relations entre Christ et l'Église, et leur avoir été envoyée par les mains de Tychique. L'adresse devait être complétée par le porteur, ou des copies devaient être faites avec le nom de l'Église locale inscrit, puis envoyées aux diverses Églises ou laissées auprès d'elles. C'est d'Éphèse, en tant que ville principale d'Asie, selon toute probabilité, que des copies de cette lettre circulaire parvinrent à l'Église dans le monde, et de ce fait la lettre en vint à être connue dans l'ensemble de l'Église comme celle d'Éphèse, et le titre fut écrit « aux Éphésiens », et le premier verset fut arrangé pour se lire « aux saints qui sont à Éphèse ».",
+          "action": "translate"
+        },
+        {
+          "node": 125,
+          "part": "text",
+          "source": "IV. Relation to Other New Testament Writings.",
+          "target": "IV. Rapport avec les autres écrits du Nouveau Testament.",
+          "action": "translate"
+        },
+        {
+          "node": 126,
+          "part": "text",
+          "source": "Ephesians raises a still further question by the close resemblances that can be traced between it and various other New Testament writings.",
+          "target": "Éphésiens soulève encore une autre question par les ressemblances étroites que l'on peut relever entre elle et divers autres écrits du Nouveau Testament.",
+          "action": "translate"
+        },
+        {
+          "node": 127,
+          "part": "text",
+          "source": "1. Peter:",
+          "target": "1. Pierre :",
+          "action": "translate"
+        },
+        {
+          "node": 128,
+          "part": "text",
+          "source": "The connection between Ephesians and 1 Peter is not beyond question. In spite of the disclaimer of as careful a writer as Dr. Bigg (ICC) it is impossible to follow up the references given by Holtzmann and others and not feel that Peter either knew Ephesians or at the very least had discussed these subjects with its author. For, as Dr. Hort tells us, the similarity is one of thought and structure rather than of phrase. The following are the more striking passages with their parallels in 1 Peter: ",
+          "target": "Le rapport entre Éphésiens et 1 Pierre n'est pas incontestable. Malgré la dénégation d'un auteur aussi soigneux que le Dr Bigg (ICC), il est impossible de suivre les références données par Holtzmann et d'autres sans sentir que Pierre connaissait Éphésiens ou, à tout le moins, avait discuté de ces sujets avec son auteur. Car, comme nous le dit le Dr Hort, la ressemblance est plutôt de pensée et de structure que d'expression. Voici les passages les plus frappants avec leurs parallèles dans 1 Pierre : ",
+          "action": "translate"
+        },
+        {
+          "node": 136,
+          "part": "tail",
+          "source": "). The explanations that 1 Peter and Ephesians are both from the pen of the same writer, or that Ephesians is based on 1 Pet, are overthrown, among other reasons, by the close relation between Ephesians and Colossians.",
+          "target": "). Les explications selon lesquelles 1 Pierre et Éphésiens seraient toutes deux de la plume du même auteur, ou qu'Éphésiens serait fondée sur 1 Pierre, sont renversées, entre autres raisons, par l'étroit rapport entre Éphésiens et Colossiens.",
+          "action": "translate"
+        },
+        {
+          "node": 137,
+          "part": "text",
+          "source": "2. Johannine Writings:",
+          "target": "2. Écrits johanniques :",
+          "action": "translate"
+        },
+        {
+          "node": 138,
+          "part": "text",
+          "source": "The connection with the Apocalypse is based on ",
+          "target": "Le rapport avec l'Apocalypse est fondé sur ",
+          "action": "translate"
+        },
+        {
+          "node": 139,
+          "part": "tail",
+          "source": " as compared with ",
+          "target": " comparé à ",
+          "action": "translate"
+        },
+        {
+          "node": 141,
+          "part": "tail",
+          "source": " and ",
+          "target": " et ",
+          "action": "translate"
+        },
+        {
+          "node": 143,
+          "part": "tail",
+          "source": " and ",
+          "target": " et ",
+          "action": "translate"
+        },
+        {
+          "node": 144,
+          "part": "tail",
+          "source": ", and the figure of the bride of the Lamb (",
+          "target": ", et sur l'image de l'épouse de l'Agneau (",
+          "action": "translate"
+        },
+        {
+          "node": 145,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 146,
+          "part": "tail",
+          "source": "). Holtzmann adds various minor similarities, but none of these are sufficient to prove any real knowledge of, let alone dependence on Ephesians. The contact with the Fourth Gospel is more positive. Love (agape) and knowledge (gnosis) are used in the same sense in both Ephesians and the Gospel. The application of the Messianic title, the Beloved (",
+          "target": "). Holtzmann ajoute diverses ressemblances mineures, mais aucune de celles-ci n'est suffisante pour prouver une véritable connaissance d'Éphésiens, encore moins une dépendance à son égard. Le contact avec le quatrième Évangile est plus positif. L'amour (agape) et la connaissance (gnosis) sont employés dans le même sens tant dans Éphésiens que dans l'Évangile. L'application du titre messianique, le Bien-aimé (",
+          "action": "translate"
+        },
+        {
+          "node": 147,
+          "part": "tail",
+          "source": "), to Christ does not appear in the Gospel (it is found in ",
+          "target": "), à Christ ne paraît pas dans l'Évangile (elle se trouve en ",
+          "action": "translate"
+        },
+        {
+          "node": 148,
+          "part": "tail",
+          "source": "), but the statement of the Father's love for Him constantly recurs. The reference to the going up and coming down of Christ (",
+          "target": "), mais l'affirmation de l'amour du Père pour lui revient constamment. La mention de la montée et de la descente de Christ (",
+          "action": "translate"
+        },
+        {
+          "node": 149,
+          "part": "tail",
+          "source": ") is closely akin to ",
+          "target": ") est étroitement apparentée à ",
+          "action": "translate"
+        },
+        {
+          "node": 150,
+          "part": "tail",
+          "source": " (\"No man hath ascended into heaven, but he,\" etc.). So, too, ",
+          "target": " (« Nul n'est monté au ciel, sinon celui », etc.). De même aussi, ",
+          "action": "translate"
+        },
+        {
+          "node": 152,
+          "part": "tail",
+          "source": " finds echo in ",
+          "target": " trouve un écho en ",
+          "action": "translate"
+        },
+        {
+          "node": 156,
+          "part": "tail",
+          "source": " in ",
+          "target": " en ",
+          "action": "translate"
+        },
+        {
+          "node": 158,
+          "part": "tail",
+          "source": " in ",
+          "target": " en ",
+          "action": "translate"
+        },
+        {
+          "node": 160,
+          "part": "tail",
+          "source": " f is akin to 1 ",
+          "target": " et suiv. est apparenté à 1 ",
+          "action": "translate"
+        },
+        {
+          "node": 161,
+          "part": "tail",
+          "source": " and ",
+          "target": " et ",
+          "action": "translate"
+        },
+        {
+          "node": 162,
+          "part": "tail",
+          "source": " to 1 ",
+          "target": " à 1 ",
+          "action": "translate"
+        },
+        {
+          "node": 164,
+          "part": "text",
+          "source": "3. Colossians:",
+          "target": "3. Colossiens :",
+          "action": "translate"
+        },
+        {
+          "node": 165,
+          "part": "text",
+          "source": "When we turn to Colossians we find a situation that is without parallel in the New Testament. Out of 155 verses in Ephesians, 78 are found in Colossians in varying degrees of identity. Among them are these: ",
+          "target": "Lorsque nous nous tournons vers Colossiens, nous trouvons une situation qui est sans parallèle dans le Nouveau Testament. Sur 155 versets d'Éphésiens, 78 se trouvent dans Colossiens à des degrés divers d'identité. Parmi eux figurent ceux-ci : ",
+          "action": "translate"
+        },
+        {
+          "node": 166,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 168,
+          "part": "tail",
+          "source": " ff parallel ",
+          "target": " et suiv. parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 170,
+          "part": "tail",
+          "source": " ff parallel ",
+          "target": " et suiv. parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 171,
+          "part": "tail",
+          "source": " ff; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 172,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 174,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 176,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 178,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 180,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 181,
+          "part": "tail",
+          "source": " ff; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 182,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 184,
+          "part": "tail",
+          "source": " ff parallel ",
+          "target": " et suiv. parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 185,
+          "part": "tail",
+          "source": " ff; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 186,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 188,
+          "part": "tail",
+          "source": " parallel ",
+          "target": " parallèle à ",
+          "action": "translate"
+        },
+        {
+          "node": 189,
+          "part": "tail",
+          "source": ". For a fuller list see Abbott (ICC, xxiii). Not only is this so, but there is an identity of treatment, a similarity in argument so great that Bishop Barry (NT Commentary for English Readers, Ellicott) can make a parallel analysis showing the divergence and similarity by the simple device of different type. To this we must add that there are at least a dozen Greek words common to these two epistles not found elsewhere. Over against this similarity is to be set the dissimilarity. The general subject of the epistles is not approached from the same standpoint.",
+          "target": ". Pour une liste plus complète, voir Abbott (ICC, xxiii). Non seulement il en est ainsi, mais il y a une identité de traitement, une similitude d'argumentation si grande que l'évêque Barry (NT Commentary for English Readers, Ellicott) peut faire une analyse parallèle montrant la divergence et la similitude par le simple procédé de caractères typographiques différents. À cela nous devons ajouter qu'il y a au moins une douzaine de mots grecs communs à ces deux épîtres qui ne se trouvent pas ailleurs. En regard de cette similitude, il faut placer la dissemblance. Le sujet général des épîtres n'est pas abordé du même point de vue.",
+          "action": "translate"
+        },
+        {
+          "node": 190,
+          "part": "text",
+          "source": "In one it is Christ as the head of all creation, and our duty in consequence. In the other it is the church as the fullness of Christ and our duty--put constantly in the same words--in consequence thereof. In Ephesians we have a number of Old Testament references, in Colossians only one. In Ephesians we have unique phrases, of which \"the heavenly spheres\" (ta epourania) is most striking, and the whole treatment of the relation of Jew and Gentile in the church, and the marriage tie as exemplified in the relation between Christ and the church. In Colossians we have in like manner distinct passages which have no parallel in Ephesians, especially the controversial section in chapter 2, and the salutations. In truth, as Davies (Ephesians, Paul to Ephesians, Colossians, and Philippians.) well says: \"It is difficult indeed to say, concerning the patent coincidences of expression in the two epistles, whether the points of likeness or of unlikeness between them are the more remarkable.\" This situation has given rise to various theories. The most complicated is that of H. Holtzmann, who holds that some passages point to a priority of Colossians, others to that of Ephesians; and as a result he believes that Colossians, as we have it, is a composite, based on an original epistle of Paul which was expanded by the author of Ephesians--who was not Paul--after he had written this epistle. So Holtzmann would give us the original Colossians (Pauline), Ephesians (based on it), and the present Colossians (not Pauline) expanded from the former through the latter. The theory falls to the ground on its fundamental hypothesis, that Colossians as it stands is interpolated. The most reasonable explanation is that both Colossians and Ephesians are the work of Paul, written at practically the same time, and that in writing on the same subjects, to different people, there would be just the differences and similarity which we have in these epistles. The objection that Paul could not repeat himself and yet differ as these two letters do is purely imaginary. Zahn shows us that men do just this very thing, giving an account of Bismarck's speaking on a certain subject to a group of officers and later to a large body of men, and yet using quite different language. Moreover, Paul is not averse to repeating himself (compare Romans and Galatians and 1 Timothy and 2 Timothy) when to do so will serve his purpose. \"Simultaneous authorship by one writer,\" and that writer Paul, is the only explanation that will satisfy all the facts in the case and give them due proportion.",
+          "target": "Dans l'une, c'est Christ comme tête de toute la création, et notre devoir en conséquence. Dans l'autre, c'est l'Église comme plénitude de Christ et notre devoir — constamment exprimé dans les mêmes termes — en conséquence. Dans Éphésiens, nous avons plusieurs références à l'Ancien Testament, dans Colossiens une seule. Dans Éphésiens, nous avons des expressions uniques, dont « les sphères célestes » (ta epourania) est la plus frappante, et tout le traitement de la relation entre Juif et païen dans l'Église, et du lien conjugal tel qu'il est illustré par la relation entre Christ et l'Église. Dans Colossiens, nous avons de même des passages distincts qui n'ont aucun parallèle dans Éphésiens, particulièrement la section de controverse au chapitre 2 et les salutations. En vérité, comme Davies (Ephesians, Paul to Ephesians, Colossians, and Philippians.) le dit bien : « Il est vraiment difficile de dire, concernant les coïncidences manifestes d'expression dans les deux épîtres, si les points de ressemblance ou de dissemblance entre elles sont les plus remarquables. » Cette situation a donné naissance à diverses théories. La plus compliquée est celle de H. Holtzmann, qui tient que certains passages indiquent une priorité de Colossiens, d'autres celle d'Éphésiens ; et en conséquence il croit que Colossiens, telle que nous l'avons, est une composition composite, fondée sur une épître originale de Paul qui fut développée par l'auteur d'Éphésiens — qui n'était pas Paul — après qu'il eut écrit cette épître. Ainsi Holtzmann nous donnerait la Colossiens originale (paulinienne), Éphésiens (fondée sur elle), et la Colossiens actuelle (non paulinienne), développée à partir de la première au moyen de la seconde. La théorie s'écroule sur son hypothèse fondamentale, que Colossiens telle qu'elle se présente est interpolée. L'explication la plus raisonnable est que Colossiens et Éphésiens sont toutes deux l'œuvre de Paul, écrites pratiquement en même temps, et qu'en écrivant sur les mêmes sujets à des personnes différentes, il y aurait précisément les différences et la similitude que nous avons dans ces épîtres. L'objection selon laquelle Paul ne pouvait se répéter tout en différant comme le font ces deux lettres est purement imaginaire. Zahn nous montre que les hommes font précisément cela, donnant le récit de Bismarck parlant sur un certain sujet à un groupe d'officiers et plus tard à une grande assemblée d'hommes, et employant pourtant un langage tout différent. De plus, Paul n'a pas d'aversion pour se répéter (comparer Romains et Galates, et 1 Timothée et 2 Timothée) lorsque cela sert son but. « Rédaction simultanée par un seul auteur », et cet auteur Paul, est la seule explication qui satisfasse tous les faits de la question et leur donne leur juste proportion.",
+          "action": "translate"
+        },
+        {
+          "node": 192,
+          "part": "text",
+          "source": "V. The Purpose",
+          "target": "V. Le but",
+          "action": "translate"
+        },
+        {
+          "node": 193,
+          "part": "text",
+          "source": "If our interpretation of the circumstances, composition and destination of Ephesians be right, we are now in a position to look beneath the surface and ask why the apostle wrote it. To understand its central theme we must remember that Paul, the prisoner of the Lord, is writing in the calm of his imprisonment, far from the noise and turmoil, the conflict and strife, that marked his earlier life. He is now able to look out on the church and get a view of it in its wholeness, to see the part it is to play in God's scheme for the restoration of the human race, to see God's purpose in it and for it and its relation to Him. With this stand-point he can write to the churches about Ephesus on the occasion of Tychicus' return to Colosse, not to correct false views on some special point, but to emphasize the great central truth which he had put in the very forefront of his letter. God's eternal purpose is to gather into one the whole created universe, to restore harmony among His creatures and between them and Himself. The apostle's whole prayer is for this end, his whole effort and desire is toward this goal: that they may have full, clear knowledge of this purpose of God which He is working out through Christ Jesus, who is the head of the church, the very fullness of Him who is being fulfilled all over the world. Everything, for the apostle, as he looks forth upon the empire, centers in the purpose of God. The discord between the elements in the church, the distinction between Jew and Gentile, all these must yield to that greater purpose. The vision is of a great oneness in Christ and through Him in God, a oneness of birth and faith and life and love, as men, touched with the fire of that Divine purpose, seek to fulfil, each in himself, the part that God has given him to play in the world, and, fighting against the foes of God, to overcome at last.",
+          "target": "Si notre interprétation des circonstances, de la composition et de la destination d'Éphésiens est juste, nous sommes maintenant en mesure d'aller au-delà de la surface et de demander pourquoi l'apôtre l'a écrite. Pour comprendre son thème central, nous devons nous rappeler que Paul, le prisonnier du Seigneur, écrit dans le calme de son emprisonnement, loin du bruit et de l'agitation, du conflit et de la lutte qui marquaient sa vie antérieure. Il peut maintenant contempler l'Église et en avoir une vision dans sa totalité, voir le rôle qu'elle doit jouer dans le plan de Dieu pour la restauration du genre humain, voir le dessein de Dieu en elle et pour elle et sa relation avec lui. De ce point de vue, il peut écrire aux Églises des environs d'Éphèse à l'occasion du retour de Tychique à Colosses, non pour corriger des vues erronées sur quelque point particulier, mais pour souligner la grande vérité centrale qu'il avait placée au tout premier plan de sa lettre. Le dessein éternel de Dieu est de réunir en un seul tout l'univers créé, de restaurer l'harmonie entre ses créatures et entre elles et lui-même. Toute la prière de l'apôtre tend à cette fin, tout son effort et son désir visent ce but : qu'elles aient une pleine et claire connaissance de ce dessein de Dieu qu'il accomplit par Jésus-Christ, qui est la tête de l'Église, la plénitude même de celui qui se réalise dans le monde entier. Tout, pour l'apôtre, tandis qu'il contemple l'empire, se concentre dans le dessein de Dieu. La discorde entre les éléments de l'Église, la distinction entre Juif et païen, tout cela doit céder devant ce dessein plus grand. La vision est celle d'une grande unité en Christ et par lui en Dieu, une unité de naissance, de foi, de vie et d'amour, alors que les hommes, touchés par le feu de ce dessein divin, cherchent à accomplir, chacun en lui-même, le rôle que Dieu lui a donné à jouer dans le monde et, combattant les ennemis de Dieu, à vaincre enfin.",
+          "action": "translate"
+        },
+        {
+          "node": 194,
+          "part": "text",
+          "source": "It is a noble purpose to set before men this great mystery of the church as God's means by which, in Christ, He may restore all men to union with Himself. It is an impossible vision except to one who, as Paul was at the time, is in a situation where the strife and turmoil of outside life can enter but little, but a situation where he can look out with a calm vision and, in the midst of the world's discord, discern what God is accomplishing among men.",
+          "target": "C'est un noble but que de présenter aux hommes ce grand mystère de l'Église comme le moyen de Dieu par lequel, en Christ, il peut ramener tous les hommes à l'union avec lui-même. C'est une vision impossible, sauf pour quelqu'un qui, comme Paul l'était alors, se trouve dans une situation où les luttes et l'agitation de la vie extérieure ne peuvent guère pénétrer, mais une situation où il peut regarder avec une vision calme et, au milieu de la discorde du monde, discerner ce que Dieu accomplit parmi les hommes.",
+          "action": "translate"
+        },
+        {
+          "node": 196,
+          "part": "text",
+          "source": "VI. Argument.",
+          "target": "VI. Argumentation.",
+          "action": "translate"
+        },
+        {
+          "node": 197,
+          "part": "text",
+          "source": "The Argument of Ephesians is as follows:",
+          "target": "L'argumentation d'Éphésiens est la suivante :",
+          "action": "translate"
+        },
+        {
+          "node": 200,
+          "part": "tail",
+          "source": ": Greeting.",
+          "target": ": Salutation.",
+          "action": "translate"
+        },
+        {
+          "node": 202,
+          "part": "tail",
+          "source": ": Hymn of praise to God for the manifestation of His purpose for men in Christ Jesus, chosen from the beginning to a holy life in love, predestined to adoption as sons through Jesus Christ, in whom as the Beloved He has given us grace (1:3-6). Redeemed by the blood of Christ by whom we have forgiveness of sins through His grace abounding in us and making us know the mystery of His purpose, namely, to unite all in one, even the entire universe (1:7-10).",
+          "target": ": Hymne de louange à Dieu pour la manifestation de son dessein envers les hommes en Jésus-Christ, choisis dès le commencement pour une vie sainte dans l'amour, prédestinés à l'adoption comme fils par Jésus-Christ, en qui, comme le Bien-aimé, il nous a accordé sa grâce (1:3-6). Rachetés par le sang de Christ, par lequel nous avons le pardon des péchés, au moyen de sa grâce qui abonde en nous et nous fait connaître le mystère de son dessein, à savoir de tout unir en un seul tout, jusqu'à l'univers entier (1:7-10).",
+          "action": "translate"
+        },
+        {
+          "node": 204,
+          "part": "tail",
+          "source": ": For this Israel has served as a preparation, and to this the Gentiles are come, sealed unto salvation by the Holy Spirit of power.",
+          "target": ": À cela Israël a servi de préparation, et c'est à cela que sont parvenus les païens, scellés pour le salut par le Saint-Esprit de puissance.",
+          "action": "translate"
+        },
+        {
+          "node": 207,
+          "part": "tail",
+          "source": " a: Thanksgiving for their faith.",
+          "target": " a : Action de grâces pour leur foi.",
+          "action": "translate"
+        },
+        {
+          "node": 209,
+          "part": "tail",
+          "source": ": Prayer that they may, by the spirit of wisdom and revelation, know their destiny and the power of God to fulfill it.",
+          "target": ": Prière pour que, par l'esprit de sagesse et de révélation, ils connaissent leur destinée et la puissance de Dieu pour l'accomplir.",
+          "action": "translate"
+        },
+        {
+          "node": 211,
+          "part": "tail",
+          "source": ": Summary of what God has done in Christ. Christ's sovereignty (1:22,23), and headship in the church (1:22,23); His work for men, quickening us from a death of sin into which man has sunk, and exalting us to fellowship with Christ by His grace, who has created us for good works as part of His eternal purpose (2:1-10).",
+          "target": ": Résumé de ce que Dieu a fait en Christ. Souveraineté de Christ (1:22,23) et sa qualité de tête dans l'Église (1:22,23) ; son œuvre envers les hommes, nous faisant revivre de la mort du péché dans laquelle l'homme a sombré, et nous élevant à la communion avec Christ par sa grâce, lui qui nous a créés pour de bonnes œuvres dans le cadre de son dessein éternel (2:1-10).",
+          "action": "translate"
+        },
+        {
+          "node": 213,
+          "part": "tail",
+          "source": ": The contrast between the former estate of the Gentiles, as strangers and aliens, and their present one, \"near\" by the blood of Christ.",
+          "target": ": Le contraste entre l'ancien état des païens, étrangers et gens du dehors, et leur état présent, « proches » par le sang de Christ.",
+          "action": "translate"
+        },
+        {
+          "node": 215,
+          "part": "tail",
+          "source": ": Christ, who is our peace, uniting Jew and Gentile and reconciling man to God through the cross; by whom we all have access to the Father.",
+          "target": ": Christ, qui est notre paix, unissant Juif et païen et réconciliant l'homme avec Dieu par la croix ; par qui nous avons tous accès auprès du Père.",
+          "action": "translate"
+        },
+        {
+          "node": 217,
+          "part": "tail",
+          "source": ": This is theirs who as fellow-citizens of the saints, built up on the foundation of the apostles and prophets, become a sanctuary of God in the Spirit.",
+          "target": ": Cela appartient à ceux qui, concitoyens des saints, édifiés sur le fondement des apôtres et des prophètes, deviennent un sanctuaire de Dieu dans l'Esprit.",
+          "action": "translate"
+        },
+        {
+          "node": 219,
+          "part": "tail",
+          "source": ": A digression on the \"mystery,\" i.e. the revelation to Paul, together with a prayer that men may grasp it. The \"mystery\" is that all men, Jews and Gentiles, are partakers of the promise. Of this Paul is a minister, to whom has been given the stewardship of that mystery, unfolding to all creatures God's wisdom, in accord with His eternal purpose (3:1-13). Prayer that they may live up to their opportunities (3:14-19). Doxology (3:20,21).",
+          "target": ": Digression sur le « mystère », c'est-à-dire la révélation faite à Paul, accompagnée d'une prière pour que les hommes puissent le saisir. Le « mystère » est que tous les hommes, Juifs et païens, participent à la promesse. Paul en est un ministre, à qui a été confiée l'administration de ce mystère, dévoilant à toutes les créatures la sagesse de Dieu, conformément à son dessein éternel (3:1-13). Prière pour qu'ils vivent à la hauteur des possibilités qui leur sont offertes (3:14-19). Doxologie (3:20,21).",
+          "action": "translate"
+        },
+        {
+          "node": 221,
+          "part": "tail",
+          "source": ": The outcome of this privilege, the fulfillment of the Divine purpose, must show itself in unity of life in the Christian fellowship.",
+          "target": ": Le résultat de ce privilège, l'accomplissement du dessein divin, doit se manifester dans l'unité de vie au sein de la communion chrétienne.",
+          "action": "translate"
+        },
+        {
+          "node": 223,
+          "part": "tail",
+          "source": ": The different gifts which the Christians have are for the upbuilding of the church into that perfect unity which is found in Christ.",
+          "target": ": Les différents dons que possèdent les chrétiens sont destinés à l'édification de l'Église en cette unité parfaite qui se trouve en Christ.",
+          "action": "translate"
+        },
+        {
+          "node": 225,
+          "part": "tail",
+          "source": ": The spiritual darkness and corruption of the old Gentilelife set over against the enlightenment and purity and holiness of the new life in Christ.",
+          "target": ": Les ténèbres spirituelles et la corruption de l'ancienne vie païenne opposées à la lumière, à la pureté et à la sainteté de la vie nouvelle en Christ.",
+          "action": "translate"
+        },
+        {
+          "node": 227,
+          "part": "tail",
+          "source": ": Special features of the Christian life, arising out of the union of Christians with Christ and making for the fellowship in the church. On the side of the individual: sins in word (4:25-30); of temper (4:31,32); self-sacrifice as opposed to self- indulgence (5:1-8); the contrast of the present and the past repeated (5:9-14); general behavior (5:15-20); on the side of social relations: husband and wife exemplified in the relation of Chris~t and the church (5:23-33); children and parents (6:1-4); servants and masters (6:5-9).",
+          "target": ": Traits particuliers de la vie chrétienne, découlant de l'union des chrétiens avec Christ et favorisant la communion dans l'Église. Du côté de l'individu : péchés de parole (4:25-30) ; de caractère (4:31,32) ; sacrifice de soi opposé à la complaisance envers soi-même (5:1-8) ; reprise du contraste entre le présent et le passé (5:9-14) ; conduite générale (5:15-20) ; du côté des relations sociales : mari et femme, dont la relation entre Christ et l'Église est l'exemple (5:23-33) ; enfants et parents (6:1-4) ; serviteurs et maîtres (6:5-9).",
+          "action": "translate"
+        },
+        {
+          "node": 229,
+          "part": "tail",
+          "source": ": The Christian warfare, its foes and armor and weapons.",
+          "target": ": Le combat chrétien, ses ennemis, son armure et ses armes.",
+          "action": "translate"
+        },
+        {
+          "node": 231,
+          "part": "tail",
+          "source": ": Conclusion.",
+          "target": ": Conclusion.",
+          "action": "preserve",
+          "reason": "Identical French and English heading"
+        },
+        {
+          "node": 233,
+          "part": "text",
+          "source": "VII. Teaching",
+          "target": "VII. Enseignement",
+          "action": "translate"
+        },
+        {
+          "node": 234,
+          "part": "text",
+          "source": "The keynote to the doctrinal basis of the epistle is struck at the very outset. The hymn of praise centers in the thought of God, the Father of our Lord Jesus Christ. It is to Him that the blessing is due, to Him, who had chosen us from the beginning, in whom there is redemption in Eph (1:3-7). God as the very heart and soul of everything, \"is over all, and through all, and in all\" (4:6). He is the Father from whom all revelation comes (1:17), and from whom every human family derives its distinctive characteristics (3:15). But He is not only Father in relation to the universe: He is in a peculiar sense the Father of our Lord Jesus Christ (1:3). The eternity of our Lord is distinctly asserted (1:4,5) as of one existing before the foundation of the world, in whom everything heavenly as well as earthly is united, summed up (1:10; compare 2:12; 4:18). He is the Messiah (the Beloved (1:6) is clearly a Messianic term, as the voice from heaven at Christ's baptism, \"This is my beloved Son, in whom I am well pleased,\" shows (",
+          "target": "La note dominante du fondement doctrinal de l'épître est donnée dès le début. L'hymne de louange se concentre sur la pensée de Dieu, le Père de notre Seigneur Jésus-Christ. C'est à lui que revient la bénédiction, à lui qui nous avait choisis dès le commencement, en qui se trouve la rédemption dans Éphésiens (1:3-7). Dieu, comme le cœur et l'âme mêmes de toutes choses, « est au-dessus de tous, et par tous, et en tous » (4:6). Il est le Père de qui vient toute révélation (1:17), et de qui toute famille humaine tire ses caractères distinctifs (3:15). Mais il n'est pas seulement Père par rapport à l'univers : il est dans un sens particulier le Père de notre Seigneur Jésus-Christ (1:3). L'éternité de notre Seigneur est expressément affirmée (1:4,5) comme celle de quelqu'un qui existait avant la fondation du monde, en qui tout ce qui est céleste aussi bien que terrestre est uni, récapitulé (1:10 ; comparer 2:12 ; 4:18). Il est le Messie (le Bien-aimé (1:6) est clairement un terme messianique, comme le montre la voix du ciel lors du baptême de Christ : « Celui-ci est mon Fils bien-aimé, en qui j'ai mis toute mon affection » (",
+          "action": "translate"
+        },
+        {
+          "node": 235,
+          "part": "tail",
+          "source": ")). In Him we are quickened (2:5). He is made flesh (2:15). He died on the cross (2:16), and by His blood (1:7) we have redemption (4:30), and reconciliation with God (2:16). He whom God raised from the dead (1:20), now is in heaven (1:20; 4:8) from which place He comes (4:8), bringing gifts to men. (This interpretation makes the descent follow the ascent, and the passage teaches the return of Christ through His gifts of the Spirit which He gave to the church.)",
+          "target": ")). En lui nous sommes rendus à la vie (2:5). Il est fait chair (2:15). Il est mort sur la croix (2:16), et par son sang (1:7) nous avons la rédemption (4:30) et la réconciliation avec Dieu (2:16). Celui que Dieu a ressuscité des morts (1:20) est maintenant au ciel (1:20 ; 4:8), d'où il vient (4:8), apportant des dons aux hommes. (Cette interprétation fait suivre la descente de l'ascension, et le passage enseigne le retour de Christ par les dons de son Esprit qu'il a donnés à l'Église.)",
+          "action": "translate"
+        },
+        {
+          "node": 236,
+          "part": "text",
+          "source": "He who is in heaven fills all things (4:10); and, from a wealth which is unsearchable (3:8), as the Head of the church (1:22), pours out His grace to free us from the power of sin (2:1). To this end He endues us with His Spirit (3:16). This teaching about God, Father, Son and Holy Spirit, is no abstract theorizing. It is all intensely practical, having at its heart the purpose of God from the ages, which, as we saw above, is to restore again the unity of all things in Him (1:9,10); to heal the breach between man and God (2:16,17); to break down the separation between Jew and Gentile, and to abolish the enmity not only between them, but between them and God. This purpose of God is to be accomplished in a visible society, the one church, built upon the foundation of the apostles and prophets (2:20), of which Jesus Christ is the head of the corner, into which men are to be admitted by holy baptism, where they own one Lord, hold to one faith, in one God and Father of all who is above all and through all (4:4-7).",
+          "target": "Celui qui est au ciel remplit toutes choses (4:10) ; et, d'une richesse insondable (3:8), comme tête de l'Église (1:22), répand sa grâce pour nous libérer de la puissance du péché (2:1). À cette fin, il nous revêt de son Esprit (3:16). Cet enseignement sur Dieu, Père, Fils et Saint-Esprit, n'est pas une théorisation abstraite. Il est tout entier intensément pratique, ayant pour centre le dessein de Dieu depuis les siècles, qui, comme nous l'avons vu plus haut, consiste à restaurer l'unité de toutes choses en lui (1:9,10) ; à guérir la rupture entre l'homme et Dieu (2:16,17) ; à abattre la séparation entre Juif et païen, et à abolir l'inimitié non seulement entre eux, mais entre eux et Dieu. Ce dessein de Dieu doit s'accomplir dans une société visible, l'unique Église, édifiée sur le fondement des apôtres et des prophètes (2:20), dont Jésus-Christ est la pierre angulaire, dans laquelle les hommes doivent être admis par le saint baptême, où ils reconnaissent un seul Seigneur, s'attachent à une seule foi, en un seul Dieu et Père de tous, qui est au-dessus de tous et par tous (4:4-7).",
+          "action": "translate"
+        },
+        {
+          "node": 237,
+          "part": "text",
+          "source": "The teaching as to the church is one of the most striking elements of the epistle. In the first place we have the absolute use of the term, which has been already discussed. The apostle sees the whole Christian community throughout the world bound together into a unity, one fellowship, one body. He has risen to a higher vision than man had ever had before. But there is a further teaching in the epistle. Not only is the church throughout the world one body, but it is the body of Christ who is its Head (",
+          "target": "L'enseignement concernant l'Église est l'un des éléments les plus frappants de l'épître. En premier lieu nous avons l'emploi absolu du terme, dont il a déjà été question. L'apôtre voit toute la communauté chrétienne à travers le monde liée en une unité, une communion, un corps. Il s'est élevé à une vision plus haute que celle qu'aucun homme avait eue auparavant. Mais il y a un enseignement supplémentaire dans l'épître. Non seulement l'Église à travers le monde est un seul corps, mais elle est le corps de Christ qui en est la tête (",
+          "action": "translate"
+        },
+        {
+          "node": 238,
+          "part": "tail",
+          "source": " f). He has, as Lightfoot suggests, the same relation to the church which in ",
+          "target": " et suiv.). Il a, comme le suggère Lightfoot, la même relation avec l'Église qu'en ",
+          "action": "translate"
+        },
+        {
+          "node": 239,
+          "part": "tail",
+          "source": " He has to the universe. He is its Head, \"the inspiring, ruling, guiding, combining, sustaining power, the mainspring of its activity, the center of its unity, and the seat of its life.\" But the relation is still closer. If, as the evidence adduced would necessitate, one accepts J. Armitage Robinson's explanation of pleroma, as that without which a thing is incomplete (Eph, 255 f), then the church, in some wonderful mystery, is the complement of Christ, apart from which He Himself, as the Christ, lacks fullness. We are needed by Him, that so He may become all in all. He, the Head of restored humanity, the Second Adam, needs His church, to fulfill the unity which He came upon earth to accomplish (compare Stone, Christian Church, 85, 86). Still further, we find in this epistle the two figures of the church as the Temple of the Spirit (2:21 ff;, and the Bride of Christ (5:23 ff)). Under the latter figure we find the marriage relation of the Lord to Israel, which runs through the Old Testament (",
+          "target": " il a avec l'univers. Il en est la tête, « la puissance qui inspire, gouverne, guide, unit et soutient, le ressort principal de son activité, le centre de son unité et le siège de sa vie ». Mais la relation est encore plus étroite. Si, comme l'exigeraient les preuves avancées, on accepte l'explication de pleroma par J. Armitage Robinson, comme ce sans quoi une chose est incomplète (Eph, 255 et suiv.), alors l'Église, selon quelque merveilleux mystère, est le complément de Christ, sans lequel lui-même, en tant que Christ, manque de plénitude. Il a besoin de nous pour devenir ainsi tout en tous. Lui, la tête de l'humanité restaurée, le second Adam, a besoin de son Église pour accomplir l'unité qu'il est venu réaliser sur la terre (comparer Stone, Christian Church, 85, 86). Plus encore, nous trouvons dans cette épître les deux figures de l'Église comme temple de l'Esprit (2:21 et suiv.), et épouse de Christ (5:23 et suiv.). Sous cette dernière figure, nous trouvons la relation conjugale du Seigneur avec Israël, qui traverse l'Ancien Testament (",
+          "action": "translate"
+        },
+        {
+          "node": 240,
+          "part": "tail",
+          "source": ", et al.), applied to the union between Christ and the church. The significance is the close tie that binds them, the self-sacrificing love of Christ and the self-surrender of obedience on the part of the church; and the object of this is that so the church may be free from any blemish, holy and spotless. In the figure of the Temple, which is an expansion of the earlier figure in ",
+          "target": ", et ailleurs), appliquée à l'union entre Christ et l'Église. La signification en est le lien étroit qui les unit, l'amour de Christ qui se sacrifie lui-même et l'abandon de soi dans l'obéissance de la part de l'Église ; et le but en est que l'Église soit ainsi exempte de toute tache, sainte et irréprochable. Dans la figure du temple, qui est un développement de la figure antérieure en ",
+          "action": "translate"
+        },
+        {
+          "node": 242,
+          "part": "tail",
+          "source": ", we see the thought of a spiritual building, a sanctuary, into which all the diverse elements of the churches grow into a compact unity.",
+          "target": ", nous voyons la pensée d'un édifice spirituel, un sanctuaire, dans lequel tous les éléments divers des Églises croissent en une unité compacte.",
+          "action": "translate"
+        },
+        {
+          "node": 243,
+          "part": "text",
+          "source": "These figures sum up the apostle's thought of that in which the Divine purpose finds its fulfillment. The progress forward to that fulfillment is due to the combined effort of God and man. \"The church, the society of Christian men .... is built and yet it grows. Human endeavor and Divine energy cooperate in its development\" (Westcott). Out of this doctrinal development the apostle works out the practical life by which this Divine purpose can find its fulfillment. Admitted into the fellowship of the church by baptism, we become members one of another Eph (4:25). It is on this basis that he urges honesty and patience and truth in our intercourse with each other, and pleads for gentleness and a forgiving spirit (4:25- 32). As followers of God we are to keep free from the sins that spring from pride and self-indulgence and any fellowship with the spirit of evil (5:1-14). Our life is to be lived as seeking the fulfillment of God's purpose in all the relationships of life (5:15-6:9). All is to be done with the full armor of the Christian soldier, as is fitting for those who fight spiritual enemies (6:10 ff). The epistle is preeminently practical, bringing the significance of the great revelation of God's will to the everyday duties of life, and lifting all things up to a higher level which finds its ideal in the indwelling of Christ in our hearts, out of which we may be filled with all the fullness of God (3:17-19).",
+          "target": "Ces figures résument la pensée de l'apôtre concernant ce en quoi le dessein divin trouve son accomplissement. La progression vers cet accomplissement est due à l'effort conjoint de Dieu et de l'homme. « L'Église, la société des hommes chrétiens .... est bâtie et pourtant elle croît. L'effort humain et l'énergie divine coopèrent à son développement » (Westcott). À partir de ce développement doctrinal, l'apôtre élabore la vie pratique par laquelle ce dessein divin peut trouver son accomplissement. Admis dans la communion de l'Église par le baptême, nous devenons membres les uns des autres, Éphésiens (4:25). C'est sur cette base qu'il recommande l'honnêteté, la patience et la vérité dans nos rapports les uns avec les autres, et plaide pour la douceur et un esprit de pardon (4:25-32). En tant qu'imitateurs de Dieu, nous devons nous garder des péchés qui naissent de l'orgueil et de la complaisance envers soi-même et de toute communion avec l'esprit du mal (5:1-14). Notre vie doit être vécue dans la recherche de l'accomplissement du dessein de Dieu dans toutes les relations de la vie (5:15-6:9). Tout doit se faire avec l'armure complète du soldat chrétien, comme il convient à ceux qui combattent des ennemis spirituels (6:10 et suiv.). L'épître est éminemment pratique, appliquant la signification de la grande révélation de la volonté de Dieu aux devoirs quotidiens de la vie, et élevant toutes choses à un niveau supérieur qui trouve son idéal dans la présence de Christ en nos cœurs, à partir de laquelle nous pouvons être remplis de toute la plénitude de Dieu (3:17-19).",
+          "action": "translate"
+        },
+        {
+          "node": 246,
+          "part": "text",
+          "source": "VIII. LITERATURE.",
+          "target": "VIII. BIBLIOGRAPHIE.",
+          "action": "translate"
+        },
+        {
+          "node": 246,
+          "part": "tail",
+          "source": " J. Armitage Robinson, Paul's Epistle to the Ephesians; Westcott, Epistle to the Ephesains; Abbott, \"Ephesians and Colossians,\" International Critical Commentary; Moule, \"Ephesians,\" Cambridge Bible; Salmond, \"Ephesians,\" Expositor's Greek Testament; Macpherson, Commentary on Ephesians; Findlay, \"Epistle to the Ephesians,\" Expositor's Bible; Alexander, \"Colossians and Ephesians,\" Bible for Home and School; Haupt, Meyer's Exeget. und krit. Kommentar; von Soden, Handcommentar; Hort, Prolegomena to the Epistles to the Romans and Ephesians; Dale, Lectures on the Ephesians.",
+          "target": " J. Armitage Robinson, Paul's Epistle to the Ephesians; Westcott, Epistle to the Ephesains; Abbott, \"Ephesians and Colossians,\" International Critical Commentary; Moule, \"Ephesians,\" Cambridge Bible; Salmond, \"Ephesians,\" Expositor's Greek Testament; Macpherson, Commentary on Ephesians; Findlay, \"Epistle to the Ephesians,\" Expositor's Bible; Alexander, \"Colossians and Ephesians,\" Bible for Home and School; Haupt, Meyer's Exeget. und krit. Kommentar; von Soden, Handcommentar; Hort, Prolegomena to the Epistles to the Romans and Ephesians; Dale, Lectures on the Ephesians.",
+          "action": "preserve",
+          "reason": "Bibliographic titles and names in original language; original spelling preserved"
+        },
+        {
+          "node": 247,
+          "part": "text",
+          "source": "Charles Smith Lewis",
+          "target": "Charles Smith Lewis",
+          "action": "preserve",
+          "reason": "Original author signature"
+        }
+      ]
+    }
+  ]
+}
