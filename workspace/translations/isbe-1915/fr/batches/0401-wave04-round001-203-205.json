@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "ESTATE",
+      "article_id": "isbe-20da60a3f4c2ec93dd89",
+      "source_article_sha256": "2f5fe2d42f7100f9716e3619a020e153c270c5137b57fbea55903dc7f417a782",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "ESTATE",
+          "target": "CONDITION ; RANG (ESTATE)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "es-tat':",
+          "target": "es-tat':",
+          "action": "preserve",
+          "reason": "Original English pronunciation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "While the King James Version uses both \"estate\" and \"state\" with the meaning of \"condition,\" the American Standard Revised Version distinguishes, using \"state\" for the idea of condition, \"estate\" for position; and replaces \"estate\" of the King James Version by more definite expressions in many cases. Compare ",
+          "target": "Alors que la King James Version emploie à la fois estate et state au sens de « condition », l'American Standard Revised Version établit une distinction, employant state pour l'idée de condition et estate pour celle de position ; elle remplace dans bien des cas le mot estate de la King James Version par des expressions plus précises. Comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": " the King James Version, \"All my state shall Tychicus declare unto you,\" but 4:8, the King James Version \"might know your estate\" the Revised Version (British and American) \"may know our state\"; ",
+          "target": " : King James Version, « All my state shall Tychicus declare unto you » (Tychique vous fera connaître toute ma situation), mais, en 4:8, King James Version, « might know your estate » (puisse connaître votre condition), et Revised Version (britannique et américaine), « may know our state » (puisse connaître notre situation) ; ",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": " the King James Version and the Revised Version (British and American) \"the low estate\" (of the Lord's hand-maiden); ",
+          "target": " : King James Version et Revised Version (britannique et américaine), « the low estate » (l'humble condition de la servante du Seigneur) ; ",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": ", the King James Version \"chief estates\" the Revised Version (British and American) \"chief men\"; ",
+          "target": " : King James Version, « chief estates » (les principaux dignitaires), Revised Version (britannique et américaine), « chief men » (les principaux personnages) ; ",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "tail",
+          "source": ", the King James Version \"his estate,\" the Revised Version (British and American) \"his place,\" both with margin \"his office.\"",
+          "target": " : King James Version, « his estate » (son rang), Revised Version (britannique et américaine), « his place » (sa place), les deux donnant en marge « his office » (sa charge).",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "text",
+          "source": "F. K. Farr",
+          "target": "F. K. Farr",
+          "action": "preserve",
+          "reason": "Author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "ESTEEM",
+      "article_id": "isbe-654cb57261eaebdc08e1",
+      "source_article_sha256": "260cc25414ca6b8d8cc0a2ae7cb8d0e4770a8b93171990ca6487b2042172d89e",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "ESTEEM",
+          "target": "ESTIMER (ESTEEM)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "es-tem' (chashabh; hegeomai):",
+          "target": "es-tem' (chashabh; hegeomai):",
+          "action": "preserve",
+          "reason": "Original English pronunciation and source transliterations."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "\"To esteem\" means sometimes simply \"to think\" or \"reckon\"; in other connections it means \"to regard as honorable\" or \"valuable.\" We have examples of both senses in the Bible. The word most often so translated in the Old Testament is chashabh, meaning perhaps originally, \"to bind,\" hence, \"combine,\" \"think,\" \"reckon\" (",
+          "target": "Le verbe anglais to esteem signifie parfois simplement « penser » ou « tenir pour » ; dans d'autres contextes, il signifie « considérer comme honorable » ou « comme précieux ». Nous avons des exemples de ces deux sens dans la Bible. Le mot le plus souvent traduit ainsi dans l'Ancien Testament est chashabh, qui signifie peut-être à l'origine « lier », d'où « combiner », « penser », « compter » (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": " the King James Version; ",
+          "target": " King James Version ; ",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "tail",
+          "source": "). In ",
+          "target": "). En ",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "tail",
+          "source": " we have the word in the higher sense, \"We esteemed him not.\" This sense is expressed also by `arakh, \"to set in array,\" \"in order\" (",
+          "target": " , nous avons le mot dans son sens plus élevé : « Nous ne l'avons pas estimé. » Ce sens est également exprimé par `arakh, « disposer en rang », « mettre en ordre » (",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "tail",
+          "source": ", the King James Version \"Will he esteem thy riches?\" the English Revised Version \"Will thy riches suffice?\" margin \"Will thy cry avail?\" which the American Standard Revised Version adopts as the text); also by tsaphan, \"to hide,\" \"to conceal\" (",
+          "target": ", King James Version, « Estimera-t-il tes richesses ? » ; English Revised Version, « Tes richesses suffiront-elles ? », avec en marge « Ton cri sera-t-il efficace ? », leçon que l'American Standard Revised Version adopte dans le texte) ; également par tsaphan, « cacher », « dissimuler » (",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "tail",
+          "source": ", the King James Version \"I have esteemed the words of his mouth,\" the Revised Version (British and American) \"treasured up\"); qalah, \"to be light,\" is translated \"lightly esteemed\" (",
+          "target": ", King James Version, « J'ai estimé les paroles de sa bouche », Revised Version (britannique et américaine), « conservé comme un trésor ») ; qalah, « être léger », est traduit par « être peu estimé » (",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "tail",
+          "source": ", \"I am a poor man, and lightly esteemed\"), also qalal, same meaning (",
+          "target": ", « Je suis un homme pauvre et peu estimé »), ainsi que qalal, de même sens (",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "tail",
+          "source": ", \"They that despise me shall be lightly esteemed\"). In the New Testament, hegeomai, \"to lead out,\" is used in the sense of \"counting honorable,\" etc. (",
+          "target": ", « Ceux qui me méprisent seront peu estimés »). Dans le Nouveau Testament, hegeomai, « conduire au-dehors », est employé au sens de « tenir pour honorable », etc. (",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "tail",
+          "source": " the Revised Version (British and American) \"counting\"; ",
+          "target": " Revised Version (britannique et américaine), « counting » (considérant) ; ",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "tail",
+          "source": "; perhaps ",
+          "target": " ; peut-être ",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "tail",
+          "source": ", but the Revised Version (British and American) has simply \"accounting\"); krino, \"to judge,\" is used in the sense of \"to reckon\" (",
+          "target": ", mais la Revised Version (britannique et américaine) a simplement « accounting » (tenant pour)) ; krino, « juger », est employé au sens de « considérer » (",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "tail",
+          "source": " twice); also logizomai, \"to reckon\" (",
+          "target": " deux fois) ; également logizomai, « compter » (",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "tail",
+          "source": ", the Revised Version (British and American) \"accounteth\"); hupselos, \"high,\" \"exalted,\" is rendered \"highly esteemed\" in ",
+          "target": ", Revised Version (britannique et américaine), « accounteth » (considère)) ; hupselos, « haut », « élevé », est rendu par « highly esteemed » (hautement estimé) en ",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": " the King James Version, but in the Revised Version (British and American) \"exalted\"; exoutheneo, \"to think nothing of,\" is translated \"least esteemed\" (",
+          "target": " dans la King James Version, mais par « exalted » (élevé) dans la Revised Version (britannique et américaine) ; exoutheneo, « ne faire aucun cas de », est traduit par « least esteemed » (les moins estimés) (",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "tail",
+          "source": " the King James Version, the Revised Version (British and American) \"of no account\").",
+          "target": " King James Version, Revised Version (britannique et américaine), « of no account » (sans importance)).",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "text",
+          "source": "The following changes in the Revised Version (British and American) are of interest: for \"He that is despised and hath a servant, is better than he that honoreth himself and lacketh bread\" (",
+          "target": "Les changements suivants dans la Revised Version (britannique et américaine) présentent de l'intérêt : au lieu de « Celui qui est méprisé et qui a un serviteur vaut mieux que celui qui s'honore lui-même et manque de pain » (",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "tail",
+          "source": "), \"Better is he that is lightly esteemed\"; for \"Better is he than both they, which hath not yet been\" (",
+          "target": "), « Mieux vaut celui qui est peu estimé » ; au lieu de « Mieux vaut que tous deux celui qui n'a pas encore existé » (",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "tail",
+          "source": "), \"Better than them both did I esteem him,\" margin \"Better than they both is he\"; for \"Surely your turning of things upside down shall be esteemed as the potter's clay\" (",
+          "target": "), « Je l'ai estimé meilleur que tous deux », avec en marge « Il est meilleur que tous deux » ; au lieu de « Assurément, votre renversement des choses sera estimé comme l'argile du potier » (",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "tail",
+          "source": "), \"Ye turn things upside down!\" (margin, \"Oh your perversity!\"), \"Shall the potter be esteemed (the English Revised Version \"counted\") as clay,\" etc.--in this connection a forcible assertion of the necessary possession of knowledge by the Creator of man.",
+          "target": "), « Vous renversez les choses ! » (en marge : « Ô votre perversité ! »), « Le potier sera-t-il estimé (English Revised Version, “considéré”) comme de l'argile ? », etc. — dans ce contexte, une affirmation énergique de la nécessité pour le Créateur de l'homme de posséder la connaissance.",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "text",
+          "source": "W. L. Walker",
+          "target": "W. L. Walker",
+          "action": "preserve",
+          "reason": "Author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "ESTHER",
+      "article_id": "isbe-c23489b5c872eb4489de",
+      "source_article_sha256": "980ec185c70f536e97092567267d775fae13316bda952991cabcd585cb19d470",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "ESTHER",
+          "target": "ESTHER",
+          "action": "preserve",
+          "reason": "Headword identical in French."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "es'-ter ('ecter, akin to the Zend tstara, the Sanskrit stri, the Greek aster, \"a star,\" Esther):",
+          "target": "es'-ter ('ecter, apparenté au zend tstara, au sanskrit stri, au grec aster, « une étoile », Esther) :",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "Esther was a Jewish orphan, who became the queen of Xerxes, in some respects the greatest of the Persian kings. She was brought up at Susa by her cousin Mordecai, who seems to have held a position among the lower officials of the royal palace. Vashti, Xerxes' former queen, was divorced; and the most beautiful virgins from all the provinces of the empire were brought to the palace of Susa that the king might select her successor. The choice fell upon the Jewish maiden. Soon after her accession a great crisis occurred in the history of the Jews. The entire people was threatened with destruction. The name of Esther is forever bound up with the record of their deliverance. By a course of action which gives her a distinguished place among the women of the Bible, the great enemy of the Jews was destroyed, and her people were delivered. Nothing more is known of her than is recorded in the book which Jewish gratitude has made to bear her name.",
+          "target": "Esther était une orpheline juive qui devint la reine de Xerxès, à certains égards le plus grand des rois perses. Elle fut élevée à Suse par son cousin Mardochée, qui semble avoir occupé une fonction parmi les officiers subalternes du palais royal. Vasthi, l'ancienne reine de Xerxès, fut répudiée ; les plus belles jeunes filles de toutes les provinces de l'empire furent amenées au palais de Suse afin que le roi pût choisir celle qui lui succéderait. Le choix tomba sur la jeune Juive. Peu après son accession au trône, une grande crise survint dans l'histoire des Juifs. Le peuple tout entier était menacé d'extermination. Le nom d'Esther est pour toujours lié au récit de leur délivrance. Par une conduite qui lui donne une place éminente parmi les femmes de la Bible, le grand ennemi des Juifs fut anéanti et son peuple délivré. On ne sait rien de plus à son sujet que ce qui est rapporté dans le livre auquel la reconnaissance des Juifs a donné son nom.",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "Change of Name:",
+          "target": "Changement de nom :",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "The change in the queen's name from Hadassah hadacah, \"a myrtle,\" to Esther, \"a star,\" may possibly indicate the style of beauty for which the Persian queen was famous. The narrative displays her as a woman of clear judgment, of magnificent self- control, and capable of the noblest self-sacrifice.",
+          "target": "Le changement du nom de la reine, de Hadassa, hadacah, « un myrte », en Esther, « une étoile », indique peut-être le genre de beauté qui faisait la renommée de la reine de Perse. Le récit la présente comme une femme au jugement clair, d'une remarquable maîtrise d'elle-même et capable du plus noble sacrifice personnel.",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "ESTHER, BOOK OF",
+          "target": "ESTHER, LIVRE D'",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "John Urquhart",
+          "target": "John Urquhart",
+          "action": "preserve",
+          "reason": "Author signature."
+        }
+      ]
+    }
+  ]
+}
