@@ -1,0 +1,658 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "CREED; CREEDS",
+      "article_id": "isbe-82efe42381610d4c3267",
+      "source_article_sha256": "2f0f52a92ad4547b130939b69dce71176dcb6b69d8be9f8c9c0e3511046ca98c",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "CREED; CREEDS",
+          "target": "CREDO ; CONFESSIONS DE FOI",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "kred:",
+          "target": "kred:",
+          "action": "preserve",
+          "reason": "Unchanged proper name, historical pronunciation, reference label, identical French wording or author signature"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "I. SCRIPTURAL BASIS",
+          "target": "I. FONDEMENT SCRIPTURAIRE",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "1. In the Old Testament",
+          "target": "1. Dans l'Ancien Testament",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "2. In the New Testament--Gospels",
+          "target": "2. Dans le Nouveau Testament — les Évangiles",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "3. In the Epistles",
+          "target": "3. Dans les épîtres",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "(1) Paul",
+          "target": "(1) Paul",
+          "action": "preserve",
+          "reason": "Unchanged proper name, historical pronunciation, reference label, identical French wording or author signature"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "(2) Later Writings",
+          "target": "(2) Écrits ultérieurs",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "(3) Hebrews",
+          "target": "(3) Épître aux Hébreux",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "text",
+          "source": "II. HISTORICAL FORMS",
+          "target": "II. FORMES HISTORIQUES",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "text",
+          "source": "1. The Apostles' Creed",
+          "target": "1. Le symbole des apôtres",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "text",
+          "source": "2. The Nicene Creed",
+          "target": "2. Le symbole de Nicée",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "text",
+          "source": "(1) Origin, Date, Character",
+          "target": "(1) Origine, date, caractère",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "text",
+          "source": "(2) \"Filioque\" Clause",
+          "target": "(2) Clause du « Filioque »",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "text",
+          "source": "3. The Athanasian Creed",
+          "target": "3. Le symbole d'Athanase",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "text",
+          "source": "(1) Authorship",
+          "target": "(1) Auteur",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "text",
+          "source": "(2) Question of Imposture",
+          "target": "(2) Question de la supercherie",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "text",
+          "source": "(3) Value and Features",
+          "target": "(3) Valeur et caractéristiques",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "text",
+          "source": "4. The Reformation Creeds",
+          "target": "4. Les confessions de foi de la Réforme",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "text",
+          "source": "LITERATURE",
+          "target": "BIBLIOGRAPHIE",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "text",
+          "source": "By \"creed\" we understand the systematic statement of religious faith; and by the creeds of the Christian church we mean the formal expression of \"the faith which was delivered unto the saints.\" The word is derived from the first word of the Latin versions of the Apostles' Creed, and the name is usually applied to those formulas known as the Apostles', the Nicene and the Athanasian creeds.",
+          "target": "Par « credo », nous entendons l'exposé systématique de la foi religieuse ; par les confessions de foi de l'Église chrétienne, nous entendons l'expression formelle de « la foi qui a été transmise aux saints ». Le mot dérive du premier mot des versions latines du symbole des apôtres, et ce nom s'applique généralement aux formules connues sous les noms de symbole des apôtres, symbole de Nicée et symbole d'Athanase.",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "text",
+          "source": "In this article we shall first indicate the Scriptural foundation and rudimentary Biblical statements upon which the distinctive dogmas of the church are based; and, secondly, briefly describe the origin and nature of the three most important symbols of belief which have dominated Christian thought.",
+          "target": "Dans cet article, nous indiquerons d'abord le fondement scripturaire et les énoncés bibliques élémentaires sur lesquels reposent les dogmes propres à l'Église ; ensuite, nous décrirons brièvement l'origine et la nature des trois principaux symboles de foi qui ont dominé la pensée chrétienne.",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "I. Scriptural Basis.",
+          "target": "I. Fondement scripturaire.",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "text",
+          "source": "There are three forms in which the religious instinct naturally expresses itself--in a ritual, a creed and a life. Men first seek to propitiate the Deity by some outward act and express their devotion in some external ceremony. Next they endeavor to explain their worship and to find a rationale of it in certain facts which they formulate into a confession; and lastly, not content with the outward act or the verbal interpretation of it, they attempt to express their religion in life.",
+          "target": "L'instinct religieux s'exprime naturellement sous trois formes : un rite, un credo et une manière de vivre. Les hommes cherchent d'abord à se rendre la divinité propice par quelque acte extérieur et expriment leur dévotion par quelque cérémonie extérieure. Ensuite, ils s'efforcent d'expliquer leur culte et de lui trouver une justification rationnelle dans certains faits qu'ils formulent en une confession ; enfin, non contents de l'acte extérieur ou de son interprétation verbale, ils tentent d'exprimer leur religion dans leur vie.",
+          "action": "translate"
+        },
+        {
+          "node": 28,
+          "part": "text",
+          "source": "Pagan religion first appears in the form of a rite. The worshipper was content with the proper performance of a ceremony and was not, in the earliest stage at least, concerned with an interpretation of his act. The myths, which to some extent were an attempt to rationalize ritual, may be regarded as the earliest approach to a formulated statement of belief. But inasmuch as the myths of early pagan religion are not obligatory upon the reason or the faith of the worshipper, they can scarcely be regarded as creeds. Pagan religion, strictly speaking, has no theology and having no real historical basis of facts does not possess the elements of a creed. In this respect it is distinguished from revealed religion. This latter rests upon facts, the meaning and interpretation of which are felt to be necessary to give to revelation its values and authority.",
+          "target": "La religion païenne apparaît d'abord sous la forme d'un rite. Le fidèle se contentait d'accomplir correctement une cérémonie et, du moins au stade le plus ancien, ne se préoccupait pas d'interpréter son acte. Les mythes, qui constituaient dans une certaine mesure une tentative de donner une explication rationnelle aux rites, peuvent être considérés comme la première ébauche d'un énoncé formulé de croyance. Mais, dans la mesure où les mythes de la religion païenne primitive ne s'imposent ni à la raison ni à la foi du fidèle, on ne peut guère les considérer comme des credos. À proprement parler, la religion païenne n'a pas de théologie et, faute de reposer sur des faits historiques réels, ne possède pas les éléments constitutifs d'un credo. À cet égard, elle se distingue de la religion révélée. Celle-ci repose sur des faits dont le sens et l'interprétation sont jugés nécessaires pour donner à la révélation sa valeur et son autorité.",
+          "action": "translate"
+        },
+        {
+          "node": 29,
+          "part": "text",
+          "source": "1. In the Old Testament:",
+          "target": "1. Dans l'Ancien Testament :",
+          "action": "translate"
+        },
+        {
+          "node": 30,
+          "part": "text",
+          "source": "Even in the Old Testament there are not wanting the germs of a creed. In the Decalogue we have the beginnings of the formulation of belief, and in the proclamation, \"Hear, O Israel: Yahweh our God is one Yahweh\" (",
+          "target": "Même dans l'Ancien Testament, les germes d'un credo ne manquent pas. Dans le Décalogue, nous trouvons les débuts de la formulation de la foi, et dans la proclamation : « Écoute, Israël : Yahvé, notre Dieu, est un seul Yahvé » (",
+          "action": "translate"
+        },
+        {
+          "node": 31,
+          "part": "tail",
+          "source": "), we have what may be regarded as the symbol of the Old Testament faith and the earliest attempt to enunciate a doctrine.",
+          "target": "), nous avons ce que l'on peut considérer comme le symbole de la foi de l'Ancien Testament et la première tentative d'énoncer une doctrine.",
+          "action": "translate"
+        },
+        {
+          "node": 32,
+          "part": "text",
+          "source": "2. In the New Testament--Gospels:",
+          "target": "2. Dans le Nouveau Testament — les Évangiles :",
+          "action": "translate"
+        },
+        {
+          "node": 33,
+          "part": "text",
+          "source": "It is to the New Testament, however, we must turn to find the real indications of such a statement of belief as may be designated a creed. We must remember that Christ lived and taught for a time before any attempt was made to portray His life or to record His sayings. The earliest writings are not the Gospels, but some of the Epistles, and it is to them we must look for any definite explanation of the facts which center in the appearance of Christ upon the earth. At the same time in the sequence of events the personality and teaching of Jesus come first, and in the relation to Him of His disciples and converts and in their personal confessions and utterances of faith we have the earliest suggestions of an expression of belief. The confession of Nathanael (",
+          "target": "C'est cependant vers le Nouveau Testament qu'il faut se tourner pour trouver les véritables indices d'un énoncé de croyance susceptible d'être appelé credo. Il faut se rappeler que le Christ a vécu et enseigné pendant un certain temps avant que l'on ne tente de retracer sa vie ou de consigner ses paroles. Les écrits les plus anciens ne sont pas les Évangiles, mais certaines épîtres, et c'est auprès d'elles qu'il nous faut chercher une explication précise des faits qui se rattachent à la venue du Christ sur la terre. En même temps, dans la succession des événements, la personne et l'enseignement de Jésus viennent en premier, et c'est dans les rapports de ses disciples et de ses convertis avec lui, ainsi que dans leurs confessions personnelles et leurs déclarations de foi, que nous trouvons les premières ébauches d'une expression de croyance. La confession de Nathanaël (",
+          "action": "translate"
+        },
+        {
+          "node": 34,
+          "part": "tail",
+          "source": "), \"Rabbi, thou art the Son of God,\" and still more the utterance of Peter (",
+          "target": "), « Rabbi, tu es le Fils de Dieu », et plus encore la déclaration de Pierre (",
+          "action": "translate"
+        },
+        {
+          "node": 35,
+          "part": "tail",
+          "source": "), \"Thou art the Christ, the Son of the living God,\" and the exclamation of Thomas (",
+          "target": "), « Tu es le Christ, le Fils du Dieu vivant », et l'exclamation de Thomas (",
+          "action": "translate"
+        },
+        {
+          "node": 36,
+          "part": "tail",
+          "source": "), contain the germ of a creed. It is to be noted that all these expressions of belief have Christ as their object and give utterance with more or less explicitness to a conviction of His Divine nature and authority.",
+          "target": "), contiennent le germe d'un credo. Il faut remarquer que toutes ces expressions de foi ont le Christ pour objet et expriment plus ou moins explicitement la conviction de sa nature et de son autorité divines.",
+          "action": "translate"
+        },
+        {
+          "node": 37,
+          "part": "text",
+          "source": "3. In the Epistles:",
+          "target": "3. Dans les épîtres :",
+          "action": "translate"
+        },
+        {
+          "node": 38,
+          "part": "text",
+          "source": "(1) Paul:",
+          "target": "(1) Paul :",
+          "action": "translate"
+        },
+        {
+          "node": 39,
+          "part": "text",
+          "source": "But while these sayings in the Gospels were no doubt taken up and incorporated in later interpretations, it is to the Epistles that we must first go, for an explanation of the facts of Christ's person and His relation to God and man. Paul's Epistles are really of the nature of a confession and manifesto of Christian belief. Communities of believers already existed when the apostle directed to them his earliest letters. In their oral addresses the apostles must have been accustomed not only to state facts which were familiar to their hearers, but also to draw inferences from them as to the meaning of Christ and the great truths centering in His person--His incarnation, His death and resurrection (as we may see from the recorded sermons of Peter and Paul in Acts). It is to these facts that the Epistles appeal. It was at once natural and necessary that some expression of the faith once delivered to the saints should be formulated for a body whose members were pledged to each other and united for common action, and whose bond of union was the acknowledgment of \"one Lord, one faith.\" Paul recognizes it as vital to the very spirit of religion that some definite profession of belief in Christ should be made: \"If thou shalt confess with thy mouth Jesus as Lord, and shalt believe in thy heart that God raised him from the dead, thou shalt be saved\" (",
+          "target": "Mais, bien que ces paroles des Évangiles aient sans doute été reprises et incorporées dans les interprétations ultérieures, c'est aux épîtres qu'il nous faut d'abord recourir pour trouver une explication des faits concernant la personne du Christ et ses rapports avec Dieu et avec l'homme. Les épîtres de Paul ont véritablement le caractère d'une confession et d'un manifeste de la foi chrétienne. Des communautés de croyants existaient déjà lorsque l'apôtre leur adressa ses premières lettres. Dans leurs discours oraux, les apôtres devaient avoir coutume non seulement d'exposer des faits familiers à leurs auditeurs, mais aussi d'en tirer des conclusions quant à la signification du Christ et aux grandes vérités qui se concentrent en sa personne : son incarnation, sa mort et sa résurrection (comme on peut le voir dans les discours de Pierre et de Paul rapportés dans les Actes). C'est à ces faits que les épîtres font appel. Il était à la fois naturel et nécessaire de formuler une certaine expression de la foi transmise une fois pour toutes aux saints, à l'usage d'un corps dont les membres étaient engagés les uns envers les autres, unis en vue d'une action commune, et dont le lien d'unité était la reconnaissance d'« un seul Seigneur, une seule foi ». Paul reconnaît comme essentiel à l'esprit même de la religion que l'on fasse une profession précise de foi au Christ : « Si tu confesses de ta bouche Jésus comme Seigneur et si tu crois dans ton cœur que Dieu l'a ressuscité d'entre les morts, tu seras sauvé » (",
+          "action": "translate"
+        },
+        {
+          "node": 40,
+          "part": "tail",
+          "source": "). These words would seem to imply that a confession of the Deity, the atoning death, and resurrection of Jesus was the earliest form of Christian creed.",
+          "target": "). Ces paroles semblent impliquer qu'une confession de la divinité, de la mort expiatoire et de la résurrection de Jésus constituait la première forme de credo chrétien.",
+          "action": "translate"
+        },
+        {
+          "node": 41,
+          "part": "text",
+          "source": "It must also be observed that from the very first the confession of faith seems to have been connected with the administration of baptism. Already in the story of the Ethiopian eunuch (",
+          "target": "Il faut également observer que, dès l'origine, la confession de foi semble avoir été liée à l'administration du baptême. Déjà, dans le récit de l'eunuque éthiopien (",
+          "action": "translate"
+        },
+        {
+          "node": 42,
+          "part": "tail",
+          "source": " the King James Version) (a passage indeed of doubtful genuineness but attested by Irenaeus and therefore of great antiquity) we find that as a condition of baptism the convert is asked to declare his belief in Jesus Christ as the Son of God. The passage in ",
+          "target": " dans la King James Version) (passage dont l'authenticité est certes douteuse, mais qui est attesté par Irénée et remonte donc à une haute antiquité), nous constatons que le converti est invité, comme condition du baptême, à déclarer sa foi en Jésus-Christ, Fils de Dieu. Le passage de ",
+          "action": "translate"
+        },
+        {
+          "node": 43,
+          "part": "tail",
+          "source": "; (compare ",
+          "target": " ; (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 44,
+          "part": "tail",
+          "source": "), \"Lay hold on the life eternal, whereunto thou wast called, and didst confess the good confession in the sight of many witnesses,\" may refer to a confession required only of those who were being ordained: but the context leads us to infer that it was a baptismal vow asked of members not less than of ministers of the church. The probability is that the earliest form of creed reflected little more than Christ's final command to baptize all men \"into the name of the Father and of the Son and of the Holy Spirit\" (",
+          "target": "), « Saisis la vie éternelle à laquelle tu as été appelé et pour laquelle tu as fait la belle confession en présence de nombreux témoins », peut désigner une confession exigée seulement des personnes que l'on ordonnait ; mais le contexte nous amène à penser qu'il s'agissait d'un engagement baptismal demandé aussi bien aux membres qu'aux ministres de l'Église. Il est probable que la forme la plus ancienne du credo ne reflétait guère plus que le dernier commandement du Christ de baptiser tous les hommes « au nom du Père, du Fils et du Saint-Esprit » (",
+          "action": "translate"
+        },
+        {
+          "node": 45,
+          "part": "tail",
+          "source": "), or perhaps simply \"into the name of the Lord Jesus\" (",
+          "target": "), ou peut-être simplement « au nom du Seigneur Jésus » (",
+          "action": "translate"
+        },
+        {
+          "node": 46,
+          "part": "tail",
+          "source": "). The verse in ",
+          "target": "). Le verset de ",
+          "action": "translate"
+        },
+        {
+          "node": 47,
+          "part": "tail",
+          "source": " the King James Version, though disputed by some, is instructive in this connection. Faith in Jesus Christ was regarded as the cardinal point of the New Revelation and may have been taken to imply a relation to the Father as well as a promise of the Holy Spirit.",
+          "target": " dans la King James Version, bien que contesté par certains, est instructif à cet égard. La foi en Jésus-Christ était considérée comme le point capital de la nouvelle révélation, et on a pu estimer qu'elle impliquait une relation avec le Père ainsi qu'une promesse du Saint-Esprit.",
+          "action": "translate"
+        },
+        {
+          "node": 48,
+          "part": "text",
+          "source": "It is evident that the creeds that have come down to us are mainly an expression of the doctrine of the Trinity as embodied in the original baptismal formula derived from Our Lord's commission. Already indeed in some places of the Old Testament this doctrine is foreshadowed; but it is first clearly incorporated in the Lord's command just mentioned and in the benediction of Paul (",
+          "target": "Il est évident que les credos qui nous sont parvenus expriment principalement la doctrine de la Trinité telle qu'elle figure dans la formule baptismale originelle issue du mandat de notre Seigneur. Déjà, il est vrai, certains passages de l'Ancien Testament préfigurent cette doctrine ; mais elle est pour la première fois clairement incorporée dans le commandement du Seigneur que nous venons de mentionner et dans la bénédiction de Paul (",
+          "action": "translate"
+        },
+        {
+          "node": 49,
+          "part": "tail",
+          "source": "), and subsequently in the Christian doxologies. Some scholars have preferred to find traces in the later writings of the New Testament of a more definite summary of belief: as in the allusion to the form of sound words (",
+          "target": "), puis dans les doxologies chrétiennes. Certains savants ont préféré chercher dans les écrits ultérieurs du Nouveau Testament les traces d'un résumé plus précis de la foi : par exemple, dans l'allusion au modèle des saines paroles (",
+          "action": "translate"
+        },
+        {
+          "node": 50,
+          "part": "tail",
+          "source": "), the \"deposit\" or \"good deposit\" which was to be kept (",
+          "target": "), au « dépôt » ou « bon dépôt » qu'il fallait garder (",
+          "action": "translate"
+        },
+        {
+          "node": 51,
+          "part": "tail",
+          "source": " the Revised Version, margin; ",
+          "target": " dans la marge de la Revised Version ; ",
+          "action": "translate"
+        },
+        {
+          "node": 52,
+          "part": "tail",
+          "source": " the Revised Version, margin); also in \"the faithful words\" enumerated in these epistles (",
+          "target": " dans la marge de la Revised Version) ; également dans les « paroles certaines » énumérées dans ces épîtres (",
+          "action": "translate"
+        },
+        {
+          "node": 57,
+          "part": "tail",
+          "source": "); and in the remarkable passage in the beginning of ",
+          "target": ") ; et dans le remarquable passage du début de ",
+          "action": "translate"
+        },
+        {
+          "node": 58,
+          "part": "tail",
+          "source": " in which the elementary doctrines of the Christian religion are enumerated; first on the subjective side, repentance and faith, and then objectively, the resurrection and the judgment. There are also brief summaries in several of the Pauline Epistles of what the apostle must have considered to be essential tenets. Thus for example we have the death, burial and resurrection of Christ mentioned in ",
+          "target": " où sont énumérées les doctrines élémentaires de la religion chrétienne : d'abord, du côté subjectif, la repentance et la foi, puis, objectivement, la résurrection et le jugement. Plusieurs épîtres pauliniennes contiennent aussi de brefs résumés de ce que l'apôtre devait considérer comme les articles essentiels de la foi. Ainsi, par exemple, la mort, l'ensevelissement et la résurrection du Christ sont mentionnés en ",
+          "action": "translate"
+        },
+        {
+          "node": 59,
+          "part": "tail",
+          "source": " f; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 60,
+          "part": "tail",
+          "source": " f. Such summaries or confessions of personal faith as in ",
+          "target": " et suiv. Des résumés ou confessions de foi personnelle comme celui de ",
+          "action": "translate"
+        },
+        {
+          "node": 61,
+          "part": "tail",
+          "source": " f are frequent in Paul's writings and may correspond to statements of truth which the apostle found serviceable for catechetical purposes as he moved from one Christian community to another.",
+          "target": " et suiv. sont fréquents dans les écrits de Paul et peuvent correspondre à des exposés de la vérité que l'apôtre trouvait utiles à des fins catéchétiques lorsqu'il passait d'une communauté chrétienne à l'autre.",
+          "action": "translate"
+        },
+        {
+          "node": 62,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 63,
+          "part": "text",
+          "source": "CATECHIST",
+          "target": "CATÉCHISTE",
+          "action": "translate"
+        },
+        {
+          "node": 64,
+          "part": "text",
+          "source": "(2) Later Writings:",
+          "target": "(2) Écrits ultérieurs :",
+          "action": "translate"
+        },
+        {
+          "node": 65,
+          "part": "text",
+          "source": "It is not indeed till a much later age--the age of Irenaeus and Tertullian (175-200 AD)--that we meet with any definite summary of belief. But it cannot be doubted that these Scriptural passages to which we have referred not only served as the first forms of confession but also contributed the materials out of which the articles of the church's faith were formulated. As soon as Christian preaching and teaching were exercised there would be a felt need for explicit statement of the truths revealed in and through Jesus Christ. It may be said that all the main facts which were subsequently embodied in the creeds have their roots in the New Testament Scripture and especially in the Pauline Epistles. The only exception which might be made is in the case of the virgin birth. It does not lie within the scope of this article to comment upon the silence of the epistles on this subject. This, however, we may say, that the omissions of Paul's reference to it does not prove it untrue. It only proves at most that it was not a part of the ground upon which the Christ was commended to the first acceptance of faith. But though no direct allusion to the virgin birth occurs in Paul's writings the truth which gives spiritual value to the fact of the virgin conception, namely, God's new creation of humanity in Christ, is a vital and fundamental element in the faith both of Paul and of the whole early church. The Christian life is essentially a new creation (",
+          "target": "Ce n'est certes qu'à une époque bien plus tardive, celle d'Irénée et de Tertullien (175-200 apr. J.-C.), que nous rencontrons un résumé précis de la foi. Mais il est indubitable que les passages scripturaires auxquels nous avons fait référence ont non seulement servi de premières formes de confession, mais aussi fourni les matériaux à partir desquels les articles de foi de l'Église ont été formulés. Dès que la prédication et l'enseignement chrétiens se sont exercés, le besoin se serait fait sentir d'énoncer explicitement les vérités révélées en Jésus-Christ et par lui. On peut dire que tous les faits principaux qui ont été incorporés par la suite dans les credos ont leurs racines dans les Écritures du Nouveau Testament, et particulièrement dans les épîtres pauliniennes. La seule exception que l'on pourrait faire concerne la naissance virginale. Il n'entre pas dans le cadre de cet article de commenter le silence des épîtres sur ce sujet. Nous pouvons cependant dire que l'absence de référence de Paul à ce sujet ne prouve pas que le fait soit faux. Elle prouve tout au plus que cela ne faisait pas partie des fondements sur lesquels le Christ était présenté à la première adhésion de la foi. Mais, bien qu'aucune allusion directe à la naissance virginale ne figure dans les écrits de Paul, la vérité qui donne sa valeur spirituelle au fait de la conception virginale, à savoir la nouvelle création de l'humanité par Dieu en Christ, est un élément vital et fondamental de la foi de Paul comme de toute l'Église primitive. La vie chrétienne est essentiellement une nouvelle création (",
+          "action": "translate"
+        },
+        {
+          "node": 68,
+          "part": "tail",
+          "source": ") in Jesus Christ, the second Adam (",
+          "target": ") en Jésus-Christ, le second Adam (",
+          "action": "translate"
+        },
+        {
+          "node": 69,
+          "part": "tail",
+          "source": "), who is from heaven (",
+          "target": "), qui vient du ciel (",
+          "action": "translate"
+        },
+        {
+          "node": 70,
+          "part": "tail",
+          "source": "). Into this spiritual context the facts recorded by Matthew and Luke introduce no alien or incompatible element (compare W. Richmond, The Creed in the Epistles of Paul; Orr, The Virgin Birth of Christ). And therefore the story of Christ's birth as we have it in the Synoptics finds a natural place in the creed of those who accept the Pauline idea of a new creation in Christ.",
+          "target": "). Dans ce contexte spirituel, les faits rapportés par Matthieu et Luc n'introduisent aucun élément étranger ou incompatible (comparer W. Richmond, The Creed in the Epistles of Paul ; Orr, The Virgin Birth of Christ). C'est pourquoi le récit de la naissance du Christ tel que nous le trouvons dans les Synoptiques occupe une place naturelle dans le credo de ceux qui acceptent l'idée paulinienne d'une nouvelle création en Christ.",
+          "action": "translate"
+        },
+        {
+          "node": 71,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 72,
+          "part": "text",
+          "source": "VIRGIN BIRTH",
+          "target": "NAISSANCE VIRGINALE",
+          "action": "translate"
+        },
+        {
+          "node": 73,
+          "part": "text",
+          "source": "(3) Hebrews:",
+          "target": "(3) Épître aux Hébreux :",
+          "action": "translate"
+        },
+        {
+          "node": 74,
+          "part": "text",
+          "source": "It is beyond the scope of this article to discuss the evidences of development in the main doctrines of the gospel, but however the later ages may have elaborated them, the leading tenets of the subsequent faith of the church--the doctrine of the Trinity; our Lord's divinity and real humanity; His atoning death and resurrection; the doctrine of the Holy Spirit and of the catholicity and unity of the church--stand clear and distinct in these earliest Scriptural sources.",
+          "target": "Il n'entre pas dans le cadre de cet article de discuter les indices d'un développement des principales doctrines de l'Évangile ; mais, quelle que soit l'élaboration qu'en ont faite les siècles ultérieurs, les articles fondamentaux de la foi subséquente de l'Église — la doctrine de la Trinité, la divinité et l'humanité réelle de notre Seigneur, sa mort expiatoire et sa résurrection, la doctrine du Saint-Esprit et celle de la catholicité et de l'unité de l'Église — apparaissent clairement et distinctement dans ces sources scripturaires les plus anciennes.",
+          "action": "translate"
+        },
+        {
+          "node": 76,
+          "part": "text",
+          "source": "II. Historical Forms.",
+          "target": "II. Formes historiques.",
+          "action": "translate"
+        },
+        {
+          "node": 77,
+          "part": "text",
+          "source": "Faith implies a creed as a confession and testimony. Such a confession and testimony answers to a natural impulse of the soul. Hence, a profession of faith is at once a personal, a social and a historical testimony. A formal creed witnesses to the universality of faith, binds believers together, and unites the successive ages of the church. It is the spontaneous expression of the life and experience of the Christian society. As the purpose of this article is chiefly to indicate the Scriptural sources of the creeds rather than to discuss their origin and history, we can only briefly describe the main historical forms which have prevailed in the Christian church.",
+          "target": "La foi implique un credo en tant que confession et témoignage. Une telle confession et un tel témoignage répondent à un élan naturel de l'âme. Ainsi, une profession de foi est à la fois un témoignage personnel, social et historique. Un credo formel atteste l'universalité de la foi, lie les croyants entre eux et unit les époques successives de l'Église. Il est l'expression spontanée de la vie et de l'expérience de la société chrétienne. Comme le but de cet article est principalement d'indiquer les sources scripturaires des credos plutôt que de discuter leur origine et leur histoire, nous ne pouvons décrire que brièvement les principales formes historiques qui ont prévalu dans l'Église chrétienne.",
+          "action": "translate"
+        },
+        {
+          "node": 78,
+          "part": "text",
+          "source": "1. The Apostles' Creed:",
+          "target": "1. Le symbole des apôtres :",
+          "action": "translate"
+        },
+        {
+          "node": 79,
+          "part": "text",
+          "source": "The Apostles' Creed, in ancient times called the Roman Creed, though popularly regarded as the earliest, was probably not the first in chronological order. Its origin and growth are involved in considerable obscurity (see separate article, ",
+          "target": "Le symbole des apôtres, appelé autrefois symbole romain, bien que généralement considéré comme le plus ancien, ne fut probablement pas le premier dans l'ordre chronologique. Son origine et son développement sont entourés d'une grande obscurité (voir l'article distinct, ",
+          "action": "translate"
+        },
+        {
+          "node": 80,
+          "part": "text",
+          "source": "APOSTLES' CREED",
+          "target": "SYMBOLE DES APÔTRES",
+          "action": "translate"
+        },
+        {
+          "node": 80,
+          "part": "tail",
+          "source": "; and compare Heurtley, Harmonia Symbolica).",
+          "target": " ; et comparer Heurtley, Harmonia Symbolica).",
+          "action": "translate"
+        },
+        {
+          "node": 81,
+          "part": "text",
+          "source": "2. The Nicene Creed:",
+          "target": "2. Le symbole de Nicée :",
+          "action": "translate"
+        },
+        {
+          "node": 82,
+          "part": "text",
+          "source": "(1) Origin, Date, Character:",
+          "target": "(1) Origine, date, caractère :",
+          "action": "translate"
+        },
+        {
+          "node": 83,
+          "part": "text",
+          "source": "The Nicene Creed, called sometimes \"the Creed of the 318\" from the number of bishops reputed to have been present, was authorized at the Council of Nice in 325 AD, and completed by the Council of Constantinople in 381, when the clauses which follow the mention of the Holy Ghost were added. The opinions of Arius at the beginning of the 4th century created such unrest as to call forth not only the admonition of bishops but also the intervention of the emperor Constantine, who, as a professed Christian, had become the patron of the church. The efforts of the emperor, however, had no effect in allaying the dissensions of the church at Alexandria, which, upon the banishment of Arius, spread throughout eastern Christendom. It was decided, therefore, to convoke a general council of bishops in which the Catholic doctrine should be once and for all formally declared. This, the first ecumenical council, met at Nicea in Bithynia in 325 AD. There is no detailed record of the proceedings. \"We do not know whether it lasted weeks or days\" (Stanley, Lects on East Ch.). Arius; being only a presbyter, had no seat in the conclave, but was allowed to express his opinions. His chief opponent was Athanasius.",
+          "target": "Le symbole de Nicée, parfois appelé « symbole des 318 » d'après le nombre d'évêques réputés avoir été présents, fut autorisé au concile de Nicée en 325 apr. J.-C. et complété par le concile de Constantinople en 381, lorsque furent ajoutées les clauses qui suivent la mention du Saint-Esprit. Les opinions d'Arius au début du IVe siècle provoquèrent une telle agitation qu'elles suscitèrent non seulement les admonestations des évêques, mais aussi l'intervention de l'empereur Constantin, qui, en tant que chrétien déclaré, était devenu le protecteur de l'Église. Les efforts de l'empereur n'eurent cependant aucun effet pour apaiser les dissensions de l'Église d'Alexandrie qui, à la suite du bannissement d'Arius, s'étendirent à toute la chrétienté orientale. On décida donc de convoquer un concile général des évêques au cours duquel la doctrine catholique serait formellement déclarée une fois pour toutes. Ce premier concile œcuménique se réunit à Nicée, en Bithynie, en 325 apr. J.-C. Nous ne possédons aucun compte rendu détaillé des délibérations. « Nous ne savons pas s'il dura des semaines ou des jours » (Stanley, Lects on East Ch.). Arius, qui n'était que prêtre, n'avait pas de siège dans l'assemblée, mais fut autorisé à exprimer ses opinions. Son principal adversaire était Athanase.",
+          "action": "translate"
+        },
+        {
+          "node": 84,
+          "part": "text",
+          "source": "(2) \"Filioque\" Clause:",
+          "target": "(2) Clause du « Filioque » :",
+          "action": "translate"
+        },
+        {
+          "node": 85,
+          "part": "text",
+          "source": "The controversy turned upon the nature of the Son and His relation to the Father. The word homoousios (\"of one substance with\"), used in the course of the argument with a view of disputeing the extreme orthodox position, became the battleground between the parties. The Arians violently condemned. The Sabellians or Semi-Arians to evade its full force contended for the term homoiousios (\"of like substance\"). But the majority finally adopted the former expression as the term best suited to discriminate their view of the relation of the Father and Son from the Arian view. The assent of the emperor was gained and the words \"being of one substance with the Father\" were incorporated into the creed. The clauses descriptive of the Holy Spirit were added or confirmed at a later council (382), and were designed to refute the Macedonian heresy which denied His equality with the Father and Son, and reduced the Holy Spirit to a level with the angels.",
+          "target": "La controverse portait sur la nature du Fils et sa relation avec le Père. Le mot homoousios (« de même substance que »), employé au cours du débat en vue de mettre en discussion la position orthodoxe extrême, devint le terrain d'affrontement entre les partis. Les ariens le condamnèrent violemment. Les sabelliens ou semi-ariens, pour éluder toute sa portée, défendirent le terme homoiousios (« de substance semblable »). Mais la majorité adopta finalement la première expression comme le terme le plus propre à distinguer leur conception de la relation du Père et du Fils de la conception arienne. L'assentiment de l'empereur fut obtenu et les mots « étant de même substance que le Père » furent incorporés au credo. Les clauses décrivant le Saint-Esprit furent ajoutées ou confirmées lors d'un concile ultérieur (382) et visaient à réfuter l'hérésie macédonienne qui niait son égalité avec le Père et le Fils et ramenait le Saint-Esprit au rang des anges.",
+          "action": "translate"
+        },
+        {
+          "node": 86,
+          "part": "text",
+          "source": "The phrase \"proceedeth from the Father and the Son\" is also of historical importance. The last three words are a later addition to the creed by western churches, formally adopted by the Council of Toledo in 589. But when the matter was referred in the 9th century to Leo III he pronounced against them as unauthorized. This interpolation, known as the Filioque, marks the difference still between the Latin and Greek churches. From the 9th century no change has been made in the Nicene Creed. It has remained, without the Filioque clause, the ecumenical symbol of the Eastern Church; and with the addition of that word it has taken its place among the three great creeds of the Western Church.",
+          "target": "La formule « qui procède du Père et du Fils » revêt également une importance historique. Les trois derniers mots constituent une addition ultérieure au credo par les Églises occidentales, formellement adoptée par le concile de Tolède en 589. Mais lorsque la question fut soumise au IXe siècle à Léon III, celui-ci se prononça contre ces mots, les jugeant non autorisés. Cette interpolation, connue sous le nom de Filioque, marque encore la différence entre les Églises latine et grecque. Depuis le IXe siècle, aucune modification n'a été apportée au symbole de Nicée. Il est resté, sans la clause du Filioque, le symbole œcuménique de l'Église orientale ; avec l'addition de ce mot, il a pris place parmi les trois grands credos de l'Église occidentale.",
+          "action": "translate"
+        },
+        {
+          "node": 87,
+          "part": "text",
+          "source": "3. The Athanasian Creed:",
+          "target": "3. Le symbole d'Athanase :",
+          "action": "translate"
+        },
+        {
+          "node": 88,
+          "part": "text",
+          "source": "(1) Authorship:",
+          "target": "(1) Auteur :",
+          "action": "translate"
+        },
+        {
+          "node": 89,
+          "part": "text",
+          "source": "The Athanasian Creed, or the Symbolum Quicunque, as it is called, from its opening words, differs entirely in its origin and history from those we have just considered. It is not a gradual growth like the Apostles' Creed, nor is it the outcome of synodical authority like the Nicene Creed. \"When the composition appears for the first time as a document of authority it is cited in its completeness and as the work of the Father whose name it has since, in the most part, borne, although it was not brought to light for many centuries after his death\" (Lumby, History of the Creeds). Without going into the full and intricate evidence which has been brought forward by scholars to prove that it is incorrectly attributed to Athanasius, it is sufficient to observe that both authorship and date are uncertain. Dr. Swainson proves in the most conclusive manner that the existence of this creed cannot be traced before the age of Charlemagne, and that its origin may probably be ascribed to then existing demand for a more detailed exposition of the faith than was to be found in the Apostles' Creed. It is nowhere mentioned at synods before the end of the 8th century, whose special business it was to discuss the very matters which were afterward embodied within it in such detail.",
+          "target": "Le symbole d'Athanase, ou Symbolum Quicunque, comme on l'appelle d'après ses premiers mots, diffère entièrement, par son origine et son histoire, de ceux que nous venons d'examiner. Il n'est ni le résultat d'une croissance progressive comme le symbole des apôtres, ni le produit de l'autorité synodale comme le symbole de Nicée. « Lorsque la composition apparaît pour la première fois comme document faisant autorité, elle est citée dans son intégralité et comme l'œuvre du Père dont elle a depuis lors, le plus souvent, porté le nom, bien qu'elle n'ait été mise au jour que plusieurs siècles après sa mort » (Lumby, History of the Creeds). Sans entrer dans l'ensemble des preuves complexes avancées par les savants pour démontrer que ce symbole est attribué à tort à Athanase, il suffit d'observer que son auteur et sa date sont incertains. Le Dr Swainson démontre de la manière la plus concluante que l'existence de ce credo ne peut être retracée avant l'époque de Charlemagne et que son origine peut probablement être attribuée au besoin qui se faisait alors sentir d'un exposé plus détaillé de la foi que celui qui se trouvait dans le symbole des apôtres. Il n'est mentionné dans aucun des synodes antérieurs à la fin du VIIIe siècle, dont l'objet particulier était pourtant de discuter les questions mêmes qui y furent ensuite incorporées avec tant de détails.",
+          "action": "translate"
+        },
+        {
+          "node": 90,
+          "part": "text",
+          "source": "(2) Question of Imposture:",
+          "target": "(2) Question de la supercherie :",
+          "action": "translate"
+        },
+        {
+          "node": 91,
+          "part": "text",
+          "source": "The question of imposture has been raised with regard to this creed, and it has been maintained by some that it was originally a forgery of the same nature as the \"false decretals\" and the equally famous \"Donation of Constantine\" (Swainson). But it may be said that the word \"imposture\" is incorrectly applied to \"a natural and inevitable result of the working of the mind of the Western Church toward a more elaborate and detailed confession of its Trinitarian faith\" (Tulloch, Encyclopedia Brit). The imposture, if there was any, consisted not in the origin of the creed but in the ascription of it to a name and a date with which it had no connection. This was done no doubt to secure for it credit and authority, and was supposed to be justified by its special doctrinal import.",
+          "target": "La question de la supercherie a été soulevée à propos de ce credo, et certains ont soutenu qu'il constituait à l'origine un faux de même nature que les « fausses décrétales » et la tout aussi célèbre « Donation de Constantin » (Swainson). Mais on peut dire que le mot « supercherie » est appliqué à tort à « un résultat naturel et inévitable du travail de la pensée de l'Église occidentale en vue d'une confession plus élaborée et plus détaillée de sa foi trinitaire » (Tulloch, Encyclopedia Brit). La supercherie, s'il y en eut une, ne consistait pas dans l'origine du credo, mais dans son attribution à un nom et à une date avec lesquels il n'avait aucun rapport. Cela fut sans doute fait pour lui assurer crédit et autorité, et l'on estimait que sa portée doctrinale particulière le justifiait.",
+          "action": "translate"
+        },
+        {
+          "node": 92,
+          "part": "text",
+          "source": "(3) Value and Features:",
+          "target": "(3) Valeur et caractéristiques :",
+          "action": "translate"
+        },
+        {
+          "node": 93,
+          "part": "text",
+          "source": "This symbol, though too compendious and elaborate to serve the purposes of a creed, itself standing in need of exposition and explanation, has its value as representing a further stage of doctrinal development. If the Apostles' Creed determined the nature of God and the Nicene Creed defined the character and relation of the Son and the Holy Spirit, the Athanasian Creed may be regarded as establishing the great doctrine of the Trinity. Its distinguishing features are the monitory clauses and its uncompromising statement of the value of the Christian faith. The other creeds set forth the mercies of Revelation; this adds the danger of rejecting them. The others declare the faith; this insists also on its necessity. This, also, alone insists upon the necessity of good works (Yonge, An Exposition of the Apostles' Creed). The closing warning is based on Christ's own words: \"Depart from me,\" etc. (",
+          "target": "Ce symbole, quoique trop dense et trop élaboré pour remplir les fonctions d'un credo, et nécessitant lui-même un exposé et une explication, a sa valeur en tant qu'il représente une étape supplémentaire du développement doctrinal. Si le symbole des apôtres a déterminé la nature de Dieu et si celui de Nicée a défini le caractère et la relation du Fils et du Saint-Esprit, le symbole d'Athanase peut être considéré comme établissant la grande doctrine de la Trinité. Ses caractéristiques distinctives sont ses clauses d'avertissement et son affirmation sans compromis de la valeur de la foi chrétienne. Les autres credos exposent les bienfaits miséricordieux de la révélation ; celui-ci y ajoute le danger de les rejeter. Les autres déclarent la foi ; celui-ci insiste aussi sur sa nécessité. Lui seul insiste également sur la nécessité des bonnes œuvres (Yonge, An Exposition of the Apostles' Creed). L'avertissement final se fonde sur les paroles du Christ lui-même : « Éloignez-vous de moi », etc. (",
+          "action": "translate"
+        },
+        {
+          "node": 95,
+          "part": "tail",
+          "source": "). If this creed is solemn in its admonitions, we must remember that so also are the Gospels. On the whole it is a comprehensive summary of truth, laying down the rule of faith as a foundation, following out its issues of good or evil. True belief is closely connected with right action.",
+          "target": "). Si ce credo est solennel dans ses avertissements, il faut nous rappeler que les Évangiles le sont aussi. Dans l'ensemble, il constitue un résumé complet de la vérité, posant la règle de foi comme fondement et en développant les conséquences bonnes ou mauvaises. La vraie foi est étroitement liée à l'action juste.",
+          "action": "translate"
+        },
+        {
+          "node": 96,
+          "part": "text",
+          "source": "With the adoption of the \"Athanasian\" symbol, the creed-making of the early and medieval church ceases. Of the three mentioned one only in the broadest sense, the Nicene, is Catholic. Neither the Apostles' nor the Athanasian Creed is known to the Greek or oriental church which remained faithful to the faith settled by the holy Fathers at Nicea. The two others adopted by the West are really gradual growths or consequences from it, without any definite parentage or synodic authority. But the faith as defined at Nicea and ratified by subsequent councils is the only true Catholic symbol of the universal church.",
+          "target": "Avec l'adoption du symbole « d'Athanase », l'élaboration des credos de l'Église ancienne et médiévale prend fin. Des trois symboles mentionnés, un seul est catholique au sens le plus large : celui de Nicée. Ni le symbole des apôtres ni celui d'Athanase ne sont connus de l'Église grecque ou orientale, qui est demeurée fidèle à la foi fixée par les saints Pères à Nicée. Les deux autres, adoptés par l'Occident, sont en réalité des développements progressifs ou des conséquences de celui-ci, sans filiation précise ni autorité synodale. Mais la foi telle qu'elle a été définie à Nicée et ratifiée par les conciles ultérieurs constitue le seul véritable symbole catholique de l'Église universelle.",
+          "action": "translate"
+        },
+        {
+          "node": 97,
+          "part": "text",
+          "source": "4. The Reformation Creeds:",
+          "target": "4. Les confessions de foi de la Réforme :",
+          "action": "translate"
+        },
+        {
+          "node": 98,
+          "part": "text",
+          "source": "With the Reformation a new era of creed-formation began. It will not, however, be necessary to do more than mention some of the confessions of the Reformed churches which consist mainly of elaborations of the original creeds with the addition of special articles designed to emphasize and safeguard the distinctive doctrines and ecclesiastical positions of particular branches of the church. Of this nature are the Confessions of the Lutheran church--the Augsburg Confession of 1530; the Genevese or Calvinistic of 1549 consisting of 26 articles, defining particularly the nature of the Sacraments; confessions of the Dutch church confirmed at the Synod of Dort in 1619 and known as the \"Decrees of Dort\"; and the famous Heidelberg Catechism. To this series of Protestant confessions must be added the 39 Articles of the Church of England and the Westminster Confession of Faith, which is the doctrinal standard not only. of the churches of Scotland, but of the principal Presbyterian churches of Britain and America.",
+          "target": "Avec la Réforme commença une nouvelle ère de formation des confessions de foi. Il ne sera toutefois pas nécessaire de faire davantage que mentionner quelques-unes des confessions des Églises réformées, qui consistent principalement en des développements des credos originels, auxquels sont ajoutés des articles particuliers destinés à mettre en relief et à sauvegarder les doctrines distinctives et les positions ecclésiastiques de certaines branches de l'Église. Telles sont les confessions de l'Église luthérienne — la confession d'Augsbourg de 1530 ; celle de Genève, ou calviniste, de 1549, composée de 26 articles, définissant particulièrement la nature des sacrements ; les confessions de l'Église hollandaise confirmées au synode de Dordrecht en 1619 et connues sous le nom de « décrets de Dordrecht » ; et le célèbre catéchisme de Heidelberg. À cette série de confessions protestantes, il faut ajouter les 39 articles de l'Église d'Angleterre et la confession de foi de Westminster, qui constitue la norme doctrinale non seulement des Églises d'Écosse, mais aussi des principales Églises presbytériennes de Grande-Bretagne et d'Amérique.",
+          "action": "translate"
+        },
+        {
+          "node": 99,
+          "part": "text",
+          "source": "LITERATURE.",
+          "target": "BIBLIOGRAPHIE.",
+          "action": "translate"
+        },
+        {
+          "node": 100,
+          "part": "text",
+          "source": "Winer, Doctrines and Confessions of Christendom (translation Clark, 1873): Lumby, History of the Creeds; Swainson, The Nicene and Apostles' Creeds (1875); Heurtley, Harmonia Symbolica (1858); Zahn, Apost. Symb. (1892); Harnack, Apost. Glaubensbekenntnis; Swete, Apostles' Creed; Hefele, Councils of the Church; Schaff, The Creeds of Christendom. For exposition, and of a more popular nature, may be mentioned the works of Hooker, Barrow, and Beveridge, and especially Bishop Pearson; Westcott, Historic Faith; Norris, Rudiments of Theology; W. W. Harvey, The Three Creeds; J. Eyre Yonge, An Exposition of the Apostles' Creed (1888); Wilfred Richmond, The Creed in the Epistles of Paul (1909).",
+          "target": "Winer, Doctrines and Confessions of Christendom (traduction Clark, 1873) : Lumby, History of the Creeds ; Swainson, The Nicene and Apostles' Creeds (1875) ; Heurtley, Harmonia Symbolica (1858) ; Zahn, Apost. Symb. (1892) ; Harnack, Apost. Glaubensbekenntnis ; Swete, Apostles' Creed ; Hefele, Councils of the Church ; Schaff, The Creeds of Christendom. Pour l'exposition, et dans un registre plus populaire, on peut mentionner les ouvrages de Hooker, Barrow et Beveridge, et particulièrement ceux de l'évêque Pearson ; Westcott, Historic Faith ; Norris, Rudiments of Theology ; W. W. Harvey, The Three Creeds ; J. Eyre Yonge, An Exposition of the Apostles' Creed (1888) ; Wilfred Richmond, The Creed in the Epistles of Paul (1909).",
+          "action": "translate"
+        },
+        {
+          "node": 101,
+          "part": "text",
+          "source": "Arch. B. D. Alexander",
+          "target": "Arch. B. D. Alexander",
+          "action": "preserve",
+          "reason": "Unchanged proper name, historical pronunciation, reference label, identical French wording or author signature"
+        }
+      ]
+    }
+  ]
+}
