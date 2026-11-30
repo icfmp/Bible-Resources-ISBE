@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave04_issue": 112,
   "previous_wave_issue": 111,
-  "status": "170_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "171_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_3001_4000": {
     "total": 1000,
     "previous_pilot_drafts": 9,
-    "new_complete_drafts_on_branch": 170,
-    "complete_first_drafts": 179,
-    "remaining_undrafted": 821
+    "new_complete_drafts_on_branch": 171,
+    "complete_first_drafts": 180,
+    "remaining_undrafted": 820
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 3209
+    "complete_first_drafts_across_main_and_current_branch": 3210
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 991,
-    "checks": "Source queue staging workflow 46475700671 succeeded.  Lines 1–30: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 31–60: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 61–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–94: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 95–127: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 128–128: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 129–145: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 146–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–170: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 170
+    "checks": "Source queue staging workflow 46475700671 succeeded.  Lines 1–30: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 31–60: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 61–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–94: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 95–127: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 128–128: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 129–145: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 146–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–170: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 171–171: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 171
   },
-  "previous_translation_commit": "b1aa00b691094d8c60d869e2bb0557ed4e84ccfc",
+  "previous_translation_commit": "4e150adceeb3353b9d427e7044e3dd5a109cfa9a",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -51,7 +51,8 @@
     "0394-wave04-round001-129-145.json",
     "0395-wave04-round001-146-150.json",
     "0396-wave04-round001-151-169.json",
-    "0397-wave04-round001-170.json"
+    "0397-wave04-round001-170.json",
+    "0398-wave04-round001-171.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -173,9 +174,19 @@
       "key": "ESCHATOLOGY OF THE NEW TESTAMENT",
       "kind": "source_witness_review",
       "detail": "Original irregular references and historical theological positions retained; apparent transcription defects 'paragraph excellence' and 'neon' interpreted contextually as 'par excellence' and 'aeon'. Bibliographic spellings and author signature retained; printed-witness review pending."
+    },
+    {
+      "key": "ESCHATOLOGY OF THE OLD TESTAMENT",
+      "kind": "source_witness_review",
+      "detail": "Historical positions on dating, comparative religion and resurrection are retained as James Orr's arguments; no doctrinal or historical harmonization."
+    },
+    {
+      "key": "ESCHATOLOGY OF THE OLD TESTAMENT",
+      "kind": "source_witness_review",
+      "detail": "Apparent source defects 'Gentileworld', 'litereature', 'rightousness', '2OO' and 'intuitous' interpreted contextually. Original unusual reference labels and abruptly ending sentences retained. The source phrase 'in this very article' is understood as 'on this very point'; source's 'Apocrypha Baruch' is rendered as the Apocalypse of Baruch. Printed-witness review pending."
     }
   ],
-  "next_action": "Resume round-001 line 171 (ESCHATOLOGY OF THE OLD TESTAMENT).",
+  "next_action": "Resume round-001 line 172 (ESCHEW).",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
     "source_line_ranges": [
@@ -221,5 +232,32 @@
     "canonical_compilation": "passed",
     "tei_reconstruction": "passed",
     "boundary_whitespace_restorations": 9
+  },
+  "current_partial_cohort": {
+    "kind": "partial_word_limit_cohort",
+    "source_line_ranges": [
+      {
+        "round": "round-001",
+        "range": [
+          171,
+          171
+        ]
+      }
+    ],
+    "new_articles": 1,
+    "source_words_whitespace_count": 9524,
+    "word_limit": 60000,
+    "source_mutable_units": 230,
+    "translated_units": 226,
+    "preserved_units": 4,
+    "source_blocks": 118,
+    "protected_keep_markers": 193,
+    "protected_structure_markers_total": 334,
+    "editorial_approvals": 0,
+    "planned_articles": 51,
+    "planned_source_words": 57294,
+    "planned_end_line": 221,
+    "next_excluded_article_words": 4483,
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
   }
 }
