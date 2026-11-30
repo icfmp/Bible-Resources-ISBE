@@ -2,12 +2,12 @@
   "schema_version": 1,
   "kind": "french_isbe_source_template_staging_request",
   "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
-  "roster": "workspace/translations/isbe-1915/fr/worklists/wave-01/2001-3000.json",
-  "output": "workspace/translations/isbe-1915/fr/source-queue/wave-03/round-005",
-  "limit": 96,
+  "roster": "workspace/translations/isbe-1915/fr/worklists/wave-01/3001-4000.json",
+  "output": "workspace/translations/isbe-1915/fr/source-queue/wave-04/round-001",
+  "limit": 991,
   "translation_language": "fr",
   "publication_permitted": false,
   "editorial_approvals": 0,
-  "notes": "Stage final 96 undrafted articles of frozen lot 3, after round-004 completed. No editorial approvals or publication.",
+  "notes": "Stage all undrafted lot 4 source templates in one queue to avoid short artificial cohort boundaries; preserve frozen source identity and existing pilot drafts.",
   "reserve_queues": []
 }
