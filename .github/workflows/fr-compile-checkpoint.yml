@@ -1,0 +1,68 @@
+name: Compile French ISBE editorial checkpoints
+
+on:
+  push:
+    branches:
+      - work/fr-isbe-full-translation
+    paths:
+      - 'workspace/translations/isbe-1915/fr/incoming/**'
+      - 'scripts/compile_french_cohort.py'
+      - 'tests/test_compile_french_cohort.py'
+      - '.github/workflows/fr-compile-checkpoint.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test compact editor input and existing canonical bridge
+        run: python3 -m unittest tests.test_compile_french_cohort tests.test_isbe_translation_jsonl tests.test_markdown_bridge_guards -v
+      - name: Identify exactly one newly submitted checkpoint, if any
+        id: request
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$BEFORE" || "$BEFORE" == "0000000000000000000000000000000000000000" ]]; then
+            echo "No push checkpoint to process"
+            exit 0
+          fi
+          mapfile -t requests < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- workspace/translations/isbe-1915/fr/incoming/ | grep -E '/[^/]+\.json$' || true)
+          if [[ ${#requests[@]} == 0 ]]; then
+            echo "Setup/test only"
+            exit 0
+          fi
+          [[ ${#requests[@]} == 1 ]] || { echo "Submit exactly one checkpoint per push"; exit 1; }
+          echo "path=${requests[0]}" >> "$GITHUB_OUTPUT"
+      - name: Build canonical source archive
+        if: steps.request.outputs.path != ''
+        run: |
+          python3 -m scripts.export_tei_markdown_corpus \
+            --source sources/cleaned/encyclopedias/en/isbe-1915/ISBE.xml \
+            --output /tmp/fr-source.zip --report /tmp/fr-source-report.json
+      - name: Compile and validate all submitted articles before recording progress
+        if: steps.request.outputs.path != ''
+        env:
+          REQUEST: ${{ steps.request.outputs.path }}
+        run: |
+          python3 -m scripts.compile_french_cohort \
+            --root workspace/translations/isbe-1915/fr \
+            --source sources/cleaned/encyclopedias/en/isbe-1915/ISBE.xml \
+            --archive /tmp/fr-source.zip --request "$REQUEST" --parent "$GITHUB_SHA"
+      - name: Save generated drafts and progress directly, without PR
+        if: steps.request.outputs.path != ''
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add workspace/translations/isbe-1915/fr/working/ workspace/translations/isbe-1915/fr/batches/ workspace/translations/isbe-1915/fr/work-in-progress/
+          git diff --cached --quiet && { echo "No generated checkpoint"; exit 1; }
+          git commit -m "Compile source-locked French ISBE checkpoint"
+          git push origin HEAD:refs/heads/work/fr-isbe-full-translation
