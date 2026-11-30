@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave04_issue": 112,
   "previous_wave_issue": 111,
-  "status": "235_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "244_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_3001_4000": {
     "total": 1000,
     "previous_pilot_drafts": 9,
-    "new_complete_drafts_on_branch": 235,
-    "complete_first_drafts": 244,
-    "remaining_undrafted": 756
+    "new_complete_drafts_on_branch": 244,
+    "complete_first_drafts": 253,
+    "remaining_undrafted": 747
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 3274
+    "complete_first_drafts_across_main_and_current_branch": 3283
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 991,
-    "checks": "Source queue staging workflow 46475700671 succeeded.  Lines 1–30: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 31–60: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 61–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–94: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 95–127: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 128–128: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 129–145: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 146–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–170: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 171–171: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 172–201: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 202–202: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 203–205: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 206–219: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 220–220: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 221–221: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 222–222: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 223–235: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 235
+    "checks": "Source queue staging workflow 46475700671 succeeded.  Lines 1–30: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 31–60: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 61–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–94: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 95–127: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 128–128: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 129–145: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 146–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–170: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 171–171: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 172–201: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 202–202: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 203–205: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 206–219: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 220–220: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 221–221: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 222–222: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 223–235: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 236–244: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 244
   },
-  "previous_translation_commit": "915758aed213e9adce1a7c5b174bbc821b6a7610",
+  "previous_translation_commit": "64c7d748d84ad98e8d7060d19f0c7dbdd98f06e3",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -60,7 +60,8 @@
     "0403-wave04-round001-220.json",
     "0404-wave04-round001-221.json",
     "0405-wave04-round001-222.json",
-    "0406-wave04-round001-223-235.json"
+    "0406-wave04-round001-223-235.json",
+    "0407-wave04-round001-236-244.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -322,9 +323,24 @@
       "key": "EUBULUS",
       "kind": "source_witness_review",
       "detail": "Author signature embedded in prose retained. Source pronunciation block ends at a protected reference."
+    },
+    {
+      "key": "EUNICE",
+      "kind": "source_witness_review",
+      "detail": "Historical interpretation of Timothy's name and family chronology retained as the author's conclusions; final source reference ends without punctuation."
+    },
+    {
+      "key": "EUNUCH",
+      "kind": "source_witness_review",
+      "detail": "Period terminology, the author's theological interpretation, and original unusual citations retained; apparent source 'Aries' understood as Arles."
+    },
+    {
+      "key": "EUPHRATES",
+      "kind": "source_witness_review",
+      "detail": "Period geographical descriptions, original imperial measures, and source spelling of toponyms retained."
     }
   ],
-  "next_action": "Resume round-001 line 236 (EUNICE).",
+  "next_action": "Resume round-001 line 245 (EVE IN THE NEW TESTAMENT).",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
     "source_line_ranges": [
@@ -372,19 +388,19 @@
         "round": "round-001",
         "range": [
           222,
-          235
+          244
         ]
       }
     ],
-    "new_articles": 14,
-    "source_words_whitespace_count": 7024,
+    "new_articles": 23,
+    "source_words_whitespace_count": 11065,
     "word_limit": 60000,
-    "source_mutable_units": 120,
-    "translated_units": 100,
-    "preserved_units": 20,
-    "source_blocks": 86,
-    "protected_keep_markers": 37,
-    "protected_structure_markers_total": 88,
+    "source_mutable_units": 234,
+    "translated_units": 198,
+    "preserved_units": 36,
+    "source_blocks": 149,
+    "protected_keep_markers": 107,
+    "protected_structure_markers_total": 190,
     "editorial_approvals": 0,
     "planned_articles": 88,
     "planned_source_words": 50667,
