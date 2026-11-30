@@ -54,9 +54,11 @@ def replay(root, archive, source):
         request_path = scratch / "request.json"
         request_path.write_text(json.dumps(request), encoding="utf-8")
         process(scratch, archive, source, request_path, parent)
-        generated = json.loads((scratch / "batches" / last_batch).read_text(encoding="utf-8"))
-        assert generated == batch, "Replayed canonical patch differs from committed patch"
         regenerated = json.loads((scratch / "work-in-progress" / progress_path.name).read_text(encoding="utf-8"))
+        generated_name = regenerated["batch_files"][-1]
+        generated = json.loads((scratch / "batches" / generated_name).read_text(encoding="utf-8"))
+        assert generated == batch, "Replayed canonical patch differs from committed patch"
+        # Replay compares content, not historical naming conventions.
         for key in ("corpus", "status"):
             assert regenerated[key] == progress[key], key
         for key in progress:

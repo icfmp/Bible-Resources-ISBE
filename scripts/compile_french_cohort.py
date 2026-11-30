@@ -166,7 +166,8 @@ def process(root, archive, source, request_path, parent):
     n = len(selected)
     prefix = max(int(x.name.split("-", 1)[0]) for x in old_batches) + 1
     wave = name.removesuffix("_PROGRESS.json").lower()
-    batch_name = f"{prefix:04d}-{wave}-{round_name.replace('-', '')}-{offset+1:03d}-{end:03d}.json"
+    span = f"{end:03d}" if n == 1 else f"{offset+1:03d}-{end:03d}"
+    batch_name = f"{prefix:04d}-{wave}-{round_name.replace('-', '')}-{span}.json"
     batch_path = root / "batches" / batch_name
     if batch_path.exists():
         raise ValueError("Batch output already exists")
