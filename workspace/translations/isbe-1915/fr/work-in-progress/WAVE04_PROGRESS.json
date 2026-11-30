@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave04_issue": 112,
   "previous_wave_issue": 111,
-  "status": "405_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "420_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_3001_4000": {
     "total": 1000,
     "previous_pilot_drafts": 9,
-    "new_complete_drafts_on_branch": 405,
-    "complete_first_drafts": 414,
-    "remaining_undrafted": 586
+    "new_complete_drafts_on_branch": 420,
+    "complete_first_drafts": 429,
+    "remaining_undrafted": 571
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 3444
+    "complete_first_drafts_across_main_and_current_branch": 3459
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 991,
-    "checks": "Source queue staging workflow 46475700671 succeeded.  Lines 1–30: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 31–60: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 61–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–94: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 95–127: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 128–128: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 129–145: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 146–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–170: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 171–171: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 172–201: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 202–202: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 203–205: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 206–219: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 220–220: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 221–221: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 222–222: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 223–235: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 236–244: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 245–261: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 262–262: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 263–280: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 281–281: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 282–282: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 283–296: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 297–309: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 310–310: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 311–320: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 321–329: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 330–335: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 336–336: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 337–348: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 349–349: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 350–365: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 366–378: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 379–380: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 381–396: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 397–405: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 405
+    "checks": "Source queue staging workflow 46475700671 succeeded.  Lines 1–30: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 31–60: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 61–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–94: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 95–127: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 128–128: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 129–145: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 146–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–170: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 171–171: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 172–201: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 202–202: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 203–205: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 206–219: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 220–220: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 221–221: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 222–222: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 223–235: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 236–244: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 245–261: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 262–262: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 263–280: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 281–281: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 282–282: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 283–296: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 297–309: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 310–310: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 311–320: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 321–329: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 330–335: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 336–336: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 337–348: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 349–349: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 350–365: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 366–378: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 379–380: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 381–396: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 397–405: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 406–420: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 420
   },
-  "previous_translation_commit": "91db6e4742626cd3532351e7d31e30d771b50a3b",
+  "previous_translation_commit": "82b451ecba969f553f9ef1be4a6a4eba973307e0",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -80,7 +80,8 @@
     "0423-wave04-round001-366-378.json",
     "0424-wave04-round001-379-380.json",
     "0425-wave04-round001-381-396.json",
-    "0426-wave04-round001-397-405.json"
+    "0426-wave04-round001-397-405.json",
+    "0427-wave04-round001-406-420.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -602,9 +603,29 @@
       "key": "FIG, FIG-TREE",
       "kind": "source_witness_review",
       "detail": "Retain historical botanical classification and medical use as source claims; 'hot flourish' interpreted as 'not flourish' in context; unusual scripture markers retained."
+    },
+    {
+      "key": "FIGURE",
+      "kind": "source_witness_review",
+      "detail": "Source 'graying' rendered as 'gravure' in context; verify printed witness."
+    },
+    {
+      "key": "FINE",
+      "kind": "source_witness_review",
+      "detail": "Source unusual gloss of labhan retained."
+    },
+    {
+      "key": "FINGER (1)",
+      "kind": "source_witness_review",
+      "detail": "Historical generalization about Oriental gestures retained."
+    },
+    {
+      "key": "FIR; FIR-TREE",
+      "kind": "source_witness_review",
+      "detail": "Historical botanical spelling and classification retained."
     }
   ],
-  "next_action": "Resume round-001 line 406 (FIGHT).",
+  "next_action": "Resume round-001 line 421 (FIRE BAPTISM).",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
     "source_line_ranges": [
@@ -652,19 +673,19 @@
         "round": "round-001",
         "range": [
           310,
-          405
+          420
         ]
       }
     ],
-    "new_articles": 96,
-    "source_words_whitespace_count": 48750,
+    "new_articles": 111,
+    "source_words_whitespace_count": 52359,
     "word_limit": 60000,
-    "source_mutable_units": 1879,
-    "translated_units": 1767,
-    "preserved_units": 112,
-    "source_blocks": 828,
-    "protected_keep_markers": 1744,
-    "protected_structure_markers_total": 2659,
+    "source_mutable_units": 2141,
+    "translated_units": 2007,
+    "preserved_units": 134,
+    "source_blocks": 929,
+    "protected_keep_markers": 2037,
+    "protected_structure_markers_total": 3124,
     "editorial_approvals": 0,
     "planned_articles": 157,
     "planned_source_words": 59991,
