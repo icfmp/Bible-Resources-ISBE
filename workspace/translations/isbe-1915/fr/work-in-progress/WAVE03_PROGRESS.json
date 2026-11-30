@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave03_issue": 111,
   "previous_wave_issue": 110,
-  "status": "942_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "943_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_2001_3000": {
     "total": 1000,
     "previous_pilot_drafts": 4,
-    "new_complete_drafts_on_branch": 942,
-    "complete_first_drafts": 946,
-    "remaining_undrafted": 54
+    "new_complete_drafts_on_branch": 943,
+    "complete_first_drafts": 947,
+    "remaining_undrafted": 53
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 2985
+    "complete_first_drafts_across_main_and_current_branch": 2986
   },
   "source_queue": {
     "rounds_completed": [
@@ -40,8 +40,8 @@
     ],
     "current_round": "round-005",
     "requested_templates": 96,
-    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 14–19 canonical CI passed. Lines 20–22 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 23–24 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 25 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 26–27 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 28–29 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 30 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 31–33 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 34–35 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 36 exact JSONL and staged Markdown source parity and source slots verified; final CI pending. Line 37 staged Markdown ordered slots, markers and block sequence checked; source JSONL inaccessible through connector; canonical CI pending. Line 37 canonical CI passed (46406042656); lines 38–40 exact staged Markdown ordered slots, markers and block sequence checked; canonical CI pending. Line 41 staged Markdown ordered slots, marker and block sequences checked; canonical CI pending. Lines 38–40 canonical CI passed (46406505354); line 42 staged Markdown ordered slots, marker and block sequences checked; canonical CI pending.",
-    "current_round_processed_templates": 42
+    "checks": "Round 004 final 35 drafts incremental CI and final 96-template staging succeeded (46041892344 and 46041892374). All 996 staged article IDs across five manifests are unique. Round 005 lines 1–12: exact source hashes and ordered slots rechecked; all 12 stored manuscript block IDs and protected marker sequences independently compared with source; incremental CI pending. Closing commit of preceding cohort passed CI (46047138209). Line 13 source JSONL, Markdown source, ordered slots and marker sequences checked; canonical CI pending. Line 13 canonical CI passed (46053845346); line 14 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 15–16 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 17–19 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 14–19 canonical CI passed. Lines 20–22 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 23–24 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 25 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 26–27 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 28–29 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 30 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 31–33 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Lines 34–35 exact JSONL and staged Markdown source parity and source slots verified; CI pending. Line 36 exact JSONL and staged Markdown source parity and source slots verified; final CI pending. Line 37 staged Markdown ordered slots, markers and block sequence checked; source JSONL inaccessible through connector; canonical CI pending. Line 37 canonical CI passed (46406042656); lines 38–40 exact staged Markdown ordered slots, markers and block sequence checked; canonical CI pending. Line 41 staged Markdown ordered slots, marker and block sequences checked; canonical CI pending. Lines 38–40 canonical CI passed (46406505354); line 42 staged Markdown ordered slots, marker and block sequences checked; canonical CI pending. Line 41 canonical CI passed (46406754902); line 43 staged Markdown ordered slots, marker and block sequences checked; canonical CI pending.",
+    "current_round_processed_templates": 43
   },
   "batch_files": [
     "0291-wave03-round001-redirects.json",
@@ -117,7 +117,8 @@
     "0361-wave03-round005-037.json",
     "0362-wave03-round005-038-040.json",
     "0363-wave03-round005-041.json",
-    "0364-wave03-round005-042.json"
+    "0364-wave03-round005-042.json",
+    "0365-wave03-round005-043.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -404,9 +405,14 @@
       "key": "COVENANT, IN THE OLD TESTAMENT",
       "kind": "editorial_review",
       "detail": "Historical ethnological reconstruction, source-critical claims and theological assertions retained as authorial content; original Hebrew transliterations, references and apparent reference irregularities retained."
+    },
+    {
+      "key": "COVENANT, THE NEW",
+      "kind": "source_witness_review",
+      "detail": "Author's covenant theology, sacrificial atonement and historical textual criticism retained. Apparent OCR 'primari1y' interpreted contextually. Awkward Herodotus quotation ('between him and the blood') retained without conjectural repair. Historical English Bible terminology preserved where discussed."
     }
   ],
-  "previous_translation_commit": "babb95e8c25b9647bc6f1560c5956b2dbe7fbe66",
+  "previous_translation_commit": "7822562f9bba65f835dbb71b99ac6f06bd9b06f1",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -414,7 +420,7 @@
     "oversized_single_article": "Standalone cohort",
     "commit_policy": "One commit and incremental validation per completed cohort"
   },
-  "next_action": "Continue partial 60,000-word cohort at round-005 SOURCE.jsonl line 43 (COVENANT, THE NEW). Lines 37–42: 12985 source words, 6 drafts.",
+  "next_action": "Continue partial 60,000-word cohort at round-005 SOURCE.jsonl line 44 (CRAFTS). Lines 37–43: 15854 source words, 7 drafts.",
   "last_translation_tree": "da5b0af1187b93df97b4ea906c5038376f12be13",
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
@@ -449,20 +455,20 @@
         "round": "round-005",
         "range": [
           37,
-          42
+          43
         ]
       }
     ],
-    "new_articles": 6,
-    "source_words_whitespace_count": 12985,
+    "new_articles": 7,
+    "source_words_whitespace_count": 15854,
     "word_limit": 60000,
-    "source_mutable_units": 376,
-    "translated_units": 364,
-    "preserved_units": 12,
-    "source_blocks": 212,
-    "protected_keep_markers": 315,
-    "protected_structure_markers_total": 551,
-    "validation": "Lines 37–40 canonical CI passed; lines 41–42 staged Markdown exact slots and protected markers verified; canonical CI pending.",
+    "source_mutable_units": 441,
+    "translated_units": 427,
+    "preserved_units": 14,
+    "source_blocks": 246,
+    "protected_keep_markers": 363,
+    "protected_structure_markers_total": 620,
+    "validation": "Lines 37–41 canonical CI passed; lines 42–43 staged Markdown exact slots and protected markers verified; canonical CI pending.",
     "editorial_approvals": 0
   }
 }
