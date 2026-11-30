@@ -6,7 +6,7 @@
   "branch": "work/fr-isbe-full-translation",
   "wave04_issue": 112,
   "previous_wave_issue": 111,
-  "status": "169_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "169_new_complete_source_locked_first_drafts_and_one_complete_manuscript_pending_canonical_compilation",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
@@ -167,9 +167,14 @@
       "key": "ESARHADDON",
       "kind": "source_witness_review",
       "detail": "Historical chronology as in source."
+    },
+    {
+      "key": "ESCHATOLOGY OF THE NEW TESTAMENT",
+      "kind": "source_witness_review",
+      "detail": "Original irregular references and historical theological positions retained; apparent transcription defects 'paragraph excellence' and 'neon' interpreted contextually as 'par excellence' and 'aeon'. Bibliographic spellings and author signature retained; printed-witness review pending."
     }
   ],
-  "next_action": "Resume round-001 line 170 (ESCHATOLOGY OF THE NEW TESTAMENT).",
+  "next_action": "Compile the saved complete manuscript for round-001 line 170 using the canonical Markdown bridge and original source map; reconstruct and validate TEI, integrate the patch into batch 0397, then close the 170-article cohort. Next cohort starts at round-001 line 171 (ESCHATOLOGY OF THE OLD TESTAMENT); do not count line 170 as integrated before successful canonical validation.",
   "current_partial_cohort": {
     "kind": "partial_word_limit_cohort",
     "source_line_ranges": [
@@ -195,6 +200,36 @@
     "planned_source_words": 57495,
     "planned_end_line": 170,
     "next_excluded_article_words": 9524,
-    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending.",
+    "manuscript_translation_complete": true,
+    "manuscript_articles": 170,
+    "manuscript_source_words": 57495,
+    "manuscript_source_blocks": 1031,
+    "manuscript_protected_structure_markers_total": 3137,
+    "manuscript_protected_keep_markers": 1726
+  },
+  "pending_canonical_compilation": {
+    "source_queue_round": "round-001",
+    "source_queue_line": 170,
+    "source_position": 3172,
+    "article_id": "isbe-404c2c992b8ff9fa72b2",
+    "source_key": "ESCHATOLOGY OF THE NEW TESTAMENT",
+    "source_template_blob": "547022adb80c1b8a690b5f5db0955e158cef40a4",
+    "source_article_sha256": "76f9765b0914f82161890f0ef72b0fcd18f5a65b61aa91b6ad768ea7cffa55a5",
+    "manuscript_path": "workspace/translations/isbe-1915/fr/working/isbe-404c2c992b8ff9fa72b2.md",
+    "manuscript_blob": "5059783f5c0a0f2536f2435350c8e6861de391ab",
+    "manuscript_commit": "d70591483fca10789356604419ad908d6454f7ad",
+    "source_words_whitespace_count": 17074,
+    "source_blocks": 109,
+    "source_mutable_units": 343,
+    "translated_units": 341,
+    "preserved_units": 2,
+    "protected_keep_markers": 758,
+    "protected_structure_markers_total": 1313,
+    "markdown_template_parity": "Passed: exact block sequence, inline marker sequence, heading prefixes and nonempty editable slots; unchanged pronunciation and author signature have explicit reasons.",
+    "canonical_compilation": "pending",
+    "tei_reconstruction": "pending",
+    "independent_editorial_review": "pending",
+    "publication_permitted": false
   }
 }
