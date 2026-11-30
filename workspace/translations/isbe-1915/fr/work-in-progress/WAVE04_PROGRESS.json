@@ -176,30 +176,6 @@
     }
   ],
   "next_action": "Resume round-001 line 171 (ESCHATOLOGY OF THE OLD TESTAMENT).",
-  "pending_canonical_compilation": {
-    "source_queue_round": "round-001",
-    "source_queue_line": 170,
-    "source_position": 3172,
-    "article_id": "isbe-404c2c992b8ff9fa72b2",
-    "source_key": "ESCHATOLOGY OF THE NEW TESTAMENT",
-    "source_template_blob": "547022adb80c1b8a690b5f5db0955e158cef40a4",
-    "source_article_sha256": "76f9765b0914f82161890f0ef72b0fcd18f5a65b61aa91b6ad768ea7cffa55a5",
-    "manuscript_path": "workspace/translations/isbe-1915/fr/working/isbe-404c2c992b8ff9fa72b2.md",
-    "manuscript_blob": "5059783f5c0a0f2536f2435350c8e6861de391ab",
-    "manuscript_commit": "d70591483fca10789356604419ad908d6454f7ad",
-    "source_words_whitespace_count": 17074,
-    "source_blocks": 109,
-    "source_mutable_units": 343,
-    "translated_units": 341,
-    "preserved_units": 2,
-    "protected_keep_markers": 758,
-    "protected_structure_markers_total": 1313,
-    "markdown_template_parity": "Passed: exact block sequence, inline marker sequence, heading prefixes and nonempty editable slots; unchanged pronunciation and author signature have explicit reasons.",
-    "canonical_compilation": "pending",
-    "tei_reconstruction": "pending",
-    "independent_editorial_review": "pending",
-    "publication_permitted": false
-  },
   "last_cohort_completion": {
     "kind": "completed_word_limit_cohort",
     "source_line_ranges": [
@@ -235,5 +211,15 @@
     "next_article_source_words": 9524,
     "articles_previously_committed_in_partial_checkpoints": 169,
     "articles_added_in_closing_commit": 1
+  },
+  "last_resolved_manuscript_checkpoint": {
+    "article_id": "isbe-404c2c992b8ff9fa72b2",
+    "precompile_blob": "5059783f5c0a0f2536f2435350c8e6861de391ab",
+    "canonical_manuscript_blob": "ba9b61f479bc8ae3af431a8fd366718d64ed246c",
+    "canonical_compilation_commit": "fcf2ec5d3baa5957fe4363d8f862d47f53c33646",
+    "workflow_run": 46503679584,
+    "canonical_compilation": "passed",
+    "tei_reconstruction": "passed",
+    "boundary_whitespace_restorations": 9
   }
 }
