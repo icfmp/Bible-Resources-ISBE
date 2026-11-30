@@ -1,0 +1,30 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-9708b5eb64adebf662e2", "language": "fr", "preserve": {"2:text": "Original pronunciation, transliteration or author signature.", "47:text": "Original pronunciation, transliteration or author signature."}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "46aa6b887177cc871bae5566ce0844edbc0e2f9b8d9496e471ccb84b69349eff", "source_key": "FORWARD; FORWARDNESS", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# EN AVANT ; EMPRESSEMENT
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+for'-werd for'-werd-nes (hale'ah, naca`; spoudaios):
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+Comme adverbe, « forward » a le sens de « en avant » dans l'espace ou le temps, ou dans la marche des affaires. Comme adjectif, il a le sens de « disposition », « bonne volonté », etc. Seul l'adverbe se trouve dans l'Ancien Testament. C'est la traduction de hale'ah, « distance », « en avant » ; dans l'espace (⟦ISBE:KEEP:4:Nu 32:19⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:1Sa 10:3⟧) ; dans le temps (⟦ISBE:KEEP:6:Eze 39:22⟧, « depuis ce jour et par la suite » ;  ⟦ISBE:KEEP:7:Eze 43:27⟧) ; une fois de halakh, « continuer » (⟦ISBE:KEEP:8:Ge 26:13⟧, « alla de l'avant », King James Version, en marge, hébreu « alla en allant », la Revised Version (britannique et américaine) « devint de plus en plus grand ») ; deux fois de ma`al, « au-dessus », « vers le haut » (⟦ISBE:KEEP:9:1Sa 16:13⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:30:25⟧, « à partir de ce jour ») ; une fois de ya'al, « faire monter », « faire avancer » (⟦ISBE:KEEP:11:Job 30:13⟧, « Ils font avancer (favorisent ou aggravent) mon malheur ») ; deux fois de lephanim, « vers l'avant » (⟦ISBE:KEEP:12:Jer 7:24⟧⟦ISBE:FIX:12:tail⟧⟦ISBE:KEEP:13:Eze 10:22⟧, « Ils allaient chacun droit devant eux », littéralement « du côté de leur face ») ; une fois de qedhem, « devant » (⟦ISBE:KEEP:14:Job 23:8⟧, « Voici, je vais en avant, mais il n'y est pas ») ; une fois avec nakhah, « frapper » (⟦ISBE:KEEP:15:2Ki 3:24⟧) ; fréquemment dans les Nombres et une fois dans l'Exode, de naca`, « soulever », « déplacer », « voyager » (⟦ISBE:KEEP:16:Ex 14:15⟧, « Dis aux enfants d'Israël d'aller de l'avant » ;  ⟦ISBE:KEEP:17:Nu 1:51⟧, « lorsque le tabernacle se met en marche » ;  ⟦ISBE:KEEP:18:Nu 2:24⟧ , King James Version, « Ils iront de l'avant », etc.) ; c'est aussi la traduction de natsach (piel), « être à la tête », « prendre la direction », « surveiller » (⟦ISBE:KEEP:19:1Ch 23:4⟧, « faire avancer (poursuivre, faire progresser) les travaux de la maison du Seigneur », King James Version, en marge, et texte de la Revised Version (britannique et américaine) « surveiller » ; ⟦ISBE:KEEP:20:2Ch 34:12⟧, « les faire avancer », la Revised Version (britannique et américaine) conserve ce rendu, en marge « y présider » ; ⟦ISBE:KEEP:21:Ezr 3:8⟧ , en marge, « faire avancer les travaux »). Ce mot signifie aussi « diriger » en musique, conduire le chant ; d'où, dans le titre de nombreux psaumes, la-menatseach, « Au chef des musiciens ». Proerchomai, « aller en avant », etc., est traduit par « alla en avant » (⟦ISBE:KEEP:22:Mr 14:35⟧) ; propempo, « envoyer en avant » (3 ⟦ISBE:KEEP:23:Joh 1:6⟧, « conduire en avant », la Revised Version (britannique et américaine) « mettre en route ») ; proballo, « jeter ou mettre en avant » (⟦ISBE:KEEP:24:Ac 19:33⟧, « le mettant en avant ») ; comme adjectif, c'est la traduction de thelo, « souhaiter », « vouloir » (⟦ISBE:KEEP:25:2Co 8:10⟧, « avoir été disposés il y a un an », King James Version, en marge (grec) « disposés », la Revised Version (britannique et américaine) « vouloir ») ; de spoudaios, « prompt », « empressé » (⟦ISBE:KEEP:26:2Co 8:17⟧, « étant plus empressé », la Revised Version (britannique et américaine) « très empressé ») ; de spoudazo, « se hâter », « s'empresser » (⟦ISBE:KEEP:27:Ga 2:10⟧, « ce que j'étais aussi disposé à faire », la Revised Version (britannique et américaine) « zélé pour le faire »).
+<!-- ISBE-END:3 -->
+
+<!-- ISBE-BLOCK:28 -->
+« Forward » se rencontre plusieurs fois dans les Apocryphes, par exemple /APC 1Esdras 1:27, « Le Seigneur est avec moi, me pressant d'avancer » (epispeudo) ; /APC 2Esdras 3:6, « avant même que la terre ne se présentât » (adventaret), signifiant peut-être avant qu'elle fût prête à être plantée.
+<!-- ISBE-END:28 -->
+
+<!-- ISBE-BLOCK:29 -->
+« Forwardness » (empressement) est la traduction de spoude, « rapidité », « zèle », etc. (⟦ISBE:KEEP:30:2Co 8:8⟧, la Revised Version (britannique et américaine) « empressement ») ; de prothumia, « disposition d'esprit » (⟦ISBE:KEEP:31:2Co 9:2⟧, « l'empressement de votre esprit », la Revised Version (britannique et américaine) « votre bonne volonté » ; la Sagesse de Salomon /APC Wis 14:17, « afin que par leur empressement (spoude) ils pussent flatter », la Revised Version (britannique et américaine) « zèle »).
+<!-- ISBE-END:29 -->
+
+<!-- ISBE-BLOCK:32 -->
+Pour « forward », la Revised Version (britannique et américaine) donne « forth » (en avant) (⟦ISBE:KEEP:33:Nu 2:24⟧ ; comparer ⟦ISBE:KEEP:34:1Co 16:11⟧) ; pour « go forward » (aller de l'avant) (⟦ISBE:KEEP:35:Nu 10:5⟧), « se mettre en route » ; pour « set forward » (se mettre en marche) (⟦ISBE:KEEP:36:Nu 21:10⟧⟦ISBE:FIX:36:tail⟧⟦ISBE:KEEP:37:22:1⟧), « voyagèrent » ; « forward » (en avant) pour « ready » (prêt) (⟦ISBE:KEEP:38:De 1:41⟧), pour « forth » (en avant) (⟦ISBE:KEEP:39:Pr 25:6⟧), pour « farther » (plus loin) (⟦ISBE:KEEP:40:Mt 26:39⟧) ; « put forward » (mettre en avant) pour « appointed » (désignèrent) (⟦ISBE:KEEP:41:Ac 1:23⟧) ; « se mirent en marche selon » pour « prirent » (⟦ISBE:KEEP:42:Nu 10:12⟧) ; « se mirent en marche » pour « allèrent » (⟦ISBE:KEEP:43:Nu 10:14⟧⟦ISBE:FIX:43:tail⟧⟦ISBE:KEEP:44:34⟧), pour « partirent » (⟦ISBE:KEEP:45:Nu 10:33⟧) ; « faites-moi poursuivre ma route » pour « conduisez-moi » (⟦ISBE:KEEP:46:1Co 16:6⟧⟦ISBE:FIX:46:tail⟧
+<!-- ISBE-END:32 -->
+
+<!-- ISBE-BLOCK:47 -->
+W. L. Walker
+<!-- ISBE-END:47 -->
+
