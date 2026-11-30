@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "french_isbe_wave04_draft_checkpoint",
+  "translation_language": "fr",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "branch": "work/fr-isbe-full-translation",
+  "wave04_issue": 112,
+  "previous_wave_issue": 111,
+  "status": "0_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "publication_permitted": false,
+  "editorially_accepted": 0,
+  "translation_pr_permitted": false,
+  "source_3001_4000": {
+    "total": 1000,
+    "previous_pilot_drafts": 9,
+    "new_complete_drafts_on_branch": 0,
+    "complete_first_drafts": 9,
+    "remaining_undrafted": 991
+  },
+  "corpus": {
+    "total_original_entries": 9380,
+    "complete_first_drafts_across_main_and_current_branch": 3039
+  },
+  "source_queue": {
+    "rounds_completed": [],
+    "original_article_templates": 991,
+    "verified_unique_article_ids": 991,
+    "round_paths": [
+      "workspace/translations/isbe-1915/fr/source-queue/wave-04/round-001"
+    ],
+    "current_round": "round-001",
+    "requested_templates": 991,
+    "checks": "Source queue staging workflow 46475700671 succeeded. ",
+    "current_round_processed_templates": 0
+  },
+  "previous_translation_commit": "684cc4ef58718ea1d7754102af1ea135ac1d8a26",
+  "cohort_policy": {
+    "source_word_limit": 60000,
+    "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
+    "selection": "Consecutive complete articles from staged queues; stop before the next article exceeds the limit, no skipping or splitting",
+    "oversized_single_article": "Standalone cohort",
+    "commit_policy": "One commit and incremental validation per completed cohort"
+  },
+  "batch_files": [],
+  "source_witness_and_display_flags": [],
+  "next_action": "Resume round-001 line 1 (ELISHAMA)."
+}
