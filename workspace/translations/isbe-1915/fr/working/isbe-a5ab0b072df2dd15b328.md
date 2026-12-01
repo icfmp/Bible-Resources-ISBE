@@ -1,0 +1,38 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-a5ab0b072df2dd15b328", "language": "fr", "preserve": {"58:text": "Original proper name, pronunciation or author signature."}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "9cc166ca9bb2c6b3b0d0fcf0b3663aa02e500d6002f943d5e2e0187c60f520d9", "source_key": "HUMILITY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# HUMILITÉ
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+hu-mil'-i-ti (~[`anawah] ; tapeinophrosune) :
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+(1) Le substantif n'apparaît dans l'Ancien Testament qu'en ⟦ISBE:KEEP:4:Pr 15:33⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:18:12⟧⟦ISBE:FIX:5:tail⟧⟦ISBE:KEEP:6:22:4⟧, mais l'adjectif « humble » apparaît fréquemment comme traduction de `ani, `anaw, shaphal, signifiant aussi « pauvre », « affligé » ; le verbe, comme traduction de `anah, « affliger », « humilier », et de kana`, « être ou devenir humilié » ; tsana`, « être humble », apparaît en ⟦ISBE:KEEP:7:Mic 6:8⟧. Pour « humble » (⟦ISBE:KEEP:8:Ps 9:12⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:10:12⟧), la Revised Version (britannique et américaine) donne « pauvre » ; ⟦ISBE:KEEP:10:Ps 10:17⟧⟦ISBE:FIX:10:tail⟧⟦ISBE:KEEP:11:34:2⟧⟦ISBE:FIX:11:tail⟧⟦ISBE:KEEP:12:69:32⟧, « doux » ; pour « humilié » (⟦ISBE:KEEP:13:Ps 35:13⟧), « affligé » (⟦ISBE:KEEP:14:Isa 2:11⟧⟦ISBE:FIX:14:tail⟧⟦ISBE:KEEP:15:10:33⟧), « abaissé » ; pour « il s'humilie » (⟦ISBE:KEEP:16:Isa 2:9⟧), « est abaissé », en marge « s'humilie » ; ⟦ISBE:KEEP:17:Ps 10:10⟧, « se courbe » ; tapeinophrosune est traduit par « humilité » (⟦ISBE:KEEP:18:Col 2:18⟧⟦ISBE:FIX:18:tail⟧⟦ISBE:KEEP:19:23⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:1Pe 5:5⟧) ; en plusieurs autres endroits, il est traduit par « modestie » et « humilité d'esprit » ; tapeinos est traduit par « humble » (⟦ISBE:KEEP:21:Jas 4:6⟧⟦ISBE:FIX:21:tail⟧⟦ISBE:KEEP:22:1Pe 5:5⟧ ; ailleurs « de basse condition », etc. ; ⟦ISBE:KEEP:23:1Pe 3:8⟧, tapeinophron), la Revised Version (britannique et américaine) donne « humble d'esprit » ; tapeinoo, « humilier », apparaît fréquemment (⟦ISBE:KEEP:24:Mt 18:4⟧⟦ISBE:FIX:24:tail⟧⟦ISBE:KEEP:25:23:12⟧, etc.) ; tapeinosis est « humiliation » (⟦ISBE:KEEP:26:Ac 8:33⟧) ; pour « corps vil » (⟦ISBE:KEEP:27:Php 3:21⟧), la Revised Version (britannique et américaine) donne « corps de notre humiliation ».
+<!-- ISBE-END:3 -->
+
+<!-- ISBE-BLOCK:28 -->
+(2) (a) Dans l'Ancien Testament comme dans le Nouveau Testament, l'humilité est une caractéristique essentielle de la véritable piété, ou de l'homme qui est en règle avec Dieu. Dieu humilie les hommes afin de les amener à lui (⟦ISBE:KEEP:29:De 8:2⟧⟦ISBE:FIX:29:tail⟧⟦ISBE:KEEP:30:3⟧, etc.), et c'est lorsqu'ils s'humilient devant lui qu'ils sont agréés (⟦ISBE:KEEP:31:1Ki 21:29⟧⟦ISBE:FIX:31:tail⟧⟦ISBE:KEEP:32:2Ch 7:14⟧, etc.) ; « marcher humblement avec ton Dieu » complète les exigences divines (⟦ISBE:KEEP:33:Mic 6:8⟧). En ⟦ISBE:KEEP:34:Ps 18:35⟧⟦ISBE:FIX:34:tail⟧⟦ISBE:KEEP:35:2Sa 22:36⟧) cette qualité est attribuée à Dieu lui-même : « Ta douceur (ou condescendance) m'a rendu grand. » De « celui qui siège dans les hauteurs », il est dit (hébreu) qu'il « s'humilie (shaphel) pour regarder les choses qui sont dans les cieux et sur la terre » (⟦ISBE:KEEP:36:Ps 113:6⟧). C'est dans le cœur humble que demeure « celui qui est haut et élevé, ... dont le nom est Saint » (⟦ISBE:KEEP:37:Isa 57:15⟧ ; comparer ⟦ISBE:KEEP:38:Isa 66:2⟧⟦ISBE:FIX:38:tail⟧
+<!-- ISBE-END:28 -->
+
+<!-- ISBE-BLOCK:39 -->
+(b) Le mot tapeinophrosune ne se trouve pas dans le grec classique (Lightfoot) ; dans le Nouveau Testament (à l'exception de ⟦ISBE:KEEP:40:1Pe 5:5⟧), il est paulinien. Chez les auteurs grecs préchrétiens, tapeinos est employé, à quelques exceptions près chez Platon et les auteurs platoniciens, dans un sens mauvais ou inférieur, pour désigner quelque chose de mauvais ou d'indigne. La place importante qu'il a acquise dans la pensée chrétienne indique la nouvelle conception de l'homme dans sa relation avec Dieu, avec lui-même et avec ses semblables, qui est due au christianisme. Il n'implique nullement un esprit d'esclave ou de servilité ; il n'est pas non plus incompatible avec une juste appréciation de soi-même, de ses dons et de son appel de Dieu, ni avec une légitime affirmation de soi lorsque cela est nécessaire. Mais la disposition habituelle d'un enfant de Dieu est celle de quelqu'un qui sent non seulement qu'il doit à Dieu tous ses dons naturels, etc., mais encore qu'il a été l'objet d'un amour rédempteur immérité, et qui se considère comme appartenant non à lui-même, mais à Dieu en Christ. Il ne peut s'élever lui-même, car il sait qu'il n'a rien de lui-même. L'esprit humble est donc à la racine de toutes les autres grâces et vertus. L'exaltation de soi gâte tout. Il ne peut y avoir de véritable amour sans humilité. « L'amour, dit Paul, ne se vante pas, ne s'enfle pas d'orgueil » (⟦ISBE:KEEP:41:1Co 13:4⟧). Comme l'a dit Augustin, l'humilité est première, deuxième et troisième dans le christianisme.
+<!-- ISBE-END:39 -->
+
+<!-- ISBE-BLOCK:42 -->
+(c) Jésus non seulement fit vivement sentir à ses disciples la nécessité de l'humilité, mais en fut lui-même l'exemple suprême. Il se décrivit comme « doux et humble (tapeinos) de cœur » (⟦ISBE:KEEP:43:Mt 11:29⟧). La première des béatitudes s'adressait aux « pauvres en esprit » (⟦ISBE:KEEP:44:Mt 5:3⟧), et c'étaient les « doux » qui devaient « hériter la terre ». L'humilité est le chemin de la véritable grandeur : celui qui « s'humiliera comme ce petit enfant » sera « le plus grand dans le royaume des cieux » ; « Quiconque s'élèvera sera abaissé, et quiconque s'abaissera sera élevé » (⟦ISBE:KEEP:45:Mt 18:4⟧⟦ISBE:FIX:45:tail⟧⟦ISBE:KEEP:46:23:12⟧⟦ISBE:FIX:46:tail⟧⟦ISBE:KEEP:47:Lu 14:11⟧⟦ISBE:FIX:47:tail⟧⟦ISBE:KEEP:48:18:14⟧). C'est à l'esprit humble que la vérité est révélée (⟦ISBE:KEEP:49:Mt 11:25⟧⟦ISBE:FIX:49:tail⟧⟦ISBE:KEEP:50:Lu 10:21⟧). Jésus donna un exemple touchant d'humilité en lavant les pieds de ses disciples (⟦ISBE:KEEP:51:Joh 13:1-17⟧⟦ISBE:FIX:51:tail⟧
+<!-- ISBE-END:42 -->
+
+<!-- ISBE-BLOCK:52 -->
+(d) Paul adresse donc un appel pressant aux chrétiens (⟦ISBE:KEEP:53:Php 2:1-11⟧) pour qu'ils cultivent et manifestent l'esprit d'humilité de leur Seigneur — « dans l'humilité d'esprit, chacun estimant l'autre supérieur à lui-même » — et invoque l'exemple suprême du dépouillement (kenosis) de Christ : « Ayez en vous cette disposition qui était aussi en Jésus-Christ », etc. La traduction de heauton ekenosen (⟦ISBE:KEEP:54:Php 2:7⟧ , King James Version) par « il s'humilia lui-même » a donné naissance à la désignation de l'incarnation comme « l'humiliation de Christ ».
+<!-- ISBE-END:52 -->
+
+<!-- ISBE-BLOCK:55 -->
+(e) Il existe une fausse humilité contre laquelle Paul met en garde, une « humilité volontaire » recherchée pour elle-même (⟦ISBE:KEEP:56:Col 2:18⟧⟦ISBE:FIX:56:tail⟧⟦ISBE:KEEP:57:23⟧). Elle existe encore sous de nombreuses formes, et il faut s'en garder. Ce n'est pas une humilité véritable lorsque nous nous humilions avec le sentiment que nous sommes plus grands que les autres, mais seulement lorsque nous ne pensons pas du tout à nous-mêmes. Ce n'est pas seulement le sentiment du péché qui doit créer l'esprit humble : Jésus était sans péché. Celui-ci n'appartient pas seulement à la créature, mais même à un fils dans sa relation avec Dieu. Il peut y avoir beaucoup de satisfaction de soi là où l'on confesse sa nature pécheresse. Nous pouvons être fiers de notre humilité. Il faut aussi toujours se méfier de « l'orgueil qui singe l'humilité ».
+<!-- ISBE-END:55 -->
+
+<!-- ISBE-BLOCK:58 -->
+W. L. Walker
+<!-- ISBE-END:58 -->
+
