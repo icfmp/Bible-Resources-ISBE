@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave05_issue": 161,
   "previous_wave_issue": 112,
-  "status": "34_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "48_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_4001_5000": {
     "total": 1000,
     "previous_pilot_drafts": 5,
-    "new_complete_drafts_on_branch": 34,
-    "complete_first_drafts": 39,
-    "remaining_undrafted": 961
+    "new_complete_drafts_on_branch": 48,
+    "complete_first_drafts": 53,
+    "remaining_undrafted": 947
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 4064
+    "complete_first_drafts_across_main_and_current_branch": 4078
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 34
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 48
   },
-  "previous_translation_commit": "fdab4a75746c10ee08901576d756b106c328526b",
+  "previous_translation_commit": "a2b32ed6594f37ae40990f2dc71d8137d0b91e4a",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -44,7 +44,8 @@
   "batch_files": [
     "0491-wave05-round001-001-024.json",
     "0492-wave05-round001-025-033.json",
-    "0493-wave05-round001-034.json"
+    "0493-wave05-round001-034.json",
+    "0494-wave05-round001-035-048.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -111,9 +112,24 @@
       "key": "HAMMURABI, CODE OF",
       "kind": "source_witness_review",
       "detail": "Historical chronology, claims of antiquity and legal-historical interpretations remain those of the 1915 author. The repeated transcribed labels 'section symbol' are rendered as section signs (§ or §§); abbreviated ranges 127-95 and 241-77 are expanded contextually. Apparent typo '268 if' is interpreted as '268 ff'. Bibliographic spellings and incomplete final parenthesis are preserved."
+    },
+    {
+      "key": "HAMOR",
+      "kind": "source_witness_review",
+      "detail": "The source twice reverses Hamor and Shechem in its account of Dinah; the reversal is explicitly retained pending editorial review, rather than silently harmonized with Genesis."
+    },
+    {
+      "key": "HANANEL, THE TOWER OF",
+      "kind": "source_witness_review",
+      "detail": "Original pronunciation ban'-an-el is retained as transcribed."
+    },
+    {
+      "key": "HAND",
+      "kind": "source_witness_review",
+      "detail": "Source lexicon talionis rendered as the law of retaliation (lex talionis); source historical English version comparisons, textual readings and cultural judgments retained."
     }
   ],
-  "next_action": "Resume round-001 line 35 (HAMON-GOG).",
+  "next_action": "Resume round-001 line 49 (HANDBREADTH).",
   "first_cohort_plan": {
     "articles": 236,
     "source_words_whitespace_count": 57137,
@@ -128,19 +144,19 @@
         "round": "round-001",
         "range": [
           1,
-          34
+          48
         ]
       }
     ],
-    "new_articles": 34,
-    "source_words_whitespace_count": 12349,
+    "new_articles": 48,
+    "source_words_whitespace_count": 14919,
     "word_limit": 60000,
-    "source_mutable_units": 375,
-    "translated_units": 329,
-    "preserved_units": 46,
-    "source_blocks": 257,
-    "protected_keep_markers": 151,
-    "protected_structure_markers_total": 229,
+    "source_mutable_units": 535,
+    "translated_units": 466,
+    "preserved_units": 69,
+    "source_blocks": 334,
+    "protected_keep_markers": 330,
+    "protected_structure_markers_total": 528,
     "editorial_approvals": 0,
     "planned_articles": 236,
     "planned_source_words": 57137,
