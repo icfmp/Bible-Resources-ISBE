@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "HUMPS",
+      "article_id": "isbe-95cc5c45b772efd95479",
+      "source_article_sha256": "5a24f18426a0ec69258f7da64608a54060613a358de4ab9b9a92251bb9159dd9",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HUMPS",
+          "target": "BOSSES",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "humps: Appears in ",
+          "target": "humps : apparaît en ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " in the American Standard Revised Version for \"bunches\" in the King James Version.",
+          "target": " dans l'American Standard Revised Version à la place de « bunches » dans la King James Version.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HUMTAH",
+      "article_id": "isbe-64d2c9d2004d37fc0a93",
+      "source_article_sha256": "b7c7fa522d4e1a9826d25a82f7e37d6f7b429aeedfb79c35d949a872c5023166",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HUMTAH",
+          "target": "HUMTA",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hum'-ta (chumTah): An unidentified place mentioned between Aphekah and Hebron in the mountain of Judah (",
+          "target": "hum'-ta (chumTah) : lieu non identifié, mentionné entre Apheka et Hébron, dans la montagne de Juda (",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HUNDRED",
+      "article_id": "isbe-ba4b2fe17001299d54ae",
+      "source_article_sha256": "3733f362ea6cd07f481911ea3e262956b0cc0bd43ceb1b35f1c95704d695f945",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HUNDRED",
+          "target": "CENT",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hun'-dred (me'-ah; hekaton).",
+          "target": "hun'-dred (me'-ah; hekaton).",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "NUMBER",
+          "target": "NOMBRE",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HUNGER",
+      "article_id": "isbe-237cb5d653a535d0b2ee",
+      "source_article_sha256": "7218f3e60e784ed2cecad4477d8f405bedd18cae0f1aaa50a2d5d6db5207ec80",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HUNGER",
+          "target": "FAIM",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hun'-ger (ra`abh; limos (subs.), peinao (vb.):",
+          "target": "hun'-ger (ra`abh ; limos (subst.), peinao (verbe) :",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "(1) The desire for food, a physiological sensation associated with emptiness of the stomach, and dependent on some state of the mucous membrane;",
+          "target": "(1) Le désir de nourriture, sensation physiologique associée à la vacuité de l'estomac et dépendant d'un certain état de la muqueuse ;",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "(2) starvation as the effect of want of food, as ",
+          "target": "(2) l'inanition résultant du manque de nourriture, comme en ",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "(3) to feel the craving for food as ",
+          "target": "(3) éprouver le besoin de nourriture, comme en ",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "tail",
+          "source": "; when used to indicate the condition due to general scarcity of food as ",
+          "target": " ; lorsqu'il désigne l'état dû à une pénurie générale de nourriture, comme en ",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "tail",
+          "source": " it is replaced in the Revised Version (British and American) by \"famine.\" The word is used to express the poverty which follows idleness and sloth (",
+          "target": " , le mot est remplacé dans la Revised Version (britannique et américaine) par « famine ». Le mot est employé pour exprimer la pauvreté qui résulte de l'oisiveté et de la paresse (",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "tail",
+          "source": "). The absence of this condition is given as one of the characteristics of the future state of happiness (",
+          "target": "). L'absence de cet état est donnée comme l'une des caractéristiques de l'état futur de bonheur (",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "tail",
+          "source": "). Metaphorically the passionate striving for moral and spiritual rectitude is called hungering and thirsting after righteousness (",
+          "target": "). Au sens figuré, l'ardente recherche de la droiture morale et spirituelle est appelée faim et soif de justice (",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "tail",
+          "source": "); and the satisfaction of the soul which receives Christ is described as a state in which \"he shall not hunger\" (",
+          "target": ") ; et la satisfaction de l'âme qui reçoit Christ est décrite comme un état dans lequel « elle n'aura pas faim » (",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "text",
+          "source": "On two occasions it is said of our Lord that He hungered (",
+          "target": "À deux reprises, il est dit de notre Seigneur qu'il eut faim (",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": "); 9 times the old English expression \"an hungred\" is used, the \"an\" being a prefix which indicates that the condition is being continued (",
+          "target": ") ; neuf fois, l'ancienne expression anglaise « an hungred » est employée, « an » étant un préfixe qui indique que l'état se prolonge (",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "tail",
+          "source": " the King James Version). In ",
+          "target": " , King James Version). En ",
+          "action": "translate"
+        },
+        {
+          "node": 28,
+          "part": "tail",
+          "source": " the King James Version, \"an hungred\" has been changed to \"hungered\" in the Revised Version (British and American). \"Hard bestead and hungry\" in ",
+          "target": " , le « an hungred » de la King James Version a été remplacé par « hungered » dans la Revised Version (britannique et américaine). « Hard bestead and hungry » en ",
+          "action": "translate"
+        },
+        {
+          "node": 29,
+          "part": "tail",
+          "source": " means bested (that is, placed) in a condition of hardship, \"sore distressed,\" the American Standard Revised Version. The word occurs in Spenser, \"Thus ill bestedd and fearful more of shame\" (I, i, 24). The reference of the aggravation of the sensation of hunger when one who is starving awakes from a dream of food (",
+          "target": " signifie placé dans une situation difficile, « sore distressed » (dans une grande détresse), selon l'American Standard Revised Version. Le mot apparaît chez Spenser : « Thus ill bestedd and fearful more of shame » (I, i, 24). L'aggravation de la sensation de faim lorsque celui qui meurt de faim se réveille d'un rêve de nourriture (",
+          "action": "translate"
+        },
+        {
+          "node": 30,
+          "part": "tail",
+          "source": ") is graphically illustrated by the experience of the antarctic voyager (Shackleton, Heart of the Antarctic, II, 9).",
+          "target": ") est illustrée de manière saisissante par l'expérience du voyageur de l'Antarctique (Shackleton, Heart of the Antarctic, II, 9).",
+          "action": "translate"
+        },
+        {
+          "node": 31,
+          "part": "text",
+          "source": "Alexander Macalister",
+          "target": "Alexander Macalister",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "HUNTING",
+      "article_id": "isbe-5229d3d2c7ecf445e5ba",
+      "source_article_sha256": "636b756fd2a10fd92588dbc19dccbb210cf07429f08f98614a8393c5f2780173",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HUNTING",
+          "target": "CHASSE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hunt'-ing (tsayidh): The hunting of wild animals for sport, or for the defense of men and flocks, or for food, was common in Western Asia and Egypt, especially in early times. Some of the Egyptian and Assyrian kings were great hunters in the first sense, for example Amenhotep III (1411-1375 BC \"a lion-hunting and bull-baiting Pharaoh,\" who boasted of having slain 76 bulls in the course of one expedition, and of having killed at one time or other 102 lions; and the Assyrian conqueror, Tiglath-pileser I (circa 1100 BC), who claimed 4 wild bulls, 14 elephants and 920 lions as the trophies of his skill and courage.",
+          "target": "hunt'-ing (tsayidh) : la chasse aux animaux sauvages, pour le sport, pour la défense des hommes et des troupeaux, ou pour la nourriture, était courante en Asie occidentale et en Égypte, surtout dans les temps anciens. Certains rois égyptiens et assyriens furent de grands chasseurs au premier sens du terme, par exemple Aménophis III (1411-1375 av. J.-C.), « un pharaon chasseur de lions et amateur de combats de taureaux », qui se vantait d'avoir abattu 76 taureaux au cours d'une expédition et tué à diverses occasions 102 lions ; et le conquérant assyrien Tiglath-Pileser Ier (vers 1100 av. J.-C.), qui revendiquait 4 taureaux sauvages, 14 éléphants et 920 lions comme trophées de son habileté et de son courage.",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "1. Nimrod and His Like:",
+          "target": "1. Nimrod et ses semblables :",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "The Biblical prototype of these heroes of war and the chase is Nimrod, \"a mighty hunter before Yahweh\" (",
+          "target": "Le prototype biblique de ces héros de la guerre et de la chasse est Nimrod, « un puissant chasseur devant Yahweh » (",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "), that is perhaps \"a hunter who had no equal,\" a figure not yet clearly identifiable with any historical or mythical character in the Assyro-Bab monuments, but possibly the Gilgamesh of the great epic, who may be the hero represented on seals and reliefs as victorious over the lion (Skinner, \"Gen,\" ICC, 208). We are reminded also of Samson's exploit at Timnah (",
+          "target": "), c'est-à-dire peut-être « un chasseur sans égal », personnage que l'on ne peut encore identifier clairement à aucun personnage historique ou mythique des monuments assyro-babyloniens, mais qui pourrait être le Gilgamesh de la grande épopée, lui-même peut-être le héros représenté sur les sceaux et les reliefs comme victorieux du lion (Skinner, « Gen », ICC, 208). Nous nous rappelons aussi l'exploit de Samson à Thimna (",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": " f), but this, like David's encounter with the lion and the bear (",
+          "target": " et suiv.), mais celui-ci, comme la rencontre de David avec le lion et l'ours (",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "tail",
+          "source": " f) and Benaiah's struggle with a lion in a pit on a snowy day (",
+          "target": " et suiv.) et la lutte de Benaja contre un lion dans une fosse un jour de neige (",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "tail",
+          "source": "), was an occasional incident and scarcely comes under the category of hunting. There is no evidence that hunting for sport was ever practiced by the kings of Judah and Israel. Not until the time of Herod the Great, who had a hunting establishment and was a great hunter of boars, stags, and wild asses (Josephus, BJ, I, xxi, 13), mastering as many as 40 beasts in one day, do we find a ruler of Palestine indulging in this pastime.",
+          "target": "), fut un incident occasionnel et ne relève guère de la chasse. Rien ne prouve que les rois de Juda et d'Israël aient jamais pratiqué la chasse pour le sport. Ce n'est qu'à l'époque d'Hérode le Grand, qui possédait un établissement de chasse et était un grand chasseur de sangliers, de cerfs et d'ânes sauvages (Josèphe, BJ, I, xxi, 13), maîtrisant jusqu'à 40 bêtes en un jour, que nous trouvons un souverain de Palestine se livrant à ce passe-temps.",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "2. Hunting in the Old Testament:",
+          "target": "2. La chasse dans l'Ancien Testament :",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "Hunting, however, for the two other purposes mentioned above was probably as frequent among the Israelites, even after they had ceased to be nomads, as among their neighbors. We know indeed of only two personal examples, both in the patriarchal period and both outside the direct line of Israelite descent: Esau (",
+          "target": "La chasse, toutefois, aux deux autres fins mentionnées plus haut, était probablement aussi fréquente chez les Israélites, même après qu'ils eurent cessé d'être nomades, que chez leurs voisins. Nous ne connaissons certes que deux exemples personnels, tous deux de l'époque patriarcale et tous deux en dehors de la lignée directe des Israélites : Ésaü (",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "tail",
+          "source": ") and Ishmael (",
+          "target": ") et Ismaël (",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "tail",
+          "source": "); but there are several references and many figurative allusions to the pursuit and its methods and instruments. Hunting (inclusive of following) is mentioned in the Pentateuch in the regulation about pouring out the blood and covering it with dust (",
+          "target": ") ; mais il existe plusieurs références et de nombreuses allusions figurées à cette activité, à ses méthodes et à ses instruments. La chasse (y compris celle aux oiseaux) est mentionnée dans le Pentateuque à propos de la prescription de répandre le sang et de le couvrir de poussière (",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "tail",
+          "source": "); and there is a general reference in the proverb (",
+          "target": ") ; et il y a une allusion générale dans le proverbe (",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "tail",
+          "source": "): \"The slothful man roasteth not that which he took in hunting.\" The hunting of the lion is assumed in Ezekiel's allegory of the lioness and her two whelps (",
+          "target": ") : « Le paresseux ne fait pas rôtir ce qu'il a pris à la chasse. » La chasse au lion est présupposée dans l'allégorie d'Ézéchiel de la lionne et de ses deux petits (",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "tail",
+          "source": "); of the antelope or oryx (",
+          "target": ") ; celle à l'antilope ou à l'oryx (",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "tail",
+          "source": "); of the roe (",
+          "target": ") ; au chevreuil (",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": "); of the partridge in the mountains (",
+          "target": ") ; à la perdrix dans les montagnes (",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "tail",
+          "source": "), and of birds in general in many passages. Hunting is probably implied in the statement about the provision of harts, gazelles and roebucks for Solomon's kitchen (",
+          "target": ") ; et aux oiseaux en général dans de nombreux passages. La chasse est probablement impliquée dans la mention de l'approvisionnement de la cuisine de Salomon en cerfs, gazelles et chevreuils (",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "tail",
+          "source": "), and to some extent in the reference to the den of lions in Babylon (",
+          "target": "), et dans une certaine mesure dans l'allusion à la fosse aux lions à Babylone (",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "text",
+          "source": "3. Methods of Hunters:",
+          "target": "3. Méthodes des chasseurs :",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "text",
+          "source": "The weapons most frequently employed by hunters seem to have been bows and arrows. Isaac (",
+          "target": "Les armes les plus fréquemment employées par les chasseurs semblent avoir été l'arc et les flèches. Isaac (",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "tail",
+          "source": ") commands Esau to take his bow and quiver and procure him venison or game (compare also ",
+          "target": ") ordonne à Ésaü de prendre son arc et son carquois et de lui procurer de la venaison ou du gibier (comparer aussi ",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "tail",
+          "source": "). This method is amply illustrated by the monuments. Ashur-nazir-pal lII (885-860 BC) and Darius (circa 500 BC), for example, are depicted shooting at lions from the chariot. Use was also made of the sword, the spear, the dart or javelin, the sling and the club (",
+          "target": "). Cette méthode est abondamment illustrée par les monuments. Assur-nazir-pal lII (885-860 av. J.-C.) et Darius (vers 500 av. J.-C.), par exemple, sont représentés tirant sur des lions depuis leur char. On faisait aussi usage de l'épée, de la lance, du dard ou du javelot, de la fronde et de la massue (",
+          "action": "translate"
+        },
+        {
+          "node": 29,
+          "part": "tail",
+          "source": ", where the application of these weapons to hunting is implied). The larger animals were sometimes caught in a pit. The classical reference is in Ezekiel's allegory, \"He was taken in their pit\" (shachath, ",
+          "target": ", où l'emploi de ces armes à la chasse est sous-entendu). Les plus gros animaux étaient parfois pris dans une fosse. La référence classique se trouve dans l'allégorie d'Ézéchiel : « Il fut pris dans leur fosse » (shachath, ",
+          "action": "translate"
+        },
+        {
+          "node": 31,
+          "part": "tail",
+          "source": "; compare also ",
+          "target": " ; comparer aussi ",
+          "action": "translate"
+        },
+        {
+          "node": 32,
+          "part": "tail",
+          "source": " f; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 33,
+          "part": "tail",
+          "source": " f; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 34,
+          "part": "tail",
+          "source": ", etc.). The details of this mode of capture as practiced at the present day, and probably in ancient times, are described by Tristram in his Natural History of the Bible (118 f). A more elaborate method is described by Maspero in Lectures historiques (285). To make the pit-capture more effective, nets were also employed: \"They spread their net over him\" (",
+          "target": ", etc.). Les détails de ce mode de capture, tel qu'il est pratiqué de nos jours et probablement dans l'Antiquité, sont décrits par Tristram dans son Natural History of the Bible (118 et suiv.). Une méthode plus élaborée est décrite par Maspero dans Lectures historiques (285). Pour rendre la capture dans la fosse plus efficace, on employait aussi des filets : « Ils étendirent leur filet sur lui » (",
+          "action": "translate"
+        },
+        {
+          "node": 35,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 36,
+          "part": "tail",
+          "source": "). When caught, the lion was sometimes placed in a large wooden cage (",
+          "target": "). Une fois capturé, le lion était parfois placé dans une grande cage de bois (",
+          "action": "translate"
+        },
+        {
+          "node": 37,
+          "part": "tail",
+          "source": ", cughar, the Assyrian shigaru; for the word and the thing compare SBOT, \"Ezk,\" English, 132; Heb, 71). The lion (or any other large animal) was led about by a ring or hook (chach) inserted in the jaws or nose (",
+          "target": ", cughar, l'assyrien shigaru ; pour le mot et la chose, comparer SBOT, « Ezk », anglais, 132 ; hébreu, 71). Le lion (ou tout autre gros animal) était conduit au moyen d'un anneau ou d'un crochet (chach) introduit dans les mâchoires ou le nez (",
+          "action": "translate"
+        },
+        {
+          "node": 38,
+          "part": "tail",
+          "source": " equals ",
+          "target": " équivaut à ",
+          "action": "translate"
+        },
+        {
+          "node": 43,
+          "part": "tail",
+          "source": "). From wild animals the brutal Assyrians transferred the custom to their human captives, as the Israelites were well aware (",
+          "target": "). Les brutaux Assyriens transposèrent cette coutume des animaux sauvages à leurs captifs humains, comme les Israélites le savaient fort bien (",
+          "action": "translate"
+        },
+        {
+          "node": 44,
+          "part": "tail",
+          "source": " the Revised Version margin, Hebrew choach; for monumental illustrations compare SBOT, \"Ezk,\" English, 132 f). Nets were also used for other animals such as the oryx or antelope (",
+          "target": " , Revised Version en marge, hébreu choach ; pour les illustrations monumentales, comparer SBOT, « Ezk », anglais, 132 et suiv.). On employait aussi des filets pour d'autres animaux, tels que l'oryx ou l'antilope (",
+          "action": "translate"
+        },
+        {
+          "node": 45,
+          "part": "tail",
+          "source": "). The Egyptian and Assyrian monuments show that dogs were employed in hunting in the ancient East, and it is not improbable that they were put to this service by the Hebrews also, but there is no clear Biblical evidence, as \"greyhound\" in ",
+          "target": "). Les monuments égyptiens et assyriens montrent que des chiens étaient employés à la chasse dans l'Orient ancien, et il n'est pas improbable que les Hébreux les aient également utilisés à cet effet ; mais il n'y a pas de preuve biblique claire, car « lévrier » en ",
+          "action": "translate"
+        },
+        {
+          "node": 46,
+          "part": "tail",
+          "source": " is a questionable rendering. Josephus indeed (Ant., IV, viii, 9) mentions the hunting dog in a law ascribed to Moses, but the value of the allusion is uncertain.",
+          "target": " est une traduction douteuse. Josèphe, il est vrai (Ant., IV, viii, 9), mentionne le chien de chasse dans une loi attribuée à Moïse, mais la valeur de cette allusion est incertaine.",
+          "action": "translate"
+        },
+        {
+          "node": 47,
+          "part": "text",
+          "source": "4. Fowlers and Their Snares:",
+          "target": "4. Oiseleurs et leurs pièges :",
+          "action": "translate"
+        },
+        {
+          "node": 48,
+          "part": "text",
+          "source": "The hunting of birds or fowling is so often referred or alluded to that it must have been very widely practiced (compare ",
+          "target": "La chasse aux oiseaux, ou oisellerie, est si souvent mentionnée ou évoquée qu'elle doit avoir été très largement pratiquée (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 54,
+          "part": "tail",
+          "source": ", etc.). The only bird specifically mentioned is the partridge, said to be hunted on the mountains (",
+          "target": ", etc.). Le seul oiseau expressément mentionné est la perdrix, dont il est dit qu'elle est chassée dans les montagnes (",
+          "action": "translate"
+        },
+        {
+          "node": 55,
+          "part": "tail",
+          "source": "). The method of hunting is supposed by Tristram (N H B, 225) to be that still prevalent--continual pursuit until the creature is struck down by sticks thrown along the ground--but the interpretation is uncertain. Birds were generally caught by snares or traps. Two passages are peculiarly instructive on this point: ",
+          "target": "). Tristram (N H B, 225) suppose que la méthode de chasse est celle qui prévaut encore, à savoir une poursuite continuelle jusqu'à ce que l'animal soit abattu par des bâtons lancés au ras du sol ; mais l'interprétation est incertaine. Les oiseaux étaient généralement capturés au moyen de pièges. Deux passages sont particulièrement instructifs sur ce point : ",
+          "action": "translate"
+        },
+        {
+          "node": 56,
+          "part": "tail",
+          "source": ", where six words are used for such contrivances, represented respectively by \"net,\" \"toils,\" \"gin,\" \"snare,\" \"noose,\" \"trap \"; and ",
+          "target": ", où six mots désignent de tels dispositifs, rendus respectivement par « filet », « rets », « piège », « lacet », « nœud coulant », « trappe » ; et ",
+          "action": "translate"
+        },
+        {
+          "node": 57,
+          "part": "tail",
+          "source": ", which is important enough to be cited in full: \"Can a bird fall in a snare upon the earth, where no gin is set for him? shall a snare spring up from the ground, and have taken nothing at all?\" The word for \"snare\" in this passage (pach) probably describes a net laid on the ground, perhaps a circular net like the Egyptian bird-trap represented in the Cambridge Bible, \"Amos,\" 157. The word for \"gin,\" usually ira in the Revised Version (British and American) \"snare\" (moqesh, literally, \"fowling instrument\") is supposed to refer either to the bait (ibid., 158) or to the catch connected with it which causes the net to collapse (Siegfried). For a full account of Egyptian modes of following which probably illustrate ancient Palestinian methods, compare Wilkinson, Popular Account, II, 178-83. The two words (moqesh and pach) mentioned above are used figuratively in many Old Testament passages, the former repeatedly of the deadly influence of Canaanitish idolatry on Israel, as in ",
+          "target": ", qui est assez important pour être cité intégralement : « Un oiseau peut-il tomber dans un piège à terre, lorsqu'aucun dispositif n'est tendu pour lui ? Un piège peut-il s'élever de terre sans avoir rien pris du tout ? » Le mot rendu par « piège » dans ce passage (pach) décrit probablement un filet étendu à terre, peut-être un filet circulaire comme le piège à oiseaux égyptien représenté dans la Cambridge Bible, « Amos », 157. Le mot rendu par « gin », ordinairement « snare » dans la Revised Version (britannique et américaine) (moqesh, littéralement « instrument d'oisellerie »), est supposé désigner soit l'appât (ibid., 158), soit le mécanisme qui lui est relié et provoque la fermeture du filet (Siegfried). Pour un exposé complet des méthodes égyptiennes d'oisellerie, qui illustrent probablement les méthodes palestiniennes anciennes, comparer Wilkinson, Popular Account, II, 178-83. Les deux mots (moqesh et pach) mentionnés plus haut sont employés au sens figuré dans de nombreux passages de l'Ancien Testament, le premier à plusieurs reprises à propos de l'influence mortelle de l'idolâtrie cananéenne sur Israël, comme en ",
+          "action": "translate"
+        },
+        {
+          "node": 58,
+          "part": "tail",
+          "source": ", \"For if thou serve their gods, it will surely be a snare unto thee\" (compare ",
+          "target": ", « Car si tu sers leurs dieux, ce sera certainement un piège pour toi » (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 61,
+          "part": "tail",
+          "source": "). The use of the hawk in fowling, which is at- tested for Northern Syria by a bas-relief found in 1908 at Sakje-Geuzi, is not mentioned in the Old Testament, but there may perhaps be an allusion in Apocrypha (Baruch 3:17, \"they that had their pastime with the fowls of the air\"). A reference to the use of decoys has been found in ",
+          "target": "). L'emploi du faucon à la chasse aux oiseaux, attesté pour la Syrie septentrionale par un bas-relief découvert en 1908 à Sakje-Geuzi, n'est pas mentionné dans l'Ancien Testament, mais il y a peut-être une allusion dans les apocryphes (Baruch 3:17, « ceux qui se divertissaient avec les oiseaux du ciel »). On a cru trouver une allusion à l'emploi d'appelants en ",
+          "action": "translate"
+        },
+        {
+          "node": 62,
+          "part": "tail",
+          "source": ", \"a cage .... full of birds,\" but that is a doubtful interpretation, and in the Greek of Sirach 11:30, \"As a decoy partridge in a cage, so is the heart of a proud man,\" but the Hebrew text of the latter is less explicit.",
+          "target": ", « une cage ... pleine d'oiseaux », mais c'est une interprétation douteuse, et dans le grec du Siracide 11:30, « Comme une perdrix servant d'appelant dans une cage, ainsi est le cœur d'un homme orgueilleux » ; mais le texte hébreu de ce dernier passage est moins explicite.",
+          "action": "translate"
+        },
+        {
+          "node": 63,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 64,
+          "part": "text",
+          "source": "FOWLER",
+          "target": "OISELEUR",
+          "action": "translate"
+        },
+        {
+          "node": 65,
+          "part": "text",
+          "source": "5. Allusions in the New Testament:",
+          "target": "5. Allusions dans le Nouveau Testament :",
+          "action": "translate"
+        },
+        {
+          "node": 66,
+          "part": "text",
+          "source": "The New Testament has a few figurative allusions to hunting. The words for \"catch\" in ",
+          "target": "Le Nouveau Testament contient quelques allusions figurées à la chasse. Les mots rendus par « prendre » en ",
+          "action": "translate"
+        },
+        {
+          "node": 67,
+          "part": "tail",
+          "source": " and ",
+          "target": " et en ",
+          "action": "translate"
+        },
+        {
+          "node": 68,
+          "part": "tail",
+          "source": " (agreuo and thereuo) mean literally, \"hunt.\" The verb \"ensnare\" (pagideuo) occurs in the Gospels (",
+          "target": " (agreuo et thereuo) signifient littéralement « chasser ». Le verbe « prendre au piège » (pagideuo) apparaît dans les Évangiles (",
+          "action": "translate"
+        },
+        {
+          "node": 69,
+          "part": "tail",
+          "source": "), and the noun \"snare\" (pagis) is met with in 5 passages (",
+          "target": "), et le substantif « piège » (pagis) se rencontre dans cinq passages (",
+          "action": "translate"
+        },
+        {
+          "node": 74,
+          "part": "tail",
+          "source": "). Another word for \"snare\" (brochos), which means literally, \"noose\" (Revised Version margin), is used in ",
+          "target": "). Un autre mot pour « piège » (brochos), qui signifie littéralement « nœud coulant » (Revised Version en marge), est employé en ",
+          "action": "translate"
+        },
+        {
+          "node": 75,
+          "part": "tail",
+          "source": ". The words for \"things that cause stumbling\" and \"stumble\" (skandalon and skandalizo) may possibly conceal in some passages an allusion to a hunter's trap or snare. Skandalon is closely allied to skandalethron, \"the stick in a trap on which the bait is placed,\" and is used in Septuagint for moqesh. The abundant use of imagery taken from hunting in the Bible is remarkable, in view of the comparative rarity of literal references.",
+          "target": ". Les mots désignant les « choses qui font trébucher » et le fait de « trébucher » (skandalon et skandalizo) peuvent éventuellement renfermer, dans certains passages, une allusion à un piège ou à un lacet de chasseur. Skandalon est étroitement apparenté à skandalethron, « le bâton d'un piège sur lequel est placé l'appât », et est employé dans la Septante pour moqesh. L'abondance des images tirées de la chasse dans la Bible est remarquable, étant donné la rareté relative des références littérales.",
+          "action": "translate"
+        },
+        {
+          "node": 76,
+          "part": "text",
+          "source": "LITERATURE.",
+          "target": "BIBLIOGRAPHIE.",
+          "action": "translate"
+        },
+        {
+          "node": 77,
+          "part": "text",
+          "source": "In addition to the works cited in the course of the article, the article \"Hunting\" in DB2, HDB large and small, EB, Jewish Encyclopedia;and \"Jagd\" in German Bible Diets. of Guthe, Riehm2, and Wiener, and in RE3.",
+          "target": "Outre les ouvrages cités au cours de l'article, voir l'article « Hunting » dans DB2, HDB (grande et petite éditions), EB, Jewish Encyclopedia ; et « Jagd » dans les dictionnaires bibliques allemands de Guthe, Riehm2 et Wiener, et dans RE3.",
+          "action": "translate"
+        },
+        {
+          "node": 78,
+          "part": "text",
+          "source": "William Taylor Smith",
+          "target": "William Taylor Smith",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    }
+  ]
+}
