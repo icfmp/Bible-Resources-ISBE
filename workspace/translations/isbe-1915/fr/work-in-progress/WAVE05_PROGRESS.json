@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave05_issue": 161,
   "previous_wave_issue": 112,
-  "status": "186_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "200_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_4001_5000": {
     "total": 1000,
     "previous_pilot_drafts": 5,
-    "new_complete_drafts_on_branch": 186,
-    "complete_first_drafts": 191,
-    "remaining_undrafted": 809
+    "new_complete_drafts_on_branch": 200,
+    "complete_first_drafts": 205,
+    "remaining_undrafted": 795
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 4216
+    "complete_first_drafts_across_main_and_current_branch": 4230
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 166–178: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 179–186: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 186
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 166–178: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 179–186: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 187–200: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 200
   },
-  "previous_translation_commit": "22e86587af62b40a98eef4769ef68e753792bfc2",
+  "previous_translation_commit": "2cc4f82250398233d1178c07811ae787f2927d5e",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -55,7 +55,8 @@
     "0501-wave05-round001-137-150.json",
     "0502-wave05-round001-151-165.json",
     "0503-wave05-round001-166-178.json",
-    "0504-wave05-round001-179-186.json"
+    "0504-wave05-round001-179-186.json",
+    "0505-wave05-round001-187-200.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -267,9 +268,14 @@
       "key": "HEAP",
       "kind": "source_witness_review",
       "detail": "Source typo 'writ' is interpreted contextually as 'wilt'."
+    },
+    {
+      "key": "HEAVENS, NEW (AND EARTH, NEW)",
+      "kind": "source_witness_review",
+      "detail": "Source typo 'verses' in the section title is interpreted as 'versus'. Vos's theological interpretation and historical critical discussion are preserved."
     }
   ],
-  "next_action": "Resume round-001 line 187 (HEATHEN).",
+  "next_action": "Resume round-001 line 201 (HEBREWS, EPISTLE TO THE).",
   "first_cohort_plan": {
     "articles": 236,
     "source_words_whitespace_count": 57137,
@@ -284,19 +290,19 @@
         "round": "round-001",
         "range": [
           1,
-          186
+          200
         ]
       }
     ],
-    "new_articles": 186,
-    "source_words_whitespace_count": 35278,
+    "new_articles": 200,
+    "source_words_whitespace_count": 38036,
     "word_limit": 60000,
-    "source_mutable_units": 1811,
-    "translated_units": 1552,
-    "preserved_units": 259,
-    "source_blocks": 914,
-    "protected_keep_markers": 1475,
-    "protected_structure_markers_total": 2373,
+    "source_mutable_units": 1982,
+    "translated_units": 1714,
+    "preserved_units": 268,
+    "source_blocks": 995,
+    "protected_keep_markers": 1616,
+    "protected_structure_markers_total": 2605,
     "editorial_approvals": 0,
     "planned_articles": 236,
     "planned_source_words": 57137,
