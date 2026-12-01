@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "GOSPELS OF THE CHILDHOOD",
+      "article_id": "isbe-986af1cc486317886c2b",
+      "source_article_sha256": "7ab36acd8ed2038eb8cbad5ed4526ec33792b4ea5e14c7078797491149902548",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GOSPELS OF THE CHILDHOOD",
+          "target": "ÉVANGILES DE L'ENFANCE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "child'-hood.",
+          "target": "child'-hood.",
+          "action": "preserve",
+          "reason": "Original pronunciation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "APOCRYPHAL GOSPELS",
+          "target": "ÉVANGILES APOCRYPHES",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GOSPELS, SPURIOUS",
+      "article_id": "isbe-5c6504e6a688ba28372a",
+      "source_article_sha256": "073da78b65d910cba7ad9f2410b9019ef330e9e4055950328cc2b33c2843f742",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GOSPELS, SPURIOUS",
+          "target": "ÉVANGILES NON AUTHENTIQUES",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "spu'-ri-us.",
+          "target": "spu'-ri-us.",
+          "action": "preserve",
+          "reason": "Original pronunciation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "APOCRYPHAL GOSPELS",
+          "target": "ÉVANGILES APOCRYPHES",
+          "action": "translate"
+        }
+      ]
+    }
+  ]
+}
