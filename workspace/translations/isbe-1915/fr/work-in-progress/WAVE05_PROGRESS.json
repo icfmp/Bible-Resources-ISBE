@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave05_issue": 161,
   "previous_wave_issue": 112,
-  "status": "150_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "165_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_4001_5000": {
     "total": 1000,
     "previous_pilot_drafts": 5,
-    "new_complete_drafts_on_branch": 150,
-    "complete_first_drafts": 155,
-    "remaining_undrafted": 845
+    "new_complete_drafts_on_branch": 165,
+    "complete_first_drafts": 170,
+    "remaining_undrafted": 830
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 4180
+    "complete_first_drafts_across_main_and_current_branch": 4195
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 150
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 165
   },
-  "previous_translation_commit": "038c0685256eb6ca283b78e85b72fe286186ff43",
+  "previous_translation_commit": "ef82dde60cdf6886aed8b0ca8dc30a28dc0d10f2",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -52,7 +52,8 @@
     "0498-wave05-round001-091-105.json",
     "0499-wave05-round001-106-120.json",
     "0500-wave05-round001-121-136.json",
-    "0501-wave05-round001-137-150.json"
+    "0501-wave05-round001-137-150.json",
+    "0502-wave05-round001-151-165.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -229,9 +230,19 @@
       "key": "HAURAN",
       "kind": "source_witness_review",
       "detail": "Source Da interpreted as Dan, and missing sentence punctuation before Jebel el-Kuleib interpreted contextually. Historical ethnographic judgments and the 1911 Ottoman political situation retained as author's observations."
+    },
+    {
+      "key": "HAWK",
+      "kind": "source_witness_review",
+      "detail": "Historical ornithological classifications and the author's observations are retained. The source typo 'Their ate' is interpreted as 'They ate'."
+    },
+    {
+      "key": "HAZAEL",
+      "kind": "source_witness_review",
+      "detail": "Historical Assyrian king numbering, dates, inscription figures and the author's identification of the savior are retained without modernization."
     }
   ],
-  "next_action": "Resume round-001 line 151 (HAWK).",
+  "next_action": "Resume round-001 line 166 (HAZOR).",
   "first_cohort_plan": {
     "articles": 236,
     "source_words_whitespace_count": 57137,
@@ -246,19 +257,19 @@
         "round": "round-001",
         "range": [
           1,
-          150
+          165
         ]
       }
     ],
-    "new_articles": 150,
-    "source_words_whitespace_count": 26767,
+    "new_articles": 165,
+    "source_words_whitespace_count": 29154,
     "word_limit": 60000,
-    "source_mutable_units": 1316,
-    "translated_units": 1109,
-    "preserved_units": 207,
-    "source_blocks": 705,
-    "protected_keep_markers": 1031,
-    "protected_structure_markers_total": 1693,
+    "source_mutable_units": 1429,
+    "translated_units": 1196,
+    "preserved_units": 233,
+    "source_blocks": 771,
+    "protected_keep_markers": 1083,
+    "protected_structure_markers_total": 1794,
     "editorial_approvals": 0,
     "planned_articles": 236,
     "planned_source_words": 57137,
