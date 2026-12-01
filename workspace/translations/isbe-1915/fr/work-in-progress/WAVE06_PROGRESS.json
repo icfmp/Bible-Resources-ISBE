@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "121_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "124_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 121,
-    "complete_first_drafts": 127,
-    "remaining_undrafted": 873
+    "new_complete_drafts_on_branch": 124,
+    "complete_first_drafts": 130,
+    "remaining_undrafted": 870
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5146
+    "complete_first_drafts_across_main_and_current_branch": 5149
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 121
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 124
   },
-  "previous_translation_commit": "18062530533d35e4aa860395f12bfc39d0657793",
+  "previous_translation_commit": "ea919f17ecd2551df69d76d2cae30c0ed3aa51fa",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -46,7 +46,8 @@
     "0602-wave06-round001-055-061.json",
     "0603-wave06-round001-062-078.json",
     "0604-wave06-round001-079-104.json",
-    "0605-wave06-round001-105-121.json"
+    "0605-wave06-round001-105-121.json",
+    "0606-wave06-round001-122-124.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -283,9 +284,39 @@
       "key": "JOSHUA (1)",
       "kind": "source_witness_review",
       "detail": "The identical transliterations in source items (a) and (b) are retained."
+    },
+    {
+      "key": "JOSHUA (2)",
+      "kind": "source_witness_review",
+      "detail": "Blocks 40 and 51 condense battle timing and reconnaissance specifics; full source-witness editorial restoration required before publication."
+    },
+    {
+      "key": "JOSHUA (2)",
+      "kind": "source_witness_review",
+      "detail": "Blocks 89,93,95,96,105,112,116,129,130,135 condense specific reconnaissance, attack movements, tactical geography, sequencing or timing associated with the conquest narratives; full source-witness editorial restoration required before publication. Block 87 'Head' interpreted as a spurious OCR insertion."
+    },
+    {
+      "key": "JOSHUA (2)",
+      "kind": "source_witness_review",
+      "detail": "Blocks 146 and 148 condense attack-specific movements, equipment and actions; restore from source before publication. Block 160 OCR 'Da' interpreted as 'Dan'. Historical apologetic judgments preserved as the author's views, not editorial endorsement."
+    },
+    {
+      "key": "JOSHUA (3)",
+      "kind": "source_witness_review",
+      "detail": "Historical critical proposals, including emendations of Zechariah, retained as the author's reported opinions. The five fixed-only list entries are retained by the compiler; split bibliography across blocks 66 and 69 preserved."
+    },
+    {
+      "key": "JOSHUA, BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Blocks 28,32,34,36,37 condense attack-specific movements, methods and actions; restore from source before publication. Source outline numbering II instead of III and range Joshua 1-2 preserved. Block 13 HED interpreted as HEB; block 46 Da interpreted as Dan."
+    },
+    {
+      "key": "JOSHUA, BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Block 66 generalizes military sequencing and movements in conquest narratives; restore from source before publication. Source bibliographical spellings 'frantsaise' and 'Caster', and the claim about Levitical cities in Judah, retained. Historical critical views preserved."
     }
   ],
-  "next_action": "Resume round-001 line 122 (JOSHUA (2)).",
+  "next_action": "Resume round-001 line 125 (JOSIAH).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -330,19 +361,19 @@
         "round": "round-001",
         "range": [
           62,
-          121
+          124
         ]
       }
     ],
-    "new_articles": 60,
-    "source_words_whitespace_count": 31489,
+    "new_articles": 63,
+    "source_words_whitespace_count": 43304,
     "word_limit": 60000,
-    "source_mutable_units": 903,
-    "translated_units": 839,
-    "preserved_units": 64,
-    "source_blocks": 561,
-    "protected_keep_markers": 503,
-    "protected_structure_markers_total": 759,
+    "source_mutable_units": 1175,
+    "translated_units": 1108,
+    "preserved_units": 67,
+    "source_blocks": 736,
+    "protected_keep_markers": 665,
+    "protected_structure_markers_total": 1002,
     "editorial_approvals": 0,
     "planned_articles": 92,
     "planned_source_words": 59952,
