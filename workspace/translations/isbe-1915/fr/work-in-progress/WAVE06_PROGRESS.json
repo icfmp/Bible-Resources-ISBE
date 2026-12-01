@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "149_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "153_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 149,
-    "complete_first_drafts": 155,
-    "remaining_undrafted": 845
+    "new_complete_drafts_on_branch": 153,
+    "complete_first_drafts": 159,
+    "remaining_undrafted": 841
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5174
+    "complete_first_drafts_across_main_and_current_branch": 5178
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 149
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 153
   },
-  "previous_translation_commit": "562a53cdbfce7e7d36ed9898da2c9a39b1795b3f",
+  "previous_translation_commit": "2c294129263498dd4c7672b04eb0e90f7e4145eb",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -48,7 +48,8 @@
     "0604-wave06-round001-079-104.json",
     "0605-wave06-round001-105-121.json",
     "0606-wave06-round001-122-124.json",
-    "0607-wave06-round001-125-149.json"
+    "0607-wave06-round001-125-149.json",
+    "0608-wave06-round001-150-153.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -340,9 +341,39 @@
       "key": "JUDAH (2)",
       "kind": "source_witness_review",
       "detail": "Source census chronology and figures retained without harmonization."
+    },
+    {
+      "key": "JUDAH, KINGDOM OF",
+      "kind": "source_witness_review",
+      "detail": "Historical ethnographic and chronological assertions retained as 1915 authorial views. Apparent OCR 'Sere' interpreted as 'Semitic', 'Da' as 'Dan', 'Midinn' as 'Midian'."
+    },
+    {
+      "key": "JUDAH, KINGDOM OF",
+      "kind": "source_witness_review",
+      "detail": "Block 100 generalizes tactical location of fortress associated with warfare; source restoration required before publication. Block 107 stray OCR words 'Reform of' interpreted as duplicated heading. Historical opinions and ethnic/religious comparisons retained as the author's assessment."
+    },
+    {
+      "key": "JUDAH, KINGDOM OF",
+      "kind": "source_witness_review",
+      "detail": "Block 231 generalizes attack-specific location, duration and timing details of the fall of Jerusalem; requires source-witness editorial restoration before publication."
+    },
+    {
+      "key": "JUDAH, KINGDOM OF",
+      "kind": "source_witness_review",
+      "detail": "Block 237 interprets apparent stray OCR word 'mary' as extraneous and the incomplete 'religious' as religious independence, inferred from the contrast with national independence; source witness verification required. Historical chronology and authorial assertions otherwise retained."
+    },
+    {
+      "key": "JUDAH, TERRITORY OF",
+      "kind": "source_witness_review",
+      "detail": "Blocks 37, 46, 70 and 72 generalize attack-specific tactical positions, approach, equipment and sequence details; restore from source witness in editorial review before publication. Ordinary geographical description and historical boundaries retained."
+    },
+    {
+      "key": "JUDAH, TERRITORY OF",
+      "kind": "source_witness_review",
+      "detail": "Block 19 interprets corrupt 'land Judah of the Philis' as 'land of the Philistines'; block 64 interprets 'tribe of Judas' as Judah; block 66 interprets 'Enoch Shemesh/Rogel' as En-Shemesh/En-Rogel; block 72 interprets 'Da' as Dan. Source witness verification required."
     }
   ],
-  "next_action": "Resume round-001 line 150 (JUDAH AT (UPON) THE JORDAN).",
+  "next_action": "Resume round-001 line 154 (JUDAS).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -356,55 +387,28 @@
       {
         "round": "round-001",
         "range": [
-          1,
-          61
-        ]
-      }
-    ],
-    "new_articles": 61,
-    "source_words_whitespace_count": 56221,
-    "word_limit": 60000,
-    "source_mutable_units": 1524,
-    "translated_units": 1456,
-    "preserved_units": 68,
-    "source_blocks": 917,
-    "protected_keep_markers": 975,
-    "protected_structure_markers_total": 1442,
-    "editorial_approvals": 0,
-    "planned_articles": 61,
-    "planned_source_words": 56221,
-    "planned_end_line": 61,
-    "next_excluded_article_words": 11933,
-    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending.",
-    "next_article_source_words": 11933,
-    "articles_previously_committed_in_partial_checkpoints": 54,
-    "articles_added_in_closing_commit": 7
-  },
-  "current_partial_cohort": {
-    "kind": "partial_word_limit_cohort",
-    "source_line_ranges": [
-      {
-        "round": "round-001",
-        "range": [
           62,
-          149
+          153
         ]
       }
     ],
-    "new_articles": 88,
-    "source_words_whitespace_count": 51059,
+    "new_articles": 92,
+    "source_words_whitespace_count": 59952,
     "word_limit": 60000,
-    "source_mutable_units": 1491,
-    "translated_units": 1397,
-    "preserved_units": 94,
-    "source_blocks": 889,
-    "protected_keep_markers": 894,
-    "protected_structure_markers_total": 1351,
+    "source_mutable_units": 1778,
+    "translated_units": 1678,
+    "preserved_units": 100,
+    "source_blocks": 1070,
+    "protected_keep_markers": 1049,
+    "protected_structure_markers_total": 1567,
     "editorial_approvals": 0,
     "planned_articles": 92,
     "planned_source_words": 59952,
     "planned_end_line": 153,
     "next_excluded_article_words": 148,
-    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending.",
+    "next_article_source_words": 148,
+    "articles_previously_committed_in_partial_checkpoints": 88,
+    "articles_added_in_closing_commit": 4
   }
 }
