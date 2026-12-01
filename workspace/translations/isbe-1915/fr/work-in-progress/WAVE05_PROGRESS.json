@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave05_issue": 161,
   "previous_wave_issue": 112,
-  "status": "202_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "210_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_4001_5000": {
     "total": 1000,
     "previous_pilot_drafts": 5,
-    "new_complete_drafts_on_branch": 202,
-    "complete_first_drafts": 207,
-    "remaining_undrafted": 793
+    "new_complete_drafts_on_branch": 210,
+    "complete_first_drafts": 215,
+    "remaining_undrafted": 785
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 4232
+    "complete_first_drafts_across_main_and_current_branch": 4240
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 166–178: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 179–186: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 187–200: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 201–201: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 202–202: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 202
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 166–178: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 179–186: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 187–200: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 201–201: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 202–202: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 203–210: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 210
   },
-  "previous_translation_commit": "627d01ab0c65a8a69d044fb1bdf5fa8fee22aeee",
+  "previous_translation_commit": "bea324fcb51d4d8e61c34584144a251990cf5642",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -58,7 +58,8 @@
     "0504-wave05-round001-179-186.json",
     "0505-wave05-round001-187-200.json",
     "0506-wave05-round001-201.json",
-    "0507-wave05-round001-202.json"
+    "0507-wave05-round001-202.json",
+    "0508-wave05-round001-203-210.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -295,9 +296,19 @@
       "key": "HEBREWS, GOSPEL ACCORDING TO THE",
       "kind": "source_witness_review",
       "detail": "Historical textual-critical claims and the author's differentiation of Jewish-Christian gospels are preserved. Apparent source transcription Papins is rendered as Papias; 'latedly' as recently; date shorthand 130-50 is expanded to 130–150. 'Catholic' denotes the author's historical usage. Bibliographical transcription retained."
+    },
+    {
+      "key": "HEBRON (1)",
+      "kind": "source_witness_review",
+      "detail": "The author's period-specific demographics, ethnoreligious judgments, archaeological conjectures and botanical nomenclature are preserved as historical claims; source typo 'rounded' interpreted as 'founded'."
+    },
+    {
+      "key": "HEEL",
+      "kind": "source_witness_review",
+      "detail": "The source spelling 'Da' is interpreted as Dan, as the context makes evident; this is recorded rather than silently corrected."
     }
   ],
-  "next_action": "Resume round-001 line 203 (HEBREWS, RELIGION OF THE).",
+  "next_action": "Resume round-001 line 211 (HEGAI; HEGE).",
   "first_cohort_plan": {
     "articles": 236,
     "source_words_whitespace_count": 57137,
@@ -312,19 +323,19 @@
         "round": "round-001",
         "range": [
           1,
-          202
+          210
         ]
       }
     ],
-    "new_articles": 202,
-    "source_words_whitespace_count": 50623,
+    "new_articles": 210,
+    "source_words_whitespace_count": 52396,
     "word_limit": 60000,
-    "source_mutable_units": 2295,
-    "translated_units": 2018,
-    "preserved_units": 277,
-    "source_blocks": 1220,
-    "protected_keep_markers": 1825,
-    "protected_structure_markers_total": 2930,
+    "source_mutable_units": 2397,
+    "translated_units": 2110,
+    "preserved_units": 287,
+    "source_blocks": 1271,
+    "protected_keep_markers": 1895,
+    "protected_structure_markers_total": 3067,
     "editorial_approvals": 0,
     "planned_articles": 236,
     "planned_source_words": 57137,
