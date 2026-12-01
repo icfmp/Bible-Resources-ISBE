@@ -1,0 +1,22 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-e0f7a030ddbdb2870aa9", "language": "fr", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "07d4a9d857483e2acc90c4ff63dda1113e07b1fb3ed08efb0daf308486c141cd", "source_key": "HUSBAND", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# HUSBAND
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+huz'-band ('ish; aner): In the Hebrew household the husband and father was the chief personage of an institution which was regarded as more than a social organism, inasmuch as the family in primitive Semitic society had a distinctively religious character and significance. It was through it that the cult of the household and tribal deities was practiced and perpetuated. The house-father, by virtue of being the family head, was priest of the household, and as such, responsible for the religious life of the family and the maintenance of the family altar. As priest he offered sacrifices to the family gods, as at first, before the centralization of worship, he did to Yahweh as the tribal or national Deity. We see this reflected in the stories of Abraham, Isaac and Jacob, and in the Book of Job. This goes far to explain such records as we have in ⟦ISBE:KEEP:3:Ge 31:53⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:32:9⟧, and the exceptional reverence that was paid the paternal sepulchers (⟦ISBE:KEEP:5:1Sa 20:6⟧). Abraham was regarded as being the father of a nation. It was customary, it would seem, to assign a "father" to every known tribe and nation (⟦ISBE:KEEP:6:Ge 10⟧). So the family came to play an important and constructive part in Hebrew thought and life, forming the base upon which the social structure was built, merging gradually into the wider organism of the clan or tribe, and vitally affecting at last the political and religious life of the nation itself.
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:7 -->
+The husband from the first had supreme authority over his wife, or wives, and children. In his own domain his rule was well-nigh absolute. The wife, or wives, looked up to him as their lord (⟦ISBE:KEEP:8:Ge 18:12⟧). He was chief (compare Arabic sheik), and to dishonor him was a crime to be punished by death (⟦ISBE:KEEP:9:Ex 21:15⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:17⟧). He was permitted to divorce his wife with little reason, and divorces were all too common (⟦ISBE:KEEP:11:De 22:13⟧⟦ISBE:FIX:11:tail⟧⟦ISBE:KEEP:12:19⟧⟦ISBE:FIX:12:tail⟧⟦ISBE:KEEP:13:28⟧⟦ISBE:FIX:13:tail⟧⟦ISBE:KEEP:14:29⟧⟦ISBE:FIX:14:tail⟧⟦ISBE:KEEP:15:Isa 50:1⟧⟦ISBE:FIX:15:tail⟧⟦ISBE:KEEP:16:Jer 3:8⟧⟦ISBE:FIX:16:tail⟧⟦ISBE:KEEP:17:5:8⟧⟦ISBE:FIX:17:tail⟧⟦ISBE:KEEP:18:Mal 2:16⟧, etc.). The wife seems to have had no redress if wronged by him. Absolute faithfulness, though required of the wife, was apparently not expected or exacted of the husband, so long as he did not violate the rights of another husband. In general among Eastern people women were lightly esteemed, as in the Japhetic nations they came to be. Plato counted a state "disorganized" "where slaves are disobedient to their masters, and wives are on equality with their husbands." "Is there a human being," asks Socrates, "with whom you talk less than with your wife?" But from the first, among the Hebrews the ideal husband trained his household in the way they should go religiously, as well as instructed them in the traditions of the family, the tribe, and the nation (⟦ISBE:KEEP:19:Ge 18:19⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:Ex 12:26⟧⟦ISBE:FIX:20:tail⟧⟦ISBE:KEEP:21:13:8⟧⟦ISBE:FIX:21:tail⟧⟦ISBE:KEEP:22:De 6:7⟧, etc.). It was due to this, in part at least, that, in spite of the discords and evils incident to polygamy, the Hebrew household was nursery of virtue and piety to an unusual degree, and became a genuine anticipation of the ideal realized later in the Christian home (⟦ISBE:KEEP:23:1Co 7:2 ff;⟧⟦ISBE:KEEP:24:Eph 5:25⟧⟦ISBE:FIX:24:tail⟧⟦ISBE:KEEP:25:1Pe 3:7⟧⟦ISBE:FIX:25:tail⟧
+<!-- ISBE-END:7 -->
+
+<!-- ISBE-BLOCK:26 -->
+Used figuratively of the relation (1) between Yahweh and His people (⟦ISBE:KEEP:27:Isa 54:5⟧⟦ISBE:FIX:27:tail⟧⟦ISBE:KEEP:28:Jer 3:14⟧⟦ISBE:FIX:28:tail⟧⟦ISBE:KEEP:29:Ho 2:19⟧ f); (2) between Christ and His church (⟦ISBE:KEEP:30:Mt 9:15⟧⟦ISBE:FIX:30:tail⟧⟦ISBE:KEEP:31:2Co 11:2⟧⟦ISBE:FIX:31:tail⟧⟦ISBE:KEEP:32:Eph 5:25⟧⟦ISBE:FIX:32:tail⟧⟦ISBE:KEEP:33:Re 19:7⟧⟦ISBE:FIX:33:tail⟧⟦ISBE:KEEP:34:21:2⟧⟦ISBE:FIX:34:tail⟧
+<!-- ISBE-END:26 -->
+
+<!-- ISBE-BLOCK:35 -->
+George B. Eager
+<!-- ISBE-END:35 -->
+
