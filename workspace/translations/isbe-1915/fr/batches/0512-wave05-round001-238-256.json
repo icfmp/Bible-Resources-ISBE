@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "HELM",
+      "article_id": "isbe-bc6168d4965136a45797",
+      "source_article_sha256": "719e155cce7cf03a7c24fda3e02814faaa6f920dc3d78f6b5cb78e50de18964d",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELM",
+          "target": "GOUVERNAIL",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "helm.",
+          "target": "helm.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "SHIPS AND BOATS",
+          "target": "NAVIRES ET BATEAUX",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HELMET",
+      "article_id": "isbe-a31f6dfa0d650d793940",
+      "source_article_sha256": "68638a43ae665cb669f845d77996977bf4845481ee7b917cf1558b480e828a92",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELMET",
+          "target": "CASQUE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hel'-met.",
+          "target": "hel'-met.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ARMS, ARMOR.",
+          "target": "Voir ARMES, ARMURE.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HELON",
+      "article_id": "isbe-35aa8f5b4163e7537d95",
+      "source_article_sha256": "0e6b5b8b1cc6bfef678efe553dcd700facdefe6c81ed7100a10790815f96ee15",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELON",
+          "target": "HÉLON",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hel'-on (chelon, \"valorous\"; the Septuagint's Codex Vaticanus, Chailon): The father of Eliab, the prince of the tribe of Zebulun (",
+          "target": "hel'-on (chelon, « valeureux » ; Codex Vaticanus de la Septante : Chailon) : père d'Éliab, chef de la tribu de Zabulon (",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HELP",
+      "article_id": "isbe-37a6760fa43caf5b1ea0",
+      "source_article_sha256": "fb2cf86a968bd0c8bcde37f83e83dffddb86b450fb446edb927b44ed783fdd0b",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELP",
+          "target": "AIDE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "With the sense of that which brings aid, support, or deliverance, \"help\" (noun and vb.) represents a large variety of words in Hebrew and Greek (noun 7, verb 16). A principal Hebrew word is `azar, \"to help,\" with the corresponding nouns `ezer, `ezrah; a chief Greek word is boetheo (",
+          "target": "Au sens de ce qui apporte secours, soutien ou délivrance, « help » (nom et verbe) représente une grande variété de mots en hébreu et en grec (7 noms, 16 verbes). L'un des principaux mots hébreux est `azar, « aider », avec les noms correspondants `ezer, `ezrah ; l'un des principaux mots grecs est boetheo (",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": ", etc.). True help is to be sought for in Yahweh, in whom, in the Old Testament, the believer is constantly exhorted to trust, with the renouncing of all other confidences (",
+          "target": ", etc.). C'est auprès de Yahweh qu'il faut chercher le véritable secours ; dans l'Ancien Testament, le croyant est constamment exhorté à se confier en lui, en renonçant à tout autre appui (",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "tail",
+          "source": ", etc.). In ",
+          "target": ", etc.). En ",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "tail",
+          "source": " it is said, \"the Spirit also helpeth our infirmity,\" the verb here (sunantilambanetai) having the striking meaning of to \"take hold along with one.\" In the story of Eden, Eve is spoken of as \"a help meet\" for Adam (",
+          "target": " , il est dit : « l'Esprit aussi vient en aide à notre faiblesse » ; le verbe employé ici (sunantilambanetai) a le sens remarquable de « saisir avec quelqu'un ». Dans le récit de l'Éden, Ève est présentée comme une « aide qui lui corresponde » (a help meet) pour Adam (",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": "). The idea in \"meet\" is not so much \"suitability,\" though that is implied, as likeness, correspondence in nature (Vulgate, similem sibi). One like himself, as taken from him, the woman would be an aid and companion to the man in his tasks.",
+          "target": "). L'idée exprimée par « meet » n'est pas tant celle d'une convenance, bien qu'elle soit impliquée, que celle d'une ressemblance, d'une correspondance de nature (Vulgate : similem sibi). Semblable à lui, puisque tirée de lui, la femme serait une aide et une compagne pour l'homme dans ses tâches.",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "text",
+          "source": "James Orr",
+          "target": "James Orr",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        }
+      ]
+    },
+    {
+      "source_key": "HELPMEET",
+      "article_id": "isbe-7dde8184404c5cd82d88",
+      "source_article_sha256": "d3fe9b5d1aef77aa2df8025282a6444af75496e17b7d417f82bd3eb1aa7b493a",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELPMEET",
+          "target": "AIDE QUI CORRESPOND",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "help'-met.",
+          "target": "help'-met.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "HELP",
+          "target": "AIDE",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HELPS (1)",
+      "article_id": "isbe-6d09a5e360eb754ba71b",
+      "source_article_sha256": "7bda596ebedad6ad7f8b9469691f918fba7a8ca3027bf7dd61e40eeeeca2d97d",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELPS (1)",
+          "target": "SECOURS (1)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(antilempseis, ",
+          "target": "(antilempseis, ",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "): In classical Greek the word antilempsis means \"remuneration,\" the hold one has on something, then perception, apprehension. But in Biblical Greek it has an altruistic meaning. Thus, it is used in the Septuagint, both in the Old Testament Scriptures and in the Apocrypha (",
+          "target": ") : en grec classique, le mot antilempsis signifie « rémunération », la prise que l'on a sur quelque chose, puis perception, compréhension. Mais en grec biblique, il a un sens altruiste. Ainsi, il est employé dans la Septante, tant dans les Écritures de l'Ancien Testament que dans les apocryphes (",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": ", /APC 1Esdras 8:27; 2Macc 15:7). Thus, we obtain a clue to its meaning in our text, where it has been usually understood as referring to the deacons, the following word kuberneseis, translated \"governments,\" being explained as referring to the presbyters.",
+          "target": ", /APC 1Esdras 8:27 ; 2Macc 15:7). Nous obtenons ainsi un indice de son sens dans notre texte, où on l'a généralement compris comme désignant les diacres, le mot suivant, kuberneseis, traduit par « governments » (gouvernements), étant interprété comme désignant les anciens.",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "Henry E. Dosker",
+          "target": "Henry E. Dosker",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        }
+      ]
+    },
+    {
+      "source_key": "HELPS (2)",
+      "article_id": "isbe-c27f109f6fba1b8ed979",
+      "source_article_sha256": "b959cecc9d10e97672dcc1e12cc1c3e543bf65bd6cec70a721307f6b81310474",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELPS (2)",
+          "target": "SECOURS (2)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(boetheiai, ",
+          "target": "(boetheiai, ",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "See SHIPS AND BOATS, III, 2.",
+          "target": "Voir NAVIRES ET BATEAUX, III, 2.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HELVE",
+      "article_id": "isbe-51880ede3fa57365a1bd",
+      "source_article_sha256": "9fc6af30bcb1cf743d89d7a2f9eceab4688baf5fab644dff34b3c0f174c4f04b",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HELVE",
+          "target": "MANCHE DE HACHE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "helv (`ets \"wood,\" \"tree\"): The handle or wooden part of an ax. \"The head (margin \"iron\") slippeth from the helve\" (margin \"tree,\" ",
+          "target": "helv (`ets, « bois », « arbre ») : manche ou partie en bois d'une hache. « La tête (en marge, “fer”) se détache du manche » (en marge, « arbre », ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "). The marginal reading suggests that \"the ax is supposed to glance off the tree it is working on.\"",
+          "target": "). La lecture marginale suggère que « la hache est censée ricocher sur l'arbre qu'elle entaille ».",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HEM",
+      "article_id": "isbe-c812c8014a2476fb3067",
+      "source_article_sha256": "72c3b5daa97bde0c59aa4c429382a86a5fa307fb7e272666786ea7f1c8de0b5f",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEM",
+          "target": "BORD DU VÊTEMENT",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(kraspedon): The classic instance of the use of \"hem\" in the New Testament is ",
+          "target": "(kraspedon) : l'exemple classique de l'emploi de « hem » dans le Nouveau Testament se trouve en ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " the King James Version (compare ",
+          "target": " dans la King James Version (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "), where the woman \"touched the hem of his (Christ's) garment.\" The reference is to the fringe or tassel with its traditional blue thread which the faithful Israelite was directed to wear on the corners of the outer garment (",
+          "target": "), où la femme « toucha le bord de son vêtement (celui de Christ) ». Il s'agit de la frange ou du gland, avec son fil bleu traditionnel, que l'Israélite fidèle devait porter aux coins de son vêtement de dessus (",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": "). Great importance came to be attached to it, the ostentatious Pharisees making it very broad or large (",
+          "target": "). On finit par y attacher une grande importance, les pharisiens ostentatoires les faisant très larges ou très grands (",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "tail",
+          "source": "). Here the woman clearly thought there might be peculiar virtue in touching the tassel or fringe of Jesus' garment. Elsewhere the word is rendered ",
+          "target": "). Ici, la femme pensait manifestement qu'il pouvait y avoir une vertu particulière à toucher le gland ou la frange du vêtement de Jésus. Ailleurs, le mot est rendu par ",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "BORDER",
+          "target": "BORDURE",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "tail",
+          "source": " (which see).",
+          "target": " (voir cet article).",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "See also ",
+          "target": "Voir aussi ",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "DRESS",
+          "target": "VÊTEMENTS",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "text",
+          "source": "FRINGES",
+          "target": "FRANGES",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "text",
+          "source": "George B. Eager",
+          "target": "George B. Eager",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        }
+      ]
+    },
+    {
+      "source_key": "HEMAM",
+      "article_id": "isbe-672b85001e9011d66670",
+      "source_article_sha256": "273e43ebc1ad545b7402324a6e258e93e9f003019ac5e2aa6a942257fc28f94e",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEMAM",
+          "target": "HÉMAM",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "he'-mam (",
+          "target": "he'-mam (",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " the King James Version and the English Revised Version).",
+          "target": " dans la King James Version et l'English Revised Version).",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "HEMAN",
+          "target": "HÉMAN",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "HOMAM",
+          "target": "HOMAM",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        }
+      ]
+    },
+    {
+      "source_key": "HEMAN",
+      "article_id": "isbe-f66a3e4a5be868f619a6",
+      "source_article_sha256": "9ace2a6305702cca3135a2d59870ad3a466e861bd577fcdf764be7e0a51a2c54",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEMAN",
+          "target": "HÉMAN",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "he'-man (heman, \"faithful\"): The name of two men in the Old Testament.",
+          "target": "he'-man (heman, « fidèle ») : nom de deux hommes dans l'Ancien Testament.",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "(1) A musician and seer, a Levite, son of Joe and grandson of the prophet Samuel; of the family of the Kohathites (",
+          "target": "(1) Un musicien et voyant, Lévite, fils de Joe et petit-fils du prophète Samuel, de la famille des Kehathites (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "), appointed by David as one of the leaders of the temple-singing (",
+          "target": "), désigné par David comme l'un des chefs du chant du temple (",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": "). He had 14 sons (and 3 daughters) who assisted their father in the chorus. Heman seems also to have been a man of spiritual power; is called \"the king's seer in matters of God\" (",
+          "target": "). Il avait quatorze fils (et trois filles) qui assistaient leur père dans le chœur. Héman semble avoir été également un homme doué de puissance spirituelle ; il est appelé « le voyant du roi dans les affaires de Dieu » (",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "(2) One of the noted wise men prior to, or about, the time of Solomon. He was one of the three sons of Mahol (",
+          "target": "(2) L'un des sages renommés antérieurs à Salomon ou de son époque. Il était l'un des trois fils de Mahol (",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "tail",
+          "source": ")); also called a son of Zerah (",
+          "target": ")) ; il est également appelé fils de Zérach (",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "tail",
+          "source": " is inscribed to Heman the Ezrahite, who is probably to be identified with the second son of Zerah.",
+          "target": " porte une inscription qui l'attribue à Héman l'Ezrachite, qu'il faut probablement identifier au deuxième fils de Zérach.",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "text",
+          "source": "Edward Babgy Pollard",
+          "target": "Edward Babgy Pollard",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        }
+      ]
+    },
+    {
+      "source_key": "HEMATH",
+      "article_id": "isbe-c09b5abed4e09896dbe1",
+      "source_article_sha256": "af19280d72eb88ef52c5b40e3d98f35ad6b6c3d39f7e7ab3caca02eeefaad541",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEMATH",
+          "target": "HÉMATH",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "he'-math.",
+          "target": "he'-math.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See HAMMATH (",
+          "target": "Voir HAMMATH (",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HEMDAN",
+      "article_id": "isbe-37d611bf975263633981",
+      "source_article_sha256": "98bda080f96604d4c1114d04b551505613ff5a1cab020259dfbb3dd86a7576cc",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEMDAN",
+          "target": "HEMDAN",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hem'dan (חֶמְדָּן, hemdān, “pleasant”): A descendant of Seir, the Horite (Gen 36 26). Wrongly trᵈ “Amram” by AV in 1 Ch 1 41 (RV “Hamran”), where the transcribers made an error in one vowel and one consonant, writing hamrān (חַמְרָן), instead of hemdān (חֶמְדָּן).",
+          "target": "hem'dan (חֶמְדָּן, hemdān, « agréable ») : descendant de Séir, le Horien (Gen 36 26). Traduit à tort par « Amram » dans l'Authorized Version en 1 Ch 1 41 (Revised Version : « Hamran »), où les copistes ont commis une erreur sur une voyelle et une consonne, écrivant hamrān (חַמְרָן) au lieu de hemdān (חֶמְדָּן).",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HEMLOCK",
+      "article_id": "isbe-0c676db9bedd7a5b843e",
+      "source_article_sha256": "88f6277870dba1c333f489f8551f2da31ceb0338dbbd557cf966ffb982af6670",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEMLOCK",
+          "target": "CIGUË",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hem'-lock.",
+          "target": "hem'-lock.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "GALL",
+          "target": "FIEL",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HEN (1)",
+      "article_id": "isbe-d8b0d35715ef57a2e337",
+      "source_article_sha256": "5808f20bf010fd05e83e5a74d51fa2d65cbd5b5827da26010259dc922e271832",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEN (1)",
+          "target": "HEN (1)",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hen (chen, \"favor\"). In ",
+          "target": "hen (chen, « faveur »). En ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": ", English Versions of the Bible reads, \"And the crowns shall be to Helem .... and to Hen the son of Zephaniah.\" But as this person is called Josiah in ",
+          "target": ", les versions anglaises de la Bible donnent : « Et les couronnes seront pour Hélem ... et pour Hen, fils de Sophonie. » Mais comme cette personne est appelée Josias en ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": ", the Revised Version, margin \"and for the kindness of the son of Zephaniah\" is probably right, but the text is uncertain.",
+          "target": ", la lecture marginale de la Revised Version, « et pour la bonté du fils de Sophonie », est probablement juste ; toutefois, le texte est incertain.",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "JOSIAH",
+          "target": "JOSIAS",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HEN (2)",
+      "article_id": "isbe-155d5b545aa8ca97b28f",
+      "source_article_sha256": "44f9a805ebf94a79c7e1c957abb3e9ba0ca675635fe6d0c5081b8e815b404a67",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HEN (2)",
+          "target": "POULE (2)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(ornis): Mentioned in the accounts of the different disciples in describing the work of Jesus (",
+          "target": "(ornis) : mentionnée dans les récits des différents disciples lorsqu'ils décrivent l'œuvre de Jésus (",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HENA",
+      "article_id": "isbe-c77a09610c2ad3beb70d",
+      "source_article_sha256": "6960a0a5bab347c219b3455e522edc2d6873eca2b31c37c8f31f9080c0e47eb1",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HENA",
+          "target": "HÉNA",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "he'-na (hena`; Ana): Named in ",
+          "target": "he'-na (hena` ; Ana) : mentionnée en ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": ", as one of the cities destroyed by Sennacherib along with Sepharvaim. It does not appear in a similar connection in 17:24. The text is probably corrupt. No reasonable identification has been proposed. Cheyne (Encyclopaedia Biblica, under the word) says of the phrase \"Hena and Ivah\" that \"underlying this is a witty editorial suggestion that the existence of cities called h-n-` and `-w-h respectively has passed out of mind (compare ",
+          "target": ", comme l'une des villes détruites par Sanchérib avec Sepharvaïm. Elle ne figure pas dans un contexte semblable en 17:24. Le texte est probablement corrompu. Aucune identification raisonnable n'a été proposée. Cheyne (Encyclopaedia Biblica, à ce mot) dit de l'expression « Héna et Ivva » que « sous celle-ci se cache une spirituelle suggestion du rédacteur, selon laquelle l'existence de villes appelées respectivement h-n-` et `-w-h est sortie des mémoires (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": " (7)), for hena` we`iwwah, clearly means `he has driven away and overturned' (so Targum, Symmachus).\" He would drop out h-n-`. Hommel (Expositors Times, IX, 330) thinks that here we have divine names; Hena standing for the Arabic star-name al-han`a, and Ivvah for al-`awwa'u.",
+          "target": " (7)), car hena` we`iwwah signifie clairement “il a chassé et renversé” (ainsi le Targum, Symmaque) ». Il supprimerait h-n-`. Hommel (Expositors Times, IX, 330) pense qu'il s'agit ici de noms divins, Héna représentant le nom arabe d'étoile al-han`a, et Ivva, al-`awwa'u.",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "IVAH",
+          "target": "IVVA",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "W. Ewing",
+          "target": "W. Ewing",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        }
+      ]
+    },
+    {
+      "source_key": "HENADAD",
+      "article_id": "isbe-627b88a94be03277278d",
+      "source_article_sha256": "f12272dc03526c0fb82ca1bed85fba5e5bdeabe1b1491ecfb968b6d6e432d922",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HENADAD",
+          "target": "HÉNADAD",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hen'-a-dad (chenadhadh, \"favor of Hadad\"; Septuagint Henaad; Henadad; Henadab; Henalab (",
+          "target": "hen'-a-dad (chenadhadh, « faveur de Hadad » ; Septante : Henaad ; Henadad ; Henadab ; Henalab (",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": ")): One of the heads of the Levites in the post-exilic community.",
+          "target": ")) : l'un des chefs des Lévites dans la communauté postexilique.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HENNA",
+      "article_id": "isbe-b4196af00f19140a76ad",
+      "source_article_sha256": "0ad409e7135af1e1b345e5ea7596c821154effa2ef957a98b5c6ad517f3dc509",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HENNA",
+          "target": "HENNÉ",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hen'-a (",
+          "target": "hen'-a (",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation, author signature or lexical citation."
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "): An aromatic plant.",
+          "target": ") : plante aromatique.",
+          "action": "translate"
+        }
+      ]
+    }
+  ]
+}
