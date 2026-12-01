@@ -2,20 +2,20 @@
   "schema_version": 1,
   "kind": "french_isbe_source_template_staging_request",
   "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
-  "roster": "workspace/translations/isbe-1915/fr/worklists/wave-02/4001-5000.json",
-  "output": "workspace/translations/isbe-1915/fr/source-queue/wave-05/round-001",
+  "roster": "workspace/translations/isbe-1915/fr/worklists/wave-02/5001-6000.json",
+  "output": "workspace/translations/isbe-1915/fr/source-queue/wave-06/round-001",
   "limit": 1000,
   "translation_language": "fr",
   "publication_permitted": false,
   "editorial_approvals": 0,
-  "notes": "Stage all pending canonical lot 5 articles in one source-locked queue; preserve existing pilot drafts.",
+  "notes": "Stage all pending canonical lot 6 articles in one source-locked queue; preserve existing pilot drafts.",
   "reserve_queues": [],
   "new_lot": {
-    "start": 4001,
-    "end": 5000,
+    "start": 5001,
+    "end": 6000,
     "wave": 2,
-    "lot": 5,
-    "issue": 161,
-    "previous_issue": 112
+    "lot": 6,
+    "issue": 162,
+    "previous_issue": 161
   }
 }
