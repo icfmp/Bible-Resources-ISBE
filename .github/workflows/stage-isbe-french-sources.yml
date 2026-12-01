@@ -54,6 +54,10 @@ jobs:
           assert 1 <= config['limit'] <= 1000
           # Existing queues may receive a verified compact export only.
           patch_files=[Path('workspace/pilots/isbe-1915-fr/draft-patches.json'),*sorted((root/'batches').glob('*.json'))]
+          source=Path('sources/cleaned/encyclopedias/en/isbe-1915/ISBE.xml')
+          if 'new_lot' in config:
+              from scripts.initialize_translation_lot import initialize_roster, initialize_progress
+              initialize_roster(root, source, config)
           reserved=[]
           for queue_path in config.get('reserve_queues', []):
               queue=Path(queue_path)
@@ -91,16 +95,19 @@ jobs:
           assert not compact.exists() or compact.read_bytes()==data, 'Existing compact source differs'
           compact.write_bytes(data)
           print('SOURCE_LOCKED_JSONL_ARTICLES:',len(records))
+          if 'new_lot' in config:
+              import os
+              initialize_progress(root, source, config, manifest, records, patch_files, os.environ['GITHUB_SHA'])
           PY
       - name: Commit only original English translation input without PR
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add workspace/translations/isbe-1915/fr/source-queue/
+          git add workspace/translations/isbe-1915/fr/source-queue/ workspace/translations/isbe-1915/fr/worklists/ workspace/translations/isbe-1915/fr/work-in-progress/
           if git diff --cached --quiet; then
             echo "No new source queue content to commit"
           else
-            git commit -m "chore(fr): stage source-locked wave-02 English articles"
+            git commit -m "chore(fr): stage source-locked English articles"
             git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
           fi
