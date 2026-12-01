@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "61_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "78_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 61,
-    "complete_first_drafts": 67,
-    "remaining_undrafted": 933
+    "new_complete_drafts_on_branch": 78,
+    "complete_first_drafts": 84,
+    "remaining_undrafted": 916
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5086
+    "complete_first_drafts_across_main_and_current_branch": 5103
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 61
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 78
   },
-  "previous_translation_commit": "f42b92f480acddb04a2716b75be0973c5ab404fe",
+  "previous_translation_commit": "76e1268f7c50f44bf38f1961633976f2fea81855",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -43,7 +43,8 @@
   },
   "batch_files": [
     "0601-wave06-round001-001-054.json",
-    "0602-wave06-round001-055-061.json"
+    "0602-wave06-round001-055-061.json",
+    "0603-wave06-round001-062-078.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -185,9 +186,44 @@
       "key": "JOHN, THE APOSTLE",
       "kind": "source_witness_review",
       "detail": "Historical conjectures on family relationships, chronology, authorship, martyrdom and Ephesian traditions retained; source Mark 10:35 reference for the mother's request retained; historical anti-Jewish formulations preserved as the author's wording, not endorsed."
+    },
+    {
+      "key": "JOHN, THE EPISTLES OF",
+      "kind": "source_witness_review",
+      "detail": "Block 80 apparent OCR 'car' interpreted as 'ear'. Historical theological positions preserved."
+    },
+    {
+      "key": "JOHN, THE EPISTLES OF",
+      "kind": "source_witness_review",
+      "detail": "Block 105 anomalous source Joh 5:6 anchor retained. Historical accounts of Gnosticism and Cerinthus preserved as the author's assessment."
+    },
+    {
+      "key": "JOHN, THE EPISTLES OF",
+      "kind": "source_witness_review",
+      "detail": "Block 192 source reference 1Joh 3:23,14 b and block 264 split '1 Joh 4:3' anchor retained; historical interpretation and attribution preserved."
+    },
+    {
+      "key": "JOHN, THE EPISTLES OF",
+      "kind": "source_witness_review",
+      "detail": "Source 'lauein' transliteration retained; several split 1 Joh anchors preserved; source mentions italicized terms but no corresponding markers occur in block 283. Historical critical assessments retained."
+    },
+    {
+      "key": "JOHN, THE EPISTLES OF",
+      "kind": "source_witness_review",
+      "detail": "Block 306 bibliographic OCR spellings 'Harhack' and 'Geschichte clef' retained; block 312 missing sentence separator interpreted contextually; block 316 'rounded' interpreted as 'founded'; split book-number references preserved. Hypotheses about Electa and the Presbyter retained as historical views."
+    },
+    {
+      "key": "JONAH",
+      "kind": "source_witness_review",
+      "detail": "Historical chronology, interpretation of Jonah and polemical positions retained."
+    },
+    {
+      "key": "JONAH, THE BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Block 28 OCR 'clements' interpreted as 'elements'; source chapter/verse references and historical-critical opinions retained."
     }
   ],
-  "next_action": "Resume round-001 line 62 (JOHN, THE EPISTLES OF).",
+  "next_action": "Resume round-001 line 79 (JONAM).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -224,5 +260,32 @@
     "next_article_source_words": 11933,
     "articles_previously_committed_in_partial_checkpoints": 54,
     "articles_added_in_closing_commit": 7
+  },
+  "current_partial_cohort": {
+    "kind": "partial_word_limit_cohort",
+    "source_line_ranges": [
+      {
+        "round": "round-001",
+        "range": [
+          62,
+          78
+        ]
+      }
+    ],
+    "new_articles": 17,
+    "source_words_whitespace_count": 15341,
+    "word_limit": 60000,
+    "source_mutable_units": 397,
+    "translated_units": 379,
+    "preserved_units": 18,
+    "source_blocks": 234,
+    "protected_keep_markers": 244,
+    "protected_structure_markers_total": 349,
+    "editorial_approvals": 0,
+    "planned_articles": 92,
+    "planned_source_words": 59952,
+    "planned_end_line": 153,
+    "next_excluded_article_words": 148,
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
   }
 }
