@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "HORSE",
+      "article_id": "isbe-d3b67440bad59bb60d18",
+      "source_article_sha256": "3d06e1f536c177f2625e0c5577ef5bd3b3aff1e7599aa9634ec55ed4e39d8a85",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSE",
+          "target": "CHEVAL",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hors:",
+          "target": "hors:",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "1. Names:",
+          "target": "1. Noms :",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "The common names are  (1) cuc, and",
+          "target": "Les noms courants sont (1) cuc, et",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "(2) hippos.",
+          "target": "(2) hippos.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 6,
+          "part": "text",
+          "source": "(3) The word parash, \"horseman,\" occurs often, and in several cases is translated \"horse\" or \"warhorse\" (",
+          "target": "(3) Le mot parash, « cavalier », apparaît souvent et, dans plusieurs cas, est traduit par « cheval » ou « cheval de guerre » (",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "tail",
+          "source": " the Revised Version, margin); also in ",
+          "target": " dans la marge de la Revised Version) ; également en ",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "tail",
+          "source": ", where the \"horsemen\" of English Versions of the Bible is ba`ale ha-parashim, \"owners of horses\"; compare Arabic faris, \"horseman,\" and faras, \"horse\".",
+          "target": ", où les « cavaliers » des versions anglaises de la Bible correspondent à ba`ale ha-parashim, « propriétaires de chevaux » ; comparer l'arabe faris, « cavalier », et faras, « cheval ».",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "text",
+          "source": "(4) The feminine form cucah, occurs in ",
+          "target": "(4) La forme féminine cucah apparaît en ",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "tail",
+          "source": ", and is rendered as follows: Septuagint he hippos; Vulgate (Jerome's Latin Bible, 390-405 A.D.) equitatum; the King James Version \"company of horses,\" the Revised Version (British and American) \"steed.\" It is not clear why English Versions of the Bible does not have \"mare.\"",
+          "target": ", et est rendue comme suit : Septante he hippos ; Vulgate (Bible latine de Jérôme, 390-405 apr. J.-C.) equitatum ; King James Version « company of horses » (troupe de chevaux), Revised Version (britannique et américaine) « steed » (coursier). On ne voit pas clairement pourquoi les versions anglaises de la Bible ne donnent pas « mare » (jument).",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "text",
+          "source": "(5) The word 'abbirim, \"strong ones,\" is used for horses in ",
+          "target": "(5) Le mot 'abbirim, « les forts », est employé pour les chevaux en ",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "tail",
+          "source": " (the King James Version \"bulls\"). In ",
+          "target": " (King James Version : « taureaux »). En ",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "tail",
+          "source": " the same word is translated \"strong bulls\" (of Bashan).",
+          "target": " , le même mot est traduit par « taureaux puissants » (de Basan).",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "text",
+          "source": "(6) For [~rekhesh (compare Arabic rakad, \"to run\"), in ",
+          "target": "(6) Pour [~rekhesh (comparer l'arabe rakad, « courir »), en ",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "tail",
+          "source": ", the Revised Version (British and American) has \"swift steeds,\" while the King James Version gives \"dromedaries\" in 1Ki and \"mules\" in Est.",
+          "target": ", la Revised Version (britannique et américaine) donne « coursiers rapides », tandis que la King James Version donne « dromadaires » dans 1 Rois et « mulets » dans Esther.",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "text",
+          "source": "(7) For kirkaroth (",
+          "target": "(7) Pour kirkaroth (",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "tail",
+          "source": "), the King James Version and the English Revised Version have \"swift beasts\"; the English Revised Version margin and the American Standard Revised Version \"dromedaries\"; Septuagint skiddia, perhaps \"covered carriages.\" In ",
+          "target": "), la King James Version et l'English Revised Version donnent « bêtes rapides » ; la marge de l'English Revised Version et l'American Standard Revised Version « dromadaires » ; Septante skiddia, peut-être « voitures couvertes ». En ",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "tail",
+          "source": " we find the doubtful words",
+          "target": " , nous trouvons les mots de sens incertain",
+          "action": "translate"
+        },
+        {
+          "node": 28,
+          "part": "text",
+          "source": "(8) 'achashteranim, and",
+          "target": "(8) 'achashteranim, et",
+          "action": "translate"
+        },
+        {
+          "node": 29,
+          "part": "text",
+          "source": "(9) bene ha-rammakim, which have been variously translated. the King James Version has respectively \"camels\" and \"young dromedaries,\" the Revised Version (British and American) \"used in the king's service\" and \"bred of the stud,\" the Revised Version margin \"mules\" and \"young dromedaries.\"",
+          "target": "(9) bene ha-rammakim, qui ont reçu diverses traductions. La King James Version donne respectivement « chameaux » et « jeunes dromadaires », la Revised Version (britannique et américaine) « employés au service du roi » et « issus du haras », la marge de la Revised Version « mulets » et « jeunes dromadaires ».",
+          "action": "translate"
+        },
+        {
+          "node": 30,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 31,
+          "part": "text",
+          "source": "CAMEL",
+          "target": "CHAMEAU",
+          "action": "translate"
+        },
+        {
+          "node": 32,
+          "part": "text",
+          "source": "2. Origin:",
+          "target": "2. Origine :",
+          "action": "translate"
+        },
+        {
+          "node": 33,
+          "part": "text",
+          "source": "The Hebrew and Egyptian names for the horse are alike akin to the Assyrian. The Jews may have obtained horses from Egypt (",
+          "target": "Les noms hébreu et égyptien du cheval sont tous deux apparentés au nom assyrien. Les Juifs ont peut-être obtenu leurs chevaux d'Égypte (",
+          "action": "translate"
+        },
+        {
+          "node": 34,
+          "part": "tail",
+          "source": "), but the Canaanites before them had horses (",
+          "target": "), mais les Cananéens avaient des chevaux avant eux (",
+          "action": "translate"
+        },
+        {
+          "node": 35,
+          "part": "tail",
+          "source": "), and in looking toward the Northeast for the origin of the horse, philologists are in agreement with zoologists who consider that the plains of Central Asia, and also of Europe, were the original home of the horse. At least one species of wild horse is still found in Central Asia.",
+          "target": "), et en recherchant vers le nord-est l'origine du cheval, les philologues s'accordent avec les zoologistes qui considèrent les plaines d'Asie centrale, ainsi que celles d'Europe, comme le berceau du cheval. Au moins une espèce de cheval sauvage se trouve encore en Asie centrale.",
+          "action": "translate"
+        },
+        {
+          "node": 36,
+          "part": "text",
+          "source": "3. Uses:",
+          "target": "3. Usages :",
+          "action": "translate"
+        },
+        {
+          "node": 37,
+          "part": "text",
+          "source": "The horses of the Bible are almost exclusively war-horses, or at least the property of kings and not of the common people. A doubtful reference to the use of horses in threshing grain is found in ",
+          "target": "Les chevaux de la Bible sont presque exclusivement des chevaux de guerre, ou du moins la propriété des rois et non du peuple. On trouve en ",
+          "action": "translate"
+        },
+        {
+          "node": 38,
+          "part": "tail",
+          "source": ". Horses are among the property which the Egyptians gave to Joseph in exchange for grain (",
+          "target": " une allusion incertaine à l'emploi des chevaux pour battre le grain. Les chevaux figurent parmi les biens que les Égyptiens donnèrent à Joseph en échange de grain (",
+          "action": "translate"
+        },
+        {
+          "node": 39,
+          "part": "tail",
+          "source": "). In ",
+          "target": "). En ",
+          "action": "translate"
+        },
+        {
+          "node": 40,
+          "part": "tail",
+          "source": " it is enjoined that the king \"shall not multiply horses to himself, nor cause the people to return to Egypt, to the end that he may multiply horses.\" This and other injunctions failed to prevent the Jews from borrowing from the neighboring civilizations their customs, idolatries, and vices. Solomon's horses are enumerated in ",
+          "target": " , il est prescrit que le roi « ne multipliera pas pour lui les chevaux et ne fera pas retourner le peuple en Égypte afin de multiplier les chevaux ». Cette prescription et d'autres n'empêchèrent pas les Juifs d'emprunter aux civilisations voisines leurs coutumes, leurs idolâtries et leurs vices. Les chevaux de Salomon sont dénombrés en ",
+          "action": "translate"
+        },
+        {
+          "node": 41,
+          "part": "tail",
+          "source": ", and the se`irim and tebhen of ",
+          "target": ", et les se`irim et tebhen de ",
+          "action": "translate"
+        },
+        {
+          "node": 42,
+          "part": "tail",
+          "source": " (5:8) are identical with the sha`ir (\"barley\") and tibn (\"straw\") with which the arab feeds his horse today. In war, horses were ridden and were driven in chariots (",
+          "target": " (5:8) sont identiques au sha`ir (« orge ») et au tibn (« paille ») dont l'Arabe nourrit aujourd'hui son cheval. À la guerre, les chevaux étaient montés et attelés aux chars (",
+          "action": "translate"
+        },
+        {
+          "node": 45,
+          "part": "tail",
+          "source": ", etc.).",
+          "target": ", etc.).",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 46,
+          "part": "text",
+          "source": "4. Figurative and Descriptive:",
+          "target": "4. Emplois figurés et descriptifs :",
+          "action": "translate"
+        },
+        {
+          "node": 47,
+          "part": "text",
+          "source": "The horse is referred to figuratively chiefly in Zechariah and Revelation. A chariot and horses of fire take Elijah up to heaven (",
+          "target": "Il est question du cheval au sens figuré principalement dans Zacharie et l'Apocalypse. Un char et des chevaux de feu emportent Élie au ciel (",
+          "action": "translate"
+        },
+        {
+          "node": 48,
+          "part": "tail",
+          "source": " f). In ",
+          "target": " et suiv.). En ",
+          "action": "translate"
+        },
+        {
+          "node": 50,
+          "part": "tail",
+          "source": "; and 76:6, the great strength of the horse is recalled as a reminder of the greater strength of God. In ",
+          "target": " et 76:6, la grande force du cheval est rappelée pour faire penser à la force supérieure de Dieu. En ",
+          "action": "translate"
+        },
+        {
+          "node": 51,
+          "part": "tail",
+          "source": ", the small bridle by which the horse can be managed is compared to the tongue (compare ",
+          "target": ", le petit mors par lequel on peut conduire le cheval est comparé à la langue (comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 52,
+          "part": "tail",
+          "source": "). In ",
+          "target": "). En ",
+          "action": "translate"
+        },
+        {
+          "node": 53,
+          "part": "tail",
+          "source": " we have a magnificent description of a spirited war-horse.",
+          "target": " , nous avons une magnifique description d'un fougueux cheval de guerre.",
+          "action": "translate"
+        },
+        {
+          "node": 54,
+          "part": "text",
+          "source": "Alfred Ely Day",
+          "target": "Alfred Ely Day",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "HORSE GATE",
+      "article_id": "isbe-5e799ecf7209ff565e90",
+      "source_article_sha256": "0d88b65b7a61cc00bb72aff27e935a6b8390ed8ed09e0fea635d4d368d95b226",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSE GATE",
+          "target": "PORTE DES CHEVAUX",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "JERUSALEM",
+          "target": "JÉRUSALEM",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HORSE, BLACK",
+      "article_id": "isbe-e055f82fa745a92ea98b",
+      "source_article_sha256": "54f877508c81e32912e5bb2e9b12a0f749dbaa555a4b8398896ed11613518377",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSE, BLACK",
+          "target": "CHEVAL NOIR",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(hippos melas): Symbolic of famine (\"balance .... measure of wheat for a shilling,\" etc., ",
+          "target": "(hippos melas) : symbole de la famine (« balance ... mesure de blé pour un denier », etc., ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "REVELATION OF JOHN",
+          "target": "APOCALYPSE DE JEAN",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HORSE, RED",
+      "article_id": "isbe-afa02ce3d9ea38cfb97b",
+      "source_article_sha256": "5769f109d51fadfadf2b298a880faeb8dc25fb34b0413c89ee4b7888b4937d52",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSE, RED",
+          "target": "CHEVAL ROUX",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(hippos purros): Symbolic of war, bloodshed (\"slay one another,\" etc., ",
+          "target": "(hippos purros) : symbole de la guerre et de l'effusion de sang (« s'entretuer », etc., ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "; compare Zec 18; 6:2).",
+          "target": " ; comparer Zec 18 ; 6:2).",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "REVELATION OF JOHN",
+          "target": "APOCALYPSE DE JEAN",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HORSE, WHITE",
+      "article_id": "isbe-f9af0c3d152a76e31309",
+      "source_article_sha256": "99ad83a2bab732a9d8c16cb854780a97752a8a98b8d95c8315bb42c351ae2ed5",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSE, WHITE",
+          "target": "CHEVAL BLANC",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "(hippos leukos): Symbolic of victory, conquest (\"bow .... conquering and to conquer,\" ",
+          "target": "(hippos leukos) : symbole de la victoire et de la conquête (« arc ... vainqueur et pour vaincre », ",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "REVELATION OF JOHN",
+          "target": "APOCALYPSE DE JEAN",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HORSELEACH",
+      "article_id": "isbe-b2bbfb3590684dc68d2d",
+      "source_article_sha256": "623e129fdb767222b0487341be660a4a8a71b4dad0f99bc893d672062dc6e92d",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSELEACH",
+          "target": "SANGSUE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hors'-lech (`aluqah; compare Arabic `aluqah, \"ghoul,\" and `alaqah, \"leech,\" from root `aliq, \"to cling\"; Septuagint bdella, \"leech\"): The word occurs only once, in ",
+          "target": "hors'-lech (`aluqah ; comparer l'arabe `aluqah, « goule », et `alaqah, « sangsue », de la racine `aliq, « s'attacher » ; Septante bdella, « sangsue ») : le mot n'apparaît qu'une fois, en ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": ", the Revised Version margin \"vampire.\" In Arabic `alaqah is a leech of any kind, not only a horse-leech. The Arabic `aluqah, which, it may be noted, is almost identical with the Hebrew form, is a ghoul (Arabic ghul), an evil spirit which seeks to injure men and which preys upon the dead. The mythical vampire is similar to the ghoul. In zoology the name \"vampire\" is applied to a family of bats inhabiting tropical America, some, but not all, of which suck blood. In the passage cited the Arabic Bible has `aluqah, \"ghoul.\" If leech is meant, there can be no good reason for specifying \"horseleach.\" At least six species of leech are known in Palestine and Syria, and doubtless others exist. They are common in streams, pools, and fountains where animals drink. They enter the mouth, attach themselves to the interior of the mouth or pharynx, and are removed only with difficulty.",
+          "target": ", la marge de la Revised Version donnant « vampire ». En arabe, `alaqah désigne une sangsue de quelque espèce que ce soit, non seulement la sangsue du cheval. L'arabe `aluqah, qui, on peut le noter, est presque identique à la forme hébraïque, désigne une goule (arabe ghul), un esprit mauvais qui cherche à nuire aux hommes et qui se nourrit des morts. Le vampire mythique ressemble à la goule. En zoologie, le nom « vampire » s'applique à une famille de chauves-souris habitant l'Amérique tropicale, dont certaines, mais non toutes, sucent le sang. Dans le passage cité, la Bible arabe donne `aluqah, « goule ». S'il s'agit d'une sangsue, il ne saurait y avoir de bonne raison de préciser « sangsue du cheval ». Au moins six espèces de sangsues sont connues en Palestine et en Syrie, et il en existe sans doute d'autres. Elles sont communes dans les ruisseaux, les mares et les sources où les animaux s'abreuvent. Elles pénètrent dans la bouche, se fixent à l'intérieur de la bouche ou du pharynx, et ne s'enlèvent qu'avec difficulté.",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "Alfred Ely Day",
+          "target": "Alfred Ely Day",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "HORSEMAN",
+      "article_id": "isbe-b8ab0bba76a12964bc59",
+      "source_article_sha256": "6add6de50c32e29cefb82f1a69d9ee18538bbf1e791da8d4581dea0ea30193fe",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSEMAN",
+          "target": "CAVALIER",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "hors'-man.",
+          "target": "hors'-man.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "ARMY",
+          "target": "ARMÉE",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HORSES OF THE SUN",
+      "article_id": "isbe-62e8b626ac26c39d72c3",
+      "source_article_sha256": "f87aaf276cc6fbef6106a0cfe73d00be9db9ed0734971c3a536b0877dd0ce3da",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HORSES OF THE SUN",
+          "target": "CHEVAUX DU SOLEIL",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "): In connection with the sun-worship practiced by idolatrous kings in the temple at Jerusalem (",
+          "target": ") : en rapport avec le culte du soleil pratiqué par les rois idolâtres dans le temple de Jérusalem (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "), horses dedicated to the sun, with chariots, had been placed at the entrance of the sacred edifice. These Josiah, in his great reformation, \"took away,\" and burned the chariots with fire. Horses sacred to the sun were common among oriental peoples (Bochart, Heiroz., I, 2, 10).",
+          "target": "), des chevaux consacrés au soleil, avec des chars, avaient été placés à l'entrée de l'édifice sacré. Josias, dans sa grande réforme, « les enleva » et brûla les chars par le feu. Les chevaux consacrés au soleil étaient communs parmi les peuples orientaux (Bochart, Heiroz., I, 2, 10).",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HOSAH",
+      "article_id": "isbe-50336850f99689d3ec1b",
+      "source_article_sha256": "1797166e006d579dfd1b83d5a5cbce8bf78068c21c6a3576106a416d8f79da24",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HOSAH",
+          "target": "HOSA",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "ho'-sa (chocah): A city on the border of Asher, in the neighborhood of Tyre (",
+          "target": "ho'-sa (chocah) : une ville à la frontière d'Aser, dans le voisinage de Tyr (",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "). Septuagint reads Iaseiph, which might suggest identification with Kefr Yasif, to the Northeast of Acre. Possibly, however, as Sayce (HCM, 429) and Moore (Judges, 51) suggest, Hosah may represent the Assyrian Usu. Some scholars think that Usu was the Assyrian name for Palaetyrus. If \"the fenced city of Tyre\" were that on the island, while the city on the mainland lay at Ras el-`Ain, 30 stadia to the South (Strabo xvi.758), this identification is not improbable.",
+          "target": "). La Septante donne Iaseiph, ce qui pourrait suggérer une identification avec Kefr Yasif, au nord-est d'Acre. Toutefois, comme le suggèrent Sayce (HCM, 429) et Moore (Judges, 51), Hosa pourrait représenter l'Usu assyrienne. Certains savants pensent qu'Usu était le nom assyrien de Palaetyrus. Si « la ville fortifiée de Tyr » était celle de l'île, tandis que la ville du continent se trouvait à Ras el-`Ain, à 30 stades au sud (Strabon xvi.758), cette identification n'est pas improbable.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "HOSANNA",
+      "article_id": "isbe-c94de83293ba2f42839a",
+      "source_article_sha256": "a4e5386fdff84563d2fb1a1c79b336121e42117d55d5d77251bf526e2e05b22b",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "HOSANNA",
+          "target": "HOSANNA",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "ho-zan'-a (hosanna): This Greek transliteration of a Hebrew word occurs 6 times in the Gospels as the cry of the people when our Lord entered Jerusalem as the Messiah represented by Zec (9:9), and of \"the children\" when He cleansed the temple (",
+          "target": "ho-zan'-a (hosanna) : cette transcription grecque d'un mot hébreu apparaît six fois dans les Évangiles comme le cri du peuple lorsque notre Seigneur entra à Jérusalem en tant que Messie représenté par Zacharie (9:9), et celui des « enfants » lorsqu'il purifia le temple (",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " bis,15; ",
+          "target": " bis,15 ; ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": " f; ",
+          "target": " et suiv. ; ",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "). In ",
+          "target": "). En ",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": " it is \"Hosanna to the son of David!\" followed by \"Blessed is he that cometh in the name of the Lord; Hosanna in the highest!\"; in 21:15 it is also \"Hosanna to the Son of David!\"; in ",
+          "target": " , c'est « Hosanna au fils de David ! », suivi de « Béni soit celui qui vient au nom du Seigneur ; Hosanna dans les lieux très hauts ! » ; en 21:15, c'est également « Hosanna au Fils de David ! » ; en ",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "tail",
+          "source": " f it is \"Hosanna; Blessed is he that cometh in the name of the Lord; Blessed is the kingdom that cometh, the kingdom of our father David: Hosanna in the highest\"; and in ",
+          "target": " et suiv., c'est « Hosanna ; béni soit celui qui vient au nom du Seigneur ; béni soit le royaume qui vient, le royaume de David notre père : Hosanna dans les lieux très hauts » ; et en ",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "tail",
+          "source": " it is \"Hosanna: Blessed is he that cometh in the name of the Lord, even the King of Israel.\" Thus in all the evangelists it is an acclamation or ascription of praise. This has raised the question whether the supposed derivation from ",
+          "target": " , c'est « Hosanna : béni soit celui qui vient au nom du Seigneur, le roi d'Israël. » Ainsi, chez tous les évangélistes, c'est une acclamation ou une expression de louange. Cela a soulevé la question de savoir si la dérivation supposée de ",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "tail",
+          "source": ", beginning with 'annah YHWH hoshi`ah nna', \"Save now, pray\" (which is followed (118:26) by \"Blessed be he that cometh (the Revised Version margin \"or entereth\") in the name of Yahweh\") is correct. (See Thayer, HDB; Cheyne, EB; Dalman, Words of Jesus.) Various other explanations have been suggested. Thayer remarks, \"It is most natural to regard the word Hosanna, as respects its form, as neither syncopated nor contracted, but the shorter Hiphil imperative with the appended enclitic\" (hosha`na'; compare ",
+          "target": ", commençant par 'annah YHWH hoshi`ah nna', « Sauve maintenant, de grâce » (suivi en 118:26 de « Béni soit celui qui vient [Revised Version en marge : “ou entre”] au nom de Yahweh »), est exacte. (Voir Thayer, HDB ; Cheyne, EB ; Dalman, Words of Jesus.) Diverses autres explications ont été proposées. Thayer remarque : « Il est très naturel de considérer le mot Hosanna, quant à sa forme, comme n'étant ni syncopé ni contracté, mais comme l'impératif hiphil abrégé auquel s'ajoute l'enclitique » (hosha`na' ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "tail",
+          "source": "), for which there is Talmudic warrant. \"As respects its force, we must for .... contextual reasons, assume that it had already lost its primary supplicatory sense and become an ejaculation of joy or shout of welcome.\" It is said to have been so used in this sense at the joyous Feast of Tabernacles, the 7th day of which came to be called \"the Great Hosanna,\" or \"Hosanna Day.\" But, while the word is certainly an ejaculation of praise and not one of supplication, the idea of salvation need not be excluded. As in ",
+          "target": "), ce pour quoi il existe un appui talmudique. « Quant à sa valeur, nous devons, pour ... des raisons contextuelles, supposer qu'il avait déjà perdu son sens premier de supplication et était devenu une exclamation de joie ou un cri de bienvenue. » On dit qu'il était ainsi employé lors de la joyeuse fête des Tabernacles, dont le septième jour en vint à être appelé « le Grand Hosanna » ou « le jour du Hosanna ». Mais si le mot est assurément une exclamation de louange et non de supplication, il n'est pas nécessaire d'en exclure l'idée de salut. De même qu'en ",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "tail",
+          "source": " (compare 19:1), we have the acclamation, \"Salvation unto God .... and unto the Lamb,\" so we might have the cry, \"Salvation to the son of David\"; and \"Hosanna in the Highest,\" might be the equivalent of \"Salvation unto our God!\" He who was \"coming in the name of the Lord\" was the king who was bringing salvation from God to the people.",
+          "target": " (comparer 19:1) nous avons l'acclamation « Le salut à Dieu ... et à l'Agneau », de même nous pourrions avoir le cri « Le salut au fils de David » ; et « Hosanna dans les lieux très hauts » pourrait être l'équivalent de « Le salut à notre Dieu ! » Celui qui « venait au nom du Seigneur » était le roi qui apportait au peuple le salut venant de Dieu.",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "text",
+          "source": "W. L. Walker",
+          "target": "W. L. Walker",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    }
+  ]
+}
