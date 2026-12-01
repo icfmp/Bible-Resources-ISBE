@@ -1,0 +1,1230 @@
+{
+  "schema_version": 1,
+  "source_work": "ISBE 1915 — corrected historical English master",
+  "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "language": "fr",
+  "status": "unreviewed_drafts",
+  "publication_permitted": false,
+  "articles": [
+    {
+      "source_key": "GEZRITES",
+      "article_id": "isbe-d8075329eb0f6ac47588",
+      "source_article_sha256": "e33a497c298bfcc5e8c758a446353c3e792b6bcf78351f2073e3486ccd5ecb42",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GEZRITES",
+          "target": "GEZRITES",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gez'-rits.",
+          "target": "gez'-rits.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "GIRZITES",
+          "target": "GIRZITES",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GHOST",
+      "article_id": "isbe-23d241523e50dc5ce372",
+      "source_article_sha256": "c2fbd22eb64602e8aa6b411b06db2f89a0916b63014801afafac08647d74cf37",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GHOST",
+          "target": "ESPRIT (GHOST)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gost (nephesh; pneuma) : \"Ghost,\" the middle-English word for \"breath,\" \"spirit,\" appears in the King James Version as the translation of nephesh (\"breath,\" \"the breath of life,\" animal soul or spirit, the vital principle, hence, \"life\"), in two places of the Old Testament, namely, ",
+          "target": "gost (nephesh ; pneuma) : « Ghost », mot du moyen anglais signifiant « souffle », « esprit », apparaît dans la version du roi Jacques comme traduction de nephesh (« souffle », « souffle de vie », âme ou esprit animal, principe vital, d'où « vie »), en deux endroits de l'Ancien Testament, à savoir ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": ", \"the giving up of the ghost\" (so the Revised Version (British and American)), and ",
+          "target": ", « le dernier soupir » (de même dans la version révisée britannique et américaine), et ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": ", \"She hath given up the ghost\"; gawa`, \"to gasp out, \"expire\" (die), is also several times so translated (",
+          "target": ", « Elle a rendu l'esprit » ; gawa`, « rendre le souffle », « expirer » (mourir), est aussi traduit ainsi à plusieurs reprises (",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "tail",
+          "source": "). In Apocrypha (Tobit 14:11) psuche is translated in the same way as nephesh in the Old Testament, and in 2 Macc 3:31, en eschate pnoe is rendered \"give up the ghost,\" the Revised Version (British and American) \"quite at the last gasp.\"",
+          "target": "). Dans les apocryphes (Tobit 14:11), psuche est traduit de la même façon que nephesh dans l'Ancien Testament, et en 2 Macc 3:31, en eschate pnoe est rendu par « rendre l'esprit », la version révisée (britannique et américaine) portant « tout à fait au dernier soupir ».",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "text",
+          "source": "In the New Testament \"to give up the ghost\" is the translation of ekpneo, \"to breathe out\" (",
+          "target": "Dans le Nouveau Testament, « rendre l'esprit » traduit ekpneo, « expirer » (",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "tail",
+          "source": "; so the Revised Version (British and American)); of ekpsucho, \"to breathe out,\" \"expire\" (",
+          "target": " ; de même dans la version révisée britannique et américaine) ; ekpsucho, « expirer », « rendre le dernier soupir » (",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "tail",
+          "source": "); in ",
+          "target": ") ; en ",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "tail",
+          "source": ", apheken to pneuma, and in ",
+          "target": ", apheken to pneuma, et en ",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "tail",
+          "source": ", paredoken to pneuma, are rendered respectively, \"yielded\" and \"gave up the ghost,\" the Revised Version (British and American) \"yielded up his spirit,\" \"gave up his spirit.\"",
+          "target": ", paredoken to pneuma, sont respectivement rendus par « rendit l'esprit » et « rendit le dernier soupir », la version révisée (britannique et américaine) portant « rendit son esprit », « remit son esprit ».",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "text",
+          "source": "\"The Holy Ghost\" is also frequent in the King James Version; in the American Standard Revised Version it is invariably changed to \"Holy Spirit,\" in the English Revised Version sometimes only, chiefly in the Gospels.",
+          "target": "« The Holy Ghost » (le Saint-Esprit) est également fréquent dans la version du roi Jacques ; dans l'American Standard Revised Version, cette expression est invariablement remplacée par « Holy Spirit », tandis que dans la version révisée anglaise elle ne l'est que parfois, principalement dans les Évangiles.",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "text",
+          "source": "HOLY SPIRIT",
+          "target": "SAINT-ESPRIT",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "SPIRIT",
+          "target": "ESPRIT",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "text",
+          "source": "W. L. Walker",
+          "target": "W. L. Walker",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GHOST, HOLY",
+      "article_id": "isbe-41acb7e9a252e1fbebc5",
+      "source_article_sha256": "399c6f79f73111659ef45e5ca6efb47c77303f1e57c8b140d08754b1efe4a751",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GHOST, HOLY",
+          "target": "ESPRIT, SAINT (HOLY GHOST)",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "HOLY SPIRIT",
+          "target": "SAINT-ESPRIT",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GIAH",
+      "article_id": "isbe-fc63e0961b778c92ba27",
+      "source_article_sha256": "852fa61de1e1ba7c355fc8640074da314a1aca94b1fe8f62e4d050a36c8c772b",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIAH",
+          "target": "GIAH",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gi'-a (giach): An unidentified place on the route followed by Abner in his flight, pursued by Joab (",
+          "target": "gi'-a (giach) : Lieu non identifié sur l'itinéraire suivi par Abner dans sa fuite, poursuivi par Joab (",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "). Septuagint renders Gai, corresponding to the Hebrew ge, \"valley.\" The form giach may be due to corruption of the text.",
+          "target": "). La Septante traduit par Gai, correspondant à l'hébreu ge, « vallée ». La forme giach peut être due à une altération du texte.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GIANTS",
+      "article_id": "isbe-1ee1c6ed028ad8474102",
+      "source_article_sha256": "3a1bc81edd2b51297177731e1dcff4c48145c60f513322878690a8ab1cacf143",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIANTS",
+          "target": "GÉANTS",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "ji'-ants The word appears in the King James Version as the translation of the Hebrew words nephilim (",
+          "target": "ji'-ants Le mot apparaît dans la version du roi Jacques comme traduction des mots hébreux nephilim (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "); repha'im (",
+          "target": ") ; repha'im (",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "tail",
+          "source": ", etc.); rapha' (",
+          "target": ", etc.) ; rapha' (",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "tail",
+          "source": "), or raphah (",
+          "target": "), ou raphah (",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "tail",
+          "source": "); in one instance of gibbor, literally, \"mighty one\" (",
+          "target": ") ; dans un cas de gibbor, littéralement « homme puissant » (",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "text",
+          "source": "In the first two cases the Revised Version (British and American) changes \"giants\" into the Hebrew words \"Nephilim,\" nephilim, and \"Rephaim,\" repha'im, respectively (see these words). The \"Nephilim of ",
+          "target": "Dans les deux premiers cas, la version révisée (britannique et américaine) remplace « géants » par les mots hébreux « Nephilim », nephilim, et « Rephaim », repha'im, respectivement (voir ces mots). Les « Nephilim » de ",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": " are not to be confounded with the \"mighty men\" subsequently described as the offspring of the unlawful marriages, of \"the sons of God\" and \"the daughters of men.\" It is told that they overspread the earth prior to these unhallowed unions. That the word, whatever its etymology, bears the sense of men of immense stature is evident from the later passages; ",
+          "target": " ne doivent pas être confondus avec les « hommes puissants » décrits ensuite comme les descendants des unions illicites des « fils de Dieu » et des « filles des hommes ». Il est dit qu'ils peuplaient la terre avant ces unions impies. Que le mot, quelle que soit son étymologie, désigne des hommes d'une stature immense ressort clairement des passages ultérieurs ; ",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "tail",
+          "source": ". The same is true of the \"Rephaim,\" as shown by the instance of Og (",
+          "target": ". Il en est de même des « Rephaim », comme le montre le cas d'Og (",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "tail",
+          "source": "). There is no doubt about the meaning of the word in the ease of the giants mentioned in ",
+          "target": "). Il n'y a aucun doute sur le sens du mot dans le cas des géants mentionnés en ",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "tail",
+          "source": " and ",
+          "target": " et ",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "text",
+          "source": "See also ",
+          "target": "Voir aussi ",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "ANTEDILUVIANS",
+          "target": "ANTÉDILUVIENS",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "text",
+          "source": "James Orr",
+          "target": "James Orr",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GIANTS, VALLEY OF THE",
+      "article_id": "isbe-46dcc6141f4cf8829293",
+      "source_article_sha256": "5de6cc2803efe1fdfdbed10debc0d80273fb17fee15fa3f72547a52af91a5c53",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIANTS, VALLEY OF THE",
+          "target": "GÉANTS, VALLÉE DES",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "See REPHAIM, VALLEY OF.",
+          "target": "Voir REPHAÏM, VALLÉE DES.",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GIBBAR",
+      "article_id": "isbe-939d80b3885e50aa8e2e",
+      "source_article_sha256": "6014cf405423566a4eae78d3011195b3d27caa6753fc5d2824f125998250a9e3",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBBAR",
+          "target": "GIBBAR",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-ar (gibbar, \"hero\"):, In ",
+          "target": "gib'-ar (gibbar, « héros ») : En ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " the \"children of Gibbar\" are mentioned among those who returned with Zerubbabel. The parallel passage (",
+          "target": " les « fils de Gibbar » sont mentionnés parmi ceux qui revinrent avec Zorobabel. Le passage parallèle (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": ") has \"children of Gibeon.\"",
+          "target": ") porte « fils de Gabaon ».",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GIBBETHON",
+      "article_id": "isbe-a07b9f3e64cd94982870",
+      "source_article_sha256": "a86a5f5c64281d23f45f6fa4da1547cc71cf9beeba57a46bacc96d19a054fb45",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBBETHON",
+          "target": "GUIBBETHON",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-e-thon (gibbethon): A city in the territory of Da in the plain named with Eltekeh and Baalath (",
+          "target": "gib'-e-thon (gibbethon) : Ville du territoire de Dan dans la plaine, nommée avec Eltheké et Baalath (",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "), and assigned to the Kohathite Levites (",
+          "target": "), et attribuée aux Lévites kehathites (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "). Later we find it in the hands of the Philistines; and it was while besieging the city that Nadab was slain by Baasha (",
+          "target": "). Plus tard, nous la trouvons aux mains des Philistins ; et c'est pendant le siège de cette ville que Nadab fut tué par Baescha (",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "). After 25 years Omri, the general of Baasha, was here made king of the army when news reached them of Zimri s regicide (",
+          "target": "). Vingt-cinq ans plus tard, Omri, général de Baescha, y fut fait roi par l'armée lorsque lui parvint la nouvelle du régicide de Zimri (",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": "). It may possibly be identified with Kibbiah, which lies about 16 miles Southeast of Jaffa; but no certain identification is possible.",
+          "target": "). On pourrait peut-être l'identifier avec Kibbiah, située à environ 16 milles au sud-est de Jaffa ; mais aucune identification certaine n'est possible.",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "W. Ewing",
+          "target": "W. Ewing",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEA",
+      "article_id": "isbe-23cfde321cc8dbdc9f00",
+      "source_article_sha256": "bd9da11293ce274fa54642eb7b325459a359388b467e62f1b48cafd12d8bf86c",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEA",
+          "target": "GUIBEA",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-e-a (gibh`a', \"hill\"): A grandson of Caleb (",
+          "target": "gib'-e-a (gibh`a', « colline ») : Petit-fils de Caleb (",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "). His father was Sheva, whose mother was Maacah, Caleb's concubine (",
+          "target": "). Son père était Scheva, dont la mère était Maaca, concubine de Caleb (",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEAH",
+      "article_id": "isbe-557d39bf685a014da929",
+      "source_article_sha256": "e2f9f7f26ac2d23dcb302242a2bab229635f53e7c201b15482b90564260334b1",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEAH",
+          "target": "GUIBEA",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-e-a (gibh`ah, \"hill\"): The Hebrew word denotes generally an eminence or hill, in distinction from har, which is used for mountain, or mountain range. It occurs, however, in two instances, as a place-name. Under ",
+          "target": "gib'-e-a (gibh`ah, « colline ») : Le mot hébreu désigne généralement une éminence ou une colline, par opposition à har, employé pour une montagne ou une chaîne de montagnes. Il apparaît cependant dans deux cas comme nom de lieu. Sous ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "GEBA",
+          "target": "GUÉBA",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " (which see) we have seen that Geba, Gibeah, and Gibeon are liable to be confused. This arises from their resemblance in form and meaning.",
+          "target": " (voir ce mot), nous avons vu que Guéba, Guibea et Gabaon peuvent être confondus. Cela provient de leur ressemblance de forme et de sens.",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "(1) An unidentified city in the territory of Judah (",
+          "target": "(1) Ville non identifiée du territoire de Juda (",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "). It is named in the group containing Carmel, Ziph and Kain; it is therefore probably to be sought to the Southeast of Hebron. It may be one of the two villages mentioned by Eusebius, Onomasticon (s.v. \"Gabathon\"), Gabaa and Gabatha; in the East of the Daroma. It is probably identical with Gibeah mentioned in ",
+          "target": "). Elle est nommée dans le groupe comprenant Carmel, Ziph et Kaïn ; il faut donc probablement la chercher au sud-est d'Hébron. Il peut s'agir de l'un des deux villages mentionnés par Eusèbe, Onomasticon (s.v. « Gabathon »), Gabaa et Gabatha, à l'est du Daroma. Elle est probablement identique à la Guibea mentionnée en ",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "(2) A city described as belonging to Benjamin (",
+          "target": "(2) Ville décrite comme appartenant à Benjamin (",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "tail",
+          "source": ") Gibeah of Benjamin (",
+          "target": "), Guibea de Benjamin (",
+          "action": "translate"
+        },
+        {
+          "node": 12,
+          "part": "tail",
+          "source": "), Gibeah of the children of Benjamin (",
+          "target": "), Guibea des fils de Benjamin (",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "tail",
+          "source": "), Gibeah of Saul (",
+          "target": "), Guibea de Saül (",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "tail",
+          "source": "), and possibly, also, Gibeah of God (",
+          "target": "), et peut-être aussi Guibea de Dieu (",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "tail",
+          "source": " margin); see GIBEATH, 4.",
+          "target": " marge) ; voir GIBEATH, 4.",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "text",
+          "source": "1. History:",
+          "target": "1. Histoire :",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "text",
+          "source": "The narrative in which it first appears is one of extraordinary and tragic interest, casting priceless light on the conditions prevailing in those days when \"there was no king in Israel\" (",
+          "target": "Le récit dans lequel elle apparaît pour la première fois présente un intérêt extraordinaire et tragique, jetant une lumière précieuse sur les conditions qui régnaient en ces jours où « il n'y avait pas de roi en Israël » (",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": "). A Levite sojourning on the farther side of Mt. Ephraim was deserted by his concubine who returned to her father's house in Beth-lehem-judah. Thither he went to persuade her to return. Hospitably entertained by her father, he tarried till the afternoon of the fifth day. The evening was nigh when they came over against Jebus--Jerusalem--but, rejecting his servant's suggestion that they should lodge in this \"city of a stranger\"--i.e. the Jebusite--the Levite pressed on, and when they were near to Gibeah the sun set. They entered the city and sat down in the street. The laws of hospitality today do not compel the entertainment of strangers who arrive after sunset. But it may have been through disregard of all law that they were left unbefriended. An old man from Mt. Ephraim took pity on them, invited them to his house, and made himself responsible for their necessities. Then follows the horrible story of outrage upon the Levite's concubine; the way in which he made known his wrongs to Israel; and the terrible revenge exacted from the Benjamites, who would not give up to justice the miscreants of Gibeah.",
+          "target": "). Un Lévite séjournant de l'autre côté de la montagne d'Éphraïm fut abandonné par sa concubine, qui retourna dans la maison de son père à Bethléhem de Juda. Il s'y rendit pour la persuader de revenir. Reçu avec hospitalité par son père, il s'attarda jusqu'à l'après-midi du cinquième jour. Le soir approchait lorsqu'ils arrivèrent en face de Jébus — Jérusalem — mais, repoussant la suggestion de son serviteur de loger dans cette « ville d'un étranger », c'est-à-dire du Jébusien, le Lévite poursuivit sa route ; lorsqu'ils furent près de Guibea, le soleil se coucha. Ils entrèrent dans la ville et s'assirent dans la rue. Les lois de l'hospitalité aujourd'hui n'obligent pas à recevoir les étrangers qui arrivent après le coucher du soleil. Mais c'est peut-être par mépris de toute loi qu'ils furent laissés sans accueil. Un vieillard de la montagne d'Éphraïm eut pitié d'eux, les invita chez lui et se chargea de pourvoir à leurs besoins. Suit alors l'horrible histoire des violences faites à la concubine du Lévite, la manière dont il fit connaître à Israël le tort qu'il avait subi, et la terrible vengeance exercée sur les Benjamites, qui ne voulurent pas livrer à la justice les malfaiteurs de Guibea.",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "text",
+          "source": "Gibeah was the home of Saul, the first king of Israel, and thither he returned after his election at Mizpah (",
+          "target": "Guibea était la demeure de Saül, premier roi d'Israël, et c'est là qu'il retourna après son élection à Mitspa (",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "tail",
+          "source": "). From Gibeah he summoned Israel to assemble for the relief of Jabesh-gilead, which was threatened by Nahash the Ammonite (",
+          "target": "). De Guibea, il convoqua Israël pour secourir Jabès en Galaad, que menaçait Nachasch l'Ammonite (",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "tail",
+          "source": "). In the wars of Saul with the Philistines, Gibeah seems to have played a conspicuous part (",
+          "target": "). Dans les guerres de Saül contre les Philistins, Guibea semble avoir joué un rôle important (",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "tail",
+          "source": "). Here were exposed the bodies of the seven sons of Saul, slain by David's orders, to appease the Gibeonites, furnishing the occasion for Rizpah's pathetic vigil (",
+          "target": "). C'est ici que furent exposés les corps des sept fils de Saül, mis à mort sur l'ordre de David pour apaiser les Gabaonites, ce qui donna lieu à la touchante veille de Ritspa (",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "tail",
+          "source": "). Gibeah is mentioned in the description of the Assyrian advance on Jerusalem (",
+          "target": "). Guibea est mentionnée dans la description de l'avance assyrienne sur Jérusalem (",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "2. Identification:",
+          "target": "2. Identification :",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "text",
+          "source": "The site now generally accepted as that of Gibeah is on Teleil el-Ful, an artificial mound about 4 miles North of Jerusalem, a short distance East of the high road to Shechem. A little way North of Teleil el-Ful, the high road bifurcates, one branch turning eastward to Jeba`, i.e. Geba (which should be read instead of \"Gibeah\" in ",
+          "target": "Le site aujourd'hui généralement admis comme celui de Guibea se trouve sur Teleil el-Ful, un monticule artificiel à environ quatre milles au nord de Jérusalem, à peu de distance à l'est de la grande route de Sichem. Un peu au nord de Teleil el-Ful, la grande route bifurque, une branche tournant vers l'est en direction de Jeba`, c'est-à-dire Guéba (qu'il faut lire au lieu de « Guibea » en ",
+          "action": "translate"
+        },
+        {
+          "node": 28,
+          "part": "tail",
+          "source": "); the other continuing northward to Bethel. Not far from the parting of the ways, on the road to Jeba` lies erRam, corresponding to Ramah (",
+          "target": ") ; l'autre se poursuit vers le nord, vers Béthel. Non loin de la bifurcation, sur la route de Jeba`, se trouve erRam, correspondant à Rama (",
+          "action": "translate"
+        },
+        {
+          "node": 29,
+          "part": "tail",
+          "source": "). At Gibeah, about 30 furlongs from Jerusalem, Titus encamped for the night on his advance against the city from the North Teleil el-Ful quite satisfactorily suits all the data here indicated.",
+          "target": "). À Guibea, à environ 30 stades de Jérusalem, Titus campa pour la nuit lorsqu'il avançait sur la ville depuis le nord. Teleil el-Ful correspond de manière tout à fait satisfaisante à toutes les données ici indiquées.",
+          "action": "translate"
+        },
+        {
+          "node": 30,
+          "part": "text",
+          "source": "The words in ",
+          "target": "Les mots en ",
+          "action": "translate"
+        },
+        {
+          "node": 31,
+          "part": "tail",
+          "source": " rendered by the King James Version \"the meadows of Gibeah,\" the Revised Version (British and American) \"Maareh-geba\"--simply transliterating--and the Revised Version, margin \"the meadow of Geba\" (or Gibeah), by a slight emendation of the text, read \"from the west of Gibeah,\" which is certainly correct.",
+          "target": " rendus par la version du roi Jacques par « les prairies de Guibea », par la version révisée (britannique et américaine) par « Maareh-geba », simple translittération, et par la marge de la version révisée par « la prairie de Guéba » (ou Guibea), se lisent, moyennant une légère correction du texte, « de l'ouest de Guibea », ce qui est certainement correct.",
+          "action": "translate"
+        },
+        {
+          "node": 32,
+          "part": "text",
+          "source": "W. Ewing",
+          "target": "W. Ewing",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEATH (1)",
+      "article_id": "isbe-40f78bbb00f52833ccc3",
+      "source_article_sha256": "01eeab862a3926453471084b9bc8fd97953632b91a80ef8490087fd34066e60b",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEATH (1)",
+          "target": "GIBEATH (1)",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'e-ath (gibh`ath): This is the status constructus of the foregoing (Gibeah). It is found in several compound place-names.",
+          "target": "gib'e-ath (gibh`ath) : C'est l'état construit du mot précédent (Guibea). Il se trouve dans plusieurs noms de lieux composés.",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "(1) Gibeath-ha-araloth (gibh`ath ha`araloth). English Versions of the Bible tanslations literally, \"hill of the foreskins\"; but the margins suggest the proper name. Here the Israelites were circumcised after the passage of the Jordan (",
+          "target": "(1) Gibeath-ha-araloth (gibh`ath ha`araloth). Les versions anglaises de la Bible traduisent littéralement « colline des prépuces » ; mais les marges suggèrent le nom propre. C'est ici que les Israélites furent circoncis après le passage du Jourdain (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "). The place was therefore between that river and Jericho.",
+          "target": "). Le lieu était donc entre ce fleuve et Jéricho.",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "text",
+          "source": "(2) Gibeath Phinehas (gibh`ath pinechac), the burial place of Eleazar the son of Aaron in Mt. Ephraim (",
+          "target": "(2) Gibeath Phinehas (gibh`ath pinechac), lieu de sépulture d'Éléazar, fils d'Aaron, dans la montagne d'Éphraïm (",
+          "action": "translate"
+        },
+        {
+          "node": 6,
+          "part": "tail",
+          "source": " the King James Version \"a hill that pertained to Phinehas,\" the Revised Version (British and American) \"the hill of Phinehas,\" the Revised Version, margin \"Gibeah of Phinehas\"). Conder would identify it with 'Awertah in the plain of Makhneh, not far from Nablus, where \"the Samaritans show the tombs of Phinehas and Eleazar, Abishuah and Ithamar\" (Tent Work, 41 f). The \"tomb of Eleazar\" is 18 ft. long, plastered all over and shaded by a splendid terebinth.\" Guerin places it at Jibia, 3 miles North of Qaryat el-`Anab (Judee, III, 37 f; Samarie, 106 ff). There is no certainty.",
+          "target": " version du roi Jacques : « une colline appartenant à Phinées », version révisée britannique et américaine : « la colline de Phinées », marge de la version révisée : « Guibea de Phinées »). Conder l'identifierait avec 'Awertah dans la plaine de Makhneh, non loin de Naplouse, où « les Samaritains montrent les tombeaux de Phinées et d'Éléazar, d'Abischua et d'Ithamar » (Tent Work, 41 et suiv.). Le « tombeau d'Éléazar » a 18 pieds de long, est entièrement enduit et ombragé par un magnifique térébinthe. » Guérin le situe à Jibia, à trois milles au nord de Qaryat el-`Anab (Judee, III, 37 et suiv. ; Samarie, 106 et suiv.). Il n'y a aucune certitude.",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "(3) Gibeath hammoreh (gibh`ath hamoreh), a hill on the North side of the valley from the camp of Gideon, beside. which lay the Midianites (",
+          "target": "(3) Gibeath hammoreh (gibh`ath hamoreh), colline du côté nord de la vallée par rapport au camp de Gédéon, près de laquelle se trouvaient les Madianites (",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "tail",
+          "source": ", English Versions of the Bible \"the hill of Moreh\"; the Hebrew is literally, \"hill of the teacher\"). It is probably identical with Jebel Duchy, which rises on the North of the Vale of Jezreel. Moore (Judges, 200) mistakenly calls the mountain Nabi Dachi. This is, of course, the name of the \"prophet\" whose shrine crowns the hill.",
+          "target": ", versions anglaises de la Bible : « la colline de Moré » ; l'hébreu signifie littéralement « colline du maître »). Elle est probablement identique au Jebel Duchy, qui s'élève au nord de la vallée de Jizreel. Moore (Judges, 200) appelle à tort la montagne Nabi Dachi. C'est évidemment le nom du « prophète » dont le sanctuaire couronne la colline.",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "text",
+          "source": "MOREH",
+          "target": "MORÉ",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "text",
+          "source": "(4) Gibeath ha-Elohim (gibh`ath ha-'elohim), the place where Saul, after leaving Samuel, met the company of prophets, and prophesied with them (",
+          "target": "(4) Gibeath ha-Elohim (gibh`ath ha-'elohim), lieu où Saül, après avoir quitté Samuel, rencontra la troupe de prophètes et prophétisa avec eux (",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "tail",
+          "source": "). It is defined as the place \"where is the garrison (or pillar) of the Philistines.\" This may be intended to distinguish it from GIBEAH (2), with which it is often identified. In this case it may be represented by the modern Ramallah, about 10 miles North of Jerusalem.",
+          "target": "). Il est défini comme le lieu « où se trouve la garnison (ou le pilier) des Philistins ». Cela peut être destiné à le distinguer de GUIBEA (2), à laquelle il est souvent identifié. Dans ce cas, il peut être représenté par l'actuelle Ramallah, à environ dix milles au nord de Jérusalem.",
+          "action": "translate"
+        },
+        {
+          "node": 14,
+          "part": "text",
+          "source": "See also ",
+          "target": "Voir aussi ",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "text",
+          "source": "TABOR",
+          "target": "TABOR",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 16,
+          "part": "text",
+          "source": "(5) Gibeath ha-Hachilah (",
+          "target": "(5) Gibeath ha-Hachilah (",
+          "action": "preserve",
+          "reason": "Unchanged proper name, heading, pronunciation or label."
+        },
+        {
+          "node": 18,
+          "part": "tail",
+          "source": ") is identical with ",
+          "target": ") est identique à ",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "text",
+          "source": "HACHILAH",
+          "target": "HAKILA",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": " (which see).",
+          "target": " (voir ce mot).",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "text",
+          "source": "(6) Gibeath Ammah (",
+          "target": "(6) Gibeath Ammah (",
+          "action": "preserve",
+          "reason": "Unchanged proper name, heading, pronunciation or label."
+        },
+        {
+          "node": 21,
+          "part": "tail",
+          "source": ") is identical with ",
+          "target": ") est identique à ",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "text",
+          "source": "AMMAH",
+          "target": "AMMAH",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 22,
+          "part": "tail",
+          "source": " (which see).",
+          "target": " (voir ce mot).",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "text",
+          "source": "(7) Gibeath Gareb (",
+          "target": "(7) Gibeath Gareb (",
+          "action": "preserve",
+          "reason": "Unchanged proper name, heading, pronunciation or label."
+        },
+        {
+          "node": 24,
+          "part": "tail",
+          "source": ") is identical with ",
+          "target": ") est identique à ",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "text",
+          "source": "GAREB",
+          "target": "GAREB",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 25,
+          "part": "tail",
+          "source": " (which see).",
+          "target": " (voir ce mot).",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "text",
+          "source": "W. Ewing",
+          "target": "W. Ewing",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEATH (2)",
+      "article_id": "isbe-f1e53f821568bc564889",
+      "source_article_sha256": "5fb8124bab9f453c423b6c60f3f39019a106ab69a26f0ab4b0964710f8ce2449",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEATH (2)",
+          "target": "GIBEATH (2)",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "See GIBEAH (2).",
+          "target": "Voir GUIBEA (2).",
+          "action": "translate"
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEATHITE",
+      "article_id": "isbe-0240e270f90ccee0da39",
+      "source_article_sha256": "7847adbf6ba4310621478356b8f459c1da70a85fc3de29de55bc54505aa14945",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEATHITE",
+          "target": "GUIBEATHITE",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-e-ath-it.",
+          "target": "gib'-e-ath-it.",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "See ",
+          "target": "Voir ",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "text",
+          "source": "SHEMAAH",
+          "target": "SHEMAAH",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEON",
+      "article_id": "isbe-d364746fea6f2338c72f",
+      "source_article_sha256": "5625751940ab7594c324d6733fcf3f4fd9dbacad92f1a7d9c4154e1e7766e6a1",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEON",
+          "target": "GABAON",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-e-un (gibh`on): One of the royal cities of the Hivites (",
+          "target": "gib'-e-un (gibh`on) : L'une des villes royales des Héviens (",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": "). It was a greater city than Ai; and its inhabitants were reputed mighty men (",
+          "target": "). C'était une ville plus grande qu'Aï, et ses habitants étaient réputés être des hommes puissants (",
+          "action": "translate"
+        },
+        {
+          "node": 4,
+          "part": "tail",
+          "source": "). It fell within the territory allotted to Benjamin (",
+          "target": "). Elle se trouvait dans le territoire attribué à Benjamin (",
+          "action": "translate"
+        },
+        {
+          "node": 5,
+          "part": "tail",
+          "source": "), and was one of the cities given to the Levites (",
+          "target": "), et fut l'une des villes données aux Lévites (",
+          "action": "translate"
+        },
+        {
+          "node": 7,
+          "part": "text",
+          "source": "1. The Gibeonites:",
+          "target": "1. Les Gabaonites :",
+          "action": "translate"
+        },
+        {
+          "node": 8,
+          "part": "text",
+          "source": "By a stratagem the Gibeonites secured for themselves and their allies in Chephirah, Beeroth and Kirjath-jearim immunity from attack by the Israelites. Terrified by the fate of Jericho and Ai, a company disguised as ambassadors from a far country, their garments and shoes worn, and their provisions moldy as from the length of their journey, went to Joshua at Gilgal, and persuaded him and the princes of Israel to make a covenant with them. Three days later the deception was discovered and the wrath of the congregation of Israel aroused. In virtue of the covenant their lives were secured; but for their duplicity Joshua cursed them, and condemned them to be bondsmen, \"hewers of wood and drawers of water for the house of my God\" (",
+          "target": "Par un stratagème, les Gabaonites assurèrent à eux-mêmes et à leurs alliés de Kephira, Beéroth et Kirjath-Jearim l'immunité contre les attaques des Israélites. Terrifiés par le sort de Jéricho et d'Aï, des hommes déguisés en ambassadeurs d'un pays lointain, portant des vêtements et des chaussures usés et des provisions moisies comme par la longueur de leur voyage, allèrent trouver Josué à Guilgal et le persuadèrent, ainsi que les princes d'Israël, de conclure une alliance avec eux. Trois jours plus tard, la tromperie fut découverte et la colère de l'assemblée d'Israël s'enflamma. En vertu de l'alliance, leurs vies étaient garanties ; mais, à cause de leur duplicité, Josué les maudit et les condamna à être des serviteurs, « coupeurs de bois et puiseurs d'eau pour la maison de mon Dieu » (",
+          "action": "translate"
+        },
+        {
+          "node": 9,
+          "part": "tail",
+          "source": "), \"for the congregation and for the altar of the Lord\" (",
+          "target": "), « pour l'assemblée et pour l'autel du Seigneur » (",
+          "action": "translate"
+        },
+        {
+          "node": 10,
+          "part": "tail",
+          "source": " the King James Version). This points to their employment in the sanctuary; and possibly may shed some light on the massacre of the Gibeonites by Saul (",
+          "target": " version du roi Jacques). Cela indique qu'ils étaient employés au sanctuaire et peut peut-être éclairer le massacre des Gabaonites par Saül (",
+          "action": "translate"
+        },
+        {
+          "node": 11,
+          "part": "tail",
+          "source": " f). The rest of the Canaanites resented the defection of the Hivites which so greatly weakened the forces for defense, and, headed by Adoni-zedek of Jerusalem, they assembled to wreak vengeance on Gibeon. The threatened city appealed to Joshua, who made a swift night march, fell suddenly upon the confederates, routed them, and \"chased them by the way of the ascent of Beth-horon, and smote them to Azekah, and unto Makkedah\" (",
+          "target": " et suiv.). Les autres Cananéens s'indignèrent de la défection des Héviens, qui affaiblissait considérablement leurs forces de défense, et, sous la conduite d'Adoni-Tsédek de Jérusalem, ils se rassemblèrent pour exercer leur vengeance sur Gabaon. La ville menacée fit appel à Josué, qui effectua une marche rapide de nuit, tomba soudain sur les confédérés, les mit en déroute et « les poursuivit par le chemin de la montée de Beth-Horon, et les frappa jusqu'à Azéka et jusqu'à Makkéda » (",
+          "action": "translate"
+        },
+        {
+          "node": 13,
+          "part": "text",
+          "source": "A three years' famine in the days of David was attributed to God's anger at the unexpiated crime of Saul in slaying the Gibeonites. He did this \"in his zeal for .... Israel and Judah,\" who may have fretted at the inconvenience of having the Gibeonites among them. The latter believed that Saul's desire was to destroy them utterly. When David tried to arrange matters with them they stood upon their ancient rights, claiming life for life. They would take no rights blood money: they demanded blood from the family of the slayer of their people. This demand David could not resist, and handed over to them seven sons of Saul (",
+          "target": "Une famine de trois ans au temps de David fut attribuée à la colère de Dieu à cause du crime inexpié de Saül, qui avait tué les Gabaonites. Il l'avait fait « dans son zèle pour .... Israël et Juda », lesquels avaient peut-être mal supporté l'inconvénient d'avoir les Gabaonites parmi eux. Ceux-ci croyaient que le désir de Saül était de les détruire entièrement. Lorsque David chercha à régler les choses avec eux, ils invoquèrent leurs droits anciens, réclamant vie pour vie. Ils n'acceptaient aucune compensation pour le sang versé : ils exigeaient du sang de la famille de celui qui avait tué leur peuple. David ne put résister à cette demande et leur livra sept fils de Saül (",
+          "action": "translate"
+        },
+        {
+          "node": 15,
+          "part": "text",
+          "source": "2. The Champions:",
+          "target": "2. Les champions :",
+          "action": "translate"
+        },
+        {
+          "node": 16,
+          "part": "text",
+          "source": "The army of Ishbosheth under Abner, and that of David under Joab, met at the pool of Gibeon. An attempt to settle the quarrel, by means of 12 champions on either side, failed, as each man slew his fellow, and the 24 perished side by side. A \"sore battle\" ensued in which Abner was beaten; he was pursued by the fleet-footed Asahel, brother of Joab, whom he slew.",
+          "target": "L'armée d'Isch-Boscheth sous Abner et celle de David sous Joab se rencontrèrent à l'étang de Gabaon. Une tentative de régler la querelle au moyen de douze champions de chaque côté échoua, car chacun tua son adversaire et les vingt-quatre périrent côte à côte. Il s'ensuivit une « rude bataille » dans laquelle Abner fut battu ; il fut poursuivi par Asaël, frère de Joab, rapide à la course, qu'il tua.",
+          "action": "translate"
+        },
+        {
+          "node": 17,
+          "part": "text",
+          "source": "See HELKATH-HAZZURIM.",
+          "target": "Voir HELKATH-HAZZURIM.",
+          "action": "translate"
+        },
+        {
+          "node": 18,
+          "part": "text",
+          "source": "Possibly we should read \"Gibeon\" instead of \"Geba\" in ",
+          "target": "Peut-être faut-il lire « Gabaon » au lieu de « Guéba » en ",
+          "action": "translate"
+        },
+        {
+          "node": 19,
+          "part": "tail",
+          "source": ", as in the parallel passage, ",
+          "target": ", comme dans le passage parallèle, ",
+          "action": "translate"
+        },
+        {
+          "node": 20,
+          "part": "tail",
+          "source": " (HDB, under the word) From Baal-perazim David was to make a circuit and fall upon the Philistines who were encamped in the plan of Rephaim West of Jerusalem. Perhaps, however, we should read \"Gibeah\" in both places. Cheyne (EB, under the word) thinks the hill town of Baal-perazim may be intended.",
+          "target": " (HDB, sous ce mot). Depuis Baal-Peratsim, David devait faire un détour et tomber sur les Philistins, qui campaient dans la plaine des Rephaïm à l'ouest de Jérusalem. Peut-être cependant faut-il lire « Guibea » aux deux endroits. Cheyne (EB, sous ce mot) pense que la ville de montagne de Baal-Peratsim peut être visée.",
+          "action": "translate"
+        },
+        {
+          "node": 21,
+          "part": "text",
+          "source": "3. Murder of Amasa:",
+          "target": "3. Meurtre d'Amasa :",
+          "action": "translate"
+        },
+        {
+          "node": 22,
+          "part": "text",
+          "source": "When, after the death of Absalom and the suppression of his rebellion, Bichri raised the standard of revolt, Amasa was sent to call out the men of Judah against him. Tarrying longer than the time appointed, there was danger lest Bichri might have opportunity to strengthen his position; so David dispatched Abishai and the troops that were with him to attack Bichri at once. Joab went with this expedition. Obviously he could never be content with a second place. The force of Amasa was met at \"the great stone of Gibeon.\" There Joab treacherously slew that unsuspecting general, and, himself assuming command, stamped out the rebellion with his accustomed thoroughness (",
+          "target": "Lorsque, après la mort d'Absalom et la répression de sa rébellion, Bicri leva l'étendard de la révolte, Amasa fut envoyé pour convoquer les hommes de Juda contre lui. Comme il tardait au-delà du temps fixé, il y avait danger que Bicri eût l'occasion de renforcer sa position ; David dépêcha donc Abischaï et les troupes qui étaient avec lui pour attaquer aussitôt Bicri. Joab accompagna cette expédition. Manifestement, il ne pouvait jamais se contenter de la seconde place. Les forces d'Amasa furent rencontrées à « la grande pierre de Gabaon ». Là, Joab tua traîtreusement ce général qui ne se méfiait pas et, prenant lui-même le commandement, écrasa la rébellion avec sa rigueur habituelle (",
+          "action": "translate"
+        },
+        {
+          "node": 23,
+          "part": "tail",
+          "source": "). \"The great stone\" appears to have been well known, and may have possessed some religious character.",
+          "target": "). « La grande pierre » semble avoir été bien connue et peut avoir eu quelque caractère religieux.",
+          "action": "translate"
+        },
+        {
+          "node": 24,
+          "part": "text",
+          "source": "4. The Sanctuary:",
+          "target": "4. Le sanctuaire :",
+          "action": "translate"
+        },
+        {
+          "node": 25,
+          "part": "text",
+          "source": "Gibeon was the seat of an ancient sanctuary, called in ",
+          "target": "Gabaon était le siège d'un ancien sanctuaire, appelé en ",
+          "action": "translate"
+        },
+        {
+          "node": 26,
+          "part": "tail",
+          "source": " \"the great high place.\" Here, according to ",
+          "target": " « le grand haut lieu ». Ici, selon ",
+          "action": "translate"
+        },
+        {
+          "node": 27,
+          "part": "tail",
+          "source": ", was the tabernacle made in the wilderness--but see ",
+          "target": ", se trouvait le tabernacle construit dans le désert — mais voir ",
+          "action": "translate"
+        },
+        {
+          "node": 28,
+          "part": "tail",
+          "source": ". It was the scene of Solomon's great sacrifice after which he slept in the sanctuary and dreamed his famous dream (",
+          "target": ". Ce fut le théâtre du grand sacrifice de Salomon, après lequel il dormit dans le sanctuaire et eut son célèbre rêve (",
+          "action": "translate"
+        },
+        {
+          "node": 32,
+          "part": "tail",
+          "source": ", etc.).",
+          "target": ", etc.).",
+          "action": "preserve",
+          "reason": "Unchanged proper name, heading, pronunciation or label."
+        },
+        {
+          "node": 33,
+          "part": "text",
+          "source": "By \"the great waters that are in Gibeon\" Johanan overtook Ishmael the son of Nethaniah, and freed the captives he had taken from Mizpah (",
+          "target": "Près des « grandes eaux qui sont à Gabaon », Jochanan rejoignit Ismaël, fils de Nethania, et libéra les captifs qu'il avait emmenés de Mitspa (",
+          "action": "translate"
+        },
+        {
+          "node": 34,
+          "part": "tail",
+          "source": "). Among those who returned with Zerubbabel were 95 \"children of Gibeon\" (",
+          "target": "). Parmi ceux qui revinrent avec Zorobabel se trouvaient 95 « fils de Gabaon » (",
+          "action": "translate"
+        },
+        {
+          "node": 35,
+          "part": "tail",
+          "source": "; compare ",
+          "target": " ; comparer ",
+          "action": "translate"
+        },
+        {
+          "node": 36,
+          "part": "tail",
+          "source": "). At Gibeon Cestius Gallus ancamped when marching against Jerusalem from Antipatris (BJ, II, xix, 1).",
+          "target": "). À Gabaon, Cestius Gallus campa lorsqu'il marchait contre Jérusalem depuis Antipatris (BJ, II, xix, 1).",
+          "action": "translate"
+        },
+        {
+          "node": 37,
+          "part": "text",
+          "source": "5. Identification and Description:",
+          "target": "5. Identification et description :",
+          "action": "translate"
+        },
+        {
+          "node": 38,
+          "part": "text",
+          "source": "The ancient city is represented by the modern village el-Jib. It is fully 5 miles Northwest of Jerusalem, and about a mile North of Neby Samwil on a double knoll, with terraced slopes, but rocky and precipitous to the East. The village stands amid striking remains of antiquity. About a hundred paces from the village to the East is a large reservoir with a spring. Lower down, among the olives, are the remains of another and larger reservoir, which collected the overflow from the first. This is probably the \"pool\" of ",
+          "target": "La ville ancienne est représentée par le village moderne d'el-Jib. Il se trouve à cinq bons milles au nord-ouest de Jérusalem et à environ un mille au nord de Neby Samwil, sur une double éminence aux pentes aménagées en terrasses, mais rocheuse et escarpée à l'est. Le village se dresse au milieu de vestiges remarquables de l'Antiquité. À environ cent pas à l'est du village se trouve un grand réservoir avec une source. Plus bas, parmi les oliviers, se trouvent les restes d'un autre réservoir, plus grand, qui recueillait le trop-plein du premier. C'est probablement l'« étang » de ",
+          "action": "translate"
+        },
+        {
+          "node": 39,
+          "part": "tail",
+          "source": ", and \"the great waters\" of ",
+          "target": " et les « grandes eaux » de ",
+          "action": "translate"
+        },
+        {
+          "node": 40,
+          "part": "tail",
+          "source": ". El-Jib stands in the midst of a rich upland plain not far South of the great pass which goes down by way of the Beth-horons into the vale of Aijalon.",
+          "target": ". El-Jib se dresse au milieu d'une riche plaine d'altitude, non loin au sud du grand passage qui descend par les Beth-Horon dans la vallée d'Ajalon.",
+          "action": "translate"
+        },
+        {
+          "node": 41,
+          "part": "text",
+          "source": "W. Ewing",
+          "target": "W. Ewing",
+          "action": "preserve",
+          "reason": "Original proper name, pronunciation or author signature."
+        }
+      ]
+    },
+    {
+      "source_key": "GIBEONITES",
+      "article_id": "isbe-c511b99095dd4184fd78",
+      "source_article_sha256": "0f9ff6cda2d84905eb6dcaf1554b19c46537e779c6c6e28de0067dffebe63f25",
+      "editorial_status": "complete_unreviewed_draft",
+      "units": [
+        {
+          "node": 1,
+          "part": "text",
+          "source": "GIBEONITES",
+          "target": "GABAONITES",
+          "action": "translate"
+        },
+        {
+          "node": 2,
+          "part": "text",
+          "source": "gib'-e-un-its. Inhabitants of ",
+          "target": "gib'-e-un-its. Habitants de ",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "text",
+          "source": "GIBEON",
+          "target": "GABAON",
+          "action": "translate"
+        },
+        {
+          "node": 3,
+          "part": "tail",
+          "source": " (which see).",
+          "target": " (voir ce mot).",
+          "action": "translate"
+        }
+      ]
+    }
+  ]
+}
