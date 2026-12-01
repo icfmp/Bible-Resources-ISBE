@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "source_queue_ready_no_new_drafts",
+  "status": "54_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 0,
-    "complete_first_drafts": 6,
-    "remaining_undrafted": 994
+    "new_complete_drafts_on_branch": 54,
+    "complete_first_drafts": 60,
+    "remaining_undrafted": 940
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5025
+    "complete_first_drafts_across_main_and_current_branch": 5079
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified.",
-    "current_round_processed_templates": 0
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 54
   },
-  "previous_translation_commit": "141511addf68b42ce69bda9265a1fbc7e96e6281",
+  "previous_translation_commit": "d947d91e25cde03cff624a541c69fbf2c6c834f1",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -41,14 +41,119 @@
     "oversized_single_article": "Standalone cohort",
     "commit_policy": "One commit and incremental validation per completed cohort"
   },
-  "batch_files": [],
-  "source_witness_and_display_flags": [],
-  "next_action": "Resume round-001 line 1 (JEWRY).",
+  "batch_files": [
+    "0601-wave06-round001-001-054.json"
+  ],
+  "source_witness_and_display_flags": [
+    {
+      "key": "JEZEBEL",
+      "kind": "source_witness_review",
+      "detail": "Historical religious reconstructions and judgments retained; apparent OCR 'alter' interpreted as 'after'; source incomplete reference ending retained."
+    },
+    {
+      "key": "JEZREEL",
+      "kind": "source_witness_review",
+      "detail": "Historical archaeological state and conjectures retained; incomplete reference endings preserved."
+    },
+    {
+      "key": "JOAB",
+      "kind": "source_witness_review",
+      "detail": "Historical judgments, including succession claims, retained. Source /RAPC 1Es 8:35 marker-like literal retained; incomplete reference endings preserved."
+    },
+    {
+      "key": "JOAKIM",
+      "kind": "source_witness_review",
+      "detail": "Source 'Levitea' interpreted as 'Levites'; historical literary judgments retained."
+    },
+    {
+      "key": "JOB",
+      "kind": "source_witness_review",
+      "detail": "The author's historical and literary hypotheses about Job and Daniel are retained without doctrinal revision."
+    },
+    {
+      "key": "JOB, BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Block 53 source 'literary article' and 'narrator’s article' interpreted as 'art' (apparent OCR). Historical literary and anthropological views retained."
+    },
+    {
+      "key": "JOB, BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Block 117 malformed source anchor J + Ob 13:3-12 retained; block 134 blood of Cain retained as written, likely source anomaly (compare Abel); extra closing parenthesis in block 115 retained. The author's historical medical identifications and theological interpretations retained."
+    },
+    {
+      "key": "JOB, BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Block 184 source 'where may see' rendered impersonally; block 187 'chili' interpreted as 'chill'; bibliographic title 'The Book or Job' retained as written for witness review. All theological, authorship, chronological, medical and critical hypotheses are the historical author's, including the remarks about Calvinism."
+    },
+    {
+      "key": "JOBAB",
+      "kind": "source_witness_review",
+      "detail": "Source numbering and anomalous reference Ge 36:14 retained; fixed source prefix retained."
+    },
+    {
+      "key": "JOEL (1)",
+      "kind": "source_witness_review",
+      "detail": "Apparent truncated name 'Joe' interpreted as Joel; source unmatched parentheses retained."
+    },
+    {
+      "key": "JOEL (2)",
+      "kind": "source_witness_review",
+      "detail": "Source '3:28-32' in block 34 retained; repeated truncated 'Joe' interpreted as Joel; source split paragraph 38/40 and unmatched parentheses retained. Historical versification and interpretive claims preserved."
+    },
+    {
+      "key": "JOEL (2)",
+      "kind": "source_witness_review",
+      "detail": "Block 132 'Pets' interpreted as Persian, 'Jole' as Joel; other apparent OCR and incomplete reference endings preserved or recorded. Historical dating arguments retained."
+    },
+    {
+      "key": "JOEL (2)",
+      "kind": "source_witness_review",
+      "detail": "Block 231 source 2:10 retained as written; bibliographic spelling retained; missing punctuation in 236 interpreted contextually. Historical interpretive claims, dating and generalizations are the author's own."
+    },
+    {
+      "key": "JOGBEHAH",
+      "kind": "source_witness_review",
+      "detail": "Historical location and measurement retained."
+    },
+    {
+      "key": "JOHANAN",
+      "kind": "source_witness_review",
+      "detail": "Historical identification hypotheses retained; protected source numbering and incomplete reference endings preserved."
+    }
+  ],
+  "next_action": "Resume round-001 line 55 (JOHANNINE THEOLOGY).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
     "start_line": 1,
     "end_line": 61,
     "next_excluded_article_words": 11933
+  },
+  "current_partial_cohort": {
+    "kind": "partial_word_limit_cohort",
+    "source_line_ranges": [
+      {
+        "round": "round-001",
+        "range": [
+          1,
+          54
+        ]
+      }
+    ],
+    "new_articles": 54,
+    "source_words_whitespace_count": 26264,
+    "word_limit": 60000,
+    "source_mutable_units": 759,
+    "translated_units": 703,
+    "preserved_units": 56,
+    "source_blocks": 446,
+    "protected_keep_markers": 492,
+    "protected_structure_markers_total": 750,
+    "editorial_approvals": 0,
+    "planned_articles": 61,
+    "planned_source_words": 56221,
+    "planned_end_line": 61,
+    "next_excluded_article_words": 11933,
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
   }
 }
