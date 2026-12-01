@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "54_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "61_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 54,
-    "complete_first_drafts": 60,
-    "remaining_undrafted": 940
+    "new_complete_drafts_on_branch": 61,
+    "complete_first_drafts": 67,
+    "remaining_undrafted": 933
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5079
+    "complete_first_drafts_across_main_and_current_branch": 5086
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 54
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 61
   },
-  "previous_translation_commit": "d947d91e25cde03cff624a541c69fbf2c6c834f1",
+  "previous_translation_commit": "f42b92f480acddb04a2716b75be0973c5ab404fe",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -42,7 +42,8 @@
     "commit_policy": "One commit and incremental validation per completed cohort"
   },
   "batch_files": [
-    "0601-wave06-round001-001-054.json"
+    "0601-wave06-round001-001-054.json",
+    "0602-wave06-round001-055-061.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -119,9 +120,74 @@
       "key": "JOHANAN",
       "kind": "source_witness_review",
       "detail": "Historical identification hypotheses retained; protected source numbering and incomplete reference endings preserved."
+    },
+    {
+      "key": "JOHANNINE THEOLOGY",
+      "kind": "source_witness_review",
+      "detail": "The author's historical-critical position on anonymity and eschatology is retained as stated."
+    },
+    {
+      "key": "JOHANNINE THEOLOGY",
+      "kind": "source_witness_review",
+      "detail": "Source Loges rendered Logos; apparent typographic variants Gentileworld and AdoIf normalized in translation. Source reference Joh 5:1-6 retained (vine imagery). Historical scholarly positions retained."
+    },
+    {
+      "key": "JOHANNINE THEOLOGY",
+      "kind": "source_witness_review",
+      "detail": "Historical metaphysical terminology and source textual variants retained."
+    },
+    {
+      "key": "JOHANNINE THEOLOGY",
+      "kind": "source_witness_review",
+      "detail": "Block 249 source 'agent of Work of the Christ’s presence' interpreted contextually as agency of Christ’s presence; source heading 283 numbered 2 rather than 3 retained. Reference Joh 14:20 retained. Historical theological judgments retained."
+    },
+    {
+      "key": "JOHANNINE THEOLOGY",
+      "kind": "source_witness_review",
+      "detail": "Block 369 'Loges' interpreted as Logos; historical theological and metaphysical interpretations retained; incomplete source reference endings preserved."
+    },
+    {
+      "key": "JOHANNINE THEOLOGY",
+      "kind": "source_witness_review",
+      "detail": "The author's sacramental and eschatological positions and textual variants preserved; duplicated 'of' in block 545 interpreted as a typographical error."
+    },
+    {
+      "key": "JOHN (2)",
+      "kind": "source_witness_review",
+      "detail": "The source announces four persons but lists five; numbering retained."
+    },
+    {
+      "key": "JOHN THE BAPTIST",
+      "kind": "source_witness_review",
+      "detail": "Block 30 missing punctuation after Josephus interpreted contextually; block 65 'arcligious' interpreted as 'a religious'; bibliographic title 'The Life, Character and Ac' and anomalous protected biblical anchors retained. Historical views and chronology preserved."
+    },
+    {
+      "key": "JOHN, GOSPEL OF",
+      "kind": "source_witness_review",
+      "detail": "Historical scholarly assessments and chronology retained; unmatched source quotation marks and typographical capitalization interpreted contextually."
+    },
+    {
+      "key": "JOHN, GOSPEL OF",
+      "kind": "source_witness_review",
+      "detail": "Historical statistics and text-critical judgments (including the adulteress pericope) retained as the author's statements; source Gentilechurch interpreted as Gentile church."
+    },
+    {
+      "key": "JOHN, GOSPEL OF",
+      "kind": "source_witness_review",
+      "detail": "Block 114 apparent OCR 'ehs' interpreted as 'chs' (chapters), 'ease' as 'case'; block 136 source punctuation in Weizsacker quotation interpreted contextually. Historical doctrinal and critical positions retained."
+    },
+    {
+      "key": "JOHN, GOSPEL OF",
+      "kind": "source_witness_review",
+      "detail": "Block 165 apparent OCR 'common.' interpreted as commentary; 'Eintleitung in das NT6' and other bibliographic spellings retained for source-witness review. Source historical and critical judgments preserved."
+    },
+    {
+      "key": "JOHN, THE APOSTLE",
+      "kind": "source_witness_review",
+      "detail": "Historical conjectures on family relationships, chronology, authorship, martyrdom and Ephesian traditions retained; source Mark 10:35 reference for the mother's request retained; historical anti-Jewish formulations preserved as the author's wording, not endorsed."
     }
   ],
-  "next_action": "Resume round-001 line 55 (JOHANNINE THEOLOGY).",
+  "next_action": "Resume round-001 line 62 (JOHN, THE EPISTLES OF).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -129,31 +195,34 @@
     "end_line": 61,
     "next_excluded_article_words": 11933
   },
-  "current_partial_cohort": {
-    "kind": "partial_word_limit_cohort",
+  "last_cohort_completion": {
+    "kind": "completed_word_limit_cohort",
     "source_line_ranges": [
       {
         "round": "round-001",
         "range": [
           1,
-          54
+          61
         ]
       }
     ],
-    "new_articles": 54,
-    "source_words_whitespace_count": 26264,
+    "new_articles": 61,
+    "source_words_whitespace_count": 56221,
     "word_limit": 60000,
-    "source_mutable_units": 759,
-    "translated_units": 703,
-    "preserved_units": 56,
-    "source_blocks": 446,
-    "protected_keep_markers": 492,
-    "protected_structure_markers_total": 750,
+    "source_mutable_units": 1524,
+    "translated_units": 1456,
+    "preserved_units": 68,
+    "source_blocks": 917,
+    "protected_keep_markers": 975,
+    "protected_structure_markers_total": 1442,
     "editorial_approvals": 0,
     "planned_articles": 61,
     "planned_source_words": 56221,
     "planned_end_line": 61,
     "next_excluded_article_words": 11933,
-    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending.",
+    "next_article_source_words": 11933,
+    "articles_previously_committed_in_partial_checkpoints": 54,
+    "articles_added_in_closing_commit": 7
   }
 }
