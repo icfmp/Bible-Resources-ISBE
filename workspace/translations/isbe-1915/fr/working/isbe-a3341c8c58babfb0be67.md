@@ -1,0 +1,14 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-a3341c8c58babfb0be67", "language": "fr", "preserve": {"16:text": "Original proper name, pronunciation or author signature."}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "622ad73918584d3b6b147fea02d7331b95772c1d79fab12a839c9b12f9b8911a", "source_key": "HOURS OF PRAYER", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# HEURES DE PRIÈRE
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+La loi mosaïque ne réglementait pas la pratique de la prière, mais reconnaissait pleinement son caractère spontané. Nul ne sait de quelle manière ni à quelle époque de l'histoire juive prit naissance la prière liée au sacrifice, mentionnée en ⟦ISBE:KEEP:3:Lu 1:10⟧. Au temps de Christ, elle était manifestement devenue une institution. Mais bien des siècles auparavant, des heures fixes de prière étaient connues et religieusement observées par tous les Juifs pieux. Cela relevait manifestement du processus d'évolution du culte juif, en rapport avec le rituel du temple. Les Juifs pieux qui habitaient Jérusalem se rendaient au temple pour prier (⟦ISBE:KEEP:4:Lu 18:10⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Ac 3:1⟧). Les Juifs pieux de la Diaspora ouvraient leurs fenêtres « en direction de Jérusalem » et priaient « vers » le lieu de la présence de Dieu (⟦ISBE:KEEP:6:1Ki 8:48⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:Da 6:10⟧⟦ISBE:FIX:7:tail⟧⟦ISBE:KEEP:8:Ps 5:7⟧). Les heures régulières de prière, comme nous pouvons le déduire de ⟦ISBE:KEEP:9:Ps 55:17⟧ et de ⟦ISBE:KEEP:10:Da 6:10⟧, étaient au nombre de trois. La première coïncidait avec le sacrifice du matin, à la troisième heure de la matinée, donc à neuf heures (⟦ISBE:KEEP:11:Ac 2:15⟧). La deuxième était à la sixième heure, ou à midi, et pouvait coïncider avec l'action de grâces pour le principal repas de la journée, coutume religieuse apparemment universellement observée (⟦ISBE:KEEP:12:Mt 15:36⟧⟦ISBE:FIX:12:tail⟧⟦ISBE:KEEP:13:Ac 27:35⟧). La troisième heure de prière coïncidait avec le sacrifice du soir, à la neuvième heure (⟦ISBE:KEEP:14:Ac 3:1⟧⟦ISBE:FIX:14:tail⟧⟦ISBE:KEEP:15:10:30⟧). Ainsi, chaque journée, en tant qu'elle appartenait à Dieu, était religieusement subdivisée, et des moments réguliers de prière étaient assignés au croyant pieux. Son influence sur le développement de l'esprit religieux dut être incalculable, et elle constitue sans aucun doute, du moins en partie, la solution de l'énigme de la préservation de la foi juive au cours des siècles cruels de ses persécutions amères. L'islam emprunta cet élément du culte aux Juifs et aux premiers chrétiens, et en fit l'un des principaux piliers de sa foi.
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:16 -->
+Henry E. Dosker
+<!-- ISBE-END:16 -->
+
