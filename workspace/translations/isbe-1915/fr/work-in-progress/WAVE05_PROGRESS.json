@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave05_issue": 161,
   "previous_wave_issue": 112,
-  "status": "178_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "186_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_4001_5000": {
     "total": 1000,
     "previous_pilot_drafts": 5,
-    "new_complete_drafts_on_branch": 178,
-    "complete_first_drafts": 183,
-    "remaining_undrafted": 817
+    "new_complete_drafts_on_branch": 186,
+    "complete_first_drafts": 191,
+    "remaining_undrafted": 809
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 4208
+    "complete_first_drafts_across_main_and_current_branch": 4216
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 166–178: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 178
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–24: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 25–33: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 34–34: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 35–48: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 49–64: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 65–79: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 80–90: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 91–105: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 106–120: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 121–136: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 137–150: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 151–165: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 166–178: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 179–186: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 186
   },
-  "previous_translation_commit": "86c4baeff27af6803820734cc31144b0fbf98e85",
+  "previous_translation_commit": "22e86587af62b40a98eef4769ef68e753792bfc2",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -54,7 +54,8 @@
     "0500-wave05-round001-121-136.json",
     "0501-wave05-round001-137-150.json",
     "0502-wave05-round001-151-165.json",
-    "0503-wave05-round001-166-178.json"
+    "0503-wave05-round001-166-178.json",
+    "0504-wave05-round001-179-186.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -251,9 +252,24 @@
       "key": "HEAD",
       "kind": "source_witness_review",
       "detail": "The author's interpretation of Pauline headship and veiling is retained without doctrinal harmonization."
+    },
+    {
+      "key": "HEALING, GIFTS OF",
+      "kind": "source_witness_review",
+      "detail": "The author's textual-critical judgment of Mark's ending, nonmiraculous interpretation of healing gifts and historical medical/psychological claims are faithfully retained; they are not current clinical advice."
+    },
+    {
+      "key": "HEALTH",
+      "kind": "source_witness_review",
+      "detail": "The source spelling 'hugianino' is retained."
+    },
+    {
+      "key": "HEAP",
+      "kind": "source_witness_review",
+      "detail": "Source typo 'writ' is interpreted contextually as 'wilt'."
     }
   ],
-  "next_action": "Resume round-001 line 179 (HEALING, GIFTS OF).",
+  "next_action": "Resume round-001 line 187 (HEATHEN).",
   "first_cohort_plan": {
     "articles": 236,
     "source_words_whitespace_count": 57137,
@@ -268,19 +284,19 @@
         "round": "round-001",
         "range": [
           1,
-          178
+          186
         ]
       }
     ],
-    "new_articles": 178,
-    "source_words_whitespace_count": 31353,
+    "new_articles": 186,
+    "source_words_whitespace_count": 35278,
     "word_limit": 60000,
-    "source_mutable_units": 1593,
-    "translated_units": 1346,
-    "preserved_units": 247,
-    "source_blocks": 836,
-    "protected_keep_markers": 1264,
-    "protected_structure_markers_total": 2085,
+    "source_mutable_units": 1811,
+    "translated_units": 1552,
+    "preserved_units": 259,
+    "source_blocks": 914,
+    "protected_keep_markers": 1475,
+    "protected_structure_markers_total": 2373,
     "editorial_approvals": 0,
     "planned_articles": 236,
     "planned_source_words": 57137,
