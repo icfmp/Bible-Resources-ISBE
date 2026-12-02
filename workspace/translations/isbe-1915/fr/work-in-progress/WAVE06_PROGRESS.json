@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "283_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "306_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 283,
-    "complete_first_drafts": 289,
-    "remaining_undrafted": 711
+    "new_complete_drafts_on_branch": 306,
+    "complete_first_drafts": 312,
+    "remaining_undrafted": 688
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5308
+    "complete_first_drafts_across_main_and_current_branch": 5331
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 181–194: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 195–208: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 209–236: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 237–250: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 251–262: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 263–276: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 277–277: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 278–278: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 279–279: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 280–283: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 283
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 181–194: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 195–208: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 209–236: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 237–250: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 251–262: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 263–276: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 277–277: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 278–278: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 279–279: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 280–283: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 284–306: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 306
   },
-  "previous_translation_commit": "a33847ec73947b4561eb972911d9ac1836427577",
+  "previous_translation_commit": "d047862a48b9c40048d18121263d88ed7c339b2a",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -62,7 +62,8 @@
     "0618-wave06-round001-277.json",
     "0619-wave06-round001-278.json",
     "0620-wave06-round001-279.json",
-    "0621-wave06-round001-280-283.json"
+    "0621-wave06-round001-280-283.json",
+    "0622-wave06-round001-284-306.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -569,9 +570,19 @@
       "key": "KINGS, BOOKS OF",
       "kind": "source_witness_review",
       "detail": "Block 20 contains an unrelated truncated fragment duplicated from KING'S VALE. Translated the intelligible fragment and retained its malformed beginning; printed witness review required. Source dates, historical-critical opinions, attribution of advice to Elisha, and bibliography preserved."
+    },
+    {
+      "key": "KIR",
+      "kind": "source_witness_review",
+      "detail": "Block 17 omits specific equipment in a prophetic description of a historical attack; editorial restoration required. Source Kit and toni retained."
+    },
+    {
+      "key": "KISHON",
+      "kind": "source_witness_review",
+      "detail": "Block 6: attack-specific military equipment not reproduced; editorial restoration required. Source Chaifd retained."
     }
   ],
-  "next_action": "Resume round-001 line 284 (KINSFOLK).",
+  "next_action": "Resume round-001 line 307 (KISS).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -585,55 +596,28 @@
       {
         "round": "round-001",
         "range": [
-          62,
-          153
-        ]
-      }
-    ],
-    "new_articles": 92,
-    "source_words_whitespace_count": 59952,
-    "word_limit": 60000,
-    "source_mutable_units": 1778,
-    "translated_units": 1678,
-    "preserved_units": 100,
-    "source_blocks": 1070,
-    "protected_keep_markers": 1049,
-    "protected_structure_markers_total": 1567,
-    "editorial_approvals": 0,
-    "planned_articles": 92,
-    "planned_source_words": 59952,
-    "planned_end_line": 153,
-    "next_excluded_article_words": 148,
-    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending.",
-    "next_article_source_words": 148,
-    "articles_previously_committed_in_partial_checkpoints": 88,
-    "articles_added_in_closing_commit": 4
-  },
-  "current_partial_cohort": {
-    "kind": "partial_word_limit_cohort",
-    "source_line_ranges": [
-      {
-        "round": "round-001",
-        "range": [
           154,
-          283
+          306
         ]
       }
     ],
-    "new_articles": 130,
-    "source_words_whitespace_count": 57017,
+    "new_articles": 153,
+    "source_words_whitespace_count": 59624,
     "word_limit": 60000,
-    "source_mutable_units": 2040,
-    "translated_units": 1922,
-    "preserved_units": 118,
-    "source_blocks": 1162,
-    "protected_keep_markers": 1348,
-    "protected_structure_markers_total": 2063,
+    "source_mutable_units": 2184,
+    "translated_units": 2036,
+    "preserved_units": 148,
+    "source_blocks": 1247,
+    "protected_keep_markers": 1424,
+    "protected_structure_markers_total": 2190,
     "editorial_approvals": 0,
     "planned_articles": 153,
     "planned_source_words": 59624,
     "planned_end_line": 306,
     "next_excluded_article_words": 575,
-    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending."
+    "validation": "Canonical Markdown compilation and complete TEI reconstruction passed before commit; independent editorial review pending.",
+    "next_article_source_words": 575,
+    "articles_previously_committed_in_partial_checkpoints": 130,
+    "articles_added_in_closing_commit": 23
   }
 }
