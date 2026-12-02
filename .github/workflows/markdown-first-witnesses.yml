@@ -1,0 +1,75 @@
+name: Build provisional ISBE historical witness index
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - 'scripts/isbe_pdf_witness.py'
+      - 'tests/test_isbe_pdf_witness.py'
+      - '.github/workflows/markdown-first-witnesses.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  volume:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        volume: ["1", "2", "3", "4", "5"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install 'PyMuPDF==1.26.5'
+      - name: Test conservative locator and lossless extraction
+        run: python -m unittest tests.test_isbe_pdf_witness -v
+      - name: Download exact pinned research witness
+        env:
+          VOLUME: ${{ matrix.volume }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/isbe-witness"
+          url=$(python -c 'import json,sys; print(next(v["scan_uri"] for v in json.load(open("workspace/witnesses/print/1915-volume-witnesses.json"))["volumes"] if v["volume"]==sys.argv[1]))' "$VOLUME")
+          curl --fail --location --silent --show-error --retry 3 --retry-all-errors --connect-timeout 20 --max-time 600 "$url" -o "$RUNNER_TEMP/isbe-witness/volume.pdf"
+      - name: Index candidate pages and verify each distinct extract
+        env:
+          VOLUME: ${{ matrix.volume }}
+        run: |
+          python -m scripts.isbe_pdf_witness volume --volume "$VOLUME" --pdf "$RUNNER_TEMP/isbe-witness/volume.pdf" --report "$RUNNER_TEMP/isbe-witness/volume-$VOLUME.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: isbe-witness-volume-${{ matrix.volume }}
+          path: ${{ runner.temp }}/isbe-witness/volume-${{ matrix.volume }}.json
+          if-no-files-found: error
+  merge:
+    needs: volume
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: isbe-witness-volume-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/isbe-witness
+      - name: Install Python PDF dependency
+        run: python -m pip install 'PyMuPDF==1.26.5'
+      - name: Verify five-volume canonical identity coverage and commit research index
+        run: |
+          set -euo pipefail
+          python -m scripts.isbe_pdf_witness merge --reports "$RUNNER_TEMP"/isbe-witness/volume-*.json --output witnesses/print/index.json
+          test "$(git ls-remote origin refs/heads/work/isbe-markdown-first-migration | cut -f1)" = "$GITHUB_SHA"
+          git add witnesses/print/index.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -qm "Record provisional five-volume ISBE witness index and extract receipts (#163)"
+            git push origin HEAD:refs/heads/work/isbe-markdown-first-migration
+          fi
+          echo "WITNESS_INDEX_COMMIT=$(git rev-parse HEAD)"
