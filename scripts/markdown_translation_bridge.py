@@ -19,27 +19,8 @@ from scripts.translation_markdown_layout import (
 )
 
 
-def compile_draft(archive_path: Path, markdown: str, *,
-                  expected_sha: str = SOURCE_SHA256) -> tuple[dict, dict]:
-    head, rendered = read_draft(markdown)
-    source_key = head.get("source_key")
-    if not isinstance(source_key, str) or not source_key:
-        raise ValueError("Missing canonical original SWORD article key")
-    row, original_article = load_article(archive_path, source_key,
-                                         expected_sha=expected_sha)
-    expected = metadata(row, source_sha=expected_sha)
-    reasons = head.get("preserve")
-    if not isinstance(reasons, dict) or any(
-        not isinstance(key, str) or not isinstance(reason, str) or not reason.strip()
-        for key, reason in reasons.items()
-    ):
-        raise ValueError("Preservation reasons require explicit nonempty text")
-    if {k: v for k, v in head.items() if k != "preserve"} != {
-        k: v for k, v in expected.items() if k != "preserve"
-    }:
-        raise ValueError("Canonical article identity, source revision or editorial state changed")
-
-    blocks = build_blocks(original_article)
+def read_block_targets(blocks, rendered):
+    """Recover exact editable slots after checking every structural marker."""
     if [b["id"] for b in blocks] != [number for number, _ in rendered]:
         raise ValueError("Missing, duplicated or reordered original TEI paragraph")
     targets: dict[tuple[int, str], str] = {}
@@ -75,6 +56,46 @@ def compile_draft(archive_path: Path, markdown: str, *,
             if identity in targets:
                 raise ValueError("Repeated TEI translation slot")
             targets[identity] = translated
+
+    return targets
+
+
+def compile_draft(archive_path: Path, markdown: str, *,
+                  expected_sha: str = SOURCE_SHA256) -> tuple[dict, dict]:
+    head, rendered = read_draft(markdown)
+    source_key = head.get("source_key")
+    if not isinstance(source_key, str) or not source_key:
+        raise ValueError("Missing canonical original SWORD article key")
+    row, original_article = load_article(archive_path, source_key,
+                                         expected_sha=expected_sha)
+    return compile_loaded_draft(row, original_article, markdown,
+                                expected_sha=expected_sha)
+
+
+def compile_loaded_draft(row, original_article, markdown: str, *,
+                         expected_sha: str = SOURCE_SHA256) -> tuple[dict, dict]:
+    """Compile against a preloaded, identity-checked canonical source article."""
+    from scripts.select_translation_pilot import stable_xml_fingerprint
+    from scripts.validate_translation_identity import XML_ID
+    if (original_article.get(XML_ID) != row["article_id"]
+            or original_article.get("n") != row["source_key"]
+            or stable_xml_fingerprint(original_article) != row["source_article_sha256"]):
+        raise ValueError("Canonical source article identity or fingerprint mismatch")
+    head, rendered = read_draft(markdown)
+    expected = metadata(row, source_sha=expected_sha)
+    reasons = head.get("preserve")
+    if not isinstance(reasons, dict) or any(
+        not isinstance(key, str) or not isinstance(reason, str) or not reason.strip()
+        for key, reason in reasons.items()
+    ):
+        raise ValueError("Preservation reasons require explicit nonempty text")
+    if {k: v for k, v in head.items() if k != "preserve"} != {
+        k: v for k, v in expected.items() if k != "preserve"
+    }:
+        raise ValueError("Canonical article identity, source revision or editorial state changed")
+
+    blocks = build_blocks(original_article)
+    targets = read_block_targets(blocks, rendered)
 
     patch_units = []
     consumed_preserve = set()

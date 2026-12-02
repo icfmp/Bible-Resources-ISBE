@@ -1,0 +1,50 @@
+name: Migrate ISBE manuscripts with full roundtrip
+
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - 'scripts/migrate_isbe_manuscripts.py'
+      - '.github/workflows/markdown-first-migrate-manuscripts.yml'
+      - 'tests/test_migrate_isbe_manuscripts.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  manuscripts:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test lossless manuscript conversion and existing bridge
+        run: |
+          python3 -m unittest tests.test_migrate_isbe_manuscripts tests.test_markdown_translation_bridge tests.test_markdown_bridge_guards tests.test_markdown_bridge_existing_batch tests.test_isbe_translation_jsonl -v
+      - name: Rebuild original, clean and French manuscript editions
+        run: |
+          python3 -m scripts.migrate_isbe_manuscripts --destination . --report /tmp/isbe-manuscript-migration/RECEIPT.json
+      - name: Retain the report, including any migration blockers
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isbe-manuscript-migration-receipt
+          path: /tmp/isbe-manuscript-migration/RECEIPT.json
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Commit only fully validated manuscripts on the migration branch
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin refs/heads/work/isbe-markdown-first-migration | cut -f1)" = "$GITHUB_SHA"
+          mkdir -p migration
+          cp /tmp/isbe-manuscript-migration/RECEIPT.json migration/MANUSCRIPT_ROUNDTRIP.json
+          git add sources/markdown-original editions/en/classic editions/fr migration/MANUSCRIPT_ROUNDTRIP.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Migrate verified original, English and French manuscripts (#163)"
+          git push origin HEAD:refs/heads/work/isbe-markdown-first-migration
+          echo "MIGRATION_COMMIT=$(git rev-parse HEAD)"
