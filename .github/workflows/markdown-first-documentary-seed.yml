@@ -1,0 +1,35 @@
+name: Bind historical evidence to current ISBE Markdown
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - 'scripts/isbe_documentary_seed_audit.py'
+      - 'tests/test_isbe_documentary_seed_audit.py'
+      - '.github/workflows/markdown-first-documentary-seed.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test comparison boundaries and exact manuscript reconstruction
+        run: python3 -m unittest tests.test_isbe_documentary_seed_audit tests.test_migrate_isbe_manuscripts -v
+      - name: Verify the historical evidence against the current clean edition
+        run: python3 -m scripts.isbe_documentary_seed_audit --output migration/HISTORICAL_EVIDENCE_BINDING.json
+      - name: Commit only the documentary binding receipt
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/work/isbe-markdown-first-migration | cut -f1)" = "$GITHUB_SHA"
+          git add migration/HISTORICAL_EVIDENCE_BINDING.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -qm "Bind historical evidence to exact clean manuscripts (#163)"
+            git push origin HEAD:refs/heads/work/isbe-markdown-first-migration
+          fi
+          echo "DOCUMENTARY_BINDING_COMMIT=$(git rev-parse HEAD)"
