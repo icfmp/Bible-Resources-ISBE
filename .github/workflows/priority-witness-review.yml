@@ -1,0 +1,98 @@
+name: Render priority ISBE historical witness pages for visual review
+on:
+  push:
+    branches:
+      - work/isbe-priority-witness-review
+    paths:
+      - '.github/workflows/priority-witness-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: isbe-priority-witness-review
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/work/isbe-priority-witness-review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install 'PyMuPDF==1.26.5'
+      - name: Render only source-pinned priority pages, with whole page and reading crops
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          import pymupdf
+          from scripts.isbe_pdf_witness import pinned,volume_witness
+          from scripts.validate_translation_identity import sha256
+          from scripts.select_translation_pilot import SOURCE_SHA256
+          root=Path(".")
+          identities,manifest=pinned(root)
+          followup=root/"migration/HISTORICAL_DOCUMENTARY_FOLLOWUP.json"
+          data=json.loads(followup.read_text())
+          if data["clean_tei_sha256"]!=SOURCE_SHA256:
+              raise ValueError("Source drift")
+          target=[a for a in data["script_review_queue"] if a["priority"]=="missing_original_script"]
+          pages=sorted({(a["volume"],p) for a in target for p in a["pdf_pages"]})
+          if len(target)!=22 or len(pages)!=23:
+              raise ValueError("Unexpected review queue")
+          if any((a["article_id"],a["source_key"]) not in identities for a in target):
+              raise ValueError("Article identity drift")
+          base=root/"witnesses/print/priority-review"
+          if base.exists():
+              raise ValueError("Refusing to overwrite previous witness images")
+          base.mkdir(parents=True)
+          records=[]
+          for volume in "12345":
+              pdf=root/"witnesses/print/original"/f"volume-{volume}.pdf"
+              witness=volume_witness(manifest,volume,pdf)
+              with pymupdf.open(pdf) as doc:
+                  for _,num in (q for q in pages if q[0]==volume):
+                      page=doc[num-1]
+                      r=page.rect
+                      variants=[("full",r,200)]
+                      # Overlapping vertical reading crops, never used to infer page boundaries.
+                      for col,(x0,x1) in enumerate([(0,.54),(.46,1)]):
+                          for row,(y0,y1) in enumerate([(0,.54),(.46,1)]):
+                              clip=pymupdf.Rect(r.x0+r.width*x0,r.y0+r.height*y0,r.x0+r.width*x1,r.y0+r.height*y1)
+                              variants.append((f"c{col+1}r{row+1}",clip,300))
+                      imgs=[]
+                      for label,clip,dpi in variants:
+                          pix=page.get_pixmap(dpi=dpi,clip=clip,colorspace=pymupdf.csRGB,alpha=False)
+                          content=pix.tobytes("jpeg",jpg_quality=95)
+                          dest=base/f"v{volume}-p{num:04d}-{label}.jpg"
+                          dest.write_bytes(content)
+                          with pymupdf.open(dest) as readback:
+                              if len(readback)!=1 or readback[0].rect.is_empty:
+                                  raise ValueError("Unreadable image: "+str(dest))
+                          imgs.append({"file":dest.name,"sha256":hashlib.sha256(content).hexdigest(),"bytes":len(content),"width":pix.width,"height":pix.height,"dpi":dpi,"clip_points":list(clip),"kind":label})
+                      records.append({"volume":volume,"pdf_page":num,"original_pdf_sha256":witness["pdf_sha256"],"page_rect_points":list(r),"rotation":page.rotation,"images":imgs})
+          receipt={"schema":1,"scope":"Derived visual research images from owner-authorized retained facsimiles. No editorial collation, text change, or module publication.","clean_tei_sha256":SOURCE_SHA256,"source_queue_sha256":sha256(followup),"articles":[{"article_id":a["article_id"],"source_key":a["source_key"],"volume":a["volume"],"pdf_pages":a["pdf_pages"],"clean_markdown_sha256":a["clean_markdown_sha256"]} for a in target],"pages":records,"article_count":len(target),"page_count":len(records),"image_count":sum(len(r["images"]) for r in records),"visual_reviews_completed":0,"module_publication_permitted":False}
+          (base/"RECEIPT.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+"\n")
+          print(f"Rendered {receipt['page_count']} pages, {receipt['image_count']} images; 0 editorial reviews")
+          PY
+      - name: Commit only image derivatives and verify Git bytes
+        run: |
+          set -euo pipefail
+          branch=refs/heads/work/isbe-priority-witness-review
+          test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f witnesses/print/priority-review
+          git commit -m "Retain 23 priority historical pages and reading crops for visual research (#163)"
+          python - <<'PY'
+          import json,hashlib,subprocess
+          from pathlib import Path
+          base=Path("witnesses/print/priority-review")
+          data=json.loads((base/"RECEIPT.json").read_text())
+          for p in data["pages"]:
+              for im in p["images"]:
+                  b=subprocess.check_output(["git","show","HEAD:"+str(base/im["file"])])
+                  if len(b)!=im["bytes"] or hashlib.sha256(b).hexdigest()!=im["sha256"]:
+                      raise ValueError("Image Git readback mismatch")
+          PY
+          git push origin HEAD:"$branch"
+          echo "PRIORITY_IMAGES_COMMIT=$(git rev-parse HEAD)"
