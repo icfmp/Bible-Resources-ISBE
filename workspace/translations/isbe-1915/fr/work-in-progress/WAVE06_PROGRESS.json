@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "208_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "236_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 208,
-    "complete_first_drafts": 214,
-    "remaining_undrafted": 786
+    "new_complete_drafts_on_branch": 236,
+    "complete_first_drafts": 242,
+    "remaining_undrafted": 758
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5233
+    "complete_first_drafts_across_main_and_current_branch": 5261
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 181–194: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 195–208: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 208
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 181–194: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 195–208: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 209–236: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 236
   },
-  "previous_translation_commit": "6b37f1d49b64a2f11f2e32c275feca474933aed4",
+  "previous_translation_commit": "2c2f937c0956f0fd59fdbc8c3f0ac716f40f4174",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -54,7 +54,8 @@
     "0610-wave06-round001-167-169.json",
     "0611-wave06-round001-170-180.json",
     "0612-wave06-round001-181-194.json",
-    "0613-wave06-round001-195-208.json"
+    "0613-wave06-round001-195-208.json",
+    "0614-wave06-round001-209-236.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -466,9 +467,44 @@
       "key": "KADESH-BARNEA",
       "kind": "source_witness_review",
       "detail": "Reference 'Judith 19' preserved, although the book has 16 chapters."
+    },
+    {
+      "key": "KARKOR",
+      "kind": "source_witness_review",
+      "detail": "Attack-specific surprise detail omitted; source restoration required for semantic completeness."
+    },
+    {
+      "key": "KEDESH (1)",
+      "kind": "source_witness_review",
+      "detail": "Military assembly location detail omitted in block 9; editorial restoration required."
+    },
+    {
+      "key": "KEDESH (2)",
+      "kind": "source_witness_review",
+      "detail": "Source names Judas rather than Jonathan; retained."
+    },
+    {
+      "key": "KEEPER; KEEPERS",
+      "kind": "source_witness_review",
+      "detail": "Unclear source word 'car' retained."
+    },
+    {
+      "key": "KEILAH",
+      "kind": "source_witness_review",
+      "detail": "Block 8 condensed attack movements, force size and battle sequence; editorial restoration required."
+    },
+    {
+      "key": "KELAIAH",
+      "kind": "source_witness_review",
+      "detail": "Source calls Kelaiah a priest; retained. Source /RAPC token retained."
+    },
+    {
+      "key": "KENITES",
+      "kind": "source_witness_review",
+      "detail": "Block 2: source contains unrelated truncated English landscape fragment apparently copied from KEDESH; retained verbatim pending witness review. Attack-related positioning detail omitted; editorial restoration required."
     }
   ],
-  "next_action": "Resume round-001 line 209 (KALLAI).",
+  "next_action": "Resume round-001 line 237 (KENOSIS).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -513,19 +549,19 @@
         "round": "round-001",
         "range": [
           154,
-          208
+          236
         ]
       }
     ],
-    "new_articles": 55,
-    "source_words_whitespace_count": 31991,
+    "new_articles": 83,
+    "source_words_whitespace_count": 34670,
     "word_limit": 60000,
-    "source_mutable_units": 1026,
-    "translated_units": 969,
-    "preserved_units": 57,
-    "source_blocks": 582,
-    "protected_keep_markers": 697,
-    "protected_structure_markers_total": 1050,
+    "source_mutable_units": 1191,
+    "translated_units": 1114,
+    "preserved_units": 77,
+    "source_blocks": 672,
+    "protected_keep_markers": 790,
+    "protected_structure_markers_total": 1201,
     "editorial_approvals": 0,
     "planned_articles": 153,
     "planned_source_words": 59624,
