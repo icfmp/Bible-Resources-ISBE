@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "166_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "169_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 166,
-    "complete_first_drafts": 172,
-    "remaining_undrafted": 828
+    "new_complete_drafts_on_branch": 169,
+    "complete_first_drafts": 175,
+    "remaining_undrafted": 825
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5191
+    "complete_first_drafts_across_main_and_current_branch": 5194
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 166
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 169
   },
-  "previous_translation_commit": "4623ad3c192fc982185f8286b1189a94d21f7919",
+  "previous_translation_commit": "33c314a678f5c5b83b0c996f19694db63fdfbd47",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -50,7 +50,8 @@
     "0606-wave06-round001-122-124.json",
     "0607-wave06-round001-125-149.json",
     "0608-wave06-round001-150-153.json",
-    "0609-wave06-round001-154-166.json"
+    "0609-wave06-round001-154-166.json",
+    "0610-wave06-round001-167-169.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -382,9 +383,24 @@
       "key": "JUDAS ISCARIOT, GOSPEL OF",
       "kind": "source_witness_review",
       "detail": "Historical 1915 state of knowledge preserved, without updating for later manuscript discoveries."
+    },
+    {
+      "key": "JUDE, THE EPISTLE OF",
+      "kind": "source_witness_review",
+      "detail": "Block 17 preserves malformed source punctuation and merged references; block 30 preserves anomalous bibliography 'Canaanite' and historical canon claims; block 31 interprets 'rounded on' as 'founded on'. Verify against source witness."
+    },
+    {
+      "key": "JUDE, THE EPISTLE OF",
+      "kind": "source_witness_review",
+      "detail": "Block 65 anomalous 'Reference is made particularly to Deuteronomy. Theodore v. Zahn' retained literally; verify printed witness."
+    },
+    {
+      "key": "JUDE, THE EPISTLE OF",
+      "kind": "source_witness_review",
+      "detail": "Block 97 interprets OCR 'Balsam' as Balaam; block 134 interprets 'greaser' as 'grosser'; block 99 retains source reference to Jude even though the quotation is attributed to Peter. Historical arguments for Petrine priority and canonicity retained."
     }
   ],
-  "next_action": "Resume round-001 line 167 (JUDE, THE EPISTLE OF).",
+  "next_action": "Resume round-001 line 170 (JUDGES, BOOK OF).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -429,19 +445,19 @@
         "round": "round-001",
         "range": [
           154,
-          166
+          169
         ]
       }
     ],
-    "new_articles": 13,
-    "source_words_whitespace_count": 3240,
+    "new_articles": 16,
+    "source_words_whitespace_count": 9274,
     "word_limit": 60000,
-    "source_mutable_units": 145,
-    "translated_units": 130,
-    "preserved_units": 15,
-    "source_blocks": 68,
-    "protected_keep_markers": 97,
-    "protected_structure_markers_total": 169,
+    "source_mutable_units": 311,
+    "translated_units": 293,
+    "preserved_units": 18,
+    "source_blocks": 169,
+    "protected_keep_markers": 215,
+    "protected_structure_markers_total": 337,
     "editorial_approvals": 0,
     "planned_articles": 153,
     "planned_source_words": 59624,
