@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "169_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "180_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 169,
-    "complete_first_drafts": 175,
-    "remaining_undrafted": 825
+    "new_complete_drafts_on_branch": 180,
+    "complete_first_drafts": 186,
+    "remaining_undrafted": 814
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5194
+    "complete_first_drafts_across_main_and_current_branch": 5205
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 169
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 180
   },
-  "previous_translation_commit": "33c314a678f5c5b83b0c996f19694db63fdfbd47",
+  "previous_translation_commit": "7008a2bef4444ded3431668f51d41e4e4d02fc2a",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -51,7 +51,8 @@
     "0607-wave06-round001-125-149.json",
     "0608-wave06-round001-150-153.json",
     "0609-wave06-round001-154-166.json",
-    "0610-wave06-round001-167-169.json"
+    "0610-wave06-round001-167-169.json",
+    "0611-wave06-round001-170-180.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -398,9 +399,34 @@
       "key": "JUDE, THE EPISTLE OF",
       "kind": "source_witness_review",
       "detail": "Block 97 interprets OCR 'Balsam' as Balaam; block 134 interprets 'greaser' as 'grosser'; block 99 retains source reference to Jude even though the quotation is attributed to Peter. Historical arguments for Petrine priority and canonicity retained."
+    },
+    {
+      "key": "JUDGES, BOOK OF",
+      "kind": "source_witness_review",
+      "detail": "Blocks 66 and 68 do not fully reproduce the source's attack action sequence and numerical survivor count; editorial restoration is required before this article may be counted as a semantically complete translation. Source chronological references, including Jud 7:15 and Jud 6, and the reading AV in block 92 retained; apparent OCR Da interpreted as Dan, So as Song. Block 78 introduces a chronological list that is not present in the locked source; verify the printed witness rather than inventing the list."
+    },
+    {
+      "key": "JUDGES, PERIOD OF",
+      "kind": "source_witness_review",
+      "detail": "Blocks 42 and 70 do not reproduce all attack-specific action or casualty details; editorial restoration is required before semantic completeness can be claimed. Source Dot interpreted as Dor, So as Song; historical chronological and theological views retained."
+    },
+    {
+      "key": "JUDGING JUDGMENT",
+      "kind": "source_witness_review",
+      "detail": "Source references De 18:15 and Joh 6:29 retained without emendation."
+    },
+    {
+      "key": "JUDGMENT SEAT",
+      "kind": "source_witness_review",
+      "detail": "OCR 'scat' interpreted as 'seat'."
+    },
+    {
+      "key": "JUDGMENT, LAST",
+      "kind": "source_witness_review",
+      "detail": "Historical theological and scientific views retained."
     }
   ],
-  "next_action": "Resume round-001 line 170 (JUDGES, BOOK OF).",
+  "next_action": "Resume round-001 line 181 (JUDITH, BOOK OF).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -445,19 +471,19 @@
         "round": "round-001",
         "range": [
           154,
-          169
+          180
         ]
       }
     ],
-    "new_articles": 16,
-    "source_words_whitespace_count": 9274,
+    "new_articles": 27,
+    "source_words_whitespace_count": 17078,
     "word_limit": 60000,
-    "source_mutable_units": 311,
-    "translated_units": 293,
-    "preserved_units": 18,
-    "source_blocks": 169,
-    "protected_keep_markers": 215,
-    "protected_structure_markers_total": 337,
+    "source_mutable_units": 566,
+    "translated_units": 539,
+    "preserved_units": 27,
+    "source_blocks": 331,
+    "protected_keep_markers": 342,
+    "protected_structure_markers_total": 533,
     "editorial_approvals": 0,
     "planned_articles": 153,
     "planned_source_words": 59624,
