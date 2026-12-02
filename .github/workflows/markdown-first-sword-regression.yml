@@ -1,0 +1,93 @@
+name: Rebuild ISBE published SWORD baseline from Markdown
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - 'scripts/generate_isbe_tei.py'
+      - 'tests/test_generate_isbe_tei.py'
+      - '.github/workflows/markdown-first-sword-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test reconstruction and local validation
+        run: python3 -m unittest tests.test_generate_isbe_tei tests.test_migrate_isbe_manuscripts tests.test_isbe_markdown_editorial -v
+      - name: Reconstruct the entire English TEI from committed Markdown
+        run: |
+          mkdir -p "$RUNNER_TEMP/isbe-regression"
+          python3 -m scripts.generate_isbe_tei --edition en --output "$RUNNER_TEMP/isbe-regression/reconstructed.xml" --report "$RUNNER_TEMP/isbe-regression/tei.json"
+      - name: Prepare exact published SWORD adapter input
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/isbe-regression"
+          python3 scripts/export_tei_dictionary_for_sword.py --source "$d/reconstructed.xml" --expected-sha256 "$(sha256sum "$d/reconstructed.xml" | cut -d' ' -f1)" --expected-count 9380 --module-id BRISBE1915 --output "$d/import.xml" --report "$d/import.json"
+          echo "bdac245cad329fdff8039d0374815ff7086b8a5f8055118f1250461b9d5f17ec  $d/import.xml" | sha256sum -c -
+      - name: Install native tools and retrieve the exact published module
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libsword-utils diatheke
+          d="$RUNNER_TEMP/isbe-regression"
+          curl --fail --location --silent --show-error --retry 3 https://github.com/icfmp/Bible-Resources-ISBE/releases/download/isbe-1915-v0.1.0/BRISBE1915-0.1.0-SWORD.zip -o "$d/published.zip"
+          echo "9d41edc06c3ebd916f3aaa5b3b12f2a495b069b36f2cb26b8e0dab4bdac15df7  $d/published.zip" | sha256sum -c -
+          unzip -q "$d/published.zip" -d "$d/published"
+      - name: Recompile and compare all native entries and payload members
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/isbe-regression"
+          conf=$(find "$d/published" -name brisbe1915.conf)
+          test "$(echo "$conf" | wc -l)" = 1
+          published_root=$(dirname "$(dirname "$conf")")
+          mkdir -p "$d/rebuilt/modules/lexdict/zld/brisbe1915" "$d/rebuilt/mods.d"
+          cp "$conf" "$d/rebuilt/mods.d/brisbe1915.conf"
+          tei2mod "$d/rebuilt/modules/lexdict/zld/brisbe1915" "$d/import.xml" -z z -N > "$d/tei2mod.log" 2>&1
+          SWORD_PATH="$published_root" mod2imp BRISBE1915 > "$d/published.imp"
+          SWORD_PATH="$d/rebuilt" mod2imp BRISBE1915 > "$d/rebuilt.imp"
+          cmp "$d/published.imp" "$d/rebuilt.imp"
+          python3 scripts/validate_sword_dictionary_roundtrip.py --input-tei "$d/import.xml" --native-imp "$d/rebuilt.imp" --report "$d/native.json"
+          PUBLISHED_ROOT="$published_root" python3 - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          d=Path(os.environ["RUNNER_TEMP"])/"isbe-regression"
+          def sha(path):
+              return hashlib.sha256(path.read_bytes()).hexdigest()
+          pub=Path(os.environ["PUBLISHED_ROOT"])
+          paths=[p.relative_to(pub) for p in sorted((pub/"modules").rglob("*")) if p.is_file()]
+          rebuilt=[p.relative_to(d/"rebuilt") for p in sorted((d/"rebuilt/modules").rglob("*")) if p.is_file()]
+          if paths!=rebuilt or not paths: raise ValueError("Native module member inventory differs")
+          members=[{"path":str(p),"published_sha256":sha(pub/p),"rebuilt_sha256":sha(d/"rebuilt"/p)} for p in paths]
+          native=json.loads((d/"native.json").read_text())
+          report={"tei":json.loads((d/"tei.json").read_text()),"native":native,"published_zip_sha256":sha(d/"published.zip"),"adapter_sha256":sha(d/"import.xml"),"published_native_imp_sha256":sha(d/"published.imp"),"rebuilt_native_imp_sha256":sha(d/"rebuilt.imp"),"members":members,"all_binary_members_identical":all(x["published_sha256"]==x["rebuilt_sha256"] for x in members),"publication_permitted":False}
+          (d/"SWORD_REGRESSION.json").write_text(json.dumps(report,indent=2)+"\n")
+          print(json.dumps({"native_entries":native["native_keys"],"native_imp_identical":True,"members":len(members),"all_binary_members_identical":report["all_binary_members_identical"]}))
+          if not report["all_binary_members_identical"]: raise ValueError("Native payload byte regression; investigate compiler/environment")
+          PY
+      - name: Retain diagnostic receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isbe-markdown-sword-regression
+          path: |
+            ${{ runner.temp }}/isbe-regression/tei.json
+            ${{ runner.temp }}/isbe-regression/native.json
+            ${{ runner.temp }}/isbe-regression/SWORD_REGRESSION.json
+            ${{ runner.temp }}/isbe-regression/tei2mod.log
+          if-no-files-found: warn
+      - name: Commit verified regression evidence
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/work/isbe-markdown-first-migration | cut -f1)" = "$GITHUB_SHA"
+          cp "$RUNNER_TEMP/isbe-regression/SWORD_REGRESSION.json" migration/SWORD_REGRESSION.json
+          git add migration/SWORD_REGRESSION.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Record exact Markdown-to-published-SWORD regression (#163)"
+          git push origin HEAD:refs/heads/work/isbe-markdown-first-migration
+          echo "REGRESSION_COMMIT=$(git rev-parse HEAD)"
