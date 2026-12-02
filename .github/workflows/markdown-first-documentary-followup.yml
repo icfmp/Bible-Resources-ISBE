@@ -1,0 +1,33 @@
+name: Reconcile ISBE historical fragments and supplemental locators
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - 'scripts/isbe_documentary_followup.py'
+      - 'tests/test_isbe_documentary_followup.py'
+      - '.github/workflows/markdown-first-documentary-followup.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest tests.test_isbe_documentary_followup tests.test_isbe_documentary_seed_audit -v
+      - run: python3 -m scripts.isbe_documentary_followup --output migration/HISTORICAL_DOCUMENTARY_FOLLOWUP.json
+      - name: Retain the report without changing manuscripts
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/work/isbe-markdown-first-migration | cut -f1)" = "$GITHUB_SHA"
+          git add migration/HISTORICAL_DOCUMENTARY_FOLLOWUP.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -qm "Record exact historical fragment checks and supplemental locators (#163)"
+            git push origin HEAD:refs/heads/work/isbe-markdown-first-migration
+          fi
+          echo "FOLLOWUP_COMMIT=$(git rev-parse HEAD)"
