@@ -1,0 +1,146 @@
+name: Retain ISBE historical research PDFs and indexed extracts
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - '.github/workflows/retain-1915-witnesses.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: isbe-witness-retention
+  cancel-in-progress: false
+jobs:
+  retain:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install existing pinned witness dependency and test
+        run: |
+          python -m pip install 'PyMuPDF==1.26.5'
+          python -m unittest tests.test_isbe_pdf_witness -v
+      - name: Acquire and verify all five original PDFs before committing any
+        run: |
+          set -euo pipefail
+          mkdir -p witnesses/print/original
+          for volume in 1 2 3 4 5; do
+            file="witnesses/print/original/volume-$volume.pdf"
+            if [ ! -f "$file" ]; then
+              url=$(python -c 'import json,sys; print(next(v["scan_uri"] for v in json.load(open("workspace/witnesses/print/1915-volume-witnesses.json"))["volumes"] if v["volume"]==sys.argv[1]))' "$volume")
+              curl --fail --location --silent --show-error --retry 3 --retry-all-errors --connect-timeout 20 --max-time 600 "$url" -o "$file"
+            fi
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.isbe_pdf_witness import pinned, volume_witness
+          from scripts.validate_translation_identity import sha256
+          root = Path(".")
+          _, manifest = pinned(root)
+          files = []
+          for v in manifest["volumes"]:
+              p = root / "witnesses/print/original" / ("volume-" + v["volume"] + ".pdf")
+              volume_witness(manifest, v["volume"], p)
+              if not 0 < p.stat().st_size < 100 * 1024**2:
+                  raise ValueError(f"Git file size limit: {p}")
+              files.append({"file": str(p), "sha256": sha256(p), "bytes": p.stat().st_size, "pages": v["pages"], "catalogue_uri": v["catalogue_uri"], "scan_uri": v["scan_uri"]})
+          receipt = {"schema": 1, "scope": "Owner-authorized public research branch retention only; not module publication or editorial approval", "rights_basis": "Wikimedia Commons PD-US designation on each exact 1915 facsimile catalogue; collective edition published Chicago 1915; French CPI L123-3 and L123-12 are relevant, not contributor-by-contributor legal clearance. See issue #1 and owner authorization in #163. No global rights guarantee.", "bibliographic_citation": manifest["bibliographic_citation"], "files": files, "module_publication_permitted": False}
+          (root / "witnesses/print/original/RECEIPT.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          print(f"Verified {len(files)} originals, {sum(f['pages'] for f in files)} pages, {sum(f['bytes'] for f in files)} bytes")
+          PY
+      - name: Commit and verify immutable original files before extraction
+        run: |
+          set -euo pipefail
+          branch=refs/heads/work/isbe-markdown-first-migration
+          test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f witnesses/print/original/volume-{1,2,3,4,5}.pdf witnesses/print/original/RECEIPT.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Retain five verified ISBE 1915 research facsimiles (#163)"
+          fi
+          python - <<'PY'
+          import hashlib,json,subprocess
+          from pathlib import Path
+          for f in json.loads(Path("witnesses/print/original/RECEIPT.json").read_text())["files"]:
+              b = subprocess.check_output(["git","show","HEAD:"+f["file"]])
+              if len(b) != f["bytes"] or hashlib.sha256(b).hexdigest() != f["sha256"]:
+                  raise ValueError("Committed original differs: "+f["file"])
+          PY
+          git push origin HEAD:"$branch"
+          echo "ORIGINALS_COMMIT=$(git rev-parse HEAD)"
+      - name: Build deduplicated indexed excerpts from the retained originals
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.isbe_pdf_witness import pinned, volume_witness, extracts
+          from scripts.validate_translation_identity import sha256
+          root = Path(".")
+          identities, manifest = pinned(root)
+          idx = json.loads((root / "witnesses/print/index.json").read_text())
+          binding = json.loads((root / "migration/HISTORICAL_DOCUMENTARY_FOLLOWUP.json").read_text())
+          if [(a["article_id"],a["source_key"]) for a in idx["articles"]] != identities:
+              raise ValueError("Index identity drift")
+          from scripts.select_translation_pilot import SOURCE_SHA256
+          if idx["source_sha256"] != SOURCE_SHA256 or binding["clean_tei_sha256"] != SOURCE_SHA256:
+              raise ValueError("Index/source drift")
+          out = root / "witnesses/print/extracts"
+          if out.exists():
+              raise ValueError("Refusing to overwrite existing extracts")
+          supplemental = {}
+          for a in binding["script_review_queue"]:
+              if a["priority"] == "missing_original_script":
+                  supplemental[a["article_id"]] = {"source_key":a["source_key"],"volume":a["volume"],"pdf_pages":a["pdf_pages"],"clean_markdown_sha256":a["clean_markdown_sha256"],"files":[f"v{a['volume']}/p{p:04d}-{p:04d}.pdf" for p in a["pdf_pages"]]}
+          if len(supplemental) != 22 or len({(a["volume"],p) for a in supplemental.values() for p in a["pdf_pages"]}) != 23:
+              raise ValueError("Unexpected targeted omission inventory")
+          reports = {}
+          for volume in "12345":
+              pdf = root / "witnesses/print/original" / f"volume-{volume}.pdf"
+              volume_witness(manifest, volume, pdf)
+              rows = [a for a in idx["articles"] if a["volume"] == volume]
+              targets = {p for a in supplemental.values() if a["volume"] == volume for p in a["pdf_pages"]}
+              rows += [{"volume": volume, "extract": {"file": f"v{volume}/p{p:04d}-{p:04d}.pdf", "first_page":p,"last_page":p}} for p in sorted(targets)]
+              reports[volume] = extracts(pdf, rows, out)
+              print(f"Volume {volume}: {reports[volume]['unique_extracts']} verified shared extracts")
+          files = sorted(out.rglob("*.pdf"))
+          if any(not 0 < p.stat().st_size < 100 * 1024**2 for p in files):
+              raise ValueError("An excerpt exceeds Git's file limit")
+          if sum(p.stat().st_size for p in files) > 600 * 1024**2:
+              raise ValueError("Excerpt storage exceeds the 600 MiB budget; originals remain safely retained")
+          expected = {e["file"]:e["sha256"] for v in reports.values() for e in v["extracts"]}
+          if {str(p.relative_to(out)):sha256(p) for p in files} != expected:
+              raise ValueError("Extract receipt mismatch")
+          receipt = {"schema":1,"scope":"Technical page-copy verification; original machine-only index unchanged; public branch research copies owner-authorized; no visual or editorial approval","source_index_sha256":sha256(root / "witnesses/print/index.json"),"original_receipt_sha256":sha256(root / "witnesses/print/original/RECEIPT.json"),"source_clean_tei_sha256":SOURCE_SHA256,"targeted_missing_script_articles":supplemental,"volumes":reports,"unique_extract_files":len(files),"total_bytes":sum(p.stat().st_size for p in files),"new_documentary_approvals":0,"module_publication_permitted":False}
+          for v in reports.values():
+              # The legacy helper's flag refers to private temporary generation,
+              # not the subsequently authorized Git retention.
+              v["pdf_bytes_published"] = False
+              v["retention_scope"] = "Public research branch after verified commit; not module release"
+          (out / "RECEIPT.json").write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n")
+          print(f"Verified {len(files)} unique extracts; targeted {len(supplemental)} articles")
+          PY
+      - name: Commit verified shared extracts and check exact Git bytes
+        run: |
+          set -euo pipefail
+          branch=refs/heads/work/isbe-markdown-first-migration
+          test "$(git ls-remote origin "$branch" | cut -f1)" = "$(git rev-parse HEAD)"
+          git add -f witnesses/print/extracts
+          git commit -m "Retain verified indexed ISBE research extracts and targeted pages (#163)"
+          python - <<'PY'
+          import hashlib,json,subprocess
+          from pathlib import Path
+          base = Path("witnesses/print/extracts")
+          data = json.loads((base/"RECEIPT.json").read_text())
+          for v in data["volumes"].values():
+              for f in v["extracts"]:
+                  b = subprocess.check_output(["git","show","HEAD:"+str(base/f["file"])])
+                  if hashlib.sha256(b).hexdigest() != f["sha256"]:
+                      raise ValueError("Committed excerpt differs: "+f["file"])
+          PY
+          git push origin HEAD:"$branch"
+          echo "EXTRACTS_COMMIT=$(git rev-parse HEAD)"
