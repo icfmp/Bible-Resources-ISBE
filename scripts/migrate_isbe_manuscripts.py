@@ -79,7 +79,7 @@ def reconstruct_english(article, row, markdown):
     return reconstructed
 
 
-def migrated_french(article, row, legacy, existing=None):
+def migrated_french(article, row, legacy, existing=None, *, migration_flags=None):
     if any(legacy.get(key) != row[key] for key in
            ("article_id", "source_key", "source_article_sha256")):
         raise ValueError("Legacy translation identity mismatch")
@@ -90,17 +90,40 @@ def migrated_french(article, row, legacy, existing=None):
     if set(expected) != set(units) or any(units[key]["source"] != value
                                          for key, value in expected.items()):
         raise ValueError("Legacy translation slot inventory differs")
+    # A historical patch could label identical source/target text as
+    # translated. Retain the exact words, but do not infer an editorial
+    # justification. Only legacy conversion may annotate this condition.
+    expected_units = copy.deepcopy(units)
+    changes = []
     if existing is None:
         reasons = {f"{u['node']}:{u['part']}": u["reason"]
                    for u in units.values() if u["action"] == "preserve"}
+        for ident, unit in expected_units.items():
+            if unit["action"] == "translate" and unit["source"] == unit["target"]:
+                if migration_flags is None:
+                    raise ValueError("Legacy unchanged translation needs explicit migration ledger")
+                if "reason" in unit:
+                    raise ValueError("Unexpected reason in legacy translate action")
+                reason = ("Unchanged legacy target retained without editorial approval; "
+                          "verify against source during comparative review.")
+                reasons[f"{ident[0]}:{ident[1]}"] = reason
+                changes.append({"node": ident[0], "part": ident[1],
+                                "legacy_action": "translate",
+                                "migration_action": "preserve",
+                                "reason": reason,
+                                "text_sha256": hashlib.sha256(unit["target"].encode("utf-8")).hexdigest(),
+                                "editorial_review_required": True})
+                unit.update(action="preserve", reason=reason)
         markdown = render(row, [units[(p[0], p[1])]["target"] for p in slots(row)], reasons)
     else:
         markdown = existing.decode("utf-8")
     compiled, _ = compile_loaded_draft(row, article, markdown)
     new = compiled["articles"][0]
     new_units = {(u["node"], u["part"]): u for u in new["units"]}
-    if units != new_units:
-        raise ValueError("Legacy and regenerated units differ (including source, target, action or reason)")
+    if expected_units != new_units:
+        raise ValueError("Legacy and regenerated units differ beyond documented metadata normalization")
+    if migration_flags is not None:
+        migration_flags.extend(changes)
     return markdown.encode("utf-8")
 
 
@@ -148,7 +171,7 @@ def migrate(root, destination, report_path):
         if (destination / folder).exists():
             raise ValueError("Use an empty migration destination: " + folder)
 
-    rows, blockers = [], []
+    rows, blockers, review_flags = [], [], []
     counters = {"original_articles": 0, "clean_articles": 0,
                 "french_exact_working_copies": 0, "french_converted_legacy": 0}
     for pos, (ident, key) in enumerate(index):
@@ -188,7 +211,8 @@ def migrate(root, destination, report_path):
             legacy = patches[ident]
             existing = working[ident].read_bytes() if ident in working else None
             try:
-                french = migrated_french(clean, row, legacy, existing)
+                article_flags = []
+                french = migrated_french(clean, row, legacy, existing, migration_flags=article_flags)
                 if existing is not None and french != existing:
                     raise ValueError("Existing working Markdown bytes changed")
                 french_hash = write_bytes(destination / "editions/fr" / (ident + ".md"), french)
@@ -198,6 +222,9 @@ def migrate(root, destination, report_path):
                              french_markdown_sha256=french_hash,
                              legacy_editorial_status=legacy.get("editorial_status"),
                              legacy_patch_sha256=hashlib.sha256(json_bytes(legacy)).hexdigest())
+                if article_flags:
+                    entry["migration_review_flags"] = article_flags
+                    review_flags.append({"article_id": ident, "source_key": key, "slots": article_flags})
             except ValueError as exc:
                 blockers.append({"article_id": ident, "source_key": key, "reason": str(exc)})
                 entry["french_status"] = "migration_blocked_legacy_retained"
@@ -215,6 +242,9 @@ def migrate(root, destination, report_path):
         "clean_full_xml_canonical_sha256": clean_canonical,
         **counters, "french_expected": expected_count, "french_migrated": migrated,
         "french_blockers": blockers,
+        "legacy_unchanged_review_flags": review_flags,
+        "legacy_unchanged_articles": len(review_flags),
+        "legacy_unchanged_slots": sum(len(r["slots"]) for r in review_flags),
         "publication_permitted": False, "editorial_approval_inferred": False,
         "original_markdown_scope": "Reading extraction; exact original text/tails/structure retained in paired source maps.",
         "clean_markdown_scope": "Exact editable source slots; pinned original TEI supplies immutable structure and non-article material.",

@@ -43,6 +43,25 @@ class MigrationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             migrated_french(self.article, self.row, article, md.replace("French ", "Changed ", 1).encode())
 
+    def test_legacy_identical_target_requires_explicit_review_flag(self):
+        source_slots = slots(self.row)
+        md = render(self.row, ["French " + value for _, _, value in source_slots])
+        patch, _ = compile_loaded_draft(self.row, self.article, md)
+        legacy = patch["articles"][0]
+        unit = legacy["units"][0]
+        unit["target"] = unit["source"]
+        with self.assertRaises(ValueError):
+            migrated_french(self.article, self.row, legacy)
+        flags = []
+        migrated = migrated_french(self.article, self.row, legacy, migration_flags=flags)
+        rebuilt, _ = compile_loaded_draft(self.row, self.article, migrated.decode())
+        rebuilt_unit = rebuilt["articles"][0]["units"][0]
+        self.assertEqual(unit["target"], rebuilt_unit["target"])
+        self.assertEqual(unit["action"], "translate")
+        self.assertEqual(rebuilt_unit["action"], "preserve")
+        self.assertEqual(len(flags), 1)
+        self.assertTrue(flags[0]["editorial_review_required"])
+
     def test_lost_reference_marker_rejected(self):
         md = english_markdown(self.article, self.row)
         start = md.index("⟦ISBE:KEEP:")
