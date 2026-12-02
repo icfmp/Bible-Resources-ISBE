@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "scope": "Initial documentary review queue derived from existing historical evidence, not a new collation or exhaustive anomaly inventory.",
+  "migration_index_commit": "c9b0fcf8ad43270474734ccb44d8cc9b80722903",
+  "original_tei_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25",
+  "clean_tei_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "source_ledgers": [
+    {
+      "path": "workspace/reviews/1915-second-pass-visual-approval-v1.json",
+      "git_blob_sha": "c2a6ada16e5ec23cb816839bf182d44a593b67db"
+    },
+    {
+      "path": "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+      "git_blob_sha": "2bb9e52556a255fba130c1263323590baf854859"
+    },
+    {
+      "path": "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json",
+      "git_blob_sha": "5fbf56c46aa047eb05aea4761f3d9ebc1a601f26"
+    },
+    {
+      "path": "workspace/witnesses/print/1915-volume-witnesses.json",
+      "git_blob_sha": "65b7416210929209c1b4674742c38550185f350c"
+    }
+  ],
+  "counts": {
+    "historical_fidelity_rejections": 24,
+    "historical_separate_tei_recoveries": 31,
+    "distinct_source_keys": 55,
+    "new_documentary_clean_approvals": 0
+  },
+  "limitations": [
+    "Historical approvals are scoped to a separate TEI and are not inherited automatically by current clean Markdown.",
+    "Historical fidelity rejection is not a full transcription or authorization to change text.",
+    "Paragraph IDs remain paragraph IDs; do not infer article identity from their string shape.",
+    "Full-corpus documentary review, unresolved boundaries, non-article material, the volume V missing folios and scan redistribution permission remain open."
+  ],
+  "entries": [
+    {
+      "source_key": "ABIDE",
+      "article_id": "isbe-a0d0790fca21ada422f4",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "1",
+      "pdf_pages": [
+        33
+      ],
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "legacy_article_text_sha256": "0a9600f7aa939972bd4204e6c57b6264a8f188d11a551077497ae1afbe7abd9f",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "BALTASAR",
+      "article_id": "isbe-971c2321db93b9bc27c5",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "1",
+      "pdf_pages": [
+        415
+      ],
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "legacy_article_text_sha256": "bd850b9b3da72c9201cbc06273686f0a4dae13ff39d6a13da16450ca6fe41d3d",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "BELLY",
+      "article_id": "isbe-2b8490c61ed13100748a",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "1",
+      "pdf_pages": [
+        468
+      ],
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "legacy_article_text_sha256": "99eb88aa318249ca265291be004d6ba0cb122ad1131ce622cc9bd12b66b9b798",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "BUSINESS",
+      "article_id": "isbe-8eb6a764bc6f20a33477",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "1",
+      "pdf_pages": [
+        569
+      ],
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "legacy_article_text_sha256": "41b50a3a5a3eb09dd4d328fad099f6ea8d1eeaeffa6bbfe8ba61a02659b40e79",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "CARPENTER",
+      "article_id": "isbe-e78e1f91782c8aaaffae",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "1",
+      "pdf_pages": [
+        620
+      ],
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "legacy_article_text_sha256": "11268ae476b2613ff8707d262706dfe361131df964af729c6bc157c5cc08b2a3",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "CONFUSION",
+      "article_id": "isbe-30478949b60c5881beb3",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "2",
+      "pdf_pages": [
+        42
+      ],
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "legacy_article_text_sha256": "040f54c121e46254253680148c430f4b9da06b82330ac84aa0036742cc50b630",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "GAINSAY",
+      "article_id": "isbe-b892edd68cfa282dd67e",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "2",
+      "pdf_pages": [
+        505
+      ],
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "legacy_article_text_sha256": "c2bf5ab15bff30dfbf1250312c79410bd023b034148ad02dbf1bcc17047b3994",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "HERB",
+      "article_id": "isbe-74d89030a45b096ede61",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "2",
+      "pdf_pages": [
+        732
+      ],
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "legacy_article_text_sha256": "448e6d2333df5555b5b64aeaa9a1e6c5312a210ffd2d3d8c644353a27509dd90",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "IMAGINATION",
+      "article_id": "isbe-874980b16e0f5ea10490",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "3",
+      "pdf_pages": [
+        88
+      ],
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "legacy_article_text_sha256": "ab7bebd03fbf49a58e4ae15b43daee3b41cac395b5d90348b49b53eba6ba53c1",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "JERUBBESHETH",
+      "article_id": "isbe-1ac75cd37db7b473de8a",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "3",
+      "pdf_pages": [
+        231
+      ],
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "legacy_article_text_sha256": "6e39447fc193b5ff392edc59805b71da5430a2ab47c3c2cc39b5c7727fc8e80e",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "JEUSH",
+      "article_id": "isbe-d28a8c1d46819539b64b",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "3",
+      "pdf_pages": [
+        313
+      ],
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "legacy_article_text_sha256": "144dcc69e00e6971c8d3d4009bb362c6d05bf2967dec5874a99ff6d0f20d4730",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "LINE",
+      "article_id": "isbe-81a0d84c989551158408",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "3",
+      "pdf_pages": [
+        536
+      ],
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "legacy_article_text_sha256": "820a625b99436b2fc804417e73a9be90dd45fcfa741ed276d202c29bc57ab5e1",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "MEADOW",
+      "article_id": "isbe-185f20346f14005e6f24",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "3",
+      "pdf_pages": [
+        657
+      ],
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "legacy_article_text_sha256": "6f9a94c69ea30bf3b7d41abe672d71e0fc4c15a984a9c599a34434745df9bbfa",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "OZIAS",
+      "article_id": "isbe-e4a85353cc42b6ac599b",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "4",
+      "pdf_pages": [
+        112
+      ],
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "legacy_article_text_sha256": "26eb87c2cc72ff86464708b7a8aa1ad148c5c96ab9a3cc5df9fe0f0bac2444fb",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "PRESENCE",
+      "article_id": "isbe-66d9a2e1c2bf7b1a6522",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "4",
+      "pdf_pages": [
+        354
+      ],
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "legacy_article_text_sha256": "90571d704de15fb4f7439a4192cee2508fe946920b8d65f7799812ac1d0fc32b",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "RECOVER",
+      "article_id": "isbe-f9b5b9db79dec543d817",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "4",
+      "pdf_pages": [
+        454
+      ],
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "legacy_article_text_sha256": "6aff48fe0cf15dd7f478a52d39b16c2d487cf81ea2d5273bace64efd56071611",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "REPAIR",
+      "article_id": "isbe-d90b7f3c18342b7511bf",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "4",
+      "pdf_pages": [
+        474
+      ],
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "legacy_article_text_sha256": "c799d6d47a5ac4b08ce8888b3d3ee93da130eeeeac2cd61dd21cfb704adc595d",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "STOREHOUSES",
+      "article_id": "isbe-4b003ce4172c6a31eefb",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        53
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "3d79f481eec32ee858982eab92a20383a812930c75d78acc2e273ca06c18cdd7",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "SUMMER",
+      "article_id": "isbe-20281d1b6cf1a97468ec",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        60
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "6f680500a168c34d81f7e3f1667d398fb3dd1925dde9396a14cdd7f1102fd1f9",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "VERY",
+      "article_id": "isbe-82296ddaa3ed3a5fd42f",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        244
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "a106339c47a35751825f3b753d2c7d836d2dd4c4eadecd5352fed4bd42be1803",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "WATERCOURSE",
+      "article_id": "isbe-00b0884454c0475cc92d",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        270
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "75bb6bfbe7bbedc92830b110e6b2db7dd349d60f2541346924d56ddab53812fc",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "YEA",
+      "article_id": "isbe-c788343f411cecf5a42d",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        326
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "568f351f6f108669751797810d435dbdd799c0a1dd7bce7e6456e39acad95d62",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "ZABUD",
+      "article_id": "isbe-a0563e9ac3e97a4acdc6",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        328,
+        329
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "a2d51548d45994fae0d8efbdf69537ad059741678ca0c03c53e29334e72cdcf0",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "ZEBIDAH",
+      "article_id": "isbe-974293b2f1af7d985888",
+      "category": "historical_exact_print_fidelity_rejected",
+      "volume": "5",
+      "pdf_pages": [
+        334
+      ],
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "legacy_article_text_sha256": "765c47abf574779beeba7eaed1ad58133c64303d424bfd8a8748c76bf2d11199",
+      "evidence": [
+        "workspace/reviews/1915-all24-print-fidelity-disposition-v1.json",
+        "workspace/reviews/1915-all24-print-layer-whole-article-comparison-v1.json"
+      ],
+      "next_action": "Compare current cleaned manuscript with historical evidence and actual page images; distinguish already applied deltas from unresolved original-script, punctuation and reference differences.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "ABISSEI",
+      "legacy_paragraph_id": "isbe-413cc0807cda26de4368-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        37
+      ],
+      "printed_folio": 13,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "AMNON",
+      "legacy_paragraph_id": "isbe-5e778465f86cbebb18c2-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        148
+      ],
+      "printed_folio": 118,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "ANTIQUITY",
+      "legacy_paragraph_id": "isbe-37a107af209df86e5c90-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        192
+      ],
+      "printed_folio": 160,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "ASTARTE; ASTORETH",
+      "legacy_paragraph_id": "isbe-736f31de8a092306969f-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        329
+      ],
+      "printed_folio": 295,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "BEERA",
+      "legacy_paragraph_id": "isbe-7b2802f1161a54c7298e-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        458
+      ],
+      "printed_folio": 424,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "BURNT OFFERING",
+      "legacy_paragraph_id": "isbe-9cab9b90bd9c5fd60640-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        568
+      ],
+      "printed_folio": 532,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "CHORBE",
+      "legacy_paragraph_id": "isbe-5adc37c1c33ed6b144e4-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "1",
+      "pdf_pages": [
+        654
+      ],
+      "printed_folio": 614,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "COMING OF CHRIST",
+      "legacy_paragraph_id": "isbe-42f53cd0ba3af1a8da25-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "2",
+      "pdf_pages": [
+        21
+      ],
+      "printed_folio": 679,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "DEHORT",
+      "legacy_paragraph_id": "isbe-1d7d2f8f41d3e2f526ed-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "2",
+      "pdf_pages": [
+        165
+      ],
+      "printed_folio": 819,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "DUALISM",
+      "legacy_paragraph_id": "isbe-c50d86a525e392b466e7-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "2",
+      "pdf_pages": [
+        227
+      ],
+      "printed_folio": 881,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "FROWARDNESS",
+      "legacy_paragraph_id": "isbe-bb51e96346fee9590908-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "2",
+      "pdf_pages": [
+        499
+      ],
+      "printed_folio": 1147,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "HASRAH",
+      "legacy_paragraph_id": "isbe-3ab6d344b65809300342-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "2",
+      "pdf_pages": [
+        699
+      ],
+      "printed_folio": 1342,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "HEMDAN",
+      "legacy_paragraph_id": "isbe-37d611bf975263633981-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "2",
+      "pdf_pages": [
+        731
+      ],
+      "printed_folio": 1374,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "ITHLAH",
+      "legacy_paragraph_id": "isbe-2df419f44751d30fb782-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "3",
+      "pdf_pages": [
+        177
+      ],
+      "printed_folio": 1543,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "JOSIBIAH",
+      "legacy_paragraph_id": "isbe-b06e5906f6227e5b9bed-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "3",
+      "pdf_pages": [
+        393
+      ],
+      "printed_folio": 1753,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "MANASSITES",
+      "legacy_paragraph_id": "isbe-036b79f716e946c74b6d-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "3",
+      "pdf_pages": [
+        624
+      ],
+      "printed_folio": 1980,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "MANKIND",
+      "legacy_paragraph_id": "isbe-3da82bda0cddd078bd9b-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "3",
+      "pdf_pages": [
+        626
+      ],
+      "printed_folio": 1982,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "MARKET, SHEEP",
+      "legacy_paragraph_id": "isbe-13ab6607020862d9694e-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "3",
+      "pdf_pages": [
+        640
+      ],
+      "printed_folio": 1996,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "PATRIARCHS, TESTAMENTS OF THE TWELVE",
+      "legacy_paragraph_id": "isbe-6ffbfcee48e41c3c16d8-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        176
+      ],
+      "printed_folio": 2264,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "PAUL, VOYAGE AND SHIPWRECK OF",
+      "legacy_paragraph_id": "isbe-e67412378b992c5614eb-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        201
+      ],
+      "printed_folio": 2289,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "PROSTRATION",
+      "legacy_paragraph_id": "isbe-4b3b422628f4bc724af7-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        385
+      ],
+      "printed_folio": 2469,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "REGENERATION, BAPTISMAL",
+      "legacy_paragraph_id": "isbe-b4b78eb923b1606ec046-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        466
+      ],
+      "printed_folio": 2550,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "SAVIAS",
+      "legacy_paragraph_id": "isbe-c0d21e6f8317b00c0198-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        618
+      ],
+      "printed_folio": 2700,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "SEPHARVITES",
+      "legacy_paragraph_id": "isbe-298ae627bc3b471727f1-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        642
+      ],
+      "printed_folio": 2723,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "SESIS",
+      "legacy_paragraph_id": "isbe-670aaf6f5bdb88843872-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        663
+      ],
+      "printed_folio": 2743,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "SHALLUN",
+      "legacy_paragraph_id": "isbe-1b106c8f94e68a2a4df8-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "4",
+      "pdf_pages": [
+        667
+      ],
+      "printed_folio": 2747,
+      "original_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "STANDING",
+      "legacy_paragraph_id": "isbe-3e1f0d65ca79928769ac-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "5",
+      "pdf_pages": [
+        38
+      ],
+      "printed_folio": 2848,
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "SYCHEM",
+      "legacy_paragraph_id": "isbe-0916cc3026c11f71caf8-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "5",
+      "pdf_pages": [
+        67
+      ],
+      "printed_folio": 2877,
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "TEPHON",
+      "legacy_paragraph_id": "isbe-f5a022af77e03584a5cc-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "5",
+      "pdf_pages": [
+        142
+      ],
+      "printed_folio": 2948,
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "THOCANUS",
+      "legacy_paragraph_id": "isbe-85699a1ae3f034e512e0-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "5",
+      "pdf_pages": [
+        169
+      ],
+      "printed_folio": 2973,
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    },
+    {
+      "source_key": "THOMEI",
+      "legacy_paragraph_id": "isbe-b7e3dc6b67d5e025b90d-n000003",
+      "category": "historical_reading_approved_for_separate_tei_only",
+      "volume": "5",
+      "pdf_pages": [
+        169
+      ],
+      "printed_folio": 2973,
+      "original_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "evidence": [
+        "workspace/reviews/1915-second-pass-visual-approval-v1.json"
+      ],
+      "next_action": "Resolve stable article identity through the original TEI; verify approved blocks and structure against current cleaned manuscript before recording any v3 documentary disposition.",
+      "clean_documentary_verified": false,
+      "change_authorized": false
+    }
+  ]
+}
