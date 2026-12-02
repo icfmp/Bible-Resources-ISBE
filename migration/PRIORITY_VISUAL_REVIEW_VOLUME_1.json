@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "scope": "Fresh AI-assisted visual comparison of current clean Markdown against actual retained original-derived images. Receipt digests verified by the successful rendering workflow Git readback, not independently recomputed in this review. Candidate text not applied.",
+  "source_commit": "7dfc9623865504fd6b670ff82781ac85b1d4a115",
+  "image_commit": "f5cadf3119a0aa9b9abc77e6ab11d9818b60602e",
+  "source_clean_tei_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "review_date": "2026-12-02",
+  "counts": {
+    "target_articles": 22,
+    "whole_articles_read": 3,
+    "original_script_omission_confirmed": 3,
+    "remaining_unread": 19,
+    "new_documentary_clean_approvals": 0,
+    "manuscript_changes": 0
+  },
+  "articles": [
+    {
+      "article_id": "isbe-e78e1f91782c8aaaffae",
+      "source_key": "CARPENTER",
+      "clean_markdown_sha256": "15fb015c5bdffa863e76b9d8542dc2c8e5dba8f71a58da54c467ab8a8bc75e1d",
+      "clean_markdown_path": "editions/en/classic/isbe-e78e1f91782c8aaaffae.md",
+      "pdf_volume": "1",
+      "pdf_page": 620,
+      "printed_folio": 580,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v1-p0620-c1r2.jpg",
+          "sha256": "c0a1022fbb59e838748b9405025dfa1ec87e71c687f48b1fb9972deec2ed6687",
+          "bytes": 566332,
+          "dpi": 300,
+          "kind": "c1r2"
+        },
+        {
+          "file": "witnesses/print/priority-review/v1-p0620-c2r1.jpg",
+          "sha256": "d581a13595c841a8181eb19946c62eead42a9d479aeab52a4e023e4ea4e8e9eb",
+          "bytes": 580540,
+          "dpi": 300,
+          "kind": "c2r1"
+        }
+      ],
+      "boundary": "After CAROUSINGS, bottom left; continues at top right; ends See CARVING; CRAFTS before CARPUS.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "findings": [
+        {
+          "block": 2,
+          "clean": "(charash; tekton)",
+          "print_candidate": "(חָרָשׁ, ḥārāsh; τέκτων, téktōn)",
+          "kind": "two omitted original-script forms and transliteration diacritics",
+          "status": "candidate; Hebrew points and transliteration require independent confirmation"
+        },
+        {
+          "block": 2,
+          "clean": "for graver or craftsman",
+          "print_candidate": "for a graver or craftsman",
+          "kind": "omitted indefinite article",
+          "status": "visually confirmed"
+        },
+        {
+          "block": 2,
+          "clean": "the American Standard Revised Version",
+          "print_candidate": "the ARV",
+          "kind": "digital expansion of printed abbreviation",
+          "status": "visually confirmed, editorial policy pending"
+        },
+        {
+          "block": 2,
+          "clean": "charash",
+          "print_candidate": "ḥārāsh",
+          "kind": "transliteration discrepancy",
+          "status": "candidate"
+        },
+        {
+          "block": 2,
+          "clean": "Tekton",
+          "print_candidate": "Tektōn",
+          "kind": "transliteration diacritic",
+          "status": "candidate"
+        }
+      ],
+      "limitations": "All printed prose, reference labels and referral read; reference destinations and hidden FIX tails not checked. Print uses abbreviated trᵈ, Gr, and distinct pronunciation diacritics. No exact full transcription certified.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-971c2321db93b9bc27c5",
+      "source_key": "BALTASAR",
+      "clean_markdown_sha256": "a36a754ea2c6696dbaa1b9266fc1a53ab825bd05946cc9a415ead7a76c616d53",
+      "clean_markdown_path": "editions/en/classic/isbe-971c2321db93b9bc27c5.md",
+      "pdf_volume": "1",
+      "pdf_page": 415,
+      "printed_folio": 381,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v1-p0415-full.jpg",
+          "sha256": "d6eaf19c0bab6a161c0998dee20bf89ddc70dbcb004869e885223b07edac187e",
+          "bytes": 1070754,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v1-p0415-c2r2.jpg",
+          "sha256": "4d07eb3c7218d28b78bfbd61f1f99a9f5ca03ce826a91cfa9675bcf68a781150",
+          "bytes": 523538,
+          "dpi": 300,
+          "kind": "c2r2"
+        }
+      ],
+      "boundary": "Right column after BALSAM signature Alex. Macalister; three numbered paragraphs and A. L. Breslich signature; before BAMAH.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "findings": [
+        {
+          "block": 2,
+          "clean": "Baltasar; the King James Version Balthasar",
+          "print_candidate": "Βαλτασάρ, Baltasár; AV Balthasar",
+          "kind": "Greek omitted, transliteration and abbreviation altered",
+          "status": "visually confirmed Greek omission; exact punctuation/accent candidate"
+        },
+        {
+          "block": 3,
+          "clean": "belTesha'tstsar, or belTe'shatstsar",
+          "kind": "two pointed Hebrew forms omitted; Latin transliterations degraded",
+          "status": "visually confirmed omission; exact vocalization pending"
+        },
+        {
+          "block": 7,
+          "clean": "belsha'tstsar, or bel'shatstsar",
+          "kind": "two further pointed Hebrew forms omitted",
+          "status": "visually confirmed omission; exact vocalization pending"
+        },
+        {
+          "block": 7,
+          "clean": "Schrader, Die Keilinschriften und das Alte Testament, III, 396",
+          "print_candidate": "KAT, III, 396",
+          "kind": "digital bibliographic expansion",
+          "status": "visually confirmed; policy pending"
+        }
+      ],
+      "limitations": "Printed Balâṭ-šar-uṣur and Bêl-šar-uṣur transliterations need exact mark review. Syr Blitshazzar and Vulg Baltassar are Latin-script in this print; no Syriac glyph omission established by this fresh reading. Numbered paragraphs, author and narrative present. No full exact transcription or target validation.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-2b8490c61ed13100748a",
+      "source_key": "BELLY",
+      "clean_markdown_sha256": "90d12d9fccfddd0bd45a343fec18068fee232272e618f138a0979dd449045e35",
+      "clean_markdown_path": "editions/en/classic/isbe-2b8490c61ed13100748a.md",
+      "pdf_volume": "1",
+      "pdf_page": 468,
+      "printed_folio": 432,
+      "original_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v1-p0468-full.jpg",
+          "sha256": "0cdbc3408b79d0518e9a06a15f1aa60094a797c8fbd72700159b5cd72a27209c",
+          "bytes": 980249,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v1-p0468-c1r2.jpg",
+          "sha256": "ecb068dfc81923618752b8d175c1721ff019c94fac42c108e95c93518abf71f0",
+          "bytes": 568890,
+          "dpi": 300,
+          "kind": "c1r2"
+        },
+        {
+          "file": "witnesses/print/priority-review/v1-p0468-c2r1.jpg",
+          "sha256": "c2af87785e3eb72bf6c12ee32cbcfd3ac0cf42f2ba7e049bd474e0ef6a5d138a",
+          "bytes": 459597,
+          "dpi": 300,
+          "kind": "c2r1"
+        }
+      ],
+      "boundary": "After BELLOWS at bottom left, continues top right, ends Frank E. Hirsch before Egyptian Bellows illustration (belongs to neighboring BELLOWS context, not included in BELLY).",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "findings": [
+        {
+          "block": 2,
+          "clean": "gachon",
+          "print_candidate": "גָּחוֹן",
+          "kind": "Hebrew omitted",
+          "status": "visually confirmed omission; pointed spelling candidate"
+        },
+        {
+          "block": 2,
+          "clean": "qobhah",
+          "print_candidate": "קֹבָה",
+          "kind": "Hebrew omitted",
+          "status": "visually confirmed omission; pointed spelling candidate"
+        },
+        {
+          "block": 2,
+          "clean": "beTen",
+          "print_candidate": "בֶּטֶן",
+          "kind": "Hebrew omitted",
+          "status": "visually confirmed omission; pointed spelling candidate"
+        },
+        {
+          "block": 2,
+          "clean": "me`eh",
+          "print_candidate": "מֵעֶה",
+          "kind": "Hebrew omitted",
+          "status": "visually confirmed omission; pointed spelling candidate"
+        },
+        {
+          "block": 2,
+          "clean": "koilia",
+          "print_candidate": "κοιλία, koilía",
+          "kind": "Greek omitted and transliteration diacritic",
+          "status": "visually confirmed Greek omission; transliteration candidate"
+        }
+      ],
+      "limitations": "Printed esp. matches previous repair. AV, ARV, ARVm, NT, fig. expanded digitally. Printed Job 15 2.35 and other reference labels read; targets and protected tails require separate checking. No full exact transcription certified.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    }
+  ],
+  "publication_permitted": false
+}
