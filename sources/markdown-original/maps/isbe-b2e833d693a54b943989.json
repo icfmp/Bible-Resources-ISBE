@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-b2e833d693a54b943989",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ACHITOB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2e833d693a54b943989"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2e833d693a54b943989-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ACHITOB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2e833d693a54b943989-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ak'-i-tob: Same as Ahitob. Used in 1 Esdras 8:2; compare 2 Esdras 1:1 the King James Version. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AHITUB",
+        "target": "#isbe-347b145d9062bfaa6275",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2e833d693a54b943989-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " 3.",
+      "text": "AHITUB"
+    }
+  ],
+  "source_article_sha256": "513a4e79b0ca9772c130ca2a61d45ea5d14d91fd928b719411a25aa11813d188",
+  "source_key": "ACHITOB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

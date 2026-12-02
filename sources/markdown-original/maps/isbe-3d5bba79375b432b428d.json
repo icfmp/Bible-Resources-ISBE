@@ -1,0 +1,144 @@
+{
+  "article_id": "isbe-3d5bba79375b432b428d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RANK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RANK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rank:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) 'orach, used in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Joel.2.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " of the advance of the locust army which marched in perfect order and in straight lines, none crossing the other's track.",
+      "text": "Joe 2:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) ma`arakhah, \"battle array\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.12.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version; compare ",
+      "text": "1Ch 12:38"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.4.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Sa 4:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.17.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "17:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.17.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "48"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMY",
+        "target": "#isbe-b315cc65cbb1d433705e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d5bba79375b432b428d-n000012"
+      },
+      "ordinal": 11,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ARMY"
+    }
+  ],
+  "source_article_sha256": "66b3dd4b3702444bdf923fa18664139fc8aad1fe2e202bfbcae394a1c027cd56",
+  "source_key": "RANK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

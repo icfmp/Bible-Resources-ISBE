@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-e3e6c48da776b3897b83",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHAPMAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3e6c48da776b3897b83"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3e6c48da776b3897b83-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHAPMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3e6c48da776b3897b83-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "chap'-man (plural 'anshe ha-tarim): Word used only once in the King James Version ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.9.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3e6c48da776b3897b83-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the American Standard Revised Version \"the traders\"; compare also ",
+      "text": "2Ch 9:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.10.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3e6c48da776b3897b83-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American), where the Hebrew uses the same expression). The English word means \"merchant\"; compare the verb \"to chaffer,\" and the German Kaufmann. The Hebrew means \"those who go about\" as merchants.",
+      "text": "1Ki 10:15"
+    }
+  ],
+  "source_article_sha256": "e15b2d35180b81f5b8e9a52e52653cdffafac0bc1a6679ce26c0d5c0bd4ca0d3",
+  "source_key": "CHAPMAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

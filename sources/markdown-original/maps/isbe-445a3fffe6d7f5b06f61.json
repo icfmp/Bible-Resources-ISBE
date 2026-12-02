@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-445a3fffe6d7f5b06f61",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DIOSCURI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-445a3fffe6d7f5b06f61"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-445a3fffe6d7f5b06f61-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DIOSCURI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-445a3fffe6d7f5b06f61-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "di-os'-ku-ri (Dioscouroi; in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.28.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-445a3fffe6d7f5b06f61-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version Castor and Pollux, the Revised Version (British and American) ",
+      "text": "Ac 28:11"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:THE TWIN BROTHERS",
+        "target": "#isbe-f5a5089f582f27a49b93",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-445a3fffe6d7f5b06f61-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; in margin, \"Dioscuri\"): The sign of the ship on which Paul sailed from Melita to Syracuse and Rhegium. The Dioscuri (i.e. sons of Zeus), Castor and Pollux, are the two chief stars in the constellation of the Twins. Some 4,000 years BC they served as pointers to mark the beginning of the new year by setting together with the first new moon of springtime. The constellation of the Twins was supposed to be especially favorable to sailors, hence, ships were often placed under the protection of the twin gods.",
+      "text": "THE TWIN BROTHERS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-445a3fffe6d7f5b06f61-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "E. W. Maunder"
+    }
+  ],
+  "source_article_sha256": "a6c8d589e8f7509711f97f7477db1f13a4338e4e1b6cb1e3b3f30a613d32ec7c",
+  "source_key": "DIOSCURI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-250bc280959c1cbdd9b0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOR-ASHAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOR-ASHAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bor-ash'-an: A correction of the Massoretic Text in the American Standard Revised Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.30.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"Chor-ashan\" and the English Revised Version \"Cor-ashan.\" Probably the same as ",
+      "text": "1Sa 30:30"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHAN",
+        "target": "#isbe-2c160a94d1d4ec0c1899",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "ASHAN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jos 15:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 4:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-250bc280959c1cbdd9b0-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), which see.",
+      "text": "6:59"
+    }
+  ],
+  "source_article_sha256": "81ef2a3adb1c090c2aff0c93e69f28c4f803dc121b2668087f25fd4f2e916bef",
+  "source_key": "BOR-ASHAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

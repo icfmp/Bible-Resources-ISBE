@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-9b70e5a40bdfa70de39a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHIPHRAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHIPHRAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shif'-ra (shiphrah, \"fairness,\" \"beauty\";. Septuagint Sepphora, the rendering also of tsipporah, in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.2.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): The name of one of the Hebrew midwives (",
+      "text": "Ex 2:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.1.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ex 1:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZIPPORAH",
+        "target": "#isbe-fbba47e4162f12f54951",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b70e5a40bdfa70de39a-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZIPPORAH"
+    }
+  ],
+  "source_article_sha256": "afb9766655e7ed1ea024808ac9e7d3091ff28c50d0130799681a68278a73c439",
+  "source_key": "SHIPHRAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

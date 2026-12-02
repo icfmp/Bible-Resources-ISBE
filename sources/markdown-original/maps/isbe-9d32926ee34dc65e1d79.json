@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-9d32926ee34dc65e1d79",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SUDIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d32926ee34dc65e1d79"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d32926ee34dc65e1d79-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SUDIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d32926ee34dc65e1d79-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "su'-di-as (Soudias): In 1 Esdras 5:23, a Levitical family that returned with Zerubbabel, called in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d32926ee34dc65e1d79-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"Hodaviah\" and in ",
+      "text": "Ezr 2:40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d32926ee34dc65e1d79-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"Hodevah\" (which see).",
+      "text": "Ne 7:43"
+    }
+  ],
+  "source_article_sha256": "a9cc6e6fb7e08690d7928c1f0b0698525825d455415749ac6ed02b6f4d57bb81",
+  "source_key": "SUDIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f16563e522eccb7147dc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RECEIVER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f16563e522eccb7147dc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f16563e522eccb7147dc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RECEIVER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f16563e522eccb7147dc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "re-sev'-er: Found in the King James Version ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.33.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f16563e522eccb7147dc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); but the Revised Version (British and American) substitutes \"he that weighed the tribute.\" The Hebrew is shoqel, which means \"one who weighs,\" \"a weigher.\"",
+      "text": "Isa 33:18"
+    }
+  ],
+  "source_article_sha256": "f7278d6865ab96e7598a1e933234184f840e87050d5dc41d1290e5b7d21a0b39",
+  "source_key": "RECEIVER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

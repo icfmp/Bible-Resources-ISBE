@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d0e1d07f190cc5a03836",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BELA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d0e1d07f190cc5a03836"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d0e1d07f190cc5a03836-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BELA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d0e1d07f190cc5a03836-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-la."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d0e1d07f190cc5a03836-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZOAR",
+        "target": "#isbe-011c7ab808b9bcb622b4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d0e1d07f190cc5a03836-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZOAR"
+    }
+  ],
+  "source_article_sha256": "0fdfafb2f02a0d39ccf3e5c2dd9e5417bfcee95f7b6ef07b67cdffdf8837d89a",
+  "source_key": "BELA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

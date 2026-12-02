@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a380a5d8b4161bd13949",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEEP SLEEP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a380a5d8b4161bd13949"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a380a5d8b4161bd13949-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEEP SLEEP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a380a5d8b4161bd13949-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SLEEP, DEEP",
+        "target": "#isbe-2746d3a5fd511fd77ee9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a380a5d8b4161bd13949-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SLEEP, DEEP"
+    }
+  ],
+  "source_article_sha256": "9164050eb628d9cb0dbe58a138327bed5cb9c40403ac01407c22de8d230b5323",
+  "source_key": "DEEP SLEEP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

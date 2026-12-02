@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-08040a1e12d6f03b5778",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAKUPHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08040a1e12d6f03b5778"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08040a1e12d6f03b5778-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAKUPHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08040a1e12d6f03b5778-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ha-ku'-fa (chaqupha' \"incitement\"). A family name of some of the Nethinim who returned with Zerubbabel from Babylon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08040a1e12d6f03b5778-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:51"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.53",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08040a1e12d6f03b5778-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 7:53"
+    }
+  ],
+  "source_article_sha256": "46e5e68f5d0ec6f1729f73959bc2c987ecef64ead42eb165e2c9627778415a0d",
+  "source_key": "HAKUPHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

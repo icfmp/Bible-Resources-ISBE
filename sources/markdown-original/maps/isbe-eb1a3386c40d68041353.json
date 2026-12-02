@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-eb1a3386c40d68041353",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHOCHOH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb1a3386c40d68041353"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb1a3386c40d68041353-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHOCHOH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb1a3386c40d68041353-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sho'-ko (sokhoh, Codex Vaticanus Sokchoth; Codex Alexandrinus Okcho): This in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.17.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb1a3386c40d68041353-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version is a variant of ",
+      "text": "1Sa 17:1"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SOCOH",
+        "target": "#isbe-08dc4b78f00288e277ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb1a3386c40d68041353-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "SOCOH"
+    }
+  ],
+  "source_article_sha256": "eb52bc7ac6f559c479255c0e0399bad9bac883456f41c58d698b9106ec3a6cf2",
+  "source_key": "SHOCHOH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

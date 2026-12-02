@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-751aebcc6f081caa7020",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SYRTIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-751aebcc6f081caa7020"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-751aebcc6f081caa7020-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SYRTIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-751aebcc6f081caa7020-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sir'-tis (surtis): the Revised Version (British and American) form for \"quicksands\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-751aebcc6f081caa7020-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". These sandbanks, off the northern coast of Africa, have from early times been regarded as a source of danger to mariners. Virgil refers to them (Aen. iv.40 f). In Paul's voyage, the ship, driven by a tempestuous wind, Euraquilo, was in peril of being cast-upon them.",
+      "text": "Ac 27:17"
+    }
+  ],
+  "source_article_sha256": "d818f60b3135436272c3da93250b3728d64104574f6824658a9b1c4b054a682e",
+  "source_key": "SYRTIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

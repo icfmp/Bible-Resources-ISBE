@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-576c522cac4db98ad794",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SAYINGS, FAITHFUL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-576c522cac4db98ad794"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-576c522cac4db98ad794-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SAYINGS, FAITHFUL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-576c522cac4db98ad794-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FAITHFUL SAYINGS",
+        "target": "#isbe-0ba4ea4809cdb1ead1ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-576c522cac4db98ad794-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FAITHFUL SAYINGS"
+    }
+  ],
+  "source_article_sha256": "eef025147bc2d4bc6d4afdab32002b73f0562257386a09a59dfd757a97f3de0d",
+  "source_key": "SAYINGS, FAITHFUL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

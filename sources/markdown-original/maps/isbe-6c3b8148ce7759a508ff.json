@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6c3b8148ce7759a508ff",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAVENS, FAIR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c3b8148ce7759a508ff"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c3b8148ce7759a508ff-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAVENS, FAIR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c3b8148ce7759a508ff-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ha'-v'-nz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c3b8148ce7759a508ff-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FAIR HAVENS",
+        "target": "#isbe-360a6b66d1a843eea48e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c3b8148ce7759a508ff-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FAIR HAVENS"
+    }
+  ],
+  "source_article_sha256": "38e3b49473fa6976f30d51b7c99a075dc540eb4a3958098be0d093a3d962338e",
+  "source_key": "HAVENS, FAIR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

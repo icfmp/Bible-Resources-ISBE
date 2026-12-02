@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-8292d0fb84c51f916721",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOADIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8292d0fb84c51f916721"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8292d0fb84c51f916721-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOADIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8292d0fb84c51f916721-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mo-a-di'-a."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8292d0fb84c51f916721-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAADIAH",
+        "target": "#isbe-a7b0057a790d682c8773",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8292d0fb84c51f916721-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MAADIAH"
+    }
+  ],
+  "source_article_sha256": "63f7d8adb92993625cd5dd96727165c595975d62dcb2b04ca2bb2e2fb3bd91aa",
+  "source_key": "MOADIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

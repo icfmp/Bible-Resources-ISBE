@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-53cf263a37b98d8e9506",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COUTHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53cf263a37b98d8e9506"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53cf263a37b98d8e9506-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COUTHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53cf263a37b98d8e9506-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kou'-tha, koo'-tha."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53cf263a37b98d8e9506-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUTHAH",
+        "target": "#isbe-02c782cd7d94ef8e05ac",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53cf263a37b98d8e9506-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CUTHAH"
+    }
+  ],
+  "source_article_sha256": "81a1d7ae154712f428dd3c31f1173c65eb11a7fb50e7a29fc21a1f94115dcb51",
+  "source_key": "COUTHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

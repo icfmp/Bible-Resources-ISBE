@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-d3c0fdc3e50a1e5600ef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mit (lepton): The smallest copper or bronze coin current among the Jews. They were first struck by the Maccabean princes with Hebrew legends, and afterward by the Herods and the Roman procurators with Greek legends. The \"widow's mite\" mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.12.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "Mr 12:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.21.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " was probably of the first kind, since those with Greek legends were regarded as unlawful in the temple service. According to Mark, the lepton was only half a kodrantes (Latin quadrans), which would indicate a value of about one-fourth of a cent or half an English farthing.",
+      "text": "Lu 21:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY",
+        "target": "#isbe-ed2fd4e0b79801387d76",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MONEY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3c0fdc3e50a1e5600ef-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "H. Porter"
+    }
+  ],
+  "source_article_sha256": "af66120869e62391caecd5c2592c61a962d967ae8301a2d866eccb9c6641772e",
+  "source_key": "MITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

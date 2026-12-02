@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-30676a8785f868f71985",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASPHALT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-30676a8785f868f71985"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-30676a8785f868f71985-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASPHALT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-30676a8785f868f71985-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "as'-falt. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SLIME",
+        "target": "#isbe-8efba1591fd7e48c8e98",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-30676a8785f868f71985-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SLIME"
+    }
+  ],
+  "source_article_sha256": "226810a8f6d0cde30a060ec3af8b4115a55bde439ab2e956a6e964240a2afc6f",
+  "source_key": "ASPHALT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

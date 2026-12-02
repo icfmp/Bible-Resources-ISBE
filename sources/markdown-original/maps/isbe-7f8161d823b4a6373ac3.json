@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-7f8161d823b4a6373ac3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAASEAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f8161d823b4a6373ac3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f8161d823b4a6373ac3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAASEAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f8161d823b4a6373ac3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ma-a-se'-as (Maasaios; the King James Version Maasias): Grandfather of Baruch (Baruch 1:1); called Mahseiah in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.32.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f8161d823b4a6373ac3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jer 32:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.51.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f8161d823b4a6373ac3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "51:59"
+    }
+  ],
+  "source_article_sha256": "0c05795d60d3392a97945eef1aecfa31983ffeabc7e7d660dd5c8845d4b25812",
+  "source_key": "MAASEAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

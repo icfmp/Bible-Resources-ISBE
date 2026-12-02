@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-1531a4a2c1b3c556a769",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KINSFOLK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1531a4a2c1b3c556a769"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1531a4a2c1b3c556a769-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KINSFOLK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1531a4a2c1b3c556a769-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kinz'-fok."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1531a4a2c1b3c556a769-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KINDRED",
+        "target": "#isbe-2f12007b5e8f7d56feb0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1531a4a2c1b3c556a769-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "KINDRED"
+    }
+  ],
+  "source_article_sha256": "0c12a4069fa1875bf94735720f367f2d848a56db088e7eae7c66b07cd2642683",
+  "source_key": "KINSFOLK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

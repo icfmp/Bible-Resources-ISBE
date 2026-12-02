@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a4e8fec6a9f9101d593d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HEAVEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4e8fec6a9f9101d593d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4e8fec6a9f9101d593d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HEAVEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4e8fec6a9f9101d593d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hev'-'n."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4e8fec6a9f9101d593d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTRONOMY",
+        "target": "#isbe-35ac1588087957ad18a9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4e8fec6a9f9101d593d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASTRONOMY"
+    }
+  ],
+  "source_article_sha256": "09b2e63bffba7e4b8a8713cf404dd808c5759e8bb3b02554560b34a5de9e38df",
+  "source_key": "HEAVEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

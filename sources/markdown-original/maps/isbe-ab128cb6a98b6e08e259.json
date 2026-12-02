@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-ab128cb6a98b6e08e259",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADONAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab128cb6a98b6e08e259"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab128cb6a98b6e08e259-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADONAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab128cb6a98b6e08e259-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "a-do'-ni, ad-o-na'-i ('adhonay): A Divine name, translated \"Lord,\" and signifying, from its derivation, \"sovereignty.\" Its vowels are found in the Massoretic Text with the unpronounceable tetragrammaton "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:YHWH",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab128cb6a98b6e08e259-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": "; and when the Hebrew reader came to these letters, he always substituted in pronunciation the word \" 'adhonay.\" Its vowels combined with the tetragrammaton form the word \"Yahweh (Yahweh).\"",
+      "text": "YHWH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab128cb6a98b6e08e259-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOD, NAMES OF",
+        "target": "#isbe-034f8be0155dd1f7907b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab128cb6a98b6e08e259-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOD, NAMES OF"
+    }
+  ],
+  "source_article_sha256": "a06201f26375564135f40d49b3df6447f2d5d2661517a867394a55910e615cee",
+  "source_key": "ADONAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

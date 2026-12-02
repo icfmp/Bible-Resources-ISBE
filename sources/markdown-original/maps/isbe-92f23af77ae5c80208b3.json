@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-92f23af77ae5c80208b3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SISAMAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92f23af77ae5c80208b3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92f23af77ae5c80208b3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SISAMAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92f23af77ae5c80208b3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sis'-a-mi."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92f23af77ae5c80208b3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SISMAI",
+        "target": "#isbe-0ecd252aafba7f82e6b8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92f23af77ae5c80208b3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SISMAI"
+    }
+  ],
+  "source_article_sha256": "c8e0f89feae83fdd0157f9f1c4fcd013cc481dc17a2566ccf569a228d032f2c6",
+  "source_key": "SISAMAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

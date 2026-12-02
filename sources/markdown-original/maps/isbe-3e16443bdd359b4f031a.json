@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-3e16443bdd359b4f031a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "QUARTUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e16443bdd359b4f031a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e16443bdd359b4f031a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "QUARTUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e16443bdd359b4f031a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kwor'-tus (Kouartos): A Christian in Corinth who with \"Erastus the treasurer of the city\" sent greetings to the Christian community in Rome ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.16.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e16443bdd359b4f031a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). He is known to Paul only as a Christian, \"the brother.\"",
+      "text": "Ro 16:23"
+    }
+  ],
+  "source_article_sha256": "cca84b2afbb3fe2e1158a29f1d220be089c584da49bab6e97ee9d70978ead225",
+  "source_key": "QUARTUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

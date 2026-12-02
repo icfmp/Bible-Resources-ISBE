@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-59701fa202e10c79ba88",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ACCABA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59701fa202e10c79ba88"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59701fa202e10c79ba88-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ACCABA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59701fa202e10c79ba88-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ak'-a-ba, ak-a'-ba (B, Akkaba; A, Gaba; the King James Version Agaba) = Hagab ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.46",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59701fa202e10c79ba88-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); see also ",
+      "text": "Ezr 2:46"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAGABA",
+        "target": "#isbe-4ac810024e4ba5e9199b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59701fa202e10c79ba88-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "HAGABA"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59701fa202e10c79ba88-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): The descendants of Accaba (temple-servants) returned with Zerubbabel to Jerusalem (1 Esdras 5:30).",
+      "text": "Ne 7:48"
+    }
+  ],
+  "source_article_sha256": "bb09a96d299f08b6a1c93a324f18f658d0aad21eb6120c5089d9496bc2f91814",
+  "source_key": "ACCABA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

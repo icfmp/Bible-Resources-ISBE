@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-a903368451d5683e9307",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JORKEAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a903368451d5683e9307"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a903368451d5683e9307-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JORKEAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a903368451d5683e9307-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jor'-ke-am (yorqe`am; the King James Version Jorkoam): This is probably to be taken as the name of a town, the \"father\" or \"founder\" of which was Raham ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.44",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a903368451d5683e9307-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It may be identical with \"Jokdeam\" of ",
+      "text": "1Ch 2:44"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.56",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a903368451d5683e9307-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Jos 15:56"
+    }
+  ],
+  "source_article_sha256": "e03537d3172ce41fcf44337fe5c081652ee992b4088d5e80dab121939b9154ab",
+  "source_key": "JORKEAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

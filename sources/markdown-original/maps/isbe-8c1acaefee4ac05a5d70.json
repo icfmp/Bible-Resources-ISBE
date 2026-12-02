@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-8c1acaefee4ac05a5d70",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DOTE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c1acaefee4ac05a5d70"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c1acaefee4ac05a5d70-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DOTE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c1acaefee4ac05a5d70-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dot: \"To dote\" means either \"to be weakminded\" or \"to be foolishly fond.\" In the latter sense it is employed in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.23.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c1acaefee4ac05a5d70-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff; in the former, in ",
+      "text": "Eze 23:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.50.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c1acaefee4ac05a5d70-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version (the Revised Version (British and American) \"shall become fools\"); the King James Version Sirach 25:2 (the Revised Version (British and American) \"lacking understanding\"), and the King James Version ",
+      "text": "Jer 50:36"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Tim.6.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c1acaefee4ac05a5d70-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the Revised Version, margin \"to be sick\"; the King James Version margin\"a fool\").",
+      "text": "1Ti 6:4"
+    }
+  ],
+  "source_article_sha256": "16bbd7a482d9745dccbc01e7ffa13e8328a49c0f10ce72462021f006f06acc2b",
+  "source_key": "DOTE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

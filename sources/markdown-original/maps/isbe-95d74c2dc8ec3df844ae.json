@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-95d74c2dc8ec3df844ae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PRESSFAT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95d74c2dc8ec3df844ae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95d74c2dc8ec3df844ae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PRESSFAT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95d74c2dc8ec3df844ae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pres'-fat ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hag.2.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95d74c2dc8ec3df844ae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " in the King James Version, the English Revised Version \"winefat,\" the American Standard Revised Version \"winevat\").",
+      "text": "Hag 2:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95d74c2dc8ec3df844ae-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WINE",
+        "target": "#isbe-62e40ad496f152600255",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95d74c2dc8ec3df844ae-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WINE"
+    }
+  ],
+  "source_article_sha256": "1da5efc3f40b2b6caa0485b6c7173bd27f44062e1a21cda98dcc4d361436c90d",
+  "source_key": "PRESSFAT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

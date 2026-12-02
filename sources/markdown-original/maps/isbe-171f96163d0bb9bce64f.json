@@ -1,0 +1,108 @@
+{
+  "article_id": "isbe-171f96163d0bb9bce64f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOKTHEEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOKTHEEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jok'-the-el, jok'-thel (yoqethe'el) :"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A city in the Shephelah of Judah named between Mizpeh and Lachish ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); unidentified.",
+      "text": "Jos 15:38"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) A city in Edom formerly called Sela, taken by Amaziah after the battle in the Valley of Salt, and by him called Joktheel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.14.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Ki 14:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SELA",
+        "target": "#isbe-e007772b3e70f3b9809e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-171f96163d0bb9bce64f-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SELA"
+    }
+  ],
+  "source_article_sha256": "961056136655f550e7cb66890b8bd9de676d06e32ac44bf6dbf7362cf0beddba",
+  "source_key": "JOKTHEEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

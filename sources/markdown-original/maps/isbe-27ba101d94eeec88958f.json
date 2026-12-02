@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-27ba101d94eeec88958f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HERALD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27ba101d94eeec88958f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27ba101d94eeec88958f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HERALD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27ba101d94eeec88958f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "her'-ald: The word occurs once ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Dan.3.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27ba101d94eeec88958f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") as the translation of the Aramaic word karoz (compare kerux): \"Then the herald cried aloud.\"",
+      "text": "Da 3:4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27ba101d94eeec88958f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GAMES",
+        "target": "#isbe-819936ea935ea89ac320",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27ba101d94eeec88958f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GAMES"
+    }
+  ],
+  "source_article_sha256": "5759ce415d9e551d23395c853c16a9be7eb4547a927e6d433f780edaf5b13ace",
+  "source_key": "HERALD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

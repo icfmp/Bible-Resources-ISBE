@@ -1,0 +1,110 @@
+{
+  "article_id": "isbe-95ed584e85dcbf25bceb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-er (be'er; phrear; Latin puteus = \"well\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A station on the march of the Israelites to the North of the Arnon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.21.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Here it was that they sang round the well this song:  `Spring up O well; greet it with song, Well, that the princes have dug, The nobles of the people have bored, With the scepter--with their staves' (",
+      "text": "Nu 21:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.21.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff).  The place is not identified.",
+      "text": "Nu 21:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) The town to which Jotham fled from his brother Abimelech after declaring his parable from Mt. Gerizim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.9.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). This may be identical with ",
+      "text": "Jud 9:21"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEEROTH",
+        "target": "#isbe-45acbcc44e7b41f6e90f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ed584e85dcbf25bceb-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "BEEROTH"
+    }
+  ],
+  "source_article_sha256": "f031df5a55fdc7598f414586eeef7915acb53cb32de025e82de30ff4d5bac73d",
+  "source_key": "BEER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

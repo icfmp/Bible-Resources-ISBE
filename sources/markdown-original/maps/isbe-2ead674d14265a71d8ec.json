@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-2ead674d14265a71d8ec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STRAKES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STRAKES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "straks: An older form for \"streaks\" (so the American Standard Revised Version) in the King James Version, the English Revised Version "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.30.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (pitslah, \"peeled spot\"); ",
+      "text": "Ge 30:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.14.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (sheqa`aruroth, \"hollow places\"). For \"strake,\" Tobit 11:11; the King James Version ",
+      "text": "Le 14:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ac 27:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STRIKE",
+        "target": "#isbe-f47d482d89610a2faf3e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ead674d14265a71d8ec-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STRIKE"
+    }
+  ],
+  "source_article_sha256": "ab117831a184d65fedba728158e2008f3f1fe5753f3f7e3d2f62575613329345",
+  "source_key": "STRAKES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

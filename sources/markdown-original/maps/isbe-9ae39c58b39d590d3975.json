@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-9ae39c58b39d590d3975",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHROUD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9ae39c58b39d590d3975"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9ae39c58b39d590d3975-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHROUD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9ae39c58b39d590d3975-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "shroud (choresh, \"bough\"): Winding-sheet for the dead. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BURIAL",
+        "target": "#isbe-e04fdea9c2198a73a7dd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9ae39c58b39d590d3975-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Used in the King James Version, the English Revised Version ",
+      "text": "BURIAL"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.31.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9ae39c58b39d590d3975-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " in the rare old sense of \"shelter,\" \"covering.\" the American Standard Revised Version has \"a forest-like shade\" choresh, \"wood,\" \"wooded height\") (",
+      "text": "Eze 31:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.17.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9ae39c58b39d590d3975-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.). Compare Milton, Comus, 147.",
+      "text": "Isa 17:9"
+    }
+  ],
+  "source_article_sha256": "01ef9e8fbe8838343a03afcf62dbe0ada950b96e8a54330939a7b13b107c1b8b",
+  "source_key": "SHROUD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

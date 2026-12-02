@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-8cacd41bfffa04eb7464",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UKNAZ",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UKNAZ"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "uk'-naz (uqenaz, \"and Kenaz,\" probably): Found in the King James Version margin of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"even Kenaz,\" the Revised Version (British and American) \"and Kenaz,\" whereas the Septuagint omits \"and.\" It is probable that some name has dropped out after Elah. Curtis suggests reading \"and these are the sons of Kenaz,\" i.e. those mentioned in ",
+      "text": "1Ch 4:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f.",
+      "text": "1Ch 4:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KENAZ",
+        "target": "#isbe-ba249231f276aec9cdab",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cacd41bfffa04eb7464-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "KENAZ"
+    }
+  ],
+  "source_article_sha256": "a35842bf04bd18a47c00152a9c615e9a0cd0b356eac34f36aa961836c1419be5",
+  "source_key": "UKNAZ",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

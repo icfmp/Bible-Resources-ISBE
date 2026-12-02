@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-3ce68dd4c3ca8ffba169",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEEROTHITE; BEROTHITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEEROTHITE; BEROTHITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be-e'-roth-it, be'-er-oth-it (be'erothi; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.4.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Sa 4:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.4.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; shortened form, ",
+      "text": "2Sa 23:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 11:39"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEEROTH",
+        "target": "#isbe-45acbcc44e7b41f6e90f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3ce68dd4c3ca8ffba169-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BEEROTH"
+    }
+  ],
+  "source_article_sha256": "18e1752f496b298d9d56222e1fbe522ca5521ca9153d908565ae4aafe89fd971",
+  "source_key": "BEEROTHITE; BEROTHITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

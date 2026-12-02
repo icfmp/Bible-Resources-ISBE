@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-3d865bcd4d597743d8ba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENCAMPMENT BY THE RED SEA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENCAMPMENT BY THE RED SEA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "According to the version of the wanderings of Israel given in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.1-Num.33.56",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", they \"encamped by the Red Sea\" (",
+      "text": "Nu 33"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") after leaving Elim and before entering the Wilderness of Sin.",
+      "text": "Nu 33:10"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WANDERINGS OF ISRAEL",
+        "target": "#isbe-d4d840c0ffe6aad1cb87",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3d865bcd4d597743d8ba-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WANDERINGS OF ISRAEL"
+    }
+  ],
+  "source_article_sha256": "19dd99061f92036b921be3113ab346996aa91207f7c07d96a3f2c689c3d3f31b",
+  "source_key": "ENCAMPMENT BY THE RED SEA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

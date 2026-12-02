@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-644bed9c60d6a16a5c1a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABYSSINIA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-644bed9c60d6a16a5c1a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-644bed9c60d6a16a5c1a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABYSSINIA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-644bed9c60d6a16a5c1a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ab-i-sin'-i-a. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ETHIOPIA.",
+        "target": "#isbe-42547ac891c973cf8276",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-644bed9c60d6a16a5c1a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": null,
+      "text": "ETHIOPIA."
+    }
+  ],
+  "source_article_sha256": "5e6c40de912de08d6cbb5712c8d45a1d9ab798ccc43efec3d53355f3932436f7",
+  "source_key": "ABYSSINIA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

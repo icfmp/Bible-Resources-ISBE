@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-7fe55f17906f714bb804",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SINITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fe55f17906f714bb804"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fe55f17906f714bb804-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SINITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fe55f17906f714bb804-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "si'-nits (cini): A Canaanite people mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fe55f17906f714bb804-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 10:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fe55f17906f714bb804-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The identification is uncertain. Jerome mentions a ruined city, Sin, near Arka, at the foot of Lebanon.",
+      "text": "1Ch 1:15"
+    }
+  ],
+  "source_article_sha256": "80153d170c65dcee5796e41cabbfc064bf7a34edb0b586493c37a68b73366358",
+  "source_key": "SINITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

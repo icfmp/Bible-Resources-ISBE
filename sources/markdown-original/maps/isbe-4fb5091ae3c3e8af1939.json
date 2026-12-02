@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4fb5091ae3c3e8af1939",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PARALYSIS, PARALYTIC",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fb5091ae3c3e8af1939"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fb5091ae3c3e8af1939-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PARALYSIS, PARALYTIC"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fb5091ae3c3e8af1939-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pa-ral'-i-sis, par-alit'-ik."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fb5091ae3c3e8af1939-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PALSY",
+        "target": "#isbe-87f62b0ead8f5052135f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fb5091ae3c3e8af1939-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PALSY"
+    }
+  ],
+  "source_article_sha256": "c20a0e1a10530bb24d89ab759d3be8969e3e1da147bb98d532df5c0cbac93439",
+  "source_key": "PARALYSIS, PARALYTIC",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

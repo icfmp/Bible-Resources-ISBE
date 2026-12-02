@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-adc1fb61d11947ca18b0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZILTHAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adc1fb61d11947ca18b0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adc1fb61d11947ca18b0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZILTHAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adc1fb61d11947ca18b0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zil'-thi, zil'-tha-i."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adc1fb61d11947ca18b0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZILLETHAI",
+        "target": "#isbe-1abc5f0347d35d4b8a93",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adc1fb61d11947ca18b0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZILLETHAI"
+    }
+  ],
+  "source_article_sha256": "b2f3734a53972c8867395c3aa36c57803be9b510530827f4268d4d23dd00f47b",
+  "source_key": "ZILTHAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

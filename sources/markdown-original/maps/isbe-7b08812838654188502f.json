@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-7b08812838654188502f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b08812838654188502f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b08812838654188502f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b08812838654188502f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-ta ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.8.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b08812838654188502f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Sa 8:8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b08812838654188502f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIBHATH",
+        "target": "#isbe-dd2c548d468592db65a0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b08812838654188502f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIBHATH"
+    }
+  ],
+  "source_article_sha256": "5241a419ff95a13c841b1c6417ef5870ccf7c568f38bd7e1753e7c6b40b43c4d",
+  "source_key": "BETAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

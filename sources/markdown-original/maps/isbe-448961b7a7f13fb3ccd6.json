@@ -1,0 +1,96 @@
+{
+  "article_id": "isbe-448961b7a7f13fb3ccd6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "si'-un (si'on; Seon):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A name given to Mt. Hermon in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.4.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The name may mean \"protuberance\" or \"peak,\" and may have denoted the lofty snow-covered horn of the mountain as seen from the South. It may, however, be a scribal error for Sirion, the name by which the mountain was known to the Zidonians. Syriac takes it in this sense, which, however, may be a correction of the Hebrew. It is possible that this name, like Senir, may have applied to some distinct part of the Hermon Range.",
+      "text": "De 4:48"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) Mt. Sion."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZION",
+        "target": "#isbe-9bbd0f77db4fbd98b00c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-448961b7a7f13fb3ccd6-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZION"
+    }
+  ],
+  "source_article_sha256": "f446efdd54bd1dd3a1bf3ca2068994fcd5bc0200b7cd4be8c3db4073b30f88d1",
+  "source_key": "SION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

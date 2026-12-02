@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-1548e17dfaa20fcde4a2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STACTE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1548e17dfaa20fcde4a2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1548e17dfaa20fcde4a2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STACTE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1548e17dfaa20fcde4a2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "stak'-te (nataph, \"drops\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.36.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1548e17dfaa20fcde4a2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); stakte, meaning \"oozing out in drops\"): One of the ingredients of the holy ointment (",
+      "text": "Job 36:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.30.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1548e17dfaa20fcde4a2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Ecclesiasticus 24:15, margin \"opobalsamum,\" the King James Version \"storax\"). The marginal reading is a concession to Jewish tradition, but see SPICE, (1). Dioscorides describes two kinds of stacte, one of pure myrrh and one of storax and a fat mixed. See ",
+      "text": "Ex 30:34"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MYRRH",
+        "target": "#isbe-851dc84236f0da6ba0d1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1548e17dfaa20fcde4a2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". This nataph must have been either myrrh \"in drops,\" as it is collected, or some other fragrant gum, similarly collected, such, for example, as gum tragacanth.",
+      "text": "MYRRH"
+    }
+  ],
+  "source_article_sha256": "f07e0e9a4c20508cc3df568438caffb73a9f8317d4b125b1d97ca8fbd4851fe4",
+  "source_key": "STACTE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

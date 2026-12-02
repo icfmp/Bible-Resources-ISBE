@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-507b4ca2de3349073c98",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DELICACY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-507b4ca2de3349073c98"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-507b4ca2de3349073c98-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DELICACY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-507b4ca2de3349073c98-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "del'-i-ka-si (to strenos): Found only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.18.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-507b4ca2de3349073c98-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", King James Version: \"The merchants of the earth are waxed rich through the abundance of her delicacies.\" the Revised Version (British and American) has very properly changed delicacies to \"wantonness,\" and \"luxury\" in the margin, which is much nearer to the original.",
+      "text": "Re 18:3"
+    }
+  ],
+  "source_article_sha256": "09e7561b752a3d9c8bb2bc427779acaea2d5b03948867ece243ac19c30fd3f37",
+  "source_key": "DELICACY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

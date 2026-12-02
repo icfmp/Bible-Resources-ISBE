@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f53a7ab988e2f4624beb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PLAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f53a7ab988e2f4624beb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f53a7ab988e2f4624beb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PLAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f53a7ab988e2f4624beb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pla."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f53a7ab988e2f4624beb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GAMES",
+        "target": "#isbe-819936ea935ea89ac320",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f53a7ab988e2f4624beb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GAMES"
+    }
+  ],
+  "source_article_sha256": "3c86804c71253015cab4970911e4e814fd919761301b44a7b8f07a29c1215253",
+  "source_key": "PLAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

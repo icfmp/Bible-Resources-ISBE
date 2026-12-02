@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-96ea37441d7bb3954e12",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KAIN (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96ea37441d7bb3954e12"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96ea37441d7bb3954e12-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KAIN (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96ea37441d7bb3954e12-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(qayin): A clan name, the King James Version \"the Kenite\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.24.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96ea37441d7bb3954e12-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Nu 24:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.4.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96ea37441d7bb3954e12-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In the first passage the Revised Version (British and American) has \"Kain\" and margin \"the Kenites\"; in the second, the Revised Version (British and American) has \"the Kenite\" in text and margin \"Kain.\" Compare preceding article.",
+      "text": "Jud 4:11"
+    }
+  ],
+  "source_article_sha256": "4dc781ce32da4b6cad49e5f63a01becb872c7960502f6e035d3d0e84cd642b5c",
+  "source_key": "KAIN (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

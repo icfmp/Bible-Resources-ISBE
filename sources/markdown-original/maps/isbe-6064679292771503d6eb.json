@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-6064679292771503d6eb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OZNITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6064679292771503d6eb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6064679292771503d6eb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OZNITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6064679292771503d6eb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "oz'-nits (with the article ha'ozni (collective), \"the Oznites\"): Of the clan of Ozni ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6064679292771503d6eb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 26:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6064679292771503d6eb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OZNI",
+        "target": "#isbe-a789a8a844bbddf28c68",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6064679292771503d6eb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "OZNI"
+    }
+  ],
+  "source_article_sha256": "d91b1624e08eabe4ba472b74e6bcb6bdf9c376cf6fbe904cc13125915287e3e0",
+  "source_key": "OZNITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

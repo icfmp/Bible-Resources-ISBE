@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-45806fb60423033316ea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENGRAFT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45806fb60423033316ea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45806fb60423033316ea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENGRAFT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45806fb60423033316ea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "en-graft' ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jas.1.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45806fb60423033316ea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, the Revised Version (British and American) IMPLANT).",
+      "text": "Jas 1:21"
+    }
+  ],
+  "source_article_sha256": "366654c24d4254b9bcec642a3ac9c3e5b38664de5427e990f3045bf98587ad0b",
+  "source_key": "ENGRAFT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

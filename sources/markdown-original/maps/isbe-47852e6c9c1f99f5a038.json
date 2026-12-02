@@ -1,0 +1,91 @@
+{
+  "article_id": "isbe-47852e6c9c1f99f5a038",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BARACHEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BARACHEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bar'-a-kel (barakh'el, \"God blesses\"): Barachel, the Buzite, of the family of Ram, was the father of Elihu, who was the last one to reason with Job ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.32.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Job 32:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.32.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Compare ",
+      "text": "6"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BUZ",
+        "target": "#isbe-2a7b584176258f302f69",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BUZ"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RAM",
+        "target": "#isbe-d65ba3e280a1f0bc8928",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47852e6c9c1f99f5a038-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RAM"
+    }
+  ],
+  "source_article_sha256": "930702dc24f54deee0308b17d3172a22bfbc8f05d34af7990be6f6cda2131266",
+  "source_key": "BARACHEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

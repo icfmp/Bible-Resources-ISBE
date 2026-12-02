@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-951af5e821a7d3e0bdfe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MESHILLEMITH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951af5e821a7d3e0bdfe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951af5e821a7d3e0bdfe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MESHILLEMITH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951af5e821a7d3e0bdfe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "me-shil'-e-mith (meshillemith, \"retribution\"): A priest, son of Immer, ancestor, according to "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.9.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951af5e821a7d3e0bdfe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", of Adaiah and Pashhur, and according to ",
+      "text": "1Ch 9:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.11.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951af5e821a7d3e0bdfe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", of Amashai. In the latter passage this name is spelled ",
+      "text": "Ne 11:13"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MESHILLEMOTH",
+        "target": "#isbe-f0291476bc07ed323f04",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951af5e821a7d3e0bdfe-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "MESHILLEMOTH"
+    }
+  ],
+  "source_article_sha256": "8648422d2339eeab6dce0351b3a76510108b30202b673035161283fb241c2183",
+  "source_key": "MESHILLEMITH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-b00eafe4ce18a9f23b3c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FLIES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b00eafe4ce18a9f23b3c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b00eafe4ce18a9f23b3c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FLIES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b00eafe4ce18a9f23b3c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fliz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b00eafe4ce18a9f23b3c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FLY",
+        "target": "#isbe-f6f3918986164de5f5d6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b00eafe4ce18a9f23b3c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FLY"
+    }
+  ],
+  "source_article_sha256": "b6831efdd614bbf1383f992c73fcf1e88d954ab2615cb1cf62cdd9789b13afc9",
+  "source_key": "FLIES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

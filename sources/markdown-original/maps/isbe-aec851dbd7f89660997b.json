@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-aec851dbd7f89660997b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HIGH DAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aec851dbd7f89660997b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aec851dbd7f89660997b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HIGH DAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aec851dbd7f89660997b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Is found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.29.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aec851dbd7f89660997b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as a rendering of the Hebrew yom agadhol, literally, \"great day.\" The Hebrew means the day at its height, broad daylight as contrasted with the time for getting the cattle to their sheds for the night (compare French grand jour). In ",
+      "text": "Ge 29:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.19.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aec851dbd7f89660997b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"highday\" renders megale hemera, literally, \"great day,\" and refers to the Passover Sabbath--and therefore a Sabbath of special sanctity.",
+      "text": "Joh 19:31"
+    }
+  ],
+  "source_article_sha256": "ad76798391fd06add62cbaeb7b893e8ff133e1b0f3c08e570e91b96e9e90b1ba",
+  "source_key": "HIGH DAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

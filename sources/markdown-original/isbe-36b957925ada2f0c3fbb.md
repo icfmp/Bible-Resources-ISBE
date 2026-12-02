@@ -1,0 +1,19 @@
+# ELOI; ELOI; LAMA; SABACHTHA; ELI; ELI; LAMA SABACHTHANI
+
+<!-- Historical English source, not a translation. -->
+<!-- Canonical SWORD key and identifiers are in the paired JSON map. -->
+<!-- Source article SHA-256: 153bcd655753af1466c16d531c561dfa56a4ca94a405db01b9d4e5edfdd8ca8d -->
+
+e'-loi, e-lo'i, la'-ma, sa-bakh-tha'-ni, or (Eloi, eloi, lama sabachthanei):
+
+The forms of the first word as translated vary in the two narratives, being in Mark as first above and in Mt as in second reading.
+
+With some perversions of form probably from Ps 22:1 ('eli 'eli lamah `azabhtani). A statement uttered by Jesus on the cross just before his death, translated, "My God, my God, why hast thou forsaken me?" (Mt 27:46; Mr 15:34).
+
+There is an interesting but difficult problem in connection with the interpretation of this passage. There seems to be a mixture of Aramaic and Hebrew.
+
+The first two words, whether in Hebrew or Aramaic, have sufficient similarity to each other and each sufficient similarity to the name itself to warrant the jeer that Jesus was calling upon Elias, or the sincere supposition of those who might not fully understand the language, that he was actually calling on Elias.
+
+The forms lema and lama used in Matthew and Mark respectively (Westcott and Hort, The New Testament in Greek) represent the various possible forms, the first the Aramaic, and the second the Hebrew. The various readings and translations of the latter word, sabachthani, only add confusion to an effort at ultimate explanation of the real statement. Certainly the influence of the Aramaic played a geat part in the translation and transmission of the original. The spirit revealed by Jesus in this utterance seems to be very much like that displayed in the Garden when He cried out to have the cup removed from Him.
+
+Walter G. Clippinger

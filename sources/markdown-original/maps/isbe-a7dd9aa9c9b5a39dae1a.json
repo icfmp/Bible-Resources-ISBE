@@ -1,0 +1,80 @@
+{
+  "article_id": "isbe-a7dd9aa9c9b5a39dae1a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WATER OF SEPARATION (OR OF UNCLEANNESS)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7dd9aa9c9b5a39dae1a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7dd9aa9c9b5a39dae1a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WATER OF SEPARATION (OR OF UNCLEANNESS)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7dd9aa9c9b5a39dae1a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DEFILEMENT",
+        "target": "#isbe-5e4a1da435ce7a244ff1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7dd9aa9c9b5a39dae1a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DEFILEMENT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEPARATION",
+        "target": "#isbe-05c753f5bc388f73eabc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7dd9aa9c9b5a39dae1a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SEPARATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UNCLEANNESS",
+        "target": "#isbe-a6a7752b78bd71c30e4d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7dd9aa9c9b5a39dae1a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UNCLEANNESS"
+    }
+  ],
+  "source_article_sha256": "6562765c26b560f51a292a8956ff85df3170bf91022fd27ac8961e9541583fd4",
+  "source_key": "WATER OF SEPARATION (OR OF UNCLEANNESS)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

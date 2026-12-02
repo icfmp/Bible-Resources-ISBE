@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-adb96fcf6820dbe0efb8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PALAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adb96fcf6820dbe0efb8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adb96fcf6820dbe0efb8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PALAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adb96fcf6820dbe0efb8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pa'-lal (palal, \"judge\"): Son of Uzai, and one of the repairers of the wall ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-adb96fcf6820dbe0efb8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 3:25"
+    }
+  ],
+  "source_article_sha256": "355c3b879edcc6be2091f75acc667ec55400083de1be582d1639f823fad32d4f",
+  "source_key": "PALAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

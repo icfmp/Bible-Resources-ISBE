@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-3953eb048d14d8a982ab",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JATAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3953eb048d14d8a982ab"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3953eb048d14d8a982ab-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JATAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3953eb048d14d8a982ab-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ja'-tal (1 Esdras 5:28)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3953eb048d14d8a982ab-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ATAR",
+        "target": "#isbe-43fa998195de3b9ba1ac",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3953eb048d14d8a982ab-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ATAR"
+    }
+  ],
+  "source_article_sha256": "7eea2c1da222b9252b365bd9c3320b0242381704c199436613371f8fa1741ffc",
+  "source_key": "JATAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

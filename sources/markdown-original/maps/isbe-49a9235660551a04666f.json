@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-49a9235660551a04666f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANTOTHIJAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49a9235660551a04666f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49a9235660551a04666f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANTOTHIJAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49a9235660551a04666f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "an-to-thi'-ja. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANTHOTHIJAH",
+        "target": "#isbe-d43fc468c51489f68dd3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49a9235660551a04666f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ANTHOTHIJAH"
+    }
+  ],
+  "source_article_sha256": "07892ef084343c7b098946262e369f9bea9cbae66ff003c773c03c6e7dd4871d",
+  "source_key": "ANTOTHIJAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

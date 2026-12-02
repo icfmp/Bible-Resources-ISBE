@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-95c9b3f87e336d3c9873",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95c9b3f87e336d3c9873"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95c9b3f87e336d3c9873-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95c9b3f87e336d3c9873-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kun (kun, A, ek ton eklekton poleon, \"from the chosen cities\"): One of the cities of Hadarezer, king of Syria, spoiled by David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.18.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95c9b3f87e336d3c9873-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"Chun\"). In the parallel passage (",
+      "text": "1Ch 18:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.8.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95c9b3f87e336d3c9873-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") its place is taken by ",
+      "text": "2Sa 8:8"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEROTHAH",
+        "target": "#isbe-8cfc8e01105bb8e699ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95c9b3f87e336d3c9873-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "BEROTHAH"
+    }
+  ],
+  "source_article_sha256": "f2d6f54e8050d0bbabe7986573941f0c8213126f4aeec5c88dba25fda99e3fb4",
+  "source_key": "CUN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

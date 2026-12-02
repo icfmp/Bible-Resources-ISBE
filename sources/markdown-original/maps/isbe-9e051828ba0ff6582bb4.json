@@ -1,0 +1,121 @@
+{
+  "article_id": "isbe-9e051828ba0ff6582bb4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LAND-CROCODILE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LAND-CROCODILE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(Revised Version (British and American))"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "land-crok'-o-dil (koach; Septuagint chamaileon, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; the King James Version Chameleon): Koach is found only here, meaning an animal, the fifth in the list of unclean \"creeping things.\" Elsewhere is it translated \"strength\" or \"power,\" and it has been thought that here is meant the desert monitor, Varanus griseus, a gigantic lizard, which is common in Egypt and Palestine, and which attains the length of 4 ft. \"Chameleon,\" which the King James Version has here, is used by the Revised Version (British and American) for tinshemeth (the King James Version \"mole\"), the eighth in the list of unclean \"creeping things\" (compare nasham, \"to breathe\"; translated \"swan\" in ",
+      "text": "Le 11:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin). While it is by no means certain what animal is meant, there could be no objection to \"monitor\" or \"desert monitor.\" \"Land-crocodile\" is objectionable because it is not a recognized name of any animal.",
+      "text": "Le 11:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHAMELEON",
+        "target": "#isbe-cafe65032afd01790e3f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHAMELEON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LIZARD",
+        "target": "#isbe-4e00905abf490a7a405c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LIZARD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e051828ba0ff6582bb4-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "053d5aee365e1d1bfef0dd28e796231b3b49808a5e44c4390dbe8e4bb1021261",
+  "source_key": "LAND-CROCODILE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

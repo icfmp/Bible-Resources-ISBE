@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-b9d69e1c4b86c5ae5a4a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "URIAS (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "URIAS (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "u-ri'-as (Oureias; Codex Vaticanus (b) Ouria; Codex Alexandrinus Ouri; the King James Version Iri):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) The father of Marmoth (1 Esdras 8:62) = \"Uriah\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and perhaps identical with (2).",
+      "text": "Ezr 8:33"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Codex Vaticanus (b) and Codex Alexandrinus, Oureias, Ourias = one of those who stood on Ezra's right hand as he read the Law (1 Esdras 9:43) = \"Uriah\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9d69e1c4b86c5ae5a4a-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 8:4"
+    }
+  ],
+  "source_article_sha256": "06d909db174ad50554a61a85ef44d91712ff2e0267929f6f060bae01e65f137c",
+  "source_key": "URIAS (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,148 @@
+{
+  "article_id": "isbe-a31ad6ef8b72b882cc44",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THICKET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THICKET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "thik'-et (cebhakh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.22.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 22:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.9.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 9:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.10.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), or cobhekh (",
+      "text": "10:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.4.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); in ",
+      "text": "Jer 4:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.13.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", choach): A thick or dense growth of trees or shrubs (thorns, brambles), in which wild beasts may lurk (",
+      "text": "1Sa 13:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.4.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), or animals be caught by their horns (",
+      "text": "Jer 4:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.22.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Abraham's ram).",
+      "text": "Ge 22:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FOREST",
+        "target": "#isbe-c44794670eb3daf64702",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a31ad6ef8b72b882cc44-n000012"
+      },
+      "ordinal": 11,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FOREST"
+    }
+  ],
+  "source_article_sha256": "5a750fe6e1b314ec50a4918e0dd34fa931d207886df719d8724fef8b009555b3",
+  "source_key": "THICKET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

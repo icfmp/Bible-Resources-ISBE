@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-2d71cca47c3a29ce0624",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GRAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d71cca47c3a29ce0624"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d71cca47c3a29ce0624-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GRAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d71cca47c3a29ce0624-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gra."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d71cca47c3a29ce0624-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COLORS",
+        "target": "#isbe-df5ca5802ae42c7f4f6b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d71cca47c3a29ce0624-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COLORS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOARY",
+        "target": "#isbe-4a5ae4c64111df160a0e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d71cca47c3a29ce0624-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HOARY"
+    }
+  ],
+  "source_article_sha256": "ffdcb7d29509635a7d577b141fcde238b361302e955b2236e2a5eb288d51bbba",
+  "source_key": "GRAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

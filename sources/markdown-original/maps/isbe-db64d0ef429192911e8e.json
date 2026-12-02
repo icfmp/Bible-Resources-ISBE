@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-db64d0ef429192911e8e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db64d0ef429192911e8e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db64d0ef429192911e8e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db64d0ef429192911e8e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "me'-a (me'ah, \"hundred\")."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db64d0ef429192911e8e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAMMEAH",
+        "target": "#isbe-276784d2923dcb005771",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db64d0ef429192911e8e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HAMMEAH"
+    }
+  ],
+  "source_article_sha256": "fd6668dd08ad666e23c1d8af0c8e3930aed7616766122f06bcec6345ef79ef0d",
+  "source_key": "MEAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

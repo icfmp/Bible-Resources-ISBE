@@ -1,0 +1,148 @@
+{
+  "article_id": "isbe-b0656c667c739c5fa856",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CONSTRAIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CONSTRAIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kon-stran': Generally in the sense of pressing urgently ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Ki 4:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.24.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 24:29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.16.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), to impel or carry away (",
+      "text": "Ac 16:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.5.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); sometimes to be compelled of necessity (",
+      "text": "2Co 5:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.32.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Job 32:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.28.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare ",
+      "text": "Ac 28:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.6.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ga 6:12"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COMPEL",
+        "target": "#isbe-742b0613e6f5eb0d6088",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0656c667c739c5fa856-n000012"
+      },
+      "ordinal": 11,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "COMPEL"
+    }
+  ],
+  "source_article_sha256": "cbc299736071ca0296254c661fbd254fda71c71560a7f42b993ada24b07700ea",
+  "source_key": "CONSTRAIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

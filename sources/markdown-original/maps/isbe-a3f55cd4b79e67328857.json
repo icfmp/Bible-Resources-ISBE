@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a3f55cd4b79e67328857",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHRIST, JESUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3f55cd4b79e67328857"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3f55cd4b79e67328857-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHRIST, JESUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3f55cd4b79e67328857-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JESUS CHRIST",
+        "target": "#isbe-76129301f5ce3dd7e962",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3f55cd4b79e67328857-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JESUS CHRIST"
+    }
+  ],
+  "source_article_sha256": "ed4ffcfcf06d20d53607607adb2b00d2072d3aea5e042a0bff4577ee7e98fdf5",
+  "source_key": "CHRIST, JESUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

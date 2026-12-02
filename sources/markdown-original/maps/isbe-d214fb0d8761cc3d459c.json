@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-d214fb0d8761cc3d459c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHEKEL OF THE KING'S WEIGHT, ROYAL SHEKEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d214fb0d8761cc3d459c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d214fb0d8761cc3d459c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHEKEL OF THE KING'S WEIGHT, ROYAL SHEKEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d214fb0d8761cc3d459c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "('ebhen ha-melekh, \"stone (i.e. weight) of the king\"): The shekel by which Absalom's hair was weighed ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.14.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d214fb0d8761cc3d459c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), probably the light shekel of 130 grains.",
+      "text": "2Sa 14:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d214fb0d8761cc3d459c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d214fb0d8761cc3d459c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    }
+  ],
+  "source_article_sha256": "1182f37ea51b45b85724ac8a586e5e104793bc7bea5974dbb9af53c1ebae20a5",
+  "source_key": "SHEKEL OF THE KING'S WEIGHT, ROYAL SHEKEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

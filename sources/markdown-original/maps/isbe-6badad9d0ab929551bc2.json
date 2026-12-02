@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-6badad9d0ab929551bc2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEESHTERAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6badad9d0ab929551bc2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6badad9d0ab929551bc2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEESHTERAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6badad9d0ab929551bc2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be-esh'-te-ra ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.21.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6badad9d0ab929551bc2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jos 21:27"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6badad9d0ab929551bc2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHTAROTH",
+        "target": "#isbe-c3453a565fc730a85492",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6badad9d0ab929551bc2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASHTAROTH"
+    }
+  ],
+  "source_article_sha256": "63e43b7b1b5cba00b3d4cc0ec72570cf80992e16e184dab92a90ffe7087ce178",
+  "source_key": "BEESHTERAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

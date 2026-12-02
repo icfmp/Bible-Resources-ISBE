@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-287063c9bae9b1d18c97",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SERUG",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-287063c9bae9b1d18c97"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-287063c9bae9b1d18c97-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SERUG"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-287063c9bae9b1d18c97-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "se'-rug (serugh; Serouch): Son of Reu and great-grandfather of Abraham ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.11.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-287063c9bae9b1d18c97-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ",
+      "text": "Ge 11:20 ff;"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-287063c9bae9b1d18c97-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 1:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-287063c9bae9b1d18c97-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:35"
+    }
+  ],
+  "source_article_sha256": "fdb558755ef325044ec3f17e05044dd7bf9a7f60cb9c3102258dd9d124306227",
+  "source_key": "SERUG",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

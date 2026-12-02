@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-5751e894c736d0a8878b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EL-PARAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5751e894c736d0a8878b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5751e894c736d0a8878b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EL-PARAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5751e894c736d0a8878b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el-pa'-ran."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5751e894c736d0a8878b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PARAN",
+        "target": "#isbe-65e227f4ec5f246205e8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5751e894c736d0a8878b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PARAN"
+    }
+  ],
+  "source_article_sha256": "19c4560abc082ad1503bdb5c9e214d547cf75261ba6858f97ac9a68e3be8adbd",
+  "source_key": "EL-PARAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

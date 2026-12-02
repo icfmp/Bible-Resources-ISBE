@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-8f9d4c5b1243ad587366",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ACRABBIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f9d4c5b1243ad587366"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f9d4c5b1243ad587366-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ACRABBIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f9d4c5b1243ad587366-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ak-rab'-im: Incorrect transliteration of `aqrabbim, of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f9d4c5b1243ad587366-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " in the King James Version. See ",
+      "text": "Jos 15:3"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AKRABBIM",
+        "target": "#isbe-39864fda48f7fa43ccdd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f9d4c5b1243ad587366-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AKRABBIM"
+    }
+  ],
+  "source_article_sha256": "d570be215966d69bb289aba81bfde208a9da706ea3ab44283208a5cea1d596d5",
+  "source_key": "ACRABBIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

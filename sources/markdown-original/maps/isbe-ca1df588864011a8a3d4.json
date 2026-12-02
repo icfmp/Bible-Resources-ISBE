@@ -1,0 +1,91 @@
+{
+  "article_id": "isbe-ca1df588864011a8a3d4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PRESS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PRESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pres: As a verb is used in the Revised Version (British and American) as a translation of no less than 13 Greek and Hebrew words (rather more in the King James Version). All the Revised Version (British and American) uses are modern. In the King James Version may be noted The Wisdom of Solomon 17:11, \"pressed with conscience\" (the Revised Version (British and American) \"pressed hard by\"); 2 Macc 14:9, \"pressed on every side\" (the Revised Version (British and American) \"surrounded by foes\"); "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.18.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"pressed in the spirit\" (the Revised Version (British and American) \"constrained by\"). As a noun, the King James Version uses \"press\" in ",
+      "text": "Ac 18:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.2.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for ochlos, \"crowd\" (so the Revised Version (British and American)). For wine press see ",
+      "text": "Mr 2:4"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:VINE",
+        "target": "#isbe-de52862811804e320e03",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "VINE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WINE",
+        "target": "#isbe-62e40ad496f152600255",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ca1df588864011a8a3d4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WINE"
+    }
+  ],
+  "source_article_sha256": "758b782fcefece0eba666cfb1b52b5f1dcdedaab62a6eaae2eb75eee94b6cddb",
+  "source_key": "PRESS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-1b0a69735eab0499fc8e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JULIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b0a69735eab0499fc8e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b0a69735eab0499fc8e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JULIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b0a69735eab0499fc8e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "joo'-li-us (Ioulios): The centurion of the Augustan cohort under whose charge Paul was sent a prisoner to Rome ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b0a69735eab0499fc8e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ac 27:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b0a69735eab0499fc8e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b0a69735eab0499fc8e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See ARMY, ROMAN; AUGUSTAN BAND."
+    }
+  ],
+  "source_article_sha256": "073fbdf447f060eeec3d0c92a21a578c5da9ed89fea72f8afaeac70a27b21156",
+  "source_key": "JULIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

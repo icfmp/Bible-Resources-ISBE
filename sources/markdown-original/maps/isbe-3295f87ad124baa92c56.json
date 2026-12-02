@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-3295f87ad124baa92c56",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PEEP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3295f87ad124baa92c56"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3295f87ad124baa92c56-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PEEP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3295f87ad124baa92c56-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pep (tsphaph; the King James Version "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.8.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3295f87ad124baa92c56-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 8:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.10.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3295f87ad124baa92c56-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the Revised Version (British and American) \"chirp\")): In 10:14, the word describes the sound made by a nestling bird; in 8:19, the changed (ventriloquistic?) voice of necromancers uttering sounds that purported to come from the feeble dead. The modern use of \"peep\" equals \"look\" is found in Sirach 21:23, as the translation of parakupto: \"A foolish man peepeth in from the door of another man's house.\"",
+      "text": "10:14"
+    }
+  ],
+  "source_article_sha256": "953da065be000181ce0e5036f553f2ade3a02a38c6431cf36692a093d632c109",
+  "source_key": "PEEP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

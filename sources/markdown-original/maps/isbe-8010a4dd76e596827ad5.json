@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-8010a4dd76e596827ad5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In the Old Testament this word occurs as the translation of na`ar, \"young person,\" \"child,\" \"servant,\" the Revised Version (British and American) properly substituting \"servant\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.4.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Ki 4:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.16.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is another passage where either sense of the original word may be intended. The word occurs in the New Testament in ",
+      "text": "Jud 16:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.6.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as the translation of paidarion; in ",
+      "text": "Joh 6:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.20.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8010a4dd76e596827ad5-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", pais (the King James Version \"young man\").",
+      "text": "Ac 20:12"
+    }
+  ],
+  "source_article_sha256": "650f157609a03d390be0e73d109fad91df9d114751242390047a5c3369ea96be",
+  "source_key": "LAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

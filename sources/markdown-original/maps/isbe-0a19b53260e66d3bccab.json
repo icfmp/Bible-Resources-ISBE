@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-0a19b53260e66d3bccab",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALABASTER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALABASTER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "al'-a-bas-ter (alabastron ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.26.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 26:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.14.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 14:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.7.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): In modern mineralogy alabaster is crystalline gypsum or sulphate of lime. The Greek word alabastron or alabastos meant a stone casket or vase, and alabastites was used for the stone of which the casket was made. This stone was usually crystalline stalagmitic rock or carbonate of lime, now often called oriental alabaster, to distinguish it from gypsum. The word occurs in the Bible only in the three passages of the Synoptic Gospels cited above. See ",
+      "text": "Lu 7:37"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BOX",
+        "target": "#isbe-dfcae7d467db336f082c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a19b53260e66d3bccab-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BOX"
+    }
+  ],
+  "source_article_sha256": "ac7a2a7cafc93ab12e6847e6e01f34d21985a7797348dae5a9eeeb7434106ddf",
+  "source_key": "ALABASTER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

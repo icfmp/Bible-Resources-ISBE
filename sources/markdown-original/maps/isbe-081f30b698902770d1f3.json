@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-081f30b698902770d1f3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NASOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-081f30b698902770d1f3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-081f30b698902770d1f3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NASOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-081f30b698902770d1f3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "na'-sor."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-081f30b698902770d1f3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAZOR",
+        "target": "#isbe-6c3f8b4b0b8b204c15d2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-081f30b698902770d1f3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HAZOR"
+    }
+  ],
+  "source_article_sha256": "4e97bab0d4169fdc38fb55995709f5ed24846327449134f3aa6bdf561f0b9b6d",
+  "source_key": "NASOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

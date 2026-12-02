@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-6133593a39de69958381",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JERUBBAAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JERUBBAAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jer-u-ba'-al, je-rub'-a-al (yerubba`al, \"let Baal contend\"): The name given to Gideon by his father, Joash, and the people in recognition of his destruction of the altar of Baal at Ophrah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.6.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). For this name the form \"Jerubbesheth\" (",
+      "text": "Jud 6:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.1.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") was substituted after the analogy of \"Ishbosheth\" and \"Mephibosheth,\" in which bosheth, the Hebrew word for \"shame,\" displaced the word ba`al, no doubt because the name resembled one given in honor of Baal.",
+      "text": "2Sa 1:21"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GIDEON",
+        "target": "#isbe-163f10c08fc746d06b5a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6133593a39de69958381-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GIDEON"
+    }
+  ],
+  "source_article_sha256": "668b734b4eaa348c3c48b7d18a3227dcbf5ee4ac1b5409cf137f1cc40dff3f80",
+  "source_key": "JERUBBAAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

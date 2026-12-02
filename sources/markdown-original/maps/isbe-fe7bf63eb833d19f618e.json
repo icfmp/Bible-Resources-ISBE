@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-fe7bf63eb833d19f618e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARIEH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe7bf63eb833d19f618e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe7bf63eb833d19f618e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARIEH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe7bf63eb833d19f618e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-ri-e: \"(the) Lion.\" See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARGOB",
+        "target": "#isbe-0db782069bf32b97c437",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe7bf63eb833d19f618e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ARGOB"
+    }
+  ],
+  "source_article_sha256": "b6635fca7091d54f922fa991cedf922382d3a1384b9fce0c39bc6192a7418ce0",
+  "source_key": "ARIEH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

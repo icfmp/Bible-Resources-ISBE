@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f6977475248551b26f21",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EMMANUEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f6977475248551b26f21"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f6977475248551b26f21-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EMMANUEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f6977475248551b26f21-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-man'-n-el."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f6977475248551b26f21-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:IMMANUEL",
+        "target": "#isbe-7943f264facfbafa2a52",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f6977475248551b26f21-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "IMMANUEL"
+    }
+  ],
+  "source_article_sha256": "9fce5a17bf3a1726812ac834602504f232ea4c7734aa6ec475fb00cfa80b9c30",
+  "source_key": "EMMANUEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

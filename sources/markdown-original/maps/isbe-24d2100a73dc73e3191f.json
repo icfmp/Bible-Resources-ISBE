@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-24d2100a73dc73e3191f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LITTLE GENESIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24d2100a73dc73e3191f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24d2100a73dc73e3191f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LITTLE GENESIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24d2100a73dc73e3191f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BOOK OF JUBILEES",
+        "target": "#isbe-87200739f1887daabda8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24d2100a73dc73e3191f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BOOK OF JUBILEES"
+    }
+  ],
+  "source_article_sha256": "4825ed9572dfb09e521db8359a414c56773eb3173affcc9c51db805d1f273cbb",
+  "source_key": "LITTLE GENESIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

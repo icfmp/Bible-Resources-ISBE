@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-860c985173d78e2d887a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANVIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-860c985173d78e2d887a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-860c985173d78e2d887a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANVIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-860c985173d78e2d887a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "an'-vil (pa`am): The word is used only once to mean anvil. The passage ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.41.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-860c985173d78e2d887a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") refers to the custom still very common of workmen encouraging each other at their work. See ",
+      "text": "Isa 41:7"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRAFTS",
+        "target": "#isbe-71b498faa05350e651a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-860c985173d78e2d887a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Just how pretentious the anvil of the ancients was we do not know. Most work requiring striking or beating, from the finest wrought jewelry to the largest copper vessels, is now done on an anvil shaped like an inverted letter L which is driven into a block of wood, or into the ground, or into a crack between two of the stone slabs of the workman's floor. The only massive anvils seen in the country today are modern and of foreign make.",
+      "text": "CRAFTS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-860c985173d78e2d887a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "James A. Patch"
+    }
+  ],
+  "source_article_sha256": "b218f672d04ceee4b18fd0c6b25802d3212c0d30e2cc447cbca35a54bd4ce598",
+  "source_key": "ANVIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

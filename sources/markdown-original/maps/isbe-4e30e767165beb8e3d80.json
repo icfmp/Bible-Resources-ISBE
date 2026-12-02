@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-4e30e767165beb8e3d80",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELONITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e30e767165beb8e3d80"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e30e767165beb8e3d80-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELONITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e30e767165beb8e3d80-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "e'-lon-its: Descendants of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ELON",
+        "target": "#isbe-2f57f012974d97ba78d4-n000007",
+        "type": "section",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e30e767165beb8e3d80-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see (2) ",
+      "text": "ELON"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e30e767165beb8e3d80-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 26:26"
+    }
+  ],
+  "source_article_sha256": "2a797a7a0fd37ab40e59290ce4e16fe0e448c59a9d71a8f5196419729f1464e2",
+  "source_key": "ELONITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

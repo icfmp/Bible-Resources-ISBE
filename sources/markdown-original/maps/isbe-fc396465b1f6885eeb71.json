@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-fc396465b1f6885eeb71",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VAIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc396465b1f6885eeb71"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc396465b1f6885eeb71-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VAIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc396465b1f6885eeb71-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "val."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc396465b1f6885eeb71-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:VEIL",
+        "target": "#isbe-d31a6b72db0d197141da",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc396465b1f6885eeb71-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "VEIL"
+    }
+  ],
+  "source_article_sha256": "8398d17b581f12257132b682e716d32ff84182e1ad7fda5517c4efd67e1cba28",
+  "source_key": "VAIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

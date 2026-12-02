@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-c57ec464d89195d6d7d7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FRECKLED SPOT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57ec464d89195d6d7d7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57ec464d89195d6d7d7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FRECKLED SPOT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57ec464d89195d6d7d7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "frek'-'-ld, (bohaq; Septuagint alphos, called in the Revised Version (British and American) \"a tetter,\" and described as a bright shining spot (beharoth lebhenoth):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57ec464d89195d6d7d7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "These white eruptions did not render the person so marked ceremonially unclean ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.13.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57ec464d89195d6d7d7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). This form of skin disease is described by Hippocrates as usually of no great importance and indicative of a sluggishness of body; it is probably some form of local psoriasis. There is a cognate modern Arabic word applied to a facial eczematous eruption. For other references to skin diseases, see ",
+      "text": "Le 13:39"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LEPROSY",
+        "target": "#isbe-dc731151e5fa3a873145",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57ec464d89195d6d7d7-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LEPROSY"
+    }
+  ],
+  "source_article_sha256": "007a9caae50efa564d73094627b6cf7d639651b3e033643c71272d74807e58a5",
+  "source_key": "FRECKLED SPOT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-7eea1d8348998ce57eac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHIMOTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7eea1d8348998ce57eac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7eea1d8348998ce57eac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHIMOTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7eea1d8348998ce57eac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-hi'-moth ('achimoth, \"brother of death,\" or, \"my brother is death\"): A descendant of Kohath the son of Levi ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7eea1d8348998ce57eac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); ancestor of Elkanah the father of Samuel. The name Mahath holds a similar place in the list that follows (",
+      "text": "1Ch 6:25"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7eea1d8348998ce57eac-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 6:35"
+    }
+  ],
+  "source_article_sha256": "e1e486f3406ed84ca5913afc7fd0bd1d4e5ecd9d8dff12d04a07d9a8104052e0",
+  "source_key": "AHIMOTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

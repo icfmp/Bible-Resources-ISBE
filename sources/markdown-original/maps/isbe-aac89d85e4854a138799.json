@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-aac89d85e4854a138799",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CERAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aac89d85e4854a138799"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aac89d85e4854a138799-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CERAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aac89d85e4854a138799-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "se'-ras (Keras; the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KERAS",
+        "target": "#isbe-41a1f72783947fe27bd1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aac89d85e4854a138799-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see)).",
+      "text": "KERAS"
+    }
+  ],
+  "source_article_sha256": "5489e7890ca7adf93cd70de8aab723d41114547098b0b6ca99f80404139f64e5",
+  "source_key": "CERAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

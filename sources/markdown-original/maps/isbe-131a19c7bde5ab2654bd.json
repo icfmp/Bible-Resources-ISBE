@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-131a19c7bde5ab2654bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POLLUX",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-131a19c7bde5ab2654bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-131a19c7bde5ab2654bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POLLUX"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-131a19c7bde5ab2654bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pol'-uks."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-131a19c7bde5ab2654bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CASTOR AND POLLUX",
+        "target": "#isbe-59974f9a212d3247bf20",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-131a19c7bde5ab2654bd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CASTOR AND POLLUX"
+    }
+  ],
+  "source_article_sha256": "32b140db6e6861256da583d13b7ad23c4a989de6b1eeace485001a2c41c196ca",
+  "source_key": "POLLUX",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,134 @@
+{
+  "article_id": "isbe-76f15025961a5fef6689",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADDER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADDER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ad'-er (`akhshubh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.140.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); pethen (",
+      "text": "Ps 140:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.58.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); tsiph`oni (",
+      "text": "Ps 58:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.23.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); shephiphon (",
+      "text": "Pr 23:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.49.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); tsepha` (King James Version margin; ",
+      "text": "Ge 49:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.14.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): This word is used for several Hebrew originals. In each case a poisonous serpent is clearly indicated by the context. It is impossible to tell in any case just what species is meant, but it must be remembered that the English word adder is used very ambiguously. It is from the Anglo-Saxon noedre, a snake or serpent, and is the common English name for Vipera berus, L, the common viper, which is found throughout Europe and northern Asia, though not in Bible lands; but the word \"adder\" is also used for various snakes, both poisonous and non-poisonous, found in different parts of the world. In America, for instance, both the poisonous moccasin (Ancistrodon) and the harmless hog-nosed snakes (Heterodon) are called adders.",
+      "text": "Isa 14:29"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SERPENT",
+        "target": "#isbe-0af15a4e92e64373a730",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SERPENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76f15025961a5fef6689-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "616c89e1ad1030e2618dc53be9461b24a25e05c93819ec0895a58cb873d3af8f",
+  "source_key": "ADDER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

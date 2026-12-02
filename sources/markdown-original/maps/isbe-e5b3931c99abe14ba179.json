@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e5b3931c99abe14ba179",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BROTHER-IN-LAW",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5b3931c99abe14ba179"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5b3931c99abe14ba179-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BROTHER-IN-LAW"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5b3931c99abe14ba179-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RELATIONSHIPS, FAMILY",
+        "target": "#isbe-98d7454913d9913b49f1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5b3931c99abe14ba179-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RELATIONSHIPS, FAMILY"
+    }
+  ],
+  "source_article_sha256": "af2760e9a5908a513dbe387dc53df01a1f0e889fb65c38f2f3abf053e4f4cf85",
+  "source_key": "BROTHER-IN-LAW",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

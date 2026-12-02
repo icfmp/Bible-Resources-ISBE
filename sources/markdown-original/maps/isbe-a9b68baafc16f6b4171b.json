@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a9b68baafc16f6b4171b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SERPENT, BRAZEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9b68baafc16f6b4171b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9b68baafc16f6b4171b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SERPENT, BRAZEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9b68baafc16f6b4171b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bra'-z'-n."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9b68baafc16f6b4171b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NEHUSHTAN",
+        "target": "#isbe-2973e379d5820e757f73",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9b68baafc16f6b4171b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NEHUSHTAN"
+    }
+  ],
+  "source_article_sha256": "53d36721cb8223ffd4cd28d3804e6b7ac27286ca73e3f4c40c4abd07a2fd3670",
+  "source_key": "SERPENT, BRAZEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d607c784631cdeca6e58",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TOLAITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d607c784631cdeca6e58"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d607c784631cdeca6e58-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TOLAITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d607c784631cdeca6e58-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "to-'la-its."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d607c784631cdeca6e58-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TOLA",
+        "target": "#isbe-86b6fd423e2b694161bf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d607c784631cdeca6e58-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TOLA"
+    }
+  ],
+  "source_article_sha256": "8f8602feec8ab6572529e00d78ded2d7118e85a6b3c3e4730ddec0744999f61a",
+  "source_key": "TOLAITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

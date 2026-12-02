@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a97698c9a988b7cc2857",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CORINTHUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a97698c9a988b7cc2857"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a97698c9a988b7cc2857-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CORINTHUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a97698c9a988b7cc2857-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko-rin'-thus: Latin form for Greek Korinthos in the subscription to Ro (the King James Version)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a97698c9a988b7cc2857-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CORINTH",
+        "target": "#isbe-f289108245bde517ff07",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a97698c9a988b7cc2857-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CORINTH"
+    }
+  ],
+  "source_article_sha256": "6883dd9f5d086fd6caf3fde815d0c0ecb269536d3215a5bbe73c6a93e2149674",
+  "source_key": "CORINTHUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

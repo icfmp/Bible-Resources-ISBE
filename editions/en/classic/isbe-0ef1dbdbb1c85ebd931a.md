@@ -1,0 +1,14 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0ef1dbdbb1c85ebd931a", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "df9af27ccd0dd5309f4e0d3ae7a778f61ff25d634538333a4a7d7835a157be2d", "source_key": "ADONI-ZEDEK", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# ADONI-ZEDEK
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+a-do-ni-ze'-dek ('adhonitsedheq, "lord of righteousness"): King of Jerusalem at the time of the conquest of Canaan (⟦ISBE:KEEP:3:Jos 10:1⟧). When he heard of the fall of Ai and the submission of the Gibeonites, he entered into a league with four other kings to resist Joshua and Israel, and to punish Gibeon (⟦ISBE:KEEP:4:Jos 10:3⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:4⟧), but was overthrown by Joshua in a memorable battle (⟦ISBE:KEEP:6:Jos 10:12-14⟧). Adoni-zedek and his four allies were shut up in a cave, while the battle lasted, and afterward were taken out by Joshua's order, put to death and hanged on trees (⟦ISBE:KEEP:7:Jos 10:22-27⟧). It is noticeable that the name is almost the equivalent of Melchizedek, malkitsedheq, "king of righteousness," who was ruler of Jerusalem in the time of Abraham.
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:8 -->
+Edward Mack
+<!-- ISBE-END:8 -->
+

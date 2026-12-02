@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-939d80b3885e50aa8e2e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIBBAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-939d80b3885e50aa8e2e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-939d80b3885e50aa8e2e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIBBAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-939d80b3885e50aa8e2e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gib'-ar (gibbar, \"hero\"):, In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-939d80b3885e50aa8e2e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the \"children of Gibbar\" are mentioned among those who returned with Zerubbabel. The parallel passage (",
+      "text": "Ezr 2:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-939d80b3885e50aa8e2e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") has \"children of Gibeon.\"",
+      "text": "Ne 7:25"
+    }
+  ],
+  "source_article_sha256": "6014cf405423566a4eae78d3011195b3d27caa6753fc5d2824f125998250a9e3",
+  "source_key": "GIBBAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-58bc504745e3b004f82b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HELED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-58bc504745e3b004f82b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-58bc504745e3b004f82b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HELED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-58bc504745e3b004f82b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "he'-led (cheledh, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-58bc504745e3b004f82b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 11:30"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-58bc504745e3b004f82b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HELDAI",
+        "target": "#isbe-165d630e737951993c54",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-58bc504745e3b004f82b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HELDAI"
+    }
+  ],
+  "source_article_sha256": "24b21329260ed9e7b49b52241a95cd283e757208c696e83f06bf0dcdd3e81a23",
+  "source_key": "HELED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

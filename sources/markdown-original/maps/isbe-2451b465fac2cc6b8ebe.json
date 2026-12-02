@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-2451b465fac2cc6b8ebe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPISTLES, SPURIOUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2451b465fac2cc6b8ebe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2451b465fac2cc6b8ebe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPISTLES, SPURIOUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2451b465fac2cc6b8ebe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "spu'-ri-us."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2451b465fac2cc6b8ebe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCRYPHAL EPISTLES",
+        "target": "#isbe-75931cc9c8b280b2fe43",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2451b465fac2cc6b8ebe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "APOCRYPHAL EPISTLES"
+    }
+  ],
+  "source_article_sha256": "42195f6b5f7ccaf5a7b031321231b3a40c65b43575b7fb657a63ec0d5d2521ec",
+  "source_key": "EPISTLES, SPURIOUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

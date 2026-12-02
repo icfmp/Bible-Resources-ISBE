@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-a55574e006fa00ac194a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COAT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a55574e006fa00ac194a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a55574e006fa00ac194a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COAT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a55574e006fa00ac194a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kot."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a55574e006fa00ac194a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CLOAK",
+        "target": "#isbe-d08249b53c1f58775e23",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a55574e006fa00ac194a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CLOAK"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRESS",
+        "target": "#isbe-13936ff20d15dc0305d8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a55574e006fa00ac194a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.",
+      "text": "DRESS"
+    }
+  ],
+  "source_article_sha256": "98673e0ccd3f3ada78ec2ce0650e71c7dae1206d49ea3cba4a8e9d067cc5405e",
+  "source_key": "COAT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

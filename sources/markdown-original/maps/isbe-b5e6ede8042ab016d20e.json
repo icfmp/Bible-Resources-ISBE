@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-b5e6ede8042ab016d20e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "XANTHICUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "XANTHICUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zan'-thi-kus (Xanthikos): The name of a month which occurs in 2 Macc 11:30,33,38. It corresponds to Nisan (April) of the Jewish calendar."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CALENDAR",
+        "target": "#isbe-0ad70264978173874fa5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CALENDAR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIME",
+        "target": "#isbe-5888675d99b95617ba8c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "TIME"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:YEAR",
+        "target": "#isbe-940dba58d1bf140323bf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5e6ede8042ab016d20e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "YEAR"
+    }
+  ],
+  "source_article_sha256": "83c7859d15e37dd881ea2a9742182f17e5dc011e3c8afc55929afffeeeec8e02",
+  "source_key": "XANTHICUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

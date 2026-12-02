@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-18a1ba0cd52728b40efb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EBED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EBED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-bed (`ebhedh, \"servant\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Father of Gaal, who rebelled against Abimelech ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.9.26-Judg.9.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jud 9:26-35"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A companion of Ezra in his return ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18a1ba0cd52728b40efb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") = Obeth (APC 1Esdras 8:32).",
+      "text": "Ezr 8:6"
+    }
+  ],
+  "source_article_sha256": "4e56e4667c598e5cd904c001c231a04250265eaf910e67a72fb7b7cd01d2f36c",
+  "source_key": "EBED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

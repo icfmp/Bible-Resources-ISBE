@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-38c7acf6d5eb1cd78e50",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHARIRA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38c7acf6d5eb1cd78e50"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38c7acf6d5eb1cd78e50-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHARIRA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38c7acf6d5eb1cd78e50-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fa-ri'-ra: King James Version = Revised Version "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHARIDA",
+        "target": "#isbe-33e6ae5e109216cc1f6c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38c7acf6d5eb1cd78e50-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "PHARIDA"
+    }
+  ],
+  "source_article_sha256": "c912c8b84512c91b51e2df5829dabe5dadfdd109e40327ef52e4e0b65cc5e64e",
+  "source_key": "PHARIRA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

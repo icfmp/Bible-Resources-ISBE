@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-95ddd91a25d821c9bd8c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BABBLING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BABBLING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bab'-ling siach; the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COMPLAINING",
+        "target": "#isbe-e1d4910d2c36ea25fe92",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): The consequence of tarrying long at the wine (",
+      "text": "COMPLAINING"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.23.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version); lalia, the Revised Version (British and American) \"talk\" (Ecclesiasticus 19:6; 20:5 the King James Version); kenophonia, literally, \"making an empty sound\" (",
+      "text": "Pr 23:29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Tim.6.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ti 6:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Tim.2.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95ddd91a25d821c9bd8c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version and the Revised Version (British and American).",
+      "text": "2Ti 2:16"
+    }
+  ],
+  "source_article_sha256": "027c6719d0fa035dfdffaf340af81960190ab6f2f2f5e056803a11f672975a13",
+  "source_key": "BABBLING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

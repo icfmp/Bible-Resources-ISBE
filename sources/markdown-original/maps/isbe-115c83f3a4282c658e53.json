@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-115c83f3a4282c658e53",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WEEDS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WEEDS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "wedz (cuph, \"a weed\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jonah.2.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).",
+      "text": "Jon 2:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FLAG",
+        "target": "#isbe-6a1e963371a64b32aff3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FLAG"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COCKLE",
+        "target": "#isbe-592602d7637548db407c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COCKLE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RED SEA",
+        "target": "#isbe-6f5f909efa621177b922",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-115c83f3a4282c658e53-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RED SEA"
+    }
+  ],
+  "source_article_sha256": "3075a85786366f1ba61534f975ccb976a838498a7f673e75a0cff5516c0afe2d",
+  "source_key": "WEEDS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

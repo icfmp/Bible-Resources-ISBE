@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-c5eddf2ef337509cee7f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RUNAGATE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5eddf2ef337509cee7f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5eddf2ef337509cee7f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RUNAGATE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5eddf2ef337509cee7f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "run'-a-gat: A runaway: \"The runagates continue in scarceness\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.68.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5eddf2ef337509cee7f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", Prayer Book Version, the Revised Version (British and American) \"The rebellious dwell in a parched land\").",
+      "text": "Ps 68:6"
+    }
+  ],
+  "source_article_sha256": "55577f52004ddbbac700bdf71a51aa9bd8394171d188ae4844ff0688e15a9006",
+  "source_key": "RUNAGATE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

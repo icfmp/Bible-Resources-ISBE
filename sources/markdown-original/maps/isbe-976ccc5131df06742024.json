@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-976ccc5131df06742024",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-976ccc5131df06742024"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-976ccc5131df06742024-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-976ccc5131df06742024-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pol: "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.21.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-976ccc5131df06742024-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 21:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.21.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-976ccc5131df06742024-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version for nes, Revised Version \"standard.\"",
+      "text": "9"
+    }
+  ],
+  "source_article_sha256": "f192b1a9f336e91b06d352ce0cda92925653e886d4533740e8d02f77958977f1",
+  "source_key": "POLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

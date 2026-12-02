@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-e97d83e98b6f650e64f4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SIEVE; SIFT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e97d83e98b6f650e64f4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e97d83e98b6f650e64f4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SIEVE; SIFT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e97d83e98b6f650e64f4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "siv."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e97d83e98b6f650e64f4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AGRICULTURE",
+        "target": "#isbe-41c4220f9eeabccf9928",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e97d83e98b6f650e64f4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "AGRICULTURE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:THRESHING",
+        "target": "#isbe-9e49a1a9a37da21544e5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e97d83e98b6f650e64f4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "THRESHING"
+    }
+  ],
+  "source_article_sha256": "6950546312eb93c3693827b53d73905b6035bc60e4ae40ac1bb45b26c5a6caf5",
+  "source_key": "SIEVE; SIFT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

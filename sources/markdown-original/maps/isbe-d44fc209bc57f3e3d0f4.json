@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-d44fc209bc57f3e3d0f4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jod \"y\": Yodh, the tenth letter of the Hebrew alphabet."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHABET",
+        "target": "#isbe-6f4a155cce32a191369f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ALPHABET"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOT",
+        "target": "#isbe-7b5802542512d3109b5e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JOT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:YODH",
+        "target": "#isbe-7a83dadba26d2cf24680",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d44fc209bc57f3e3d0f4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "YODH"
+    }
+  ],
+  "source_article_sha256": "cb41b3419f97abe4d9129376d2adb71ded17a57a310648fdd29e73c8316a0fbb",
+  "source_key": "JOD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

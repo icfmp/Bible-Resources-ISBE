@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-41b68f1714176031d6cb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MINA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41b68f1714176031d6cb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41b68f1714176031d6cb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MINA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41b68f1714176031d6cb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mi'-na."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41b68f1714176031d6cb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MANEH",
+        "target": "#isbe-141f8a925e0ce24f3048",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41b68f1714176031d6cb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MANEH"
+    }
+  ],
+  "source_article_sha256": "b011419c5e943d0de463a07dce859dc7e517a5cf105bd9ed9ef60fbc753a0b28",
+  "source_key": "MINA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

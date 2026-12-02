@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-96b5e0eec34d2d44da0c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETHER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96b5e0eec34d2d44da0c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96b5e0eec34d2d44da0c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETHER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96b5e0eec34d2d44da0c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "be'-ther (bether): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Song.2.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96b5e0eec34d2d44da0c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " mention is made of \"the mountains of Bether.\" It is doubtful if a proper name is intended. The Revised Version, margin has, \"perhaps, the spice malobathron.\" A Bether is prominent in late Jewish history as the place where the Jews resisted Hadrian under Bar Cochba in 135 AD. Its identity with Bittir, 7 miles Southwest of Jerusalem, is attested by an inscription.",
+      "text": "So 2:17"
+    }
+  ],
+  "source_article_sha256": "74fca40e63716c1e82f5e39c729d4c74e597d8d04530eab122cb3659fad509ba",
+  "source_key": "BETHER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

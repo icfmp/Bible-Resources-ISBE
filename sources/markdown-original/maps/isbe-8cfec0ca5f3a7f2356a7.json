@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-8cfec0ca5f3a7f2356a7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARAM-ZOBAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cfec0ca5f3a7f2356a7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cfec0ca5f3a7f2356a7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARAM-ZOBAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cfec0ca5f3a7f2356a7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ram-zo'-ba. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SYRIA",
+        "target": "#isbe-812473480a8bacdba584",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8cfec0ca5f3a7f2356a7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SYRIA"
+    }
+  ],
+  "source_article_sha256": "9b2750234c4cf57f4a5d4ee63811602c8dd1d4de7d548dd073d1028f933ea4fb",
+  "source_key": "ARAM-ZOBAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-b77d3644e2985c7b6fa0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAEAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b77d3644e2985c7b6fa0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b77d3644e2985c7b6fa0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAEAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b77d3644e2985c7b6fa0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "be'-an huioi Baian; the King James Version Bean; 1 Macc 5:4: A tribe mentioned only because of its malignant hatred of the Jews. Its aggressive hostility against their religion and the rebuilding of their sanctuary duplicated the conspiracy of Sanballat and his confederates against the restoration of Jerusalem and the temple in the days of Nehemiah (compare "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.4.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b77d3644e2985c7b6fa0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ne 4:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b77d3644e2985c7b6fa0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Utterly exterminated by Judas Maccabeus who burned alive, in towers, many of the imprisoned people. See ",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAON",
+        "target": "#isbe-96fc44585a6f0ab6fb2d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b77d3644e2985c7b6fa0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MAON"
+    }
+  ],
+  "source_article_sha256": "929584b77c1d3060d76ca9e6a54e65aa61899b62e740a13bb302935cecc9d732",
+  "source_key": "BAEAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-2cc80e8795e0e56f3dcf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AVIMS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cc80e8795e0e56f3dcf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cc80e8795e0e56f3dcf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AVIMS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cc80e8795e0e56f3dcf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "av'-imz ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.2.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cc80e8795e0e56f3dcf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "De 2:23"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AVVIM",
+        "target": "#isbe-c4f5ac2efe4cbb7ae83b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cc80e8795e0e56f3dcf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AVVIM"
+    }
+  ],
+  "source_article_sha256": "fc2bed1a44aa01eb635f42cbefaba1b74f40f5e85cbf83df647d3342adc5729e",
+  "source_key": "AVIMS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

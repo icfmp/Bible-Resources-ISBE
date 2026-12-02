@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-1c4e62e27fdf765e9cef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BREAK OF DAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BREAK OF DAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "'or, \"to be light,\" \"the light breaks\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.2.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); auge, \"bright light,\" \"radiance\" (",
+      "text": "2Sa 2:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.20.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ac 20:11"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DAWN",
+        "target": "#isbe-1805753faf92322978e9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c4e62e27fdf765e9cef-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DAWN"
+    }
+  ],
+  "source_article_sha256": "44418160b71409b038bcc7f471118519df54f54ea5d88185b42a2eeb79f78234",
+  "source_key": "BREAK OF DAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

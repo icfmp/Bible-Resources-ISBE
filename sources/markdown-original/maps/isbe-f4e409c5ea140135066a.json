@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f4e409c5ea140135066a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BACKSIDE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4e409c5ea140135066a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4e409c5ea140135066a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BACKSIDE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4e409c5ea140135066a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bak'sid': See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BACK",
+        "target": "#isbe-d3329e43f3659f29be55",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4e409c5ea140135066a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BACK"
+    }
+  ],
+  "source_article_sha256": "3fa71afb5461bd00fafabcefdcceb75f54adf8f1aedacdab568caba2453cf3db",
+  "source_key": "BACKSIDE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

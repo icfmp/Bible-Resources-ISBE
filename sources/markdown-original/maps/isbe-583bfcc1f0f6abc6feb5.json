@@ -1,0 +1,113 @@
+{
+  "article_id": "isbe-583bfcc1f0f6abc6feb5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PALMER-WORM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PALMER-WORM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pam'-er-wurm (gazam; Septuagint kampe ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.4.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Am 4:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Joel.1.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Joe 1:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Joel.2.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): \"Palmer-worm\" means \"caterpillar,\" but the insect meant is probably a kind of locust.",
+      "text": "2:25"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:INSECTS",
+        "target": "#isbe-b24eee78ab09ec9084dd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "INSECTS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LOCUST",
+        "target": "#isbe-5dafb7cdec3d80f37913",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-583bfcc1f0f6abc6feb5-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LOCUST"
+    }
+  ],
+  "source_article_sha256": "f6cac7d585900a3efbce1554f0d51f3f16c15a6f25ca8215a5f8cebbe3fa7aac",
+  "source_key": "PALMER-WORM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

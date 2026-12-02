@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-43fd7fd8c4d546f8460f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GADI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fd7fd8c4d546f8460f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fd7fd8c4d546f8460f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GADI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fd7fd8c4d546f8460f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ga'-di (gadhi, \"fortunate\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fd7fd8c4d546f8460f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "The father of Menahem, one of the kings of Israel who reached the throne through blood ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.15.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fd7fd8c4d546f8460f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Ki 15:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.15.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fd7fd8c4d546f8460f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "17"
+    }
+  ],
+  "source_article_sha256": "c57a5a819aaac068bb4f0d49aa34cc8b53f10142a3f2adde904371821c674ffd",
+  "source_key": "GADI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

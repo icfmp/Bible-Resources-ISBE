@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-2a143f58f73a2c5ad69c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UNNATURAL VICE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a143f58f73a2c5ad69c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a143f58f73a2c5ad69c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UNNATURAL VICE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a143f58f73a2c5ad69c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "un-nat'-u-ral vis."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a143f58f73a2c5ad69c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRIMES",
+        "target": "#isbe-d1f2dafbed81f130940e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a143f58f73a2c5ad69c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CRIMES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PUNISHMENTS",
+        "target": "#isbe-e43219a96b52c29bd9b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a143f58f73a2c5ad69c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PUNISHMENTS"
+    }
+  ],
+  "source_article_sha256": "1f577579e957b2ef61c7fdee2978650a3f2f770bc91befe623bac577b71e1049",
+  "source_key": "UNNATURAL VICE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

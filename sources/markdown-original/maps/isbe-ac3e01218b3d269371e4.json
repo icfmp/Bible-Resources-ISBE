@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-ac3e01218b3d269371e4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NASBAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac3e01218b3d269371e4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac3e01218b3d269371e4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NASBAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac3e01218b3d269371e4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "nas'-bas (Nasbas, Codex Sinaiticus Nabad, read by Fritzsche): A name otherwise unknown. It occurs only in Tobit 11:18, \"And Achiacharus, and Nasbas his brother's son,\" came to Tobit's wedding. Opinions are divided as to whether he was \"brother's son\" of Tobit or Achiacharus. the King James Version margin gives the suggestion of Junius, \"Achiacharus who is also called Nasbas,\" thus identifying Nasbas with Achiacharus, which might gain support from Tobit 1:22 where Achiacharus is mentioned as \"brother's son\" of Tobit. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACHIACHARUS",
+        "target": "#isbe-c5d8f65364c034527e2a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac3e01218b3d269371e4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ACHIACHARUS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AMAN",
+        "target": "#isbe-e49b4a12eeee9b0bf30b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac3e01218b3d269371e4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Codex Sinaiticus reads \"Achiacharus and Nabad his brother's sons,\" which is corrected by another hand to \"brother's son\" (exadelphos). The Itala gives \"Nabal avunculus (\"maternal uncle\") illius\"; the, Vulgate (Jerome's Latin Bible, 390-405 A.D.) \"Nabath consobrini (\"cousins\") Tobiae\"; Syriac \"Laban his sister's son.\" This person is probably identical with the \"Aman\" of Tobit 14:10 (see variety of readings under AMAN) and the nephew in Harris' Story of Achiqar and His Nephew.",
+      "text": "AMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac3e01218b3d269371e4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "S. Angus"
+    }
+  ],
+  "source_article_sha256": "15bb8a67f6bea336304db48c946992cf67938effc5aa24ae89b07ba2d66c7053",
+  "source_key": "NASBAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

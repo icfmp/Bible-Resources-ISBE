@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4cecbf48b17fd28863c8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHRURAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4cecbf48b17fd28863c8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4cecbf48b17fd28863c8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHRURAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4cecbf48b17fd28863c8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fru'-ri, fru'-ra-i (Phrourai; also in Codex Sinaiticus and Codex Alexandrinus as Phrouraia and Phrourim; the King James Version Phurim): In Additions to Esther 11:1, \"the epistle of Phrurai\" means the preceding Book of Esther."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4cecbf48b17fd28863c8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PURIM",
+        "target": "#isbe-dee3bd5d2f31845d4b31",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4cecbf48b17fd28863c8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PURIM"
+    }
+  ],
+  "source_article_sha256": "56a21661d17876c32b6f02d20f1927dd0fc90d7ec2bcf5dc9d90dd444d4851c2",
+  "source_key": "PHRURAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

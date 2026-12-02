@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-a2a963217d2cc7ad540d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABADIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2a963217d2cc7ad540d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2a963217d2cc7ad540d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABADIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2a963217d2cc7ad540d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ab-a-di'-as (Greek Abadias): Mentioned in 1 Esdras 8:35 as the son of Jezelus, of the sons of Joab, returned with Ezra from the captivity; and in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2a963217d2cc7ad540d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " called \"Obadiah the son of Jehiel.\"",
+      "text": "Ezr 8:9"
+    }
+  ],
+  "source_article_sha256": "e845b4341e4e47d46c138bc17972af6dd9e8157af2bb9af7cf0716cf4ed2ec6f",
+  "source_key": "ABADIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

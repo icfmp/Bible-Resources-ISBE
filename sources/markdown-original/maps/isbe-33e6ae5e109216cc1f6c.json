@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-33e6ae5e109216cc1f6c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHARIDA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-33e6ae5e109216cc1f6c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-33e6ae5e109216cc1f6c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHARIDA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-33e6ae5e109216cc1f6c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fa-ri'-da (Phareida, A, Pharida; King James Version Pharira): The clan name of one of the families of \"the servants of Solomon\" who came up from Babylon with Zerubbabel (1 Esdras 5:33) = \"Peruda\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.55",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-33e6ae5e109216cc1f6c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = \"Perida\" of ",
+      "text": "Ezr 2:55"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.57",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-33e6ae5e109216cc1f6c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 7:57"
+    }
+  ],
+  "source_article_sha256": "7259f1fd8c3c35caef9e16dfbf40b6301aed60907de46dce82afedc5d441ff1c",
+  "source_key": "PHARIDA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

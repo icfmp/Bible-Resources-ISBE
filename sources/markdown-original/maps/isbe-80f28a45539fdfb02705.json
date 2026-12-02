@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-80f28a45539fdfb02705",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LAW, ROMAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80f28a45539fdfb02705"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80f28a45539fdfb02705-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LAW, ROMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80f28a45539fdfb02705-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ROMAN LAW",
+        "target": "#isbe-a115fe128ce4b5c602e9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80f28a45539fdfb02705-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ROMAN LAW"
+    }
+  ],
+  "source_article_sha256": "13f0681094f390a8803d4da164e0813972c47c5b70cad18e1e3622c0e052298e",
+  "source_key": "LAW, ROMAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

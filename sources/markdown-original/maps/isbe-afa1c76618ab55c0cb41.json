@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-afa1c76618ab55c0cb41",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHANT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa1c76618ab55c0cb41"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa1c76618ab55c0cb41-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHANT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa1c76618ab55c0cb41-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(paraT): Occurs only once in the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.6.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa1c76618ab55c0cb41-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and the meaning of the Hebrew is uncertain. ParaT corresponds to an Arabic root meaning to anticipate. It may therefore signify to improvise, to sing without care or preparation. the Revised Version (British and American) \"to sing idle songs\" suits the context. See Driver, Joe and Amos.",
+      "text": "Am 6:5"
+    }
+  ],
+  "source_article_sha256": "ed3ee717e6ef4829331f73e33db1dda3740d6669825d50a678ff44e26eb58f32",
+  "source_key": "CHANT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

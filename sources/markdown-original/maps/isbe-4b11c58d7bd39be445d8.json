@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-4b11c58d7bd39be445d8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DAMASCENES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b11c58d7bd39be445d8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b11c58d7bd39be445d8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DAMASCENES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b11c58d7bd39be445d8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dam-a-senz', dam'-a-senz ten polin Damaskenon, (\"the city of the Damascenes\"): The inhabitants of Damascus under Aretas the Arabian are so called ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.11.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b11c58d7bd39be445d8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Co 11:32"
+    }
+  ],
+  "source_article_sha256": "a34ef3da796351c3e026a56368cf67a258d94572a139f575cefcfd749add6f8d",
+  "source_key": "DAMASCENES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

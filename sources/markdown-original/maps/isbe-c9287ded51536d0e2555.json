@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-c9287ded51536d0e2555",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GARDEN-HOUSE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GARDEN-HOUSE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(beth ha-gan):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "A place mentioned in describing the flight of Ahaziah, king of Judah, from Jehu ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.9.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Probably we ought not to translate the Hebrew, but take it as a proper name, ",
+      "text": "2Ki 9:27"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETH-HAGGAN",
+        "target": "#isbe-0426d565b88f78cf1e63",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "(which see). If he fled southward, the town might possibly be Jenin, ",
+      "text": "BETH-HAGGAN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EN-GANNIM",
+        "target": "#isbe-12be54640441f32853c1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9287ded51536d0e2555-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "EN-GANNIM"
+    }
+  ],
+  "source_article_sha256": "67ff2b5f0a3247913a0af33ad052b3eba6bbd2e7339522971d643f8f60dd1c38",
+  "source_key": "GARDEN-HOUSE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

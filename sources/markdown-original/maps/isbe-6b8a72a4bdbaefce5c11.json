@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6b8a72a4bdbaefce5c11",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OX-GOAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8a72a4bdbaefce5c11"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8a72a4bdbaefce5c11-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OX-GOAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8a72a4bdbaefce5c11-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "oks'-god."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8a72a4bdbaefce5c11-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOAD",
+        "target": "#isbe-cc963b71362ded0e1d26",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8a72a4bdbaefce5c11-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOAD"
+    }
+  ],
+  "source_article_sha256": "eb482988b7d1043c0da7c67ea06464e345cbc3b7e5266d38110d227c4ea87292",
+  "source_key": "OX-GOAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

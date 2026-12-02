@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-60cfcb932b257c0ad62d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WEEKS, SEVENTY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60cfcb932b257c0ad62d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60cfcb932b257c0ad62d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WEEKS, SEVENTY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60cfcb932b257c0ad62d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEVENTY WEEKS",
+        "target": "#isbe-7099a177ccdeea5f2ac9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60cfcb932b257c0ad62d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEVENTY WEEKS"
+    }
+  ],
+  "source_article_sha256": "880912bb2a4edabca146902ce164618b6d7565b827026d99df8269912b841d38",
+  "source_key": "WEEKS, SEVENTY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

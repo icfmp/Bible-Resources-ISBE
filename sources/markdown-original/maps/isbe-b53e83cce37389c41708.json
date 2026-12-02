@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-b53e83cce37389c41708",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AROD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53e83cce37389c41708"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53e83cce37389c41708-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AROD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53e83cce37389c41708-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-rod, ar'-od ('arodh): The sixth son of Gad ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53e83cce37389c41708-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). His descendants are called Arodi or Arodites (",
+      "text": "Nu 26:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53e83cce37389c41708-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 46:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53e83cce37389c41708-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 26:17"
+    }
+  ],
+  "source_article_sha256": "53f50da812fcecd2b25c6d1511c8863e3ad92871818a203c8b7076c5f0c25344",
+  "source_key": "AROD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

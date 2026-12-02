@@ -1,0 +1,99 @@
+{
+  "article_id": "isbe-bd62653e3157253d16cf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ETHANIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ETHANIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "eth'-a-nim ('ethanim):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The seventh month of the Jewish year ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.8.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The word is of Phoenician origin and signifies \"perennial,\" referring to living streams. It corresponds to September-October.",
+      "text": "1Ki 8:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CALENDAR",
+        "target": "#isbe-0ad70264978173874fa5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CALENDAR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIME",
+        "target": "#isbe-5888675d99b95617ba8c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd62653e3157253d16cf-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIME"
+    }
+  ],
+  "source_article_sha256": "f0fcd31b714c354438810c32f24f1068732bbe8b661eca19fba6e73effebd75a",
+  "source_key": "ETHANIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-07bcd1783c5678cb6d42",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEN-JAAKAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07bcd1783c5678cb6d42"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07bcd1783c5678cb6d42-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEN-JAAKAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07bcd1783c5678cb6d42-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ben-ja'-a-kan."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07bcd1783c5678cb6d42-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BENE-JAAKAN",
+        "target": "#isbe-7af0e2cb80020cf76726",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07bcd1783c5678cb6d42-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BENE-JAAKAN"
+    }
+  ],
+  "source_article_sha256": "8643a7c81427081c43eddf4f645ccd8735e1562b2552d494bdf33862219bc74c",
+  "source_key": "BEN-JAAKAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

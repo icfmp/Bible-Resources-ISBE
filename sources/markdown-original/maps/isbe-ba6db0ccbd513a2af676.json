@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ba6db0ccbd513a2af676",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SUFFOCATION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba6db0ccbd513a2af676"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba6db0ccbd513a2af676-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SUFFOCATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba6db0ccbd513a2af676-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "suf-o-ka'-shun."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba6db0ccbd513a2af676-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PUNISHMENTS",
+        "target": "#isbe-e43219a96b52c29bd9b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba6db0ccbd513a2af676-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PUNISHMENTS"
+    }
+  ],
+  "source_article_sha256": "71e413550e7f9856d874e4e93451c3c90edf3617d23162c5ed207d7deb3684bb",
+  "source_key": "SUFFOCATION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

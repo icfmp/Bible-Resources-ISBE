@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-77fcc9c3f078c1cb56be",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GAULONITIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77fcc9c3f078c1cb56be"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77fcc9c3f078c1cb56be-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GAULONITIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77fcc9c3f078c1cb56be-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gol-on-i'-tis."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77fcc9c3f078c1cb56be-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOLAN",
+        "target": "#isbe-0e11c8b7db4e5969d986",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77fcc9c3f078c1cb56be-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOLAN"
+    }
+  ],
+  "source_article_sha256": "d387542e689e67485c1dd1fb0d51f6d10960d9e7c1402aac84d6d60b774f9aa0",
+  "source_key": "GAULONITIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a92a7c0350a3cd947211",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIRZITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a92a7c0350a3cd947211"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a92a7c0350a3cd947211-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIRZITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a92a7c0350a3cd947211-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gur'-zits."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a92a7c0350a3cd947211-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GIZRITES",
+        "target": "#isbe-256080027a21f0f89681",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a92a7c0350a3cd947211-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GIZRITES"
+    }
+  ],
+  "source_article_sha256": "6f0d8db44a23fb00bb92406b0d4f3f0bb25d933136854dac744b48380be18678",
+  "source_key": "GIRZITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

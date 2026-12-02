@@ -1,0 +1,115 @@
+{
+  "article_id": "isbe-4ae77fdd8806bb61f72d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REPTILE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REPTILE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rep'-til, -til: Vulgate (Jerome's Latin Bible, 390-405 A.D.) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mic.7.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " has reptilis for zohale, \"crawling things,\" the American Standard Revised Version \"worms of the earth,\" the King James Version margin \"creeping things.\"",
+      "text": "Mic 7:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LEVIATHAN",
+        "target": "#isbe-7ff4637e4393434c4dd5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LEVIATHAN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LIZARD",
+        "target": "#isbe-4e00905abf490a7a405c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LIZARD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SERPENT",
+        "target": "#isbe-0af15a4e92e64373a730",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SERPENT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TORTOISE",
+        "target": "#isbe-98d33911a40d7492b8f1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ae77fdd8806bb61f72d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TORTOISE"
+    }
+  ],
+  "source_article_sha256": "88088618673f7b9f57a6a0724fa9c9f12b626b68699f96067d3b26700d4420c9",
+  "source_key": "REPTILE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-c642c66d1b38f90f3b5c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEKODAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEKODAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ne-ko'-dan (Nekodan; the Revised Version margin \"Nekoda\"; the King James Version Necodan):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Head of a family which returned from exile, but \"could not show their families nor their stock\" (1 Esdras 5:37) equals \"Nekoda\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.60",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:60"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.62",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 7:62"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NOEBA",
+        "target": "#isbe-e850c39d91eb3239915a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c642c66d1b38f90f3b5c-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NOEBA"
+    }
+  ],
+  "source_article_sha256": "bbde1fc0d09a792015646e32f39622e88a287da08dc87eb571a1092a004495dd",
+  "source_key": "NEKODAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-5f0503a9418bb64d1a4c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEARTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f0503a9418bb64d1a4c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f0503a9418bb64d1a4c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEARTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f0503a9418bb64d1a4c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "durth. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FAMINE",
+        "target": "#isbe-6126a5c6bfdb14a41414",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f0503a9418bb64d1a4c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FAMINE"
+    }
+  ],
+  "source_article_sha256": "96c3cf8150c968e8d32beb2811a09827e5a57f259035a357d077beac3eb3cfe1",
+  "source_key": "DEARTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

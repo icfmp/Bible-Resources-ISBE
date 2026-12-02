@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-e055f82fa745a92ea98b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HORSE, BLACK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HORSE, BLACK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(hippos melas): Symbolic of famine (\"balance .... measure of wheat for a shilling,\" etc., "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.6.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Re 6:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.6.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare ",
+      "text": "6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.6.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Zec 6:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.6.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REVELATION OF JOHN",
+        "target": "#isbe-f788cfb8edc628dd55b5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e055f82fa745a92ea98b-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "REVELATION OF JOHN"
+    }
+  ],
+  "source_article_sha256": "54f877508c81e32912e5bb2e9b12a0f749dbaa555a4b8398896ed11613518377",
+  "source_key": "HORSE, BLACK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

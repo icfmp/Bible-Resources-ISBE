@@ -1,0 +1,125 @@
+{
+  "article_id": "isbe-31ba4bbce8b3d3b04dd9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BRIDE-CHAMBER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BRIDE-CHAMBER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "brid'-cham-ber (numphon): The room in which the marriage ceremonies were held ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.9.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 9:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.2.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 2:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.5.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare ",
+      "text": "Lu 5:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.22.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mt 22:10"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHAMBER",
+        "target": "#isbe-9dc298149180b7ae2d1c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHAMBER"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MARRIAGE",
+        "target": "#isbe-917e0470ce8379aff66e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-31ba4bbce8b3d3b04dd9-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MARRIAGE"
+    }
+  ],
+  "source_article_sha256": "8ba687f0cdac7721e017ad077a4577a32d4bd80b726f563df9edf18adb91dece",
+  "source_key": "BRIDE-CHAMBER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

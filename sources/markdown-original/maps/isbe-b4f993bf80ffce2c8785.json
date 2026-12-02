@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-b4f993bf80ffce2c8785",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASSARION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b4f993bf80ffce2c8785"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b4f993bf80ffce2c8785-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASSARION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b4f993bf80ffce2c8785-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "as-a'-ri-on. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FARTHING",
+        "target": "#isbe-1607db4da6f5d73aa6f9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b4f993bf80ffce2c8785-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FARTHING"
+    }
+  ],
+  "source_article_sha256": "e3e57311091a7ff029a2c48f6965eafd6808cc632bbd938f102a2c0c9503b479",
+  "source_key": "ASSARION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

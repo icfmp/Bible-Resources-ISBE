@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-b93dc06bcf998eff572f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FINGER (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FINGER (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fin'-ger ('etsba`):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The smallest of the Hebrew linear measures. It was equal to the breadth of the finger, or about 3/4 inches, four of which made a palm ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.52.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jer 52:21"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b93dc06bcf998eff572f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    }
+  ],
+  "source_article_sha256": "ceb78a1155f686c3cda0fed82466a1cbc5263029d5c0a78d54502ff1cb6c83d9",
+  "source_key": "FINGER (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

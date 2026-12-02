@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-fcbb226cb9647f4e421e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COMING, SECOND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcbb226cb9647f4e421e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcbb226cb9647f4e421e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COMING, SECOND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcbb226cb9647f4e421e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PAROUSIA",
+        "target": "#isbe-89efc2d23e54690da536",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcbb226cb9647f4e421e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PAROUSIA"
+    }
+  ],
+  "source_article_sha256": "f45d9be7eb8707e397edd45c431d7fefcfc65fdc2bb4bc8977433285fb46fd7d",
+  "source_key": "COMING, SECOND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,125 @@
+{
+  "article_id": "isbe-8f0ccab55b8396eb07e1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WATCH-TOUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WATCH-TOUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "woch'-tou-er (mitspeh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.21.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 21:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.20.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); bachan (",
+      "text": "2Ch 20:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.32.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American))): In ",
+      "text": "Isa 32:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.2.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the words sekhiyoth ha-chemdah have puzzled the translators. the King James Version gives \"pleasant pictures,\" the Revised Version (British and American) \"pleasant imagery,\" while the Revised Version margin has \"pleasant watchtowers.\" Guthe in Kautzsch's Bible translates Schaustucke, which practically agrees with the Revised Version (British and American).",
+      "text": "Isa 2:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MIZPEH",
+        "target": "#isbe-896d35238e19cb873c63",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MIZPEH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TOWER",
+        "target": "#isbe-be812d9293c5c554f9ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f0ccab55b8396eb07e1-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TOWER"
+    }
+  ],
+  "source_article_sha256": "2231adbbb3349cc85a938a59fd2de62c4da62ca2db236318048bb0fc64aebaa6",
+  "source_key": "WATCH-TOUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

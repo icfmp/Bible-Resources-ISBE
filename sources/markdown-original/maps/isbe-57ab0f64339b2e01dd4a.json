@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-57ab0f64339b2e01dd4a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FELLOWSHIP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57ab0f64339b2e01dd4a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57ab0f64339b2e01dd4a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FELLOWSHIP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57ab0f64339b2e01dd4a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fel'-o-ship."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57ab0f64339b2e01dd4a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COMMUNION",
+        "target": "#isbe-4ea0015d8bd6dc35d1b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57ab0f64339b2e01dd4a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "COMMUNION"
+    }
+  ],
+  "source_article_sha256": "5203ffc70c0da817cceaedd5057f70127eb1237ffb40ed0fd7ea901455808d90",
+  "source_key": "FELLOWSHIP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

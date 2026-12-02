@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-aa7abe83ba8559386ec5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHILIP (3)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7abe83ba8559386ec5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7abe83ba8559386ec5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHILIP (3)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7abe83ba8559386ec5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(\"tetrarch,\" "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7abe83ba8559386ec5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7abe83ba8559386ec5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HEROD",
+        "target": "#isbe-6ed5a24d26db0331f839",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7abe83ba8559386ec5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HEROD"
+    }
+  ],
+  "source_article_sha256": "bcbe0f2219800bac4b2f3fe58c82ebc6a382ed5b43793a81a8ee28a5f4657ca2",
+  "source_key": "PHILIP (3)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

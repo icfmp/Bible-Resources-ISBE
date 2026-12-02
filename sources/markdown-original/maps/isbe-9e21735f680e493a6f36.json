@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-9e21735f680e493a6f36",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AVERSE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e21735f680e493a6f36"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e21735f680e493a6f36-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AVERSE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e21735f680e493a6f36-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-vurs' shabh, \"to turn back,\" (\"retreat\"): Quiet, peaceful wanderers ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mic.2.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e21735f680e493a6f36-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mic 2:8"
+    }
+  ],
+  "source_article_sha256": "464249ea47f4c5fc10a7c52d2f9ea705b900fedde276471f6e02a690bcce0477",
+  "source_key": "AVERSE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

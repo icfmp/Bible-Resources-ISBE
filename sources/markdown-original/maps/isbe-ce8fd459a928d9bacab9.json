@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-ce8fd459a928d9bacab9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZARTHAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce8fd459a928d9bacab9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce8fd459a928d9bacab9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZARTHAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce8fd459a928d9bacab9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zar'-than (tsarethan): the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.7.46",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce8fd459a928d9bacab9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for ",
+      "text": "1Ki 7:46"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZARETHAN",
+        "target": "#isbe-bf3a26939a9699accd8b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce8fd459a928d9bacab9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ZARETHAN"
+    }
+  ],
+  "source_article_sha256": "422608090a89907ba464c020d5c63cc3a2f976ba33b21a3d9c7ca19a29470ce1",
+  "source_key": "ZARTHAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

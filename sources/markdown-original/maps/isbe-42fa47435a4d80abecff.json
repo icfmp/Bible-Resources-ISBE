@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-42fa47435a4d80abecff",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TANIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42fa47435a4d80abecff"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42fa47435a4d80abecff-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TANIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42fa47435a4d80abecff-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ta'-nis (Tanis (Judith 1:10))."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42fa47435a4d80abecff-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZOAN",
+        "target": "#isbe-5b8b2b8473f607695ec3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42fa47435a4d80abecff-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZOAN"
+    }
+  ],
+  "source_article_sha256": "c3ada1e1f43268913b328d799842cd6d9a25dc81943146437d651fbdc14b4220",
+  "source_key": "TANIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-fd7331072126c214184d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHILISTIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd7331072126c214184d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd7331072126c214184d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHILISTIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd7331072126c214184d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fi-lis'-tim, fil'-is-tim (pelishtim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd7331072126c214184d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version)).",
+      "text": "Ge 10:14"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd7331072126c214184d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHILISTINES",
+        "target": "#isbe-8e5bf44cedb1374f8fdb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd7331072126c214184d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PHILISTINES"
+    }
+  ],
+  "source_article_sha256": "f65860b391b6feb839fa0abb9d9d61e9dbcffbf92d2a1d9d84086fa45464ee6e",
+  "source_key": "PHILISTIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

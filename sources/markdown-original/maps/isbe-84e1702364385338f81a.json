@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-84e1702364385338f81a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PATROBAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84e1702364385338f81a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84e1702364385338f81a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PATROBAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84e1702364385338f81a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pat'-ro-bas (Patrobas): The name of a member of the Christian community at Rome to whom Paul sent greetings ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.16.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84e1702364385338f81a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name is an abbreviated form of \"Patrobius.\" There was a wealthy freedman of Nero of the same name who was put to death by Galba (Tacitus, History i.49; ii.95). The Patrobas of Paul may have been a dependent of his.",
+      "text": "Ro 16:14"
+    }
+  ],
+  "source_article_sha256": "82b519a3a8df5db778ff2f0773e91670b5110885f5b13cf49c18e506504bdf24",
+  "source_key": "PATROBAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-275104ad86f20015f770",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COZEBA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-275104ad86f20015f770"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-275104ad86f20015f770-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COZEBA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-275104ad86f20015f770-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko-ze'-ba ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-275104ad86f20015f770-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 4:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-275104ad86f20015f770-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACHZIB",
+        "target": "#isbe-0475fe63260fc6769cf1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-275104ad86f20015f770-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ACHZIB"
+    }
+  ],
+  "source_article_sha256": "8e05b2f5ac57fda0485c37137b379c77d2790da8783cc3a6eb290068aa6aa778",
+  "source_key": "COZEBA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

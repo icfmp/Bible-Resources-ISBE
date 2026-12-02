@@ -1,0 +1,79 @@
+{
+  "article_id": "isbe-2b7462eb7eea53a5d04f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DATES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b7462eb7eea53a5d04f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b7462eb7eea53a5d04f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DATES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b7462eb7eea53a5d04f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dats (debhash): Arabic, dibbs ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.31.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b7462eb7eea53a5d04f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", King James Version margin); English Versions of the Bible ",
+      "text": "2Ch 31:5"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HONEY",
+        "target": "#isbe-4970631d26623a122f1a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b7462eb7eea53a5d04f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). See also ",
+      "text": "HONEY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PALM TREE",
+        "target": "#isbe-89bca6dc48c161f845e1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b7462eb7eea53a5d04f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PALM TREE"
+    }
+  ],
+  "source_article_sha256": "ffc74a55c59639b8e1663361a4a2d3ef4203b0328e46a8451797ee4d91f65397",
+  "source_key": "DATES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

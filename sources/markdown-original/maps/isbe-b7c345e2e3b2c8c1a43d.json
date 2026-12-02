@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-b7c345e2e3b2c8c1a43d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CANANAEAN; CANAANITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7c345e2e3b2c8c1a43d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7c345e2e3b2c8c1a43d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CANANAEAN; CANAANITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7c345e2e3b2c8c1a43d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ka-na-ne'-an, ka'-nan-it."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7c345e2e3b2c8c1a43d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SIMON",
+        "target": "#isbe-3f71bb6c8f78f00eb374",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7c345e2e3b2c8c1a43d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SIMON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CANANAEAN",
+        "target": "#isbe-b7c345e2e3b2c8c1a43d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7c345e2e3b2c8c1a43d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CANANAEAN"
+    }
+  ],
+  "source_article_sha256": "9947e5218c73371e14e6697e24a5ec4ba74f3a3e52f8a858c73cf481f2fb9787",
+  "source_key": "CANANAEAN; CANAANITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-7c8b03369caf72731add",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c8b03369caf72731add"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c8b03369caf72731add-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c8b03369caf72731add-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "se'-a (ce'ah): A dry measure equal to about one and one-half pecks."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c8b03369caf72731add-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c8b03369caf72731add-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    }
+  ],
+  "source_article_sha256": "ae5b514f5c04d538437e6b34151f3fa3d175fd66c5d37bc87e80900544d3e11a",
+  "source_key": "SEAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e37ebcc4282603dd5aab",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ROTE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e37ebcc4282603dd5aab"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e37ebcc4282603dd5aab-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ROTE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e37ebcc4282603dd5aab-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "rot: the Revised Version margin gives \"learned by rote\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.29.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e37ebcc4282603dd5aab-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"taught,\" which indicates that the service of Yahweh was merely formal.",
+      "text": "Isa 29:13"
+    }
+  ],
+  "source_article_sha256": "415cc49eaf4b8cd09bd2f3be0c32d72ead7ce853ad08669f9bca7b31e8455db0",
+  "source_key": "ROTE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

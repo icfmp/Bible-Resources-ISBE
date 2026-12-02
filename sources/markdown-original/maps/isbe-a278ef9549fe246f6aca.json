@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a278ef9549fe246f6aca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ACELDAMA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a278ef9549fe246f6aca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a278ef9549fe246f6aca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ACELDAMA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a278ef9549fe246f6aca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-sel'-da-ma. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AKELDAMA",
+        "target": "#isbe-bb42a2b7828ab187e421",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a278ef9549fe246f6aca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AKELDAMA"
+    }
+  ],
+  "source_article_sha256": "477e278a279728354d977f75ef4185cbe3345a37ab1c102b9180ed627dfc033a",
+  "source_key": "ACELDAMA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,110 @@
+{
+  "article_id": "isbe-9835ca9bd02a5cf6f1b1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADDAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADDAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ad'-ar ('addar, \"glorious\"): See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARD",
+        "target": "#isbe-6af0be2188ae5cd03bca",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": null,
+      "text": "ARD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A grandson of Benjamin, sometimes counted as one of his sons ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 8:3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A town on the southern border of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"Adar\"). The same as Hazar-addar (",
+      "text": "Jos 15:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.34.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9835ca9bd02a5cf6f1b1-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 34:4"
+    }
+  ],
+  "source_article_sha256": "79818f806154bf19d37a1a9f96e30b9c464e22452248b1561480be80aa2ddb8e",
+  "source_key": "ADDAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

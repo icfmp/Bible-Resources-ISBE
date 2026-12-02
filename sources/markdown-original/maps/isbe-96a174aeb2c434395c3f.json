@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-96a174aeb2c434395c3f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96a174aeb2c434395c3f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96a174aeb2c434395c3f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96a174aeb2c434395c3f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-mam ('amam): An unidentified town in southern Palestine, which fell to Judah In the allotment of the land; occurs only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96a174aeb2c434395c3f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Jos 15:26"
+    }
+  ],
+  "source_article_sha256": "3366538d643915484ae77ba108a1770828b218b1a8e660cebf6fc5a4a73ae916",
+  "source_key": "AMAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

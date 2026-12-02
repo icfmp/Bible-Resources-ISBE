@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-18ba5c477fc5ca4c4b9a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LIMIT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ba5c477fc5ca4c4b9a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ba5c477fc5ca4c4b9a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LIMIT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ba5c477fc5ca4c4b9a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "lim'-it (gebhul, \"bound\"): Occurs once in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.43.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ba5c477fc5ca4c4b9a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (\"limit\" of holy mountain). \"Limited\" (",
+      "text": "Eze 43:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.78.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ba5c477fc5ca4c4b9a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") and \"limiteth\" (horizo, ",
+      "text": "Ps 78:41"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Heb.4.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ba5c477fc5ca4c4b9a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") are changed in the Revised Version (British and American) to \"provoked\" (the margin retains \"limited\") and \"defineth\" respectively.",
+      "text": "Heb 4:7"
+    }
+  ],
+  "source_article_sha256": "00ebbc6d4c3a1fa378b7aeb47d5bfac55d250945e2e31e462a6380e435937d21",
+  "source_key": "LIMIT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

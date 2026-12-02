@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-77b846f005cbbf1ce9e5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MASH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77b846f005cbbf1ce9e5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77b846f005cbbf1ce9e5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MASH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77b846f005cbbf1ce9e5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(mash): Named in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77b846f005cbbf1ce9e5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as one of the sons of Aramaic In the parallel passage in ",
+      "text": "Ge 10:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77b846f005cbbf1ce9e5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the name is given as \"Meshech\" (meshekh), and the Septuagint (Mosoch) supports this form in both passages. \"Meshech,\" however, is a Japhetic name (",
+      "text": "1Ch 1:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77b846f005cbbf1ce9e5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and \"Mash\" would seem to be the original reading. It is probably to be identified with the Mons Masius of classical writers (Strabo, etc.), on the northern boundary of Mesopotamia.",
+      "text": "Ge 10:2"
+    }
+  ],
+  "source_article_sha256": "70b88fd250f37124827aff566cea47630a79f5b74249b0352b37d0bb7461b02a",
+  "source_key": "MASH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

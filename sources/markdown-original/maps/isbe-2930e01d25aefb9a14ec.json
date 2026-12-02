@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-2930e01d25aefb9a14ec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DUNGEON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2930e01d25aefb9a14ec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2930e01d25aefb9a14ec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DUNGEON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2930e01d25aefb9a14ec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dun'-jun. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PRISON",
+        "target": "#isbe-2b78fe069ce1cc0a12ea",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2930e01d25aefb9a14ec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PRISON"
+    }
+  ],
+  "source_article_sha256": "7b2b6829ac9cf0c1fbab9f48667a016743a5ddf7e72d85c4831445135aa3f45f",
+  "source_key": "DUNGEON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

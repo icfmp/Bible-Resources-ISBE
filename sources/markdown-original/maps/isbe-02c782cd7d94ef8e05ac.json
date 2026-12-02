@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-02c782cd7d94ef8e05ac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUTHAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c782cd7d94ef8e05ac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c782cd7d94ef8e05ac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUTHAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c782cd7d94ef8e05ac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUTH, CUTHAH",
+        "target": "#isbe-4e8c37cb5dd510ba540d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c782cd7d94ef8e05ac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CUTH, CUTHAH"
+    }
+  ],
+  "source_article_sha256": "b423e00aada569ddde9e08897eaf010edb12490200bb536d5c4fbbbd2a67d53e",
+  "source_key": "CUTHAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

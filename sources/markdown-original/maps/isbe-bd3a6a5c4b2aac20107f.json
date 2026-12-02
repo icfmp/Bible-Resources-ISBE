@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-bd3a6a5c4b2aac20107f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHITTIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd3a6a5c4b2aac20107f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd3a6a5c4b2aac20107f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHITTIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd3a6a5c4b2aac20107f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kit'-im."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd3a6a5c4b2aac20107f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KITTIM",
+        "target": "#isbe-ee3d3c7ce36b54d56dbe",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd3a6a5c4b2aac20107f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "KITTIM"
+    }
+  ],
+  "source_article_sha256": "e7b9c4e9e7dd62cabc5e84257ee63dc9daa1a23b7e9a197ea064d6c773e072c9",
+  "source_key": "CHITTIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

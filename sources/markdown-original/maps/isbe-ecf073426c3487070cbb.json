@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ecf073426c3487070cbb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELPELET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecf073426c3487070cbb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecf073426c3487070cbb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELPELET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecf073426c3487070cbb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el'-pe-let."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecf073426c3487070cbb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ELIPHALAT",
+        "target": "#isbe-dec0ab21ffc917427586",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecf073426c3487070cbb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ELIPHALAT"
+    }
+  ],
+  "source_article_sha256": "97bc651707b9fa5de371d69f77f8cf89c090039aec9b7a45b6946723264cefb2",
+  "source_key": "ELPELET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

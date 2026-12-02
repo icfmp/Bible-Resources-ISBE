@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f83d1cf1ff526179b98a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SAMIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f83d1cf1ff526179b98a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f83d1cf1ff526179b98a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SAMIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f83d1cf1ff526179b98a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sa'-mis: the King James Version = the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SOMEIS",
+        "target": "#isbe-ef5f3a8ffeebd6a12cae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f83d1cf1ff526179b98a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "SOMEIS"
+    }
+  ],
+  "source_article_sha256": "099961cb9abc3223a9efa101abc69c3459df275ab7bfe3a616ee3491b2daf491",
+  "source_key": "SAMIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

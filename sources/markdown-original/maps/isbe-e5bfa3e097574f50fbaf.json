@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e5bfa3e097574f50fbaf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOSCATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5bfa3e097574f50fbaf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5bfa3e097574f50fbaf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOSCATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5bfa3e097574f50fbaf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bos'-kath."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5bfa3e097574f50fbaf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BOZKATH",
+        "target": "#isbe-06f494734f85bdae211c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5bfa3e097574f50fbaf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BOZKATH"
+    }
+  ],
+  "source_article_sha256": "7a3bb0dca2d08db714d74345c84a1ddeaa8822f639d5a714499b3e8e28f8a3e9",
+  "source_key": "BOSCATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

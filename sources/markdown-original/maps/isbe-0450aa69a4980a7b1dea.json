@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-0450aa69a4980a7b1dea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THAT DAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0450aa69a4980a7b1dea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0450aa69a4980a7b1dea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THAT DAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0450aa69a4980a7b1dea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DAY OF THE LORD",
+        "target": "#isbe-7105a034fb850a5783a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0450aa69a4980a7b1dea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DAY OF THE LORD"
+    }
+  ],
+  "source_article_sha256": "8a376b502b886905f82eca87e2a355dc65b026187a1a53de921ae55b178af8b1",
+  "source_key": "THAT DAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

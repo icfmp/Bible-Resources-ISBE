@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-f906e38cc26a1ac2cf7c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEDIAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEDIAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "me'-di-an."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DARIUS",
+        "target": "#isbe-e49e7768e0e5d94cf7a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DARIUS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MEDES",
+        "target": "#isbe-a171329b25d1deff8581",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MEDES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MEDIA",
+        "target": "#isbe-88edf6aae86e88ea75cb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f906e38cc26a1ac2cf7c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MEDIA"
+    }
+  ],
+  "source_article_sha256": "71b2f0658796d38da279e1bc4b9e4300c5e90f769930c61a576dae2b16f33a7b",
+  "source_key": "MEDIAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

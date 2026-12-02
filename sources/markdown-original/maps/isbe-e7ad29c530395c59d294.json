@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e7ad29c530395c59d294",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MARALAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7ad29c530395c59d294"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7ad29c530395c59d294-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MARALAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7ad29c530395c59d294-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mar'-a-la (mar`alah; Septuagint: Codex Vaticanus Maragelda; Codex Alexandrinus Marila): A place on the western border of Zebulun ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7ad29c530395c59d294-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Peshitta renders Ramath ta`le', \"height of the fox.\" It is not identified.",
+      "text": "Jos 19:11"
+    }
+  ],
+  "source_article_sha256": "a382554d4fb1890988742f5ed804ba0baa392697347cc57a76afa4c94a85404e",
+  "source_key": "MARALAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

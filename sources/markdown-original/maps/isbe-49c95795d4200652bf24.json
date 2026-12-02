@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-49c95795d4200652bf24",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASCALON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49c95795d4200652bf24"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49c95795d4200652bf24-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASCALON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49c95795d4200652bf24-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "as'-ka-lon (Askalon): In Apocrypha, both the King James Version and the Revised Version (British and American) (Judith 2:28; 1 Macc 10:86; 11:60; 12:33). See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHKELON",
+        "target": "#isbe-a839327900cb9f1f3c63",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-49c95795d4200652bf24-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASHKELON"
+    }
+  ],
+  "source_article_sha256": "74d59ee8bfc5a9d0489f57d8247839a984e34e69ff2fcbbe5a6f4610d9ff55db",
+  "source_key": "ASCALON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,74 @@
+{
+  "article_id": "isbe-690c1d14f193c0c80dce",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GALGALA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-690c1d14f193c0c80dce"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-690c1d14f193c0c80dce-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GALGALA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-690c1d14f193c0c80dce-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gal'-gal-a (Gallgala):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-690c1d14f193c0c80dce-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Greek equivalent for Gilgal. The word occurs in  /APC 1Macc 9:2 in connection with Arbela, in Galilee--\"The way to Galgala\"--but it is doubtful which Gilgal is meant. Compare Josephus, Ant, XII, xi, 1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-690c1d14f193c0c80dce-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GILGAL",
+        "target": "#isbe-4f7d7dba55dddf5cff6f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-690c1d14f193c0c80dce-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GILGAL"
+    }
+  ],
+  "source_article_sha256": "117a46704c86d71e1e6fc8b1fe27d08f562c0ffd5fa324374f36bbdbbddf996d",
+  "source_key": "GALGALA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

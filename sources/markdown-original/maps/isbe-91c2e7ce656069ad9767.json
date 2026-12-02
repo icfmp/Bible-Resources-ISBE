@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-91c2e7ce656069ad9767",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91c2e7ce656069ad9767"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91c2e7ce656069ad9767-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91c2e7ce656069ad9767-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-li'-a (`alyah): One of the dukes, or heads of thousands of Edom ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91c2e7ce656069ad9767-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In ",
+      "text": "1Ch 1:51"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91c2e7ce656069ad9767-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the name is Alvah (`alwah), the only difference being the change of the weaker w, of Ge to the somewhat stronger, y, of the later Chronicles, a change which is not infrequent in Hebrew. He is not to be confused, as in HDB, with the Alian of the same chapter.",
+      "text": "Ge 36:40"
+    }
+  ],
+  "source_article_sha256": "639f9ac12c19194e517bdb7aa664e8016f3d137d72dc21447c2fe5632571c954",
+  "source_key": "ALIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

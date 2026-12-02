@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-4823785797a57503fd13",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAHOL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4823785797a57503fd13"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4823785797a57503fd13-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAHOL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4823785797a57503fd13-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ma'-hol (machol, \"dance\"; compare bene-machol, \"sons of dance\"): The father of the 4 sages reputed next in wisdom to Solomon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4823785797a57503fd13-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Their names were Ethan, Heman, Chalcol, Darda.",
+      "text": "1Ki 4:31"
+    }
+  ],
+  "source_article_sha256": "b2d9a6b99d3f4b88baedf30155ed2ff187d236237322a4c6a58ec093befd1314",
+  "source_key": "MAHOL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

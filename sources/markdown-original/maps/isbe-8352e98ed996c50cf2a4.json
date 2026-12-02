@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-8352e98ed996c50cf2a4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUSHITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8352e98ed996c50cf2a4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8352e98ed996c50cf2a4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUSHITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8352e98ed996c50cf2a4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kush'-it: Whereas kushi, is elsewhere rendered Ethiopian, in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.18.21-2Sam.18.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8352e98ed996c50cf2a4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " it is rendered Cushite in the Revised Version (British and American) (see CUSHI and compare ",
+      "text": "2Sa 18:21-32"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUSHITE WOMAN",
+        "target": "#isbe-379e31ff445ad80900cf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8352e98ed996c50cf2a4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Its plural, which occurs in Zephaniah, Daniel and 2 Chronicles, also in the form kushiyim, in Amos, is uniformly translated Ethiopians, following Septuagint. The other Old Testament books use simply kush, for people as well as land.",
+      "text": "CUSHITE WOMAN"
+    }
+  ],
+  "source_article_sha256": "456c25c070a2b1fab2a3525a2721a0d5b3ecc28f269623361f6ed57d18cc1950",
+  "source_key": "CUSHITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

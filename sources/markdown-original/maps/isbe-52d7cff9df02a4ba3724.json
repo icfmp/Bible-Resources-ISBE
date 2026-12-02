@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-52d7cff9df02a4ba3724",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELIUD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52d7cff9df02a4ba3724"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52d7cff9df02a4ba3724-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELIUD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52d7cff9df02a4ba3724-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-li'-ud (Elioud, \"God my praise\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52d7cff9df02a4ba3724-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "An ancestor of Jesus, four generations before Joseph ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.1.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52d7cff9df02a4ba3724-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mt 1:15"
+    }
+  ],
+  "source_article_sha256": "47047cb0a2ec845e72e581f015baff1eafd2ddd152e3d6faaafb2bde81851022",
+  "source_key": "ELIUD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

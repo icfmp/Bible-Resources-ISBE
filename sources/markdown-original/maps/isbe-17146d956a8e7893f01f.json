@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-17146d956a8e7893f01f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GECKO",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GECKO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gek'-o (the Revised Version (British and American) for 'anaqah, only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Septuagint mugale, \"shrew mouse\" or \"field mouse\"; the King James Version ferret): Probably a shrew or a field mouse.",
+      "text": "Le 11:30"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FERRET",
+        "target": "#isbe-3488ed1a14ad27b2e871",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FERRET"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LIZARD",
+        "target": "#isbe-4e00905abf490a7a405c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LIZARD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SPIDER",
+        "target": "#isbe-76e4d5be54e77c40650f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17146d956a8e7893f01f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SPIDER"
+    }
+  ],
+  "source_article_sha256": "9ab5787b4c37e3f8a6f2b767ed042d89edd9c886be321afcf2cc5c85f54db593",
+  "source_key": "GECKO",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

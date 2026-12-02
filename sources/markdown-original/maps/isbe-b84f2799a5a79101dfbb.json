@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-b84f2799a5a79101dfbb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SALU",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b84f2799a5a79101dfbb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b84f2799a5a79101dfbb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SALU"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b84f2799a5a79101dfbb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sa'-lu (calu'; Septuagint: Codex Vaticanus Salmon; Codex Alexandrinus Salo; the King James Version has \"Salom\" in 1 Macc 2:26): A prince and the head of a house of the tribe of Simeon and the father of Zimri who was slain by Phinehas along with the Midianite woman whom he had brought to the camp of Israel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.25.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b84f2799a5a79101dfbb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ";  /RAPC 1Ma 2:26).",
+      "text": "Nu 25:14"
+    }
+  ],
+  "source_article_sha256": "f81cccd32524c3e6aaa2b462c54cc4f67876f069a4ec11df5e7210a5aad1651a",
+  "source_key": "SALU",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

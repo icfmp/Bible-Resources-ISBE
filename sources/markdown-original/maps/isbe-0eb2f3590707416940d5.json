@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-0eb2f3590707416940d5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THERAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb2f3590707416940d5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb2f3590707416940d5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THERAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb2f3590707416940d5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "the'-ras (Thera): The river by which the company assembled in preparation for the march to Jerusalem under Ezra (1 Esdras 8:41,61). In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb2f3590707416940d5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ezr 8:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb2f3590707416940d5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the name of the river is Ahava. Possibly the place is represented by the modern Hit on the Euphrates; but no certain identification is possible.",
+      "text": "31"
+    }
+  ],
+  "source_article_sha256": "8e3ba431ff97e7c7ebd64cb30dadd62408dc1a9624bc49d0e4d307e9ad63cda0",
+  "source_key": "THERAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

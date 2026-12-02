@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-51f6a768df654219755d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZAMZUMMIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZAMZUMMIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zam-zum'-im (zam-zummim): A race of giants who inhabited the region East of the Jordan afterward occupied by the Ammonites who displaced them. They are identified with the Rephaim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.2.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). They may be the same as the Zuzim mentioned in connection with the Rephaim in ",
+      "text": "De 2:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.14.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ge 14:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REPHAIM",
+        "target": "#isbe-e326ea60621b8827972b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51f6a768df654219755d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "REPHAIM"
+    }
+  ],
+  "source_article_sha256": "e28a0df5f0a2de491b1d3026bb817f427ffd2faafc381b960f59116f70067174",
+  "source_key": "ZAMZUMMIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

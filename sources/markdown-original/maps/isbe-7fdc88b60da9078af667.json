@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-7fdc88b60da9078af667",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STORAX",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fdc88b60da9078af667"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fdc88b60da9078af667-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STORAX"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fdc88b60da9078af667-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sto'-raks."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fdc88b60da9078af667-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:POPLAR",
+        "target": "#isbe-3fba387b9131e2d1aa96",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fdc88b60da9078af667-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "POPLAR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STACTE",
+        "target": "#isbe-1548e17dfaa20fcde4a2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7fdc88b60da9078af667-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STACTE"
+    }
+  ],
+  "source_article_sha256": "5382735a5cbdf74d1f2180e002b307c8eba75b5005af91a0ee83c2f101f0960f",
+  "source_key": "STORAX",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

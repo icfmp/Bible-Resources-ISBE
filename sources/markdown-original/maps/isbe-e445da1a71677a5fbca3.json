@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-e445da1a71677a5fbca3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZIBIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e445da1a71677a5fbca3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e445da1a71677a5fbca3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZIBIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e445da1a71677a5fbca3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zib'-i-a (tsibhyah, probably \"gazelle\"): A woman of Beersheba, mother of King Jehoash (Joash) of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.12.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e445da1a71677a5fbca3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Hebrew verse 2); ",
+      "text": "2Ki 12:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.24.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e445da1a71677a5fbca3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Codex Alexandrinus and Codex Vaticanus have Abia).",
+      "text": "2Ch 24:1"
+    }
+  ],
+  "source_article_sha256": "98297ac93ab5a185c5f5806d97b79e981ede1a11a79310caeefc727baac541ea",
+  "source_key": "ZIBIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

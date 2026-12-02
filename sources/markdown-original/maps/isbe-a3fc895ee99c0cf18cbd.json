@@ -1,0 +1,74 @@
+{
+  "article_id": "isbe-a3fc895ee99c0cf18cbd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPIPHI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3fc895ee99c0cf18cbd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3fc895ee99c0cf18cbd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPIPHI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3fc895ee99c0cf18cbd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ep'-i-fi (Epiphi):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3fc895ee99c0cf18cbd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Name of a month mentioned in connection with Pachon in  /APC 1Macc 6:38."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3fc895ee99c0cf18cbd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIME",
+        "target": "#isbe-5888675d99b95617ba8c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a3fc895ee99c0cf18cbd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIME"
+    }
+  ],
+  "source_article_sha256": "3bc5d6ca78305b0b0799a3adc4b6515f236c3c49a1355693802f4c0191a9a0ce",
+  "source_key": "EPIPHI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

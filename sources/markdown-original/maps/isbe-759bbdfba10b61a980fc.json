@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-759bbdfba10b61a980fc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BALNUUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759bbdfba10b61a980fc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759bbdfba10b61a980fc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BALNUUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759bbdfba10b61a980fc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bal-nu'-us (Codex Alexandrinus, Balnouos; Codex Vaticanus, Balnous = Binnui ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759bbdfba10b61a980fc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): Balnuus put away his \"strange wife\" (1 Esdras 9:31).",
+      "text": "Ezr 10:30"
+    }
+  ],
+  "source_article_sha256": "4df288195e7d98e71a9be3d3f2c2c79b75e49ec0c526bb243d75034f8c82561c",
+  "source_key": "BALNUUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

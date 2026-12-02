@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-9426f11a4e5dde9856c1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RINGLEADER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9426f11a4e5dde9856c1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9426f11a4e5dde9856c1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RINGLEADER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9426f11a4e5dde9856c1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ring'-led-er: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.24.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9426f11a4e5dde9856c1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the translation of protostates, \"one who stands first.\" Not an opprobrious word in the Greek.",
+      "text": "Ac 24:5"
+    }
+  ],
+  "source_article_sha256": "f6cc4ce876e9e3080e04af141b0cb6eba552eae87fb06e821189c5d17b93ab14",
+  "source_key": "RINGLEADER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

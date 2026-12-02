@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-098dba3834cdf6a7c2a9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STATER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-098dba3834cdf6a7c2a9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-098dba3834cdf6a7c2a9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STATER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-098dba3834cdf6a7c2a9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sta'-ter (stater): Used only once, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.17.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-098dba3834cdf6a7c2a9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it is rendered by \"piece of money\" in the King James Version and \"shekel\" in the Revised Version (British and American). It was originally a standard Greek weight equal to two drachmas, but later it was used to designate the tetradrachma, and this is probably the coin referred to in the above passage.",
+      "text": "Mt 17:27"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-098dba3834cdf6a7c2a9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY",
+        "target": "#isbe-ed2fd4e0b79801387d76",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-098dba3834cdf6a7c2a9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MONEY"
+    }
+  ],
+  "source_article_sha256": "91c90142b649e6ff557a9f8d704670fb2e58c6bc6c6134071efdaa4a082a509a",
+  "source_key": "STATER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

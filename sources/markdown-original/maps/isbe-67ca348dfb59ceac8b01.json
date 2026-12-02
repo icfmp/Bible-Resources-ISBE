@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-67ca348dfb59ceac8b01",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZERUAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZERUAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ze-roo'-a (tseru`ah, perhaps \"leprous\"): Mother of King Jeroboam I ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.11.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), the Septuagint, Codex Vaticanus and Lucian omit the name in ",
+      "text": "1Ki 11:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.11.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", but the long the Septuagint after Massoretic Text of 12:24 reads (12:24b): \"And there was a man of the hill-country of Ephraim, a servant of Solomon, and his name was Jeroboam, and the name of his mother was Sareisa (Septuagint has Sareisa), a harlot.\"",
+      "text": "1Ki 11:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZARETHAN",
+        "target": "#isbe-bf3a26939a9699accd8b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67ca348dfb59ceac8b01-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZARETHAN"
+    }
+  ],
+  "source_article_sha256": "c3c75258cdd719ea768da4f9b57491381236219cfeb9ef33c8a3a51634e36832",
+  "source_key": "ZERUAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

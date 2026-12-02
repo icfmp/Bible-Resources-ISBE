@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-fe8bb344b487d232459c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STRANGE WOMAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STRANGE WOMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The Hebrew zar, translated \"stranger,\" meant primarily one \"who turns aside,\" i.e. to visit another country; then a \"sojourner,\" \"stranger.\" The \"strange woman\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.2.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is a technical term for \"harlot\"; compare ",
+      "text": "Pr 2:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.11.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Jud 11:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.10.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where \"son of a strange (the Revised Version (British and American) \"another\") woman\" (11:2, 'acher) is parallel to \"the son of a harlot\" (11:1).",
+      "text": "2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STRANGE WIFE",
+        "target": "#isbe-d8f253c61dbb51152aa1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe8bb344b487d232459c-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STRANGE WIFE"
+    }
+  ],
+  "source_article_sha256": "d6b03e96a150d1f233219919c317bf761b6822c5fbc722a53a4ad1a5b416cfeb",
+  "source_key": "STRANGE WOMAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

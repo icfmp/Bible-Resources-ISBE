@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-b1803d5b29320e2d6865",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "APHRAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1803d5b29320e2d6865"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1803d5b29320e2d6865-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "APHRAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1803d5b29320e2d6865-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "af'-ra: the King James Version form for the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETH-LEAPHRAH",
+        "target": "#isbe-2cd11a767f9c0ba0ba68",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1803d5b29320e2d6865-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "BETH-LEAPHRAH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mic.1.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1803d5b29320e2d6865-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mic 1:10"
+    }
+  ],
+  "source_article_sha256": "6024a50002493068ee7dfc9f91df2efe43e28eafca2df8764da2c64933c9825f",
+  "source_key": "APHRAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

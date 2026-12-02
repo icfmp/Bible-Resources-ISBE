@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-019925fc5cfcf6219b15",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FURY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FURY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fu'-ri (alastor, \"not to forget,\" \"significant of revenge\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Occurs only in  /APC 2Macc 7:9 the King James Version, \"Thou like a fury (the Revised Version (British and American) \"Thou, miscreant\") takest us out of this present life.\""
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WRATH",
+        "target": "#isbe-5da58b74559055c1f4f2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "WRATH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FIERCENESS",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": "; ",
+      "text": "FIERCENESS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANGER",
+        "target": "#isbe-64576348f1971734e10a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-019925fc5cfcf6219b15-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ANGER"
+    }
+  ],
+  "source_article_sha256": "fdf6f4e00d6baf637c4865c84024702c4a8e9b205a688bdacfc663e6f8891b86",
+  "source_key": "FURY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,133 @@
+{
+  "article_id": "isbe-bd4c15dcd22271b7633e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHUPPIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHUPPIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shup'-im (shuppim):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) One of the descendants of Benjamin ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Ch 7:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) One of the porters in the temple ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.26.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 26:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MUPPIM",
+        "target": "#isbe-c44ef274f6194a3ba0db",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MUPPIM"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEPHUPHAM",
+        "target": "#isbe-23ca59f91c673bce2377",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd4c15dcd22271b7633e-n000011"
+      },
+      "ordinal": 10,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHEPHUPHAM"
+    }
+  ],
+  "source_article_sha256": "98860ad2c2901bc3c60d3bf6806ebf478acbe422f50d0bfea761ff5b814c3b30",
+  "source_key": "SHUPPIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

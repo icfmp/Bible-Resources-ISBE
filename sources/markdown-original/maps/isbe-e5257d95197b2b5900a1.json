@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e5257d95197b2b5900a1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ITALIAN BAND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5257d95197b2b5900a1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5257d95197b2b5900a1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ITALIAN BAND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5257d95197b2b5900a1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "i-tal'-yan."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5257d95197b2b5900a1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAND",
+        "target": "#isbe-52f1b54ce34b64a02f99",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5257d95197b2b5900a1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAND"
+    }
+  ],
+  "source_article_sha256": "aabc54788bcc6486d35f998287e46da4a62bc3d4885d14a0628b2a8f6b77bd13",
+  "source_key": "ITALIAN BAND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

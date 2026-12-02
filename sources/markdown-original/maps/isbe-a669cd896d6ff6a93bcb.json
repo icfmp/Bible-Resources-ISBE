@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a669cd896d6ff6a93bcb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AVITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a669cd896d6ff6a93bcb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a669cd896d6ff6a93bcb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AVITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a669cd896d6ff6a93bcb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-vits. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AVVIM",
+        "target": "#isbe-c4f5ac2efe4cbb7ae83b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a669cd896d6ff6a93bcb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AVVIM"
+    }
+  ],
+  "source_article_sha256": "f648380f8b286a393d6c381700490b95b8874e4b18a0829f93ad6aa599a71383",
+  "source_key": "AVITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

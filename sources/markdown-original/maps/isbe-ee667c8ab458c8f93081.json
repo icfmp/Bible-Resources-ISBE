@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-ee667c8ab458c8f93081",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISUAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee667c8ab458c8f93081"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee667c8ab458c8f93081-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISUAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee667c8ab458c8f93081-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "is'-u-a. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISHVAH",
+        "target": "#isbe-5981b484c7b1116bb3ea",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee667c8ab458c8f93081-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ISHVAH"
+    }
+  ],
+  "source_article_sha256": "749d7b89f59bab65efcc28020e6a8b58449b763790fb548a6a227ae1d83278eb",
+  "source_key": "ISUAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

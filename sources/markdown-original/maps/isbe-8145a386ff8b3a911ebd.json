@@ -1,0 +1,110 @@
+{
+  "article_id": "isbe-8145a386ff8b3a911ebd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ORPHAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ORPHAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "or'-fan: This word occurs once only in the Old Testament ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lam.5.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it stands for yathom, elsewhere rendered \"fatherless,\" and in the Septuagint always orphanos); in the Apocrypha it occurs 3 times (2 Esdras 2:20; Tobit 1:8; 2 Macc 8:28). There is no clear case where it means the loss of both parents. The Scriptures devote considerable attention to the widow and orphan, and the idea is that the child is fatherless. It is not found in the King James Version of the New Testament; but the Greek word orphanos occurs twice, ",
+      "text": "La 5:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.14.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version \"comfortless,\" the Revised Version (British and American) \"desolate,\" margin \"orphans\") and ",
+      "text": "Joh 14:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jas.1.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (\"fatherless\").",
+      "text": "Jas 1:27"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FATHERLESS",
+        "target": "#isbe-fe74e56310698e7e0beb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FATHERLESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8145a386ff8b3a911ebd-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "D. Miall Edwards"
+    }
+  ],
+  "source_article_sha256": "33d62a4370be080694b7e0dbe786d40e21b25f8810dcdba521b4c22193165ee9",
+  "source_key": "ORPHAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

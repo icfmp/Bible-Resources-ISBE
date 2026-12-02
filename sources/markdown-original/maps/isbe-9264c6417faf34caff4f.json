@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-9264c6417faf34caff4f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OLYMPAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9264c6417faf34caff4f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9264c6417faf34caff4f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OLYMPAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9264c6417faf34caff4f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-lim'-pas (Olumpas): The name of a Roman Christian to whom Paul sent greetings ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.16.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9264c6417faf34caff4f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Olympas is an abbreviated form of Olympiadorus. The joining in one salutation of the Christians mentioned in 16:15 suggests that they formed by themselves a small community in the earliest Roman church.",
+      "text": "Ro 16:15"
+    }
+  ],
+  "source_article_sha256": "1e445cf7bdf6a02a95ef7a70dab8503f20f0b1f37d6a66b4d06e269ef0bba119",
+  "source_key": "OLYMPAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

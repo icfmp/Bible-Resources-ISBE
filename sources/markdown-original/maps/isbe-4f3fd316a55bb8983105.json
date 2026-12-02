@@ -1,0 +1,134 @@
+{
+  "article_id": "isbe-4f3fd316a55bb8983105",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEKODA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEKODA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ne-ko'-da (neqodha'):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Head of a family of Nethinim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:48"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.50",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare  /RAPC 1Es 5:31).",
+      "text": "Ne 7:50"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Head of a family which failed to prove its Israelite descent ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.60",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:60"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.62",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare  ",
+      "text": "Ne 7:62"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.2.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000010"
+      },
+      "ordinal": 9,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In the parallel verses of 1 Esdras the names are given thus: NOEBA and ",
+      "text": "/RAPC 1Es 5:31,37"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NEKODAN",
+        "target": "#isbe-c642c66d1b38f90f3b5c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3fd316a55bb8983105-n000011"
+      },
+      "ordinal": 10,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "NEKODAN"
+    }
+  ],
+  "source_article_sha256": "0103f2091f8c4af55159daedba101930349e3a441776f3c971ed5a81178f68f0",
+  "source_key": "NEKODA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

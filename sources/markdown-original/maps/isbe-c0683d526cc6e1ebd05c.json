@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-c0683d526cc6e1ebd05c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MIRE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MIRE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mir."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHALKSTONE",
+        "target": "#isbe-6d4023c8abff9aa451ef",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHALKSTONE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CLAY",
+        "target": "#isbe-bbb2a5f6f2b20fa271fa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CLAY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MARSH",
+        "target": "#isbe-5ca111068e24fae5cae3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0683d526cc6e1ebd05c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MARSH"
+    }
+  ],
+  "source_article_sha256": "45fec4ff540a4d24d2d7e9764f11ee038ddf7141306fa7efe3a712a219b3f5dd",
+  "source_key": "MIRE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,22 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0a0f523c7beb17a32d5e", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ee5e66ae1c1c154e18f1af99b50f9bdc26aeee0f3f9a3e7234b1f484bd215433", "source_key": "KIDNEYS", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# KIDNEYS
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+kid'-niz (always in the plural: kelayoth; nephroi; Latin renes, whence the English "reins"): "Reins" and "kidneys" are synonyms, but the King James Version undertook a distinction by using the former word in the figurative, the latter in the literal passages. the English Revised Version has followed the King James Version exactly, but the American Standard Revised Version has retained "reins" only in ⟦ISBE:KEEP:3:Job 16:13⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:La 3:13⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Re 2:23⟧, elsewhere substituting "heart," except in ⟦ISBE:KEEP:6:Ps 139:13⟧, where "inward parts" is used. the King James Version and the English Revised Version also have "reins" for chalatsayim, in ⟦ISBE:KEEP:7:Isa 11:5⟧ (the American Standard Revised Version "loins"). The physiological function of the kidneys is not referred to in the Bible, but has been introduced (quite wrongly) by the King James Version margin to ⟦ISBE:KEEP:8:Le 15:2⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:22:4⟧⟦ISBE:FIX:9:tail⟧
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:10 -->
+(1) The kidneys owe their importance in the Bible partly to the fact that they are imbedded in fat, and fat of such purity that fat of the kidneys was a proverbial term for surpassing excellence (⟦ISBE:KEEP:11:De 32:14⟧ margin). For the visceral fat was the part of the animal best adapted for sacrificial burning, and hence, came to be deemed peculiarly sacred (⟦ISBE:KEEP:12:Le 7:22-25⟧⟦ISBE:FIX:12:tail⟧⟦ISBE:KEEP:13:1Sa 2:16⟧). Accordingly, the kidneys with the fat surrounding them were burned in every sacrifice in which the entire animal was not consumed, whether in peace (⟦ISBE:KEEP:14:Le 3:4⟧⟦ISBE:FIX:14:tail⟧⟦ISBE:KEEP:15:10⟧⟦ISBE:FIX:15:tail⟧⟦ISBE:KEEP:16:15⟧⟦ISBE:FIX:16:tail⟧⟦ISBE:KEEP:17:9:19⟧), sin (⟦ISBE:KEEP:18:Ex 29:13⟧⟦ISBE:FIX:18:tail⟧⟦ISBE:KEEP:19:Le 4:9⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:8:16⟧⟦ISBE:FIX:20:tail⟧⟦ISBE:KEEP:21:9:10⟧), or trespass, (⟦ISBE:KEEP:22:Le 7:4⟧) offerings; compare the "ram of consecration" (⟦ISBE:KEEP:23:Ex 29:22⟧⟦ISBE:FIX:23:tail⟧⟦ISBE:KEEP:24:Le 8:25⟧). So in ⟦ISBE:KEEP:25:Isa 34:6⟧, "fat of the kidneys of rams" is chosen as a typical sacrificial term to parallel "blood of lambs and goats."
+<!-- ISBE-END:10 -->
+
+<!-- ISBE-BLOCK:26 -->
+(2) The position of the kidneys in the body makes them particularly inaccessible, and in cutting up an animal they are the last organs to be reached. Consequently, they were a natural symbol for the most hidden part of a man (⟦ISBE:KEEP:27:Ps 139:13⟧), and in ⟦ISBE:KEEP:28:Job 16:13⟧ to "cleave the reins asunder" is to effect the total destruction of the individual (compare ⟦ISBE:KEEP:29:Job 19:27⟧⟦ISBE:FIX:29:tail⟧⟦ISBE:KEEP:30:La 3:13⟧). This hidden location, coupled with the sacred sacrificial use, caused the kidneys to be thought of as the seat of the innermost moral (and emotional) impulses. So the reins instruct (⟦ISBE:KEEP:31:Ps 16:7⟧) or are "pricked" (⟦ISBE:KEEP:32:Ps 73:21⟧), and God can be said to be far from the reins of sinners (⟦ISBE:KEEP:33:Jer 12:2⟧). In all of these passages "conscience" gives the exact meaning. So the reins rejoice (⟦ISBE:KEEP:34:Pr 23:16⟧), cause torment (2 Esdras 5:34), or tremble in wrath (1 Macc 2:24). And to "know" or "try the reins" (usually joined with "the heart") is an essential power of God's, denoting His complete knowledge of the nature of every human being (⟦ISBE:KEEP:35:Ps 7:9⟧⟦ISBE:FIX:35:tail⟧⟦ISBE:KEEP:36:26:2⟧⟦ISBE:FIX:36:tail⟧⟦ISBE:KEEP:37:Jer 11:20⟧⟦ISBE:FIX:37:tail⟧⟦ISBE:KEEP:38:17:10⟧⟦ISBE:FIX:38:tail⟧⟦ISBE:KEEP:39:20:12⟧;  /RAPC Wis 1:6; ⟦ISBE:KEEP:40:Re 2:23⟧). See ⟦ISBE:OPEN:41⟧FAT⟦ISBE:CLOSE:41⟧⟦ISBE:FIX:41:tail⟧⟦ISBE:OPEN:42⟧PSYCHOLOGY⟦ISBE:CLOSE:42⟧⟦ISBE:FIX:42:tail⟧⟦ISBE:OPEN:43⟧SACRIFICE⟦ISBE:CLOSE:43⟧. Compare RS2, 379-80, and for Greek sacrificial parallels Journal of Philology, XIX (1890), 46. The anatomical relations are well exhibited in the plate in Sacred Books of the Old Testament, "Leviticus."
+<!-- ISBE-END:26 -->
+
+<!-- ISBE-BLOCK:44 -->
+Burton Scott Easton
+<!-- ISBE-END:44 -->
+

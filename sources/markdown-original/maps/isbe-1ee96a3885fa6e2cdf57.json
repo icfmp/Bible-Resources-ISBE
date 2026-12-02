@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-1ee96a3885fa6e2cdf57",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZMON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1ee96a3885fa6e2cdf57"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1ee96a3885fa6e2cdf57-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZMON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1ee96a3885fa6e2cdf57-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "az'-mon (`atsmon; Asemona, \"strong\"): On the Southwest border of Israel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.34.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1ee96a3885fa6e2cdf57-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 34:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.34.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1ee96a3885fa6e2cdf57-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1ee96a3885fa6e2cdf57-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Trumbull identifies it with `Ain el-Qaseimeh, Northwest of Kadesh Barnea (Kad. Baruch., 117, 289 f).",
+      "text": "Jos 15:4"
+    }
+  ],
+  "source_article_sha256": "d45ca1725c428b102a423efd432eb61e07f64f2464f23b47d2f0511dbd49df36",
+  "source_key": "AZMON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

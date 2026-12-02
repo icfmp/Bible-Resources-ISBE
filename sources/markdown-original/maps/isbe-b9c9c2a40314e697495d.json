@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-b9c9c2a40314e697495d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UNNO",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9c9c2a40314e697495d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9c9c2a40314e697495d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UNNO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9c9c2a40314e697495d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "un'-o (`unno; the Septuagint omits the name, but in Codex Sinaiticus, a later hand has added Iana; the Qere of the Massoretic Text has `unni, as in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.15.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9c9c2a40314e697495d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", whence the King James Version has \"Unni\"): A Levite who returned with Zerubbabel (",
+      "text": "1Ch 15:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.12.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9c9c2a40314e697495d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 12:9"
+    }
+  ],
+  "source_article_sha256": "966de3912ea16c9aa08d684d54c90b27ca1577ed130b5072691a68466c66ca27",
+  "source_key": "UNNO",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-b25fd40dccff46c2b63d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DRAGON WELL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b25fd40dccff46c2b63d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b25fd40dccff46c2b63d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DRAGON WELL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b25fd40dccff46c2b63d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.2.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b25fd40dccff46c2b63d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version). See ",
+      "text": "Ne 2:13"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JACKAL'S WELL",
+        "target": "#isbe-63579f773b8aca1d5dce",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b25fd40dccff46c2b63d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JACKAL'S WELL"
+    }
+  ],
+  "source_article_sha256": "16df36f78fe08c4fc5c223891d1f260d9a7362808b2785391736dd8dd39da388",
+  "source_key": "DRAGON WELL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

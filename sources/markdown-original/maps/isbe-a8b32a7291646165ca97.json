@@ -1,0 +1,74 @@
+{
+  "article_id": "isbe-a8b32a7291646165ca97",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "XERXES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a8b32a7291646165ca97"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a8b32a7291646165ca97-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "XERXES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a8b32a7291646165ca97-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zerks'-ez: The name is an attempt to transliterate into Greek (Xerxes) the Persian Khshayarsha. The same word in unpointed Hebrew took the form 'chshwrsh, probably pronounced 'achshawarash, but at a later time it was wrongly vocalized so as to produce 'achashwerosh, from whence \"Ahasuerus\" in English versions of the Bible comes."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a8b32a7291646165ca97-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Xerxes was king of Persia in 485-465 BC. The first part of his reign was marked by the famous campaign into Greece, beginning in 483. After the defeat at Salamis in 480 Xerxes himself withdrew from the expedition and it was finally discontinued in the next year. During the remainder of his reign, Xerxes seems to have spent a listless existence, absorbed in intrigues of the harem, and leaving the government to be carried on by his ministers and favorites (often slaves). He was finally murdered by his vizier and left an unenviable reputation for caprice and cruelty. For the various Biblical references see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AHASUERUS",
+        "target": "#isbe-4c62d6377e63d5618b22",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a8b32a7291646165ca97-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AHASUERUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a8b32a7291646165ca97-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Burton Scott Easton"
+    }
+  ],
+  "source_article_sha256": "d49cb638f18cb4bcc5051ebc7848ce445ec2ce5a6087d8609f574ce3ab61dceb",
+  "source_key": "XERXES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-501d4131448cf9e9e501",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEUZAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-501d4131448cf9e9e501"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-501d4131448cf9e9e501-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEUZAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-501d4131448cf9e9e501-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "me-u'-zal (me'uzal, or me'uzal): A word which occurs only in the King James Version margin of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.27.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-501d4131448cf9e9e501-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The rendering in the King James Version text is \"going to and fro,\" in the Revised Version (British and American) text \"with yarn,\" but in Revised Version, margin, in agreement with BDB and most modern authorities, Meuzal is regarded as a proper noun with a prefixed preposition, and is rendered \"from Uzal.\"",
+      "text": "Eze 27:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-501d4131448cf9e9e501-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UZAL",
+        "target": "#isbe-2f95ee14798757d80984",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-501d4131448cf9e9e501-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UZAL"
+    }
+  ],
+  "source_article_sha256": "368a33018aac0515dc654afac3d62002bb07cc432434624e22d824b97ba9b281",
+  "source_key": "MEUZAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

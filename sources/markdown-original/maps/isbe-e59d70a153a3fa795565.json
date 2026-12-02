@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e59d70a153a3fa795565",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LIFE, TREE OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59d70a153a3fa795565"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59d70a153a3fa795565-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LIFE, TREE OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59d70a153a3fa795565-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TREE OF LIFE",
+        "target": "#isbe-e7f575110d0d907a4fed",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59d70a153a3fa795565-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TREE OF LIFE"
+    }
+  ],
+  "source_article_sha256": "9b3e338ca8806c8fbfc30d1a1a07888dd2419191632e05ff383bf4a244ac0600",
+  "source_key": "LIFE, TREE OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

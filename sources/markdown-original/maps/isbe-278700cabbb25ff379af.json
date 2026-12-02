@@ -1,0 +1,80 @@
+{
+  "article_id": "isbe-278700cabbb25ff379af",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DIVINE; DIVINER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-278700cabbb25ff379af"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-278700cabbb25ff379af-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DIVINE; DIVINER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-278700cabbb25ff379af-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "di-vin, di-vin'-er. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AUGURY",
+        "target": "#isbe-e76a5b29f596197de3db",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-278700cabbb25ff379af-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "AUGURY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTROLOGY",
+        "target": "#isbe-cb90e8487204688dd11f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-278700cabbb25ff379af-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ASTROLOGY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIVINATION",
+        "target": "#isbe-79777c12a8f3ad3639c5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-278700cabbb25ff379af-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DIVINATION"
+    }
+  ],
+  "source_article_sha256": "6ed6a860a6f451590f402e6bc6c710d3ea9269c6d179d5ee3720b7bf57fe37aa",
+  "source_key": "DIVINE; DIVINER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

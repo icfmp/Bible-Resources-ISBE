@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-13ec023c9f7fa4ff25b3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TITTLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TITTLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "tit'-'-l (keraia (Westcott-Hort, kerea), from keras, \"a horn\"): A small stroke or mark, specif. on a letter to denote accent, or as a diacritical mark; used only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.5.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "Mt 5:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.16.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In the first passage it is used in connection with iota, or jot, i.e. the very smallest thing, and in both it refers to the minutiae of the Law. It is well known that the scribes paid the greatest attention to such marks attached to the letters in the Hebrew Scriptures, the Massoretic Text of which abounds in them.",
+      "text": "Lu 16:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOT",
+        "target": "#isbe-7b5802542512d3109b5e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JOT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:YODH",
+        "target": "#isbe-7a83dadba26d2cf24680",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ec023c9f7fa4ff25b3-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "YODH"
+    }
+  ],
+  "source_article_sha256": "040f453567c9325d130723db9076cf8f8e9fcbfe631da028e01623e0026b835c",
+  "source_key": "TITTLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

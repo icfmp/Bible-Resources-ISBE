@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-2cb501081d1ec16e2feb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PIPE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PIPE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pip."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CANDLESTICK",
+        "target": "#isbe-464b89f0ca3253045e31",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CANDLESTICK"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LAMP",
+        "target": "#isbe-519a876d9e0cf0a8c65e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LAMP"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MUSIC",
+        "target": "#isbe-08d5f92ca9e9cecc2807",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cb501081d1ec16e2feb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MUSIC"
+    }
+  ],
+  "source_article_sha256": "cdd6f33457bca1889509cdb15e11438f74a472fab7674ce3d67b4819145957c9",
+  "source_key": "PIPE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

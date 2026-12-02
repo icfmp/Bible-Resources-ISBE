@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f479bdcf56cfe4cd11d9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAALBEK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f479bdcf56cfe4cd11d9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f479bdcf56cfe4cd11d9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAALBEK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f479bdcf56cfe4cd11d9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bal'-bek, bal-bek'. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AVEN; ON",
+        "subtype": "compound_target_not_unique",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f479bdcf56cfe4cd11d9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "AVEN; ON"
+    }
+  ],
+  "source_article_sha256": "9487cb712593cb41c312c174db32f5f6c25a651fc3ca0323b88c541834c7202f",
+  "source_key": "BAALBEK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

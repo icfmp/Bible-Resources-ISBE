@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f4a5be3076bc83874700",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOLLED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4a5be3076bc83874700"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4a5be3076bc83874700-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOLLED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4a5be3076bc83874700-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bold (gibh`ol, \"the calyx of flowers\"): Hence, \"in bloom,\" and so rendered, in the Revised Version (British and American), of flowering flax ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.9.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f4a5be3076bc83874700-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ex 9:31"
+    }
+  ],
+  "source_article_sha256": "5c024ee4b5ff13f18dc0773b6582afae6d515218921a08191c445c45741436a7",
+  "source_key": "BOLLED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

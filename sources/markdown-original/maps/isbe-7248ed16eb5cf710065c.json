@@ -1,0 +1,80 @@
+{
+  "article_id": "isbe-7248ed16eb5cf710065c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEW TESTAMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7248ed16eb5cf710065c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7248ed16eb5cf710065c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEW TESTAMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7248ed16eb5cf710065c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BIBLE",
+        "target": "#isbe-f537f95935f54eccc8c3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7248ed16eb5cf710065c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BIBLE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CANON OF THE NEW TESTAMENT",
+        "target": "#isbe-4b4c7dac361e26d51d8a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7248ed16eb5cf710065c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CANON OF THE NEW TESTAMENT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRITICISM",
+        "target": "#isbe-c59076a63d9dfbeb5c90",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7248ed16eb5cf710065c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CRITICISM"
+    }
+  ],
+  "source_article_sha256": "27ac9f90b9af837846d7361d86d7c4a02eaf210970b087717b35c234049c20ae",
+  "source_key": "NEW TESTAMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-4206a0e04fd2b48cc591",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "IBIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4206a0e04fd2b48cc591"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4206a0e04fd2b48cc591-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "IBIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4206a0e04fd2b48cc591-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "i'-bis. In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.34.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4206a0e04fd2b48cc591-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", yanshoph, which is rendered \"owl,\" apparently indicates the sacred ibis (Ibis religiosa). The Septuagint gives eibis and Vulgate (Jerome's Latin Bible, 390-405 A.D.) ibis; the Revised Version, margin \"bittern.\"",
+      "text": "Isa 34:11"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4206a0e04fd2b48cc591-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OWL",
+        "target": "#isbe-39dd7cffe4984b278169",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4206a0e04fd2b48cc591-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "OWL"
+    }
+  ],
+  "source_article_sha256": "7816596994c2901a1211a7d4eeb0e739d9ec7b8641629370ed5e7276056eba57",
+  "source_key": "IBIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

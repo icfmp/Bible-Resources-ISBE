@@ -1,0 +1,119 @@
+{
+  "article_id": "isbe-fedae2713b564af82889",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAR-JONAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAR-JONAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bar-jo'-na (Bar-ionas): Simon Peter's patronymic ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.16.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Bar is Aramaic for \"son\" (compare Bar-timaeus, Bartholomew, etc.), and corresponds to Hebrew ben. Thus we are to understand that Peter's father's name was Jonah. But in ",
+      "text": "Mt 16:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.1.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Joh 1:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.21.15-John.21.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", according to the best reading, his name is given as John (so the Revised Version (British and American), instead of the King James Version Jona, Jonas). There are two hypotheses to account for this difference:",
+      "text": "21:15-17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Ionas (Jonah) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.16.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " may be simply a contraction of Ioanes (John);",
+      "text": "Mt 16:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) Peter's father may have been known by two names, Jonah and John."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fedae2713b564af82889-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "D. Miall Edwards"
+    }
+  ],
+  "source_article_sha256": "5301d19ec235d4f64eb0d7230064206480339468f9e0a5a04f6bbf9287877059",
+  "source_key": "BAR-JONAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

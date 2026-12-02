@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-0c0e5619315551d20f1e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHAREZ",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0c0e5619315551d20f1e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0c0e5619315551d20f1e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHAREZ"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0c0e5619315551d20f1e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fa'-rez (King James Version 1 Esdras 5:9; 8:30): The same as Revised Version "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHOROS",
+        "target": "#isbe-6c81b2a07d31926c50a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0c0e5619315551d20f1e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "PHOROS"
+    }
+  ],
+  "source_article_sha256": "cd638c42f14bfdb6634e67b3bad0e8b47613beb4c9b51ea1946fb341079b3f75",
+  "source_key": "PHAREZ",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

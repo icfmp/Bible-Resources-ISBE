@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-b575b152d9548d8b1cca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEVIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b575b152d9548d8b1cca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b575b152d9548d8b1cca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEVIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b575b152d9548d8b1cca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dev'-'-l. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DEMON",
+        "target": "#isbe-12e1eac5dd72d5e6080b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b575b152d9548d8b1cca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DEMON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SATAN",
+        "target": "#isbe-eed767c9e833fc628617",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b575b152d9548d8b1cca-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SATAN"
+    }
+  ],
+  "source_article_sha256": "5f223957dee9523b5d538582d7347cfe3994e4a1dec7178b04d17a294eb740e9",
+  "source_key": "DEVIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

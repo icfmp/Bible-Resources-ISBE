@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-90251d5ff4018bf08f45",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VOID",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90251d5ff4018bf08f45"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90251d5ff4018bf08f45-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VOID"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90251d5ff4018bf08f45-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "void: The uses of \"void\" in English Versions of the Bible are all modern, except for the phrase \"void place\" in the King James Version "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.22.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90251d5ff4018bf08f45-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " parallel ",
+      "text": "1Ki 22:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.18.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90251d5ff4018bf08f45-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the Revised Version (British and American) \"open\"); 2 Macc 14:44 (so the King James Version and the Revised Version margin). On the Old Testament passages see ",
+      "text": "2Ch 18:9"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OPEN PLACE",
+        "target": "#isbe-4b3faeea691e951476c1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90251d5ff4018bf08f45-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In 2 Maccabees the Greek word is keneon, which may mean either \"an open place,\" in general, or, specifically, \"the hollow between the ribs and the hip,\" whence the Revised Version (British and American) \"his side.\" Moffatt in Charles' Apocrypha translates \"the open street.\"",
+      "text": "OPEN PLACE"
+    }
+  ],
+  "source_article_sha256": "9675bde57624cd53ce2b0fcbf3aed39e93be0ff654cc72c8bcf8348829fd9f69",
+  "source_key": "VOID",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

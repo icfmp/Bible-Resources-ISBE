@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-c09b5abed4e09896dbe1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HEMATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c09b5abed4e09896dbe1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c09b5abed4e09896dbe1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HEMATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c09b5abed4e09896dbe1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "he'-math."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c09b5abed4e09896dbe1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See HAMMATH ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.55",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c09b5abed4e09896dbe1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 2:55"
+    }
+  ],
+  "source_article_sha256": "af19280d72eb88ef52c5b40e3d98f35ad6b6c3d39f7e7ab3caca02eeefaad541",
+  "source_key": "HEMATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

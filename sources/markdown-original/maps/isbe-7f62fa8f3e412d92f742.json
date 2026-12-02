@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-7f62fa8f3e412d92f742",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHUMAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f62fa8f3e412d92f742"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f62fa8f3e412d92f742-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHUMAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f62fa8f3e412d92f742-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-hu'-ma-i, a-hu'-mi ('achumay, \"brother of water\"(?)): A descendant of Shobal of the tribe of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f62fa8f3e412d92f742-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 4:2"
+    }
+  ],
+  "source_article_sha256": "da8e5d9a12fc4def0583cd2568bb837339432ee0401b26997f2a92b0e1ecfba8",
+  "source_key": "AHUMAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

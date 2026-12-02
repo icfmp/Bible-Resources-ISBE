@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-70a9b8b69d05f7b4819c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-70a9b8b69d05f7b4819c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-70a9b8b69d05f7b4819c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-70a9b8b69d05f7b4819c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-on ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.32.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-70a9b8b69d05f7b4819c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 32:3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-70a9b8b69d05f7b4819c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAAL-MEON",
+        "target": "#isbe-2959b77c5feff4960cd0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-70a9b8b69d05f7b4819c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAAL-MEON"
+    }
+  ],
+  "source_article_sha256": "9c5743ce46ac81933aaf744ca7e11806834ed017e712f729205464714e3ca261",
+  "source_key": "BEON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

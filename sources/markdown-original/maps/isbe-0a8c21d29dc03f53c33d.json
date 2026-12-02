@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-0a8c21d29dc03f53c33d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TOW",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a8c21d29dc03f53c33d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a8c21d29dc03f53c33d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TOW"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a8c21d29dc03f53c33d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "to (ne`oreth ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.16.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a8c21d29dc03f53c33d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jud 16:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.1.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a8c21d29dc03f53c33d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): The coarser part of flax, with short threads, used as an example of easily inflammable material. Also ",
+      "text": "Isa 1:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.43.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a8c21d29dc03f53c33d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version for pishtah, the usual word for \"flax\" (so the English Revised Version), here as used for a wick (so the American Standard Revised Version, the English Revised Version margin).",
+      "text": "Isa 43:17"
+    }
+  ],
+  "source_article_sha256": "dce12bccfaf94e8b391d2abb267a295acaa297b2f7762d2d77156fb96d3bc83a",
+  "source_key": "TOW",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-6ae358d01d440574ba88",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAPTISM, INFANT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ae358d01d440574ba88"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ae358d01d440574ba88-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAPTISM, INFANT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ae358d01d440574ba88-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAPTISM",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ae358d01d440574ba88-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": " (I), II; (II), III, 3, v; (III), III, 3.",
+      "text": "BAPTISM"
+    }
+  ],
+  "source_article_sha256": "12ac7d022a1eef7a28349f564f925dfbced263db081d8b4e53b7a820a095ba64",
+  "source_key": "BAPTISM, INFANT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

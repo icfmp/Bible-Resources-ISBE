@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-79adb0d9784b1a2d10ca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENGRAVING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79adb0d9784b1a2d10ca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79adb0d9784b1a2d10ca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENGRAVING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79adb0d9784b1a2d10ca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "en-grav'-ing."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79adb0d9784b1a2d10ca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CARVING",
+        "target": "#isbe-72a4f4b126019de5aa2e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79adb0d9784b1a2d10ca-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CARVING"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRAFTS",
+        "target": "#isbe-71b498faa05350e651a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79adb0d9784b1a2d10ca-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CRAFTS"
+    }
+  ],
+  "source_article_sha256": "492bd01f22d4b830d753c0ce4a557b9d13ec6b9560949d6ce94cce46b22fee53",
+  "source_key": "ENGRAVING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

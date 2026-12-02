@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d58a796acd3050cbae49",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SYRIAN; LANGUAGE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d58a796acd3050cbae49"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d58a796acd3050cbae49-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SYRIAN; LANGUAGE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d58a796acd3050cbae49-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sir'-i-an (the King James Version SYRIAC)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d58a796acd3050cbae49-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SYRIAC VERSIONS",
+        "target": "#isbe-d0b85c6a8f3960724d41",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d58a796acd3050cbae49-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SYRIAC VERSIONS"
+    }
+  ],
+  "source_article_sha256": "4d97ab14ad1c222cf08e93878cb9d7ec2df63a9d4eb01d457a371e4bfce7505d",
+  "source_key": "SYRIAN; LANGUAGE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-cf14660115ace5f20c02",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HEZEKIAH'S SICKNESS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf14660115ace5f20c02"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf14660115ace5f20c02-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HEZEKIAH'S SICKNESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf14660115ace5f20c02-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIAL OF AHAZ",
+        "target": "#isbe-4d447ff814002843d9a7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf14660115ace5f20c02-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DIAL OF AHAZ"
+    }
+  ],
+  "source_article_sha256": "1373da1b8e427071a9aa4efc1442ddd807d7114767e22e3be14546ab7644fb9d",
+  "source_key": "HEZEKIAH'S SICKNESS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

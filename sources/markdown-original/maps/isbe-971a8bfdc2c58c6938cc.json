@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-971a8bfdc2c58c6938cc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GRAPES, WILD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-971a8bfdc2c58c6938cc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-971a8bfdc2c58c6938cc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GRAPES, WILD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-971a8bfdc2c58c6938cc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(be'ushim, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.5.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-971a8bfdc2c58c6938cc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Isa 5:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.5.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-971a8bfdc2c58c6938cc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): A word closely allied to bo'shah, ",
+      "text": "4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.31.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-971a8bfdc2c58c6938cc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", translated \"cockle\" (which see). It implies something noisome or worthless, but no particular fruit.",
+      "text": "Job 31:40"
+    }
+  ],
+  "source_article_sha256": "954dd1477ebdcafa7b70d13b816652780089cd4fed67ccd8707050af8bcaa1ee",
+  "source_key": "GRAPES, WILD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

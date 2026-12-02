@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-5b8b00e6d68fa9594b44",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEZETHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b8b00e6d68fa9594b44"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b8b00e6d68fa9594b44-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEZETHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b8b00e6d68fa9594b44-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be-ze'-tha: Also called by Josephus the \"New City\" (BJ, V, iv, 2), certain suburbs of Jerusalem, North of the Temple, which were outside the second but included within the third wall. "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEZETH",
+        "target": "#isbe-a2ba0d2b5a9653152a5f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b8b00e6d68fa9594b44-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) may be the same place.",
+      "text": "BEZETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b8b00e6d68fa9594b44-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b8b00e6d68fa9594b44-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JERUSALEM"
+    }
+  ],
+  "source_article_sha256": "7cc2d9a0cd3631ded15de5f746fb9990c46d9c2828637b12083695ff24029158",
+  "source_key": "BEZETHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

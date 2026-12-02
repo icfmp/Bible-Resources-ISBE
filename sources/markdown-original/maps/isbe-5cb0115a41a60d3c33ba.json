@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-5cb0115a41a60d3c33ba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEA, HINDER; UTMOST; UTTERMOST; WESTERN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5cb0115a41a60d3c33ba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5cb0115a41a60d3c33ba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEA, HINDER; UTMOST; UTTERMOST; WESTERN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5cb0115a41a60d3c33ba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hin'-der; ut'-most; ut'-er-most; wes'-tern."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5cb0115a41a60d3c33ba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MEDITERRANEAN SEA",
+        "target": "#isbe-a105eeb25edeca168f9f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5cb0115a41a60d3c33ba-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MEDITERRANEAN SEA"
+    }
+  ],
+  "source_article_sha256": "254ff7a97ca6c59a5dd164e51b51093fdbb82a998e9c66ecd535c330a47d21ca",
+  "source_key": "SEA, HINDER; UTMOST; UTTERMOST; WESTERN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

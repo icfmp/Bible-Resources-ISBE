@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0a578c4cfea7e9ce80ed",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JONADAB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a578c4cfea7e9ce80ed"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a578c4cfea7e9ce80ed-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JONADAB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a578c4cfea7e9ce80ed-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jon'-a-dab."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a578c4cfea7e9ce80ed-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JEHONADAB",
+        "target": "#isbe-5efc7639ca9d7579b401",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a578c4cfea7e9ce80ed-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JEHONADAB"
+    }
+  ],
+  "source_article_sha256": "c5f0b628ce78210a4d7f49bc5e37035e88d00d05b1584cf67060f47719ee701e",
+  "source_key": "JONADAB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

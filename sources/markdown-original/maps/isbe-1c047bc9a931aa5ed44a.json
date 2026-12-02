@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-1c047bc9a931aa5ed44a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CALNEH; CALNO",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c047bc9a931aa5ed44a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c047bc9a931aa5ed44a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CALNEH; CALNO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c047bc9a931aa5ed44a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kal'-ne, kal'-no (kalneh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.6.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c047bc9a931aa5ed44a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), kalno (",
+      "text": "Am 6:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.10.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c047bc9a931aa5ed44a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): \"Probably the Kulnia (Kullani) associated with Arpad and Hadrach, Syrian cities, in the Assyrian `tribute' list (Western Asiatic Inscriptions, II, 53, number 3); Kullanhu about six miles from Arpad\" (HDB, I, 344, and 1-vol HDB, 109).",
+      "text": "Isa 10:9"
+    }
+  ],
+  "source_article_sha256": "59ce725e9684090e029c761f2562de01b936480e15a282626185978a38ad4979",
+  "source_key": "CALNEH; CALNO",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

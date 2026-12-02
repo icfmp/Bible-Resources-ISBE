@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-d3e0a15b730167a52cca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RUE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3e0a15b730167a52cca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3e0a15b730167a52cca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RUE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3e0a15b730167a52cca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "roo (peganon): One of the plants mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.11.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3e0a15b730167a52cca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as subject to tithe: in the parallel passage, ",
+      "text": "Lu 11:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3e0a15b730167a52cca-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", anise and cummin are mentioned. Ruta graveolens (Natural Order, Rutaceae) is the official rue, and a very similar species, R. chalepensis, is indigenous. Rue is a small shrub growing 2 to 4 ft. high with a heavy odor, disagreeable to Westerners, but a favorite with Orientals. A sprig of rue is often fixed on a child's cap or clothes as a kind of charm.",
+      "text": "Mt 23:23"
+    }
+  ],
+  "source_article_sha256": "13093d3f732b3fa1669a9ba0b7bbfb40e64650d5b3f53d0f8dc4b124734e8d9d",
+  "source_key": "RUE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

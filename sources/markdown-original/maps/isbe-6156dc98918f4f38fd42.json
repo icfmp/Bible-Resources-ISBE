@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-6156dc98918f4f38fd42",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "APACE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6156dc98918f4f38fd42"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6156dc98918f4f38fd42-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "APACE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6156dc98918f4f38fd42-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-pas' (\"at a pace\"): With \"come,\" "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.18.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6156dc98918f4f38fd42-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; \"flee,\" ",
+      "text": "2Sa 18:25"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.46.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6156dc98918f4f38fd42-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", for \"rapidly,\" \"hastily,\" \"fast,\" corresponding to a Hebrew idiom that adds emphasis or intensity to an idea by repetition of the word or its equivalent.",
+      "text": "Jer 46:5"
+    }
+  ],
+  "source_article_sha256": "60c62245a9427750dfa5523a8b91c643b3ecfb56503553b8ad28c4d9b705ba68",
+  "source_key": "APACE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

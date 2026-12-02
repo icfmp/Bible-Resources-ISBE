@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-ab8709e0f3b99e471daa",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HERODION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab8709e0f3b99e471daa"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab8709e0f3b99e471daa-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HERODION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab8709e0f3b99e471daa-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "he-ro'-di-on (Herodion; Westcott and Hort, The New Testament in Greek Hrodion): A Roman Christian to whom Paul sent greetings ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.16.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab8709e0f3b99e471daa-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name seems to imply that he was a freedman of the Herods, or a member of the household of Aristobulus, the grandson of Herod the Great (",
+      "text": "Ro 16:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.16.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab8709e0f3b99e471daa-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Paul calls him \"my kinsman,\" i.e. \"a Jew\" (see JUNIAS, 1).",
+      "text": "Ro 16:10"
+    }
+  ],
+  "source_article_sha256": "00c9673cf4b18d47b88c01d23ba03a3a7dca5204359d0cba7b40c24ac2f0e3af",
+  "source_key": "HERODION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

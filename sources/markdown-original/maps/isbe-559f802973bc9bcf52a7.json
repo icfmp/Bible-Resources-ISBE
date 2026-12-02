@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-559f802973bc9bcf52a7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHELEPH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559f802973bc9bcf52a7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559f802973bc9bcf52a7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHELEPH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559f802973bc9bcf52a7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "she'-lef (shaleph, in pause; Septuagint Saleph): Son of Joktan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559f802973bc9bcf52a7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 10:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559f802973bc9bcf52a7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Sheleph is the name of a Yemenite tribe or district, named on Sabean inscriptions and also by Arabian geographers, located in Southern Arabia.",
+      "text": "1Ch 1:20"
+    }
+  ],
+  "source_article_sha256": "c5a3836057575ac2959304622477d5187dac64a0fa816ae2fe3eaee4d53d8988",
+  "source_key": "SHELEPH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

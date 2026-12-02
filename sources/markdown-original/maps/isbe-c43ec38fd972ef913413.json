@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c43ec38fd972ef913413",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GUDGODAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c43ec38fd972ef913413"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c43ec38fd972ef913413-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GUDGODAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c43ec38fd972ef913413-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gud-go'-da (gudhgodhah): A place in the wilderness journeyings ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.10.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c43ec38fd972ef913413-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), corresponding to Hor-haggidgad in ",
+      "text": "De 10:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c43ec38fd972ef913413-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Septuagint in each case renders (Gadgad). The site cannot now be identified; but there may be an echo of the ancient name in that of Wady Gudaghid, a confluent of Wady Jerafeh, which comes down from et Tih into the `Arabah nearly due West of Petra. There are difficulties, however, as the consonants do not correspond.",
+      "text": "Nu 33:32"
+    }
+  ],
+  "source_article_sha256": "d283dc335fdb992aa17dfc7f26469918fb8ab726f66bc5dfb7fd254400eb0b71",
+  "source_key": "GUDGODAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

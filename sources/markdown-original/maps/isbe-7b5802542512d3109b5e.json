@@ -1,0 +1,111 @@
+{
+  "article_id": "isbe-7b5802542512d3109b5e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jot: \"Jot\" (Revised Version, later editions of the King James Version) is a corruption of iote (early editions of the King James Version, Geneva, Rheims, Bishops'--pronounced i-o'te), an English transliteration of iota, the 9th letter of the Greek alphabet ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.5.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " parallel). \"Iota,\" in turn, is the nearest Greek equivalent for the Hebrew yodh (\"y\"), the smallest letter of the Hebrew alphabet, in New Testament times being little larger than an English accent ('). The tittle (which see) is the smallest part of a letter (not part of a y, however). Consequently, thinking of the law as written out, the sense of ",
+      "text": "Mt 5:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.5.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", is: \"From this code, so written, not the smallest letter nor part of a letter--not an `i' nor the crossing of a `t'--shall be erased until all things come to pass.\" (For the meaning, see ",
+      "text": "Mt 5:17"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LAW",
+        "target": "#isbe-9cdd0b1af923cd6ca4c3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".) The reference is to the synagogue rolls, which were written in Hebrew, so that the passage has no bearing on the language used by Christ. For the form of the \"jot,\" compare the tables in HDB, article \"Alphabet,\" more fully in Chwolson,. Corp. Inscr. Hebrew. (1882).",
+      "text": "LAW"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TITTLE",
+        "target": "#isbe-13ec023c9f7fa4ff25b3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TITTLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b5802542512d3109b5e-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Burton Scott Easton"
+    }
+  ],
+  "source_article_sha256": "f89b2c0a3197857caa7a7bbab9b6ebb9923bc75c2f6fcb2b3e4ce0c667247238",
+  "source_key": "JOT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

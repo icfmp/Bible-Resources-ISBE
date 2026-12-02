@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-4bbf45f870a398f0f3e0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JESTING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bbf45f870a398f0f3e0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bbf45f870a398f0f3e0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JESTING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bbf45f870a398f0f3e0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jest'-ing: Used from Tyndale down as the translation of eutrapelia ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eph.5.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bbf45f870a398f0f3e0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Aristotle uses the original in his Ethics iv.14 as an equivalent of \"quick-witted,\" from its root meaning \"something easily turned,\" adding that, since the majority of people love excessive jesting, the word is apt to be degraded. This is the case here, where it clearly has a flavor of the coarse or licentious.",
+      "text": "Eph 5:4"
+    }
+  ],
+  "source_article_sha256": "d7a8a8ca0903849eac74930624e7f6c45ff71a28eb141c08195ede1377f73ca0",
+  "source_key": "JESTING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4923da6e227dfa9ae51e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CINNEROTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4923da6e227dfa9ae51e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4923da6e227dfa9ae51e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CINNEROTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4923da6e227dfa9ae51e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sin'-e-roth (kinneroth)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4923da6e227dfa9ae51e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHINNERETH",
+        "target": "#isbe-a4ca2ebee57fa10a2377",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4923da6e227dfa9ae51e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHINNERETH"
+    }
+  ],
+  "source_article_sha256": "efbd5c314cd14f114f83330a5ae2d7f08a9f3cc41d7fc0d3c810fd94f4059eac",
+  "source_key": "CINNEROTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

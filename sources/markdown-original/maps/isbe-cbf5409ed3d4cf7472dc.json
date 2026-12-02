@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-cbf5409ed3d4cf7472dc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CLEOPAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CLEOPAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kle'-o-pas (Kleopas, \"renowned father\"): One of the two disciples whom Jesus met on the way to Emmaus ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.24.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name is a contraction of Cleopatros, not identical with Clopas of ",
+      "text": "Lu 24:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.19.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Joh 19:25"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHAEUS",
+        "target": "#isbe-953858d3c0c1c94e2899",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ALPHAEUS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CLOPAS",
+        "target": "#isbe-e4985a6f52bb0f2ff3e3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbf5409ed3d4cf7472dc-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CLOPAS"
+    }
+  ],
+  "source_article_sha256": "16d0f1a0f4ee82a39137d35d100ec6a2b95c4b623cddba23de5f9291074b59d6",
+  "source_key": "CLEOPAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

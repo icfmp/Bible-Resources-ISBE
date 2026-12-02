@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-e6f9a2d330eabd12e4d8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BATTLE-AXE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BATTLE-AXE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bat'-'-l-ax."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMOR",
+        "target": "#isbe-b38dd2a60d9d538b7677",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", ",
+      "text": "ARMOR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMS",
+        "target": "#isbe-b38dd2a60d9d538b7677",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", III, 1; ",
+      "text": "ARMS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AX",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e6f9a2d330eabd12e4d8-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": " (AXE).",
+      "text": "AX"
+    }
+  ],
+  "source_article_sha256": "8f61e7f3d071f7ca527ab826e671b40b36b400180982ca52fc31a9bbfd12f2f7",
+  "source_key": "BATTLE-AXE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

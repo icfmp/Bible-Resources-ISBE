@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-03a965247dd8ae5eceea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HOD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03a965247dd8ae5eceea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03a965247dd8ae5eceea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HOD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03a965247dd8ae5eceea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hod (hodh, \"majesty,\" \"splendor\"; the Septuagint's Codex Alexadrinus, Hod; Codex Vaticanus, Oa): One of the sons of Zophah, a descendant of Asher ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03a965247dd8ae5eceea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 7:37"
+    }
+  ],
+  "source_article_sha256": "60b98799a616414edbfe840fd350f4df971a334bd45e0821df64a82923d028b1",
+  "source_key": "HOD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c6f95051dfc5d10b6288",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GRINDER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6f95051dfc5d10b6288"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6f95051dfc5d10b6288-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GRINDER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6f95051dfc5d10b6288-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "grin'-der."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6f95051dfc5d10b6288-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MILL",
+        "target": "#isbe-532778cfee4c126d90c6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6f95051dfc5d10b6288-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MILL"
+    }
+  ],
+  "source_article_sha256": "b906943f014d15efce1c2b42fa1624428a411013acf8528d63e84c175a930328",
+  "source_key": "GRINDER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

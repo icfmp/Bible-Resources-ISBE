@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-bdd75ed844b8a83d0171",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OCHRE, RED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdd75ed844b8a83d0171"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdd75ed844b8a83d0171-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OCHRE, RED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdd75ed844b8a83d0171-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o'-ker, ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.44.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdd75ed844b8a83d0171-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"He marketh it out with a pencil,\" margin \"red ochre,\" the King James Version \"line\"; seredh, a word found only here, and of unknown etymology): Designates the implement used by the carpenter to mark the wood after measuring and before cutting. \"Red ochre\" supposes this to have been a crayon (as does \"pencil\"), but a scratch-awl is quite as likely. Ochre is clay colored by an iron compound.",
+      "text": "Isa 44:13"
+    }
+  ],
+  "source_article_sha256": "6de7eee67298d0cae76c89d02c0463c6553357ee3a3785376b313617afad66ee",
+  "source_key": "OCHRE, RED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

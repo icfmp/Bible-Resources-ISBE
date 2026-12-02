@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ce510e64ceae8904dad9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MARCION, GOSPEL OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce510e64ceae8904dad9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce510e64ceae8904dad9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MARCION, GOSPEL OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce510e64ceae8904dad9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mar'-shun."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce510e64ceae8904dad9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCRYPHAL GOSPELS",
+        "target": "#isbe-b1a72dff729f690f524b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce510e64ceae8904dad9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "APOCRYPHAL GOSPELS"
+    }
+  ],
+  "source_article_sha256": "34ce0499e7c1d7c23f53acd1f01c8ef25a75fafa374f981880cc97f5c44bbc97",
+  "source_key": "MARCION, GOSPEL OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

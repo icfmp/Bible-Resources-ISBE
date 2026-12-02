@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-7e7a169210fd2139c8ef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEKAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7e7a169210fd2139c8ef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7e7a169210fd2139c8ef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEKAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7e7a169210fd2139c8ef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "de'-kar (deqer, \"lancer\"): Father of one of Solomon's commissaries ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7e7a169210fd2139c8ef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version). See ",
+      "text": "1Ki 4:9"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEN-DEKER",
+        "target": "#isbe-5cb72fd32b30ce908fad",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7e7a169210fd2139c8ef-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BEN-DEKER"
+    }
+  ],
+  "source_article_sha256": "87cf28c5b6b9a446ab556dc512578238b2b6ae1fe49991fcfbc894e700cefc64",
+  "source_key": "DEKAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

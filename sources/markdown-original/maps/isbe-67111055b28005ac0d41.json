@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-67111055b28005ac0d41",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CRESCENS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67111055b28005ac0d41"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67111055b28005ac0d41-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CRESCENS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67111055b28005ac0d41-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kres'-enz (Kreskes, \"increasing\"): An assistant of Paul, mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Tim.4.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67111055b28005ac0d41-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as having gone to Galatia. That he was one of the Seventy, and that he founded the church in Vienna in Gaul, are traditions without any trustworthy basis.",
+      "text": "2Ti 4:10"
+    }
+  ],
+  "source_article_sha256": "70ef34b21983e40a27c15ba34abe508a163c28f8d749ea904d1d54dc0796956f",
+  "source_key": "CRESCENS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

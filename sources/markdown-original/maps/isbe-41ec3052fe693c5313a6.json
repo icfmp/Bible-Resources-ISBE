@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-41ec3052fe693c5313a6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CAPHENATHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41ec3052fe693c5313a6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41ec3052fe693c5313a6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CAPHENATHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41ec3052fe693c5313a6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ka-fen'-a-tha."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41ec3052fe693c5313a6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHAPHENATHA",
+        "target": "#isbe-02d385b26f57898552ad",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41ec3052fe693c5313a6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHAPHENATHA"
+    }
+  ],
+  "source_article_sha256": "4445b429caa5643f22a1fce714a77ca07703d9f1b9331064547d15d9e1f29d17",
+  "source_key": "CAPHENATHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

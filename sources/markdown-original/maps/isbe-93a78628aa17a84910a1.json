@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-93a78628aa17a84910a1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TRAVELLER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TRAVELLER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "trav'-el-er: "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.5.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for halakh nethibhah, \"goers on paths\"; ",
+      "text": "Jud 5:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.12.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for helekh, literally, \"a going\"; ",
+      "text": "2Sa 12:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.31.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for 'arach, participle of a verb meaning \"to wander\"; Sirach 26:12; 42:3 for hodoiporos, \"one making a way.\"",
+      "text": "Job 31:32"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WAYFARING MAN",
+        "target": "#isbe-600a40b6497c184d0821",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93a78628aa17a84910a1-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WAYFARING MAN"
+    }
+  ],
+  "source_article_sha256": "42978e6af320fecd5070d5beaa1f9f6bf2b0d0781fbee4a0e2dc080fc8b4dfbe",
+  "source_key": "TRAVELLER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

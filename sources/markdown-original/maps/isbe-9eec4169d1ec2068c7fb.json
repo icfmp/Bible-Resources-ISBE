@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-9eec4169d1ec2068c7fb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CLOUD, PILLAR OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9eec4169d1ec2068c7fb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9eec4169d1ec2068c7fb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CLOUD, PILLAR OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9eec4169d1ec2068c7fb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CLOUD, II, 2",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9eec4169d1ec2068c7fb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": "; ",
+      "text": "CLOUD, II, 2"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PILLAR OF CLOUD",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9eec4169d1ec2068c7fb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "PILLAR OF CLOUD"
+    }
+  ],
+  "source_article_sha256": "96a2108db0d95ba6bdcb1f4d554e9d14a52ddf2a3777185eea4d0736db0b15e1",
+  "source_key": "CLOUD, PILLAR OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

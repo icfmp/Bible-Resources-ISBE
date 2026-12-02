@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-2a89a491771ea9b1c611",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REELIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a89a491771ea9b1c611"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a89a491771ea9b1c611-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REELIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a89a491771ea9b1c611-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "re-el'-i-as (Codex Alexandrinus Rheelias (Fritzschel); Codex Vaticanus followed by Swete, Boroleias; the King James Version Reelius): One of the \"leaders\" with Zerubbabel in the return from exile (1 Esdras 5:8, margin \"Reelaiah\"). It occupies the place of \"Bigvai\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a89a491771ea9b1c611-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a89a491771ea9b1c611-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", but in form it must be the equivalent of \"Reelaiah\" of Ezr and \"Raamiah\" of Nehemiah. It is perhaps a duplicate of \"Resaias.\"",
+      "text": "Ne 7:7"
+    }
+  ],
+  "source_article_sha256": "818c5f876f7c416ecdae10f01895487c023bf57b50b801a18a9997d272f2ce85",
+  "source_key": "REELIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-695a6331907d36ccee5f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NAGGAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-695a6331907d36ccee5f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-695a6331907d36ccee5f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NAGGAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-695a6331907d36ccee5f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "nag'-i, nag'-a-i (Naggai; the King James Version Nagge): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-695a6331907d36ccee5f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Greek form of the Hebrew name ",
+      "text": "Lu 3:25"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NOGAH",
+        "target": "#isbe-cebb074b7a9e261ea108",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-695a6331907d36ccee5f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "NOGAH"
+    }
+  ],
+  "source_article_sha256": "ebcb33dc6c81c47ba8679cb86d54935abed7ae03d72c5224b78f50ad37f250ad",
+  "source_key": "NAGGAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

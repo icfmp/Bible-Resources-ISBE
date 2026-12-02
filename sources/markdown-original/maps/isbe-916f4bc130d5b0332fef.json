@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-916f4bc130d5b0332fef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAMONAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-916f4bc130d5b0332fef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-916f4bc130d5b0332fef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAMONAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-916f4bc130d5b0332fef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ha-mo'-na (hamonah): The name of a city which stood apparently near HAMON-"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOG",
+        "target": "#isbe-34722db53246b0075fc6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-916f4bc130d5b0332fef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (",
+      "text": "GOG"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.39.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-916f4bc130d5b0332fef-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Eze 39:16"
+    }
+  ],
+  "source_article_sha256": "19375a3614a7ea8fb750f37c974ec0d4b420b2b772e23efd3e218a07f6ff91b1",
+  "source_key": "HAMONAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

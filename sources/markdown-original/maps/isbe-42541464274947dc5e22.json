@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-42541464274947dc5e22",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZOTUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42541464274947dc5e22"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42541464274947dc5e22-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZOTUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42541464274947dc5e22-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-zo'-tus. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHDOD",
+        "target": "#isbe-32d9452bbe7a7cb8b716",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42541464274947dc5e22-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (1 Macc 9:15; ",
+      "text": "ASHDOD"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.8.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42541464274947dc5e22-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ac 8:40"
+    }
+  ],
+  "source_article_sha256": "60eea355b4c6f8313b29ef9f604fa883cda46b4761ae1248dc7573eea64cd8e4",
+  "source_key": "AZOTUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-8fd6931f34774c04bf9b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JUDAS MACCABAEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fd6931f34774c04bf9b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fd6931f34774c04bf9b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JUDAS MACCABAEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fd6931f34774c04bf9b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MACCABAEUS",
+        "target": "#isbe-af2c97a836f101c149a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fd6931f34774c04bf9b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MACCABAEUS"
+    }
+  ],
+  "source_article_sha256": "a5c8bbfbd68957bac938dd14459604abb3c200158a46063acfc9f547a3c88a4f",
+  "source_key": "JUDAS MACCABAEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

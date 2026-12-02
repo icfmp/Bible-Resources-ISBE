@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-4fa1a12808fb2a45228a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEHUCAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fa1a12808fb2a45228a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fa1a12808fb2a45228a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEHUCAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fa1a12808fb2a45228a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "je-hu'-kal (yechukhal, probably meaning \"Yahweh is able\"): A courtier sent by King Zedekiah to Jeremiah to ask the prophet to pray for the king and the people ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.37.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fa1a12808fb2a45228a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Most versions except Septuagint, with ",
+      "text": "Jer 37:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.38.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fa1a12808fb2a45228a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", have \"Jucal\" ( yukhal, same meaning).",
+      "text": "Jer 38:1"
+    }
+  ],
+  "source_article_sha256": "d86f0f0edc56f2b7f63fcc3b93ea4e29b1d53553573b4ba8154cddc12e501d74",
+  "source_key": "JEHUCAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

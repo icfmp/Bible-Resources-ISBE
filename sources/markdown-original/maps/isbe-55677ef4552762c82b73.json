@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-55677ef4552762c82b73",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SARID",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55677ef4552762c82b73"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55677ef4552762c82b73-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SARID"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55677ef4552762c82b73-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sa'-rid (saridh; Codex Vaticanus Esedekgola, Seddouk; Codex Alexandrinus Sarthid, Sarid): A place on the southern border of Zebulun to the West of Chisloth-tabor ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55677ef4552762c82b73-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Jos 19:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55677ef4552762c82b73-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is mentioned but not identified in Eusebius, Onomasticon. Probably we should read \"Sadid,\" and in that case may with Conder locate it at Tell Shaddu, an artificial mound with some modern ruins and good springs, which stands on the plain, about 5 miles West of Iksal.",
+      "text": "12"
+    }
+  ],
+  "source_article_sha256": "eaaf8ecc00b70e2db656963c8f849de045ad681b0a7e1b350395b5fb6c3e82fd",
+  "source_key": "SARID",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

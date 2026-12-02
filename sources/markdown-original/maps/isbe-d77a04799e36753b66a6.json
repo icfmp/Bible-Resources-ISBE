@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-d77a04799e36753b66a6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TAHPENES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d77a04799e36753b66a6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d77a04799e36753b66a6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TAHPENES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d77a04799e36753b66a6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ta'-pe-nez, ta-pe'-nez (tachpenec; Septuagint Thekem(e)ina): Queen of Egypt, the sister of Hadad's wife and the foster-mother of his son Genubath ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.11.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d77a04799e36753b66a6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f).",
+      "text": "1Ki 11:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d77a04799e36753b66a6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHARAOH",
+        "target": "#isbe-0e67247df0d1b5ca75b5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d77a04799e36753b66a6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PHARAOH"
+    }
+  ],
+  "source_article_sha256": "4acc5e0fc7a2af81348a5f4b9289034f173c78dc4677b04b7f33c3f41b8593e3",
+  "source_key": "TAHPENES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

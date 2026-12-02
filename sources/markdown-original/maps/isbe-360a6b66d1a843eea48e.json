@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-360a6b66d1a843eea48e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FAIR HAVENS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FAIR HAVENS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "far ha'-v'-nz (Kaloi Limenes): A roadstead on the South coast of Crete, about 5 miles East of Cape Matala, the most southerly point of the island. The harbor is formed by a bay, open to the East, and sheltered on the Southwest by two small islands. Here Paul waited for a considerable time ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); but while it afforded good anchorage and a shelter from North and Northwest winds, \"the haven was not commodious to winter in\" (",
+      "text": "Ac 27:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ac 27:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "12"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRETE",
+        "target": "#isbe-c046895cc35c7663d393",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360a6b66d1a843eea48e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CRETE"
+    }
+  ],
+  "source_article_sha256": "e5f9e46c186657a5d193d63a52d46e670a9dcbcbdb7626aba4633f707c4ae6e2",
+  "source_key": "FAIR HAVENS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

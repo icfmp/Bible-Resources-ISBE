@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-e9161815a501b7683aff",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AGARENES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9161815a501b7683aff"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9161815a501b7683aff-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AGARENES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9161815a501b7683aff-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ag-a-renz': Baruch 3:23 the King James Version. In the Old Testament the word is "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAGARENES",
+        "target": "#isbe-bfd1a546da2aa4ccab53",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9161815a501b7683aff-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "HAGARENES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9161815a501b7683aff-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AGAR",
+        "target": "#isbe-f34f2c83b232fc8ca4f6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9161815a501b7683aff-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AGAR"
+    }
+  ],
+  "source_article_sha256": "3ed88188b42e68cec790b33ae8acd4306d6bf588576f77c890158664e93e473d",
+  "source_key": "AGARENES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

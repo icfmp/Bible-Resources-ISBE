@@ -1,0 +1,87 @@
+{
+  "article_id": "isbe-5c71f35b7c6737754389",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HOLYDAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HOLYDAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ho'-li-da: This word occurs twice in the King James Version, namely, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.42.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"a multitude that kept (the Revised Version (British and American) \"keeping\") holyday,\" and ",
+      "text": "Ps 42:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In the latter case it is a rendering of the Greek word heorte, the ordinary term for a religious festival. the Revised Version (British and American) translates \"feast day.\" In the former instance \"keeping holyday\" renders choghegh. The verb means to \"make a pilgrimage,\" or \"keep a religious festival.\" Occasionally the idea of merrymaking prevails, as in ",
+      "text": "Col 2:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.30.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "--\"eating and drinking,\" and enjoying themselves merrily. The Psalmist (who was perhaps an exiled priest) remembers with poignant regret how he used to lead religious processions on festival occasions.",
+      "text": "1Sa 30:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c71f35b7c6737754389-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "T. Lewis"
+    }
+  ],
+  "source_article_sha256": "9027b9c6e1202af60b1f1177e90df4faf878f76f688ada1356dc6074b8084b58",
+  "source_key": "HOLYDAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

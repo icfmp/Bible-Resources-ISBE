@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-8f844912b35ceda1fdaa",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PIECE OF MONEY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f844912b35ceda1fdaa"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f844912b35ceda1fdaa-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PIECE OF MONEY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f844912b35ceda1fdaa-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Two words are thus rendered in the King James Version (qesiTah; stater). the Revised Version (British and American) gives only the first this rendering ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.42.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f844912b35ceda1fdaa-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is supposed to be from Arabic qassaT, \"to divide equally by weight,\" and hence, something weighed; a piece of silver weighed for money, and perhaps stamped with its weight. The stater is the well-known Greek weight and coin (",
+      "text": "Job 42:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.17.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f844912b35ceda1fdaa-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, margin, \"stater,\" the Revised Version (British and American) \"shekel\"). In gold it was equal to about a guinea or five dollars, but in silver only to about 66 cents (in 1915).",
+      "text": "Mt 17:27"
+    }
+  ],
+  "source_article_sha256": "fc61674091b6e9d75592d1697c186f0ab51f5d8f124dfabb5cc077dd6dd30483",
+  "source_key": "PIECE OF MONEY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

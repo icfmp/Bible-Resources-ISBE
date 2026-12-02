@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-88192972078e265ff7d9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RAMA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-88192972078e265ff7d9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-88192972078e265ff7d9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RAMA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-88192972078e265ff7d9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ra'-ma (Rhama): the King James Version; Greek form of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RAMAH",
+        "target": "#isbe-f0ca975a9997519591a9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-88192972078e265ff7d9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (",
+      "text": "RAMAH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.2.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-88192972078e265ff7d9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mt 2:18"
+    }
+  ],
+  "source_article_sha256": "5f3c914486e9b16aad063a6f6d63151c2b97945b7eb9fec8ca14f9fb78935294",
+  "source_key": "RAMA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-38b9260a40b5577897e8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STONE-SQUARERS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38b9260a40b5577897e8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38b9260a40b5577897e8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STONE-SQUARERS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38b9260a40b5577897e8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ston'-skwar-erz: the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.5.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38b9260a40b5577897e8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; the Revised Version (British and American) \"the Gebalites\" (which see).",
+      "text": "1Ki 5:18"
+    }
+  ],
+  "source_article_sha256": "04c827bc7833fc472a0b3a0872544cf977f8a9683bda866cad06079e5adbc976",
+  "source_key": "STONE-SQUARERS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

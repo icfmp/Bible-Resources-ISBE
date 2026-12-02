@@ -1,0 +1,148 @@
+{
+  "article_id": "isbe-b507bb8ae817aa1c3f0b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EN-",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EN-"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(`ayin (compare Arabic `Ain)):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The Hebrew word for \"spring\" or \"fountain\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.16.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 16:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Nu 33:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ne 2:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.8.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (feminine plural)). It occurs in numerous compound words, as EN-GEDI, EN-HADDAH, EN-HAKKORE, EN-HAZOR, EN-RIMMON, EN-ROGEL, EN-",
+      "text": "Pr 8:28"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEMESH",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000009"
+      },
+      "ordinal": 8,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": " (which see). In the same way the word `Ain is a very common component of Arabic names of places throughout Palestine and Syria at the present day. Places with names compounded with \"En-\" were almost certainly located near a spring.",
+      "text": "SHEMESH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FOUNTAIN",
+        "target": "#isbe-dd1e56be5a780a6edc1e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FOUNTAIN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WELL",
+        "target": "#isbe-ae80518fd8a7562f93a3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b507bb8ae817aa1c3f0b-n000012"
+      },
+      "ordinal": 11,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WELL"
+    }
+  ],
+  "source_article_sha256": "5f97951db872fbcc378fbddee60dd40d6090b85e869d1574fdd4b9ac2fe227b0",
+  "source_key": "EN-",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

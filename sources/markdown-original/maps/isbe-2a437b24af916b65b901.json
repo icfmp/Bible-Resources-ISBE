@@ -1,0 +1,114 @@
+{
+  "article_id": "isbe-2a437b24af916b65b901",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STORE-CITIES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STORE-CITIES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "stor'-cit-iz (mickenoth): the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.1.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (of PITHOM and ",
+      "text": "Ex 1:11"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RAAMSES",
+        "target": "#isbe-14230ead7ad0fbab2df9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see)) for the King James Version \"treasure cities\" (compare ",
+      "text": "RAAMSES"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.9.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ki 9:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.8.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Ch 8:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.8.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.16.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a437b24af916b65b901-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.). Depots of provisions and magazines of arms.",
+      "text": "16:4"
+    }
+  ],
+  "source_article_sha256": "1e0788f79a894baa88bb4846424ff308dd7e63097aedde53f1f1eb1a65f7e1be",
+  "source_key": "STORE-CITIES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

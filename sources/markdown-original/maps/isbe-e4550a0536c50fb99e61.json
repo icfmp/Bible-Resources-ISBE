@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-e4550a0536c50fb99e61",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HATCHET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4550a0536c50fb99e61"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4550a0536c50fb99e61-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HATCHET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4550a0536c50fb99e61-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hach'-et (kashshil): "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.74.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4550a0536c50fb99e61-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American), \"hatchet,\" the King James Version \"axes.\"",
+      "text": "Ps 74:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4550a0536c50fb99e61-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AX",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4550a0536c50fb99e61-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "AX"
+    }
+  ],
+  "source_article_sha256": "1ddeb0bd0188503673c80ea031a5b5c0ea0476af36842a16daa5c54c4aaf4b57",
+  "source_key": "HATCHET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0a42bde2edc44bcb9f21",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JACIMUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a42bde2edc44bcb9f21"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a42bde2edc44bcb9f21-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JACIMUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a42bde2edc44bcb9f21-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ja'-si-mus (Ant., XII, ix, 3)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a42bde2edc44bcb9f21-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALCIMUS",
+        "target": "#isbe-bc7b4afabecc80a86040",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a42bde2edc44bcb9f21-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALCIMUS"
+    }
+  ],
+  "source_article_sha256": "aaaf0df02fc11fa14c8c23e7a35ec6fcfd13e38bb3e99a82e5d57d308af8f8a2",
+  "source_key": "JACIMUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

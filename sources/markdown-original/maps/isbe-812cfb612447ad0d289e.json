@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-812cfb612447ad0d289e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SADOC",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SADOC"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sa'-dok:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) (Latin Sadoch): An ancestor of Ezra (2 Esdras 1:1) = \"Zadok\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.7.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = \"Sadduk\" in 1 Esdras 8:2.",
+      "text": "Ezr 7:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) (Sadok): A descendant of Zerubbabel and ancestor of Jesus ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.1.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-812cfb612447ad0d289e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mt 1:14"
+    }
+  ],
+  "source_article_sha256": "13a7ab14360310d1a5e62b7ecfa383f408ab958de6cef2644ca953fd250575f3",
+  "source_key": "SADOC",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3098abc4b3edeca1cd34",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZAMBIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3098abc4b3edeca1cd34"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3098abc4b3edeca1cd34-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZAMBIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3098abc4b3edeca1cd34-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zam'-bis: the King James Version = the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZAMBRI",
+        "target": "#isbe-dea9b1c0c24bacaf3b7b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3098abc4b3edeca1cd34-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ZAMBRI"
+    }
+  ],
+  "source_article_sha256": "452c96aa4f3a64cdcccb131be62db2a84fc58cb86ad002e259f935714803f3c6",
+  "source_key": "ZAMBIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

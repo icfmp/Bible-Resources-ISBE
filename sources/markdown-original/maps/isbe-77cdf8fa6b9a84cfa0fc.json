@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-77cdf8fa6b9a84cfa0fc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABISHALOM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77cdf8fa6b9a84cfa0fc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77cdf8fa6b9a84cfa0fc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABISHALOM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77cdf8fa6b9a84cfa0fc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-bish'-a-lom: Variant of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABSALOM",
+        "target": "#isbe-5fdaf5529f833286fec7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77cdf8fa6b9a84cfa0fc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "ABSALOM"
+    }
+  ],
+  "source_article_sha256": "48a5ccc67e649321e0e49818685b858d8383a6c12bc881b0b69e6bbd40f802df",
+  "source_key": "ABISHALOM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

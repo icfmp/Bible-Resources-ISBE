@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-628b8122f209f80f4584",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DARIC",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DARIC"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dar'-ik (darkemon, and 'adharkon; dareikos): A Persian gold coin about a guinea or five dollars in value. The first form of the word occurs in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.29.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 29:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.69",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and ",
+      "text": "Ezr 2:69"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.70-Neh.7.72",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; the second in ",
+      "text": "Ne 7:70-72"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and is rendered, \"dram\" in the King James Version and \"daric\" in the Revised Version (British and American). In the passage in Chronicles, it must refer to a weight, since at the time of David there were no coins, but in the days of Ezra and Nehemiah the Persian darics were current. See ",
+      "text": "Ezr 8:27"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY",
+        "target": "#isbe-ed2fd4e0b79801387d76",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-628b8122f209f80f4584-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MONEY"
+    }
+  ],
+  "source_article_sha256": "25499ba0b879ff8d146243c4d276ace373df3d219a325cc6a23a50b4a20ebfb8",
+  "source_key": "DARIC",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

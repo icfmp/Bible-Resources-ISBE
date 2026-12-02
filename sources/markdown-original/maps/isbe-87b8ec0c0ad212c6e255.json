@@ -1,0 +1,103 @@
+{
+  "article_id": "isbe-87b8ec0c0ad212c6e255",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHANGER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHANGER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "chan'-jer (kollubistes, \"money-changer,\" and so rendered "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.21.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 21:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.11.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): A banker or other person who changes money at a fixed rate. Indignant at the profane traffic in the temple Jesus \"poured out the changers' money\" (",
+      "text": "Mr 11:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.2.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). So used only here. For fuller treatment see ",
+      "text": "Joh 2:15"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BANK",
+        "target": "#isbe-4aeb91b4800fa388c301",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BANK"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY-CHANGERS",
+        "target": "#isbe-97cd3906a44b67b125e9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87b8ec0c0ad212c6e255-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MONEY-CHANGERS"
+    }
+  ],
+  "source_article_sha256": "11fd9242364d298d05a7b7ddb2124cd93ab8df074c015877f7eb2285b50df3bc",
+  "source_key": "CHANGER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

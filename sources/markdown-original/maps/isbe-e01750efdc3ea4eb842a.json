@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e01750efdc3ea4eb842a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AREOPOLIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e01750efdc3ea4eb842a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e01750efdc3ea4eb842a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AREOPOLIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e01750efdc3ea4eb842a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ar-e-op'-o-lis. The Greek name of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AR",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e01750efdc3ea4eb842a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": " (which see).",
+      "text": "AR"
+    }
+  ],
+  "source_article_sha256": "2ce4a254289e8f70115b9d42b00cf3e19cdf70879946bcbbb7f15b4d999a3025",
+  "source_key": "AREOPOLIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

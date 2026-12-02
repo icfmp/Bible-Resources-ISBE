@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-00573947f7692495b420",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MINT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00573947f7692495b420"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00573947f7692495b420-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MINT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00573947f7692495b420-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mint (heduosmon): Mentioned ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00573947f7692495b420-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 23:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.11.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00573947f7692495b420-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") as one of the small things which were tithed. The cultivated variety (Mentha piperita), \"peppermint,\" was doubtless primarily intended, but the wild Mentha silvestris or horsemint, which flourishes all over the mountains of Palestine, is probably included.",
+      "text": "Lu 11:42"
+    }
+  ],
+  "source_article_sha256": "47846d9f46e61f42f61aa4af4c0c14938f4509580c5dca927247217f190ee6c2",
+  "source_key": "MINT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

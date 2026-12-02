@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-6d2f85ef7a6bff0caa37",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MONEY, LOVE OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MONEY, LOVE OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(philarguria, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Tim.6.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", literally, \"love of silver\"; compare corresponding \"lovers of money\" (",
+      "text": "1Ti 6:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.16.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 16:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Tim.3.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), equivalent to \"avarice\"): The vice that seeks to retain and hoard all that is acquired (Trench, Synonyms of the New Testament, xxiv); described as \"a root of all kinds of evil.\"",
+      "text": "2Ti 3:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COVETOUSNESS",
+        "target": "#isbe-4737dcf462d6875b4195",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d2f85ef7a6bff0caa37-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "COVETOUSNESS"
+    }
+  ],
+  "source_article_sha256": "a6e273ad55f7e289ce7fa803b72531c7757fdf06e8e69560115bb5abc1ee82c0",
+  "source_key": "MONEY, LOVE OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

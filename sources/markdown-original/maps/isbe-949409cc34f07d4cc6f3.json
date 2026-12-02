@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-949409cc34f07d4cc6f3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ROCK-BADGER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ROCK-BADGER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "r.-baj'-er: This term is found in the Revised Version margin for \"coney,\" shaphan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare ",
+      "text": "Le 11:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.14.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "De 14:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.104.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ps 104:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.30.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is a translation of klip das, the name given. by the Boers to the Cape hyrax or coney.",
+      "text": "Pr 30:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CONEY",
+        "target": "#isbe-ed76e6e7536a8d83535d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-949409cc34f07d4cc6f3-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CONEY"
+    }
+  ],
+  "source_article_sha256": "78a5c187954b8abb131965ca2210699922f7e71f8dec469d383f4e6e150cf985",
+  "source_key": "ROCK-BADGER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-aa92c19d91b5b13940e1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HIGGAION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa92c19d91b5b13940e1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa92c19d91b5b13940e1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HIGGAION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa92c19d91b5b13940e1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hi-ga'yon, hi-gi'-on (higgayon): The meaning of this word is uncertain. Two interpretations are possible; the one based on an allied Arabic root gives \"a deep vibrating sound,\" the other derived from the Greek versions of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.9.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa92c19d91b5b13940e1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where we read higgayon Celah, takes it to mean an instrumental interlude.",
+      "text": "Ps 9:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa92c19d91b5b13940e1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PSALMS",
+        "target": "#isbe-37b2a9b3098791cd8edd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa92c19d91b5b13940e1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PSALMS"
+    }
+  ],
+  "source_article_sha256": "77d86929d55b8910668ff2c54072b80484a6fd797470785d92dccd8b4245f743",
+  "source_key": "HIGGAION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

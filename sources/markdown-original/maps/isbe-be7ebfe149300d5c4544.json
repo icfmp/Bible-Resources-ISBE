@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-be7ebfe149300d5c4544",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARAM-REHOB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be7ebfe149300d5c4544"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be7ebfe149300d5c4544-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARAM-REHOB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be7ebfe149300d5c4544-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ram-re'-hob. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SYRIA",
+        "target": "#isbe-812473480a8bacdba584",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be7ebfe149300d5c4544-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SYRIA"
+    }
+  ],
+  "source_article_sha256": "465fe50ecf2def4c25424e2148b2227b83dc1728057590fee19f133cfc159c95",
+  "source_key": "ARAM-REHOB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

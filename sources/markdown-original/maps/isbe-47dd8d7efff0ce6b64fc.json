@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-47dd8d7efff0ce6b64fc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TARAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47dd8d7efff0ce6b64fc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47dd8d7efff0ce6b64fc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TARAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47dd8d7efff0ce6b64fc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ta'-ra, tar'-a ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47dd8d7efff0ce6b64fc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f the King James Version).",
+      "text": "Nu 33:27"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47dd8d7efff0ce6b64fc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TERAH",
+        "target": "#isbe-e57051fa4aa30c5e3bec",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-47dd8d7efff0ce6b64fc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TERAH"
+    }
+  ],
+  "source_article_sha256": "56f1e120d128c75412dbb2c0208b293d24e2bd3b1e825d333d1def7f638871b2",
+  "source_key": "TARAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

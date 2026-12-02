@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-0a2403da4f52a12c91ec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEW COMMANDMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2403da4f52a12c91ec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2403da4f52a12c91ec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEW COMMANDMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2403da4f52a12c91ec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BROTHERLY LOVE",
+        "target": "#isbe-3d5dd9920a42c79260dc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2403da4f52a12c91ec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BROTHERLY LOVE"
+    }
+  ],
+  "source_article_sha256": "d5934bc7e438b43a6007a15ecd2aea4aa82b5bf3fe5b79eedd59da525c0f1251",
+  "source_key": "NEW COMMANDMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

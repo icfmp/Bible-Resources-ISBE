@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-38ee0c09102a76e86a1e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BRAMBLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38ee0c09102a76e86a1e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38ee0c09102a76e86a1e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BRAMBLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38ee0c09102a76e86a1e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bram'-b'-l."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38ee0c09102a76e86a1e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:THORNS",
+        "target": "#isbe-89ab0fefd5106b74881c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-38ee0c09102a76e86a1e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "THORNS"
+    }
+  ],
+  "source_article_sha256": "58624728163b55df5007e0dae84a8786764e59eaa6a622d396ad92e85d8e4ee3",
+  "source_key": "BRAMBLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

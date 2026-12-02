@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-45db857e7b3060ddeb62",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BLESSING, CUP OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45db857e7b3060ddeb62"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45db857e7b3060ddeb62-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BLESSING, CUP OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45db857e7b3060ddeb62-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(to poterion tes eulogias, \"the consecrated cup,\" "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.10.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45db857e7b3060ddeb62-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): A technical term from the Jewish liturgy transferred to the Lord's Supper, and signifying the cup of wine upon which a blessing was pronounced. The suggestion that it carries with it a higher significance, as a cup that brings blessing, is not without force. The succeeding words, \"we bless,\" are equivalent to \"for which we give thanks.\" It was consecrated by thanksgiving and prayer.",
+      "text": "1Co 10:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45db857e7b3060ddeb62-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUP",
+        "target": "#isbe-d3acacd34e0ddd853b19",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45db857e7b3060ddeb62-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CUP"
+    }
+  ],
+  "source_article_sha256": "9ee8fc6379c147542bb98c8aa34e497fc847da76691db43521a9dd626afb85cb",
+  "source_key": "BLESSING, CUP OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

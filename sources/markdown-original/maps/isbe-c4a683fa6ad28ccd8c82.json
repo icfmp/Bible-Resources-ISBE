@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-c4a683fa6ad28ccd8c82",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EZEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c4a683fa6ad28ccd8c82"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c4a683fa6ad28ccd8c82-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EZEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c4a683fa6ad28ccd8c82-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-zel (ha-'azel; Septuagint para to ergab ekeino):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c4a683fa6ad28ccd8c82-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "As it stands, the narrative in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.20.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c4a683fa6ad28ccd8c82-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " records the tryst of Jonathan with David at the stone Ezel. The name occurs only here. There is general agreement that the text is corrupt, but there is no agreement as to how it should be restored. The Septuagint reads \"this mound\" (the Revised Version (British and American), margin), or \"yonder cairn\"; and in ",
+      "text": "1Sa 20:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.20.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c4a683fa6ad28ccd8c82-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " instead of \"out of a place toward the South\" it reads \"from beside the mound\" or \"cairn.\" Dr. Cheyne suggests \"yonder juniper tree\" (Encyclopaedia Biblica, under the word).",
+      "text": "1Sa 20:41"
+    }
+  ],
+  "source_article_sha256": "90a55534dd6442f8b266c8cb85e6d607b7071b485b8b5899a0bacc145ca48ad6",
+  "source_key": "EZEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

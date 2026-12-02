@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-94c84d6c137884834eb9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BALASAMUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-94c84d6c137884834eb9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-94c84d6c137884834eb9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BALASAMUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-94c84d6c137884834eb9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ba-las'-a-mus."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-94c84d6c137884834eb9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAALSAMUS",
+        "target": "#isbe-f78697a7a617d1f36475",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-94c84d6c137884834eb9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAALSAMUS"
+    }
+  ],
+  "source_article_sha256": "bf083783e1d330344b809aea5243a11a7d51e5d369871573b2b02c17c266de13",
+  "source_key": "BALASAMUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

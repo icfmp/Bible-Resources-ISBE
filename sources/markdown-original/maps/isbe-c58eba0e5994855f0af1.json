@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c58eba0e5994855f0af1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHOSAMAEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c58eba0e5994855f0af1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c58eba0e5994855f0af1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHOSAMAEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c58eba0e5994855f0af1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kos-a-me'-us (A, Simon Chosamaios; B, Chosamaos): Occurs in 1 Esdras 9:32 as the name of one of the sons of Annas. But in the parallel passage ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c58eba0e5994855f0af1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") the name is simply Shimeon followed by \"Benjamin, Malluch, Shemariah,\" which are omitted in 1 Esdras. The Septuagint of ",
+      "text": "Ezr 10:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c58eba0e5994855f0af1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " has Semeon, followed by the three omitted names. The difference may have arisen from a mistake of a copyist, or from the use of an imperfect MS.",
+      "text": "Ezr 10:31"
+    }
+  ],
+  "source_article_sha256": "fc8725d3bd62235b57d0c7e317b0240994fd822e44243cfe514817385d2de0d4",
+  "source_key": "CHOSAMAEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

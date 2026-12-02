@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-b7f701e3443a874ccda8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEETLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEETLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-t'-l (the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRICKET",
+        "target": "#isbe-b768d09d5eee32dbc287",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; chargol; See ",
+      "text": "CRICKET"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LOCUST",
+        "target": "#isbe-5dafb7cdec3d80f37913",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): This name occurs only in ",
+      "text": "LOCUST"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as one of four winged Jumping insects (sherets ha-`oph) which may be eaten. It certainly is not a beetle and is probably not a cricket. Probably all four are names of locusts, of which more than 30 species have been described from Syria and Palestine, and for which there are at least 8 Arabic names in use, though with little distinction of species. Closely allied to chargol are the Arabic charjalet, a troop of horses or a flight of locusts, from charjal, \"to gallop,\" and harjawan, \"a wingless locust.\"",
+      "text": "Le 11:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7f701e3443a874ccda8-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "2e1bf82fda3dde3af6f291835c6a61069949c1ac559ecdc582d9f34f809ce0cf",
+  "source_key": "BEETLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

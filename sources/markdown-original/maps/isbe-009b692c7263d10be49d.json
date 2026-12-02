@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-009b692c7263d10be49d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KARIATHIARIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-009b692c7263d10be49d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-009b692c7263d10be49d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KARIATHIARIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-009b692c7263d10be49d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ka-ri-ath-i-a'-ri-us (Kariathiarios; Codex Vaticanus reads Kartatheiareios; the King James Version, Kiriathiarim (1 Esdras 5:19))=Kiriath-jearim in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-009b692c7263d10be49d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 7:29"
+    }
+  ],
+  "source_article_sha256": "7bee5f5e235824e403509756d525be0b903dcd889890137911c21342cd13ffd2",
+  "source_key": "KARIATHIARIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-93730aa28e9754d8479d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HIRAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93730aa28e9754d8479d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93730aa28e9754d8479d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HIRAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93730aa28e9754d8479d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hi'-ra (chirah; Septuagint Eiras): A native of Adullam, and a \"friend\" of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.38.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93730aa28e9754d8479d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ge 38:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.38.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-93730aa28e9754d8479d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The Septuagint and the Vulgate (Jerome's Latin Bible, 390-405 A.D.) both describe him as Judah's \"shepherd.\"",
+      "text": "12"
+    }
+  ],
+  "source_article_sha256": "422a32ed5fe9c20dc4bcb76ad5b92ff769388e53f34eb38b31bbb75557af7e82",
+  "source_key": "HIRAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

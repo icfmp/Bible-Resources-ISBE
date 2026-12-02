@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-3c0f8536ea17360b911b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GEDEROTHAIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c0f8536ea17360b911b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c0f8536ea17360b911b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GEDEROTHAIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c0f8536ea17360b911b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ged-e-ro-tha'-im (gedherathayim, \"place of enclosures\"): Stands as the 15th in a list which professes to give only the names of 14 cities in the Judean Shephelah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c0f8536ea17360b911b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). the King James Version margin suggests that we might read \"or\" for \"and\" after Gederah, but this is impossible. Septuagint reads, \"and its cattle shelters.\" Probably, however, the name has arisen by dittography from the preceding ",
+      "text": "Jos 15:36"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GEDERAH",
+        "target": "#isbe-a21071a17d809c01b223",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c0f8536ea17360b911b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "GEDERAH"
+    }
+  ],
+  "source_article_sha256": "f2cbc2af5977946ee4f2eeab34bf003f4d5e91f2af705ca6426587bab5ea774c",
+  "source_key": "GEDEROTHAIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

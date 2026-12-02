@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-df37461b5ea26687725b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DALMANUTHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df37461b5ea26687725b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df37461b5ea26687725b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DALMANUTHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df37461b5ea26687725b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dal-ma-nu'-tha. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAGADAN",
+        "target": "#isbe-500d925a373ba7f4d1e9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df37461b5ea26687725b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Compare ",
+      "text": "MAGADAN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.8.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df37461b5ea26687725b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 8:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.15.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df37461b5ea26687725b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Mt 15:39"
+    }
+  ],
+  "source_article_sha256": "4648cd96943cef9cb9bed174291af7914f6278fccdef29869577a6c57f9915b7",
+  "source_key": "DALMANUTHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

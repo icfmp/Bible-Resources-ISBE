@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-4a8c83f5c093a86a1343",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PILL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a8c83f5c093a86a1343"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a8c83f5c093a86a1343-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PILL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a8c83f5c093a86a1343-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PEEL",
+        "target": "#isbe-f7318eb0777e8af607be",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a8c83f5c093a86a1343-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PEEL"
+    }
+  ],
+  "source_article_sha256": "10e9037a094521d221aebff600a9faad31b5e5dc781f31e9072dee8151ba99b8",
+  "source_key": "PILL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d3d420ab77ef15f36c21",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ESEBRIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3d420ab77ef15f36c21"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3d420ab77ef15f36c21-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ESEBRIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3d420ab77ef15f36c21-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "es-e-bri'-as, e-se'-bri-as."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3d420ab77ef15f36c21-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ESEREBIAS; SHEREBIAH",
+        "subtype": "compound_target_not_unique",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3d420ab77ef15f36c21-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "ESEREBIAS; SHEREBIAH"
+    }
+  ],
+  "source_article_sha256": "4f3a52715ba1503e48ab74de78ff16a014d1f19c0220a83055d8bc21cbb8f61b",
+  "source_key": "ESEBRIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

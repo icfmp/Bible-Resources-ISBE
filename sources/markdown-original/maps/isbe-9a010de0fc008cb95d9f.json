@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-9a010de0fc008cb95d9f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SENEH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a010de0fc008cb95d9f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a010de0fc008cb95d9f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SENEH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a010de0fc008cb95d9f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "se'-ne (ceneh; Senna): This was the name attaching to the southern of the two great cliffs between which ran the gorge of Michmash ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.14.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a010de0fc008cb95d9f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name means \"acacia,\" and may have been given to it from the thorn bushes growing upon it. Josephus (BJ, V, ii, 1) mentions the \"plain of thorns\" near Gabathsaul. We may hear an echo of the old name in that of Wady Suweinit, \"valley of the little thorn tree,\" the name by which the gorge is known today. The cliff must have stood on the right side of the wady; see ",
+      "text": "1Sa 14:4"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BOZEZ",
+        "target": "#isbe-4afe3843d49be8f4c010",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a010de0fc008cb95d9f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Conder gives an excellent description of the place in Tent Work in Palestine, II, 112-14.",
+      "text": "BOZEZ"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a010de0fc008cb95d9f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "W. Ewing"
+    }
+  ],
+  "source_article_sha256": "25228b5ba70a14c4ae243279d4ab76d382fec95aa46cfea300dc3d95fabaff2b",
+  "source_key": "SENEH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

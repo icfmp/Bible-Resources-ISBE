@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-2c55f070301f18772032",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANAMIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c55f070301f18772032"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c55f070301f18772032-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANAMIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c55f070301f18772032-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "an'-a-mim (`anamim): Descendants of Mizraim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c55f070301f18772032-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 10:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c55f070301f18772032-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "1Ch 1:11"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABLE OF NATIONS",
+        "target": "#isbe-5a5840b2f1ce8b71ea7e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c55f070301f18772032-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TABLE OF NATIONS"
+    }
+  ],
+  "source_article_sha256": "9348bc6d163cab9d099498c7868ef7b92cd0d8edbc1f15e7189f271389ab6026",
+  "source_key": "ANAMIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

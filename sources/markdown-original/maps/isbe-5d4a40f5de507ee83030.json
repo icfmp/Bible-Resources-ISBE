@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-5d4a40f5de507ee83030",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HERAKLES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d4a40f5de507ee83030"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d4a40f5de507ee83030-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HERAKLES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d4a40f5de507ee83030-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "her'-a-klez (Herakles)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d4a40f5de507ee83030-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HERCULES",
+        "target": "#isbe-72403e91a221369f6baa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d4a40f5de507ee83030-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HERCULES"
+    }
+  ],
+  "source_article_sha256": "5b51b850ab5f0968579a6bfe5eea2a0f8730d464dcf2228402d479db8948f47a",
+  "source_key": "HERAKLES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

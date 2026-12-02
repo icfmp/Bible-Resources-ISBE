@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-5b23bb46c8a3061550af",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PATHRUSIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b23bb46c8a3061550af"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b23bb46c8a3061550af-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PATHRUSIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b23bb46c8a3061550af-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "path-roo'-sim, path-ru'-sim (pathruci, \"an inhabitant of Pathros\"; Septuagint hoi Patrosonieim): The branch of the Egyptians who came from "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PATHROS",
+        "target": "#isbe-1dd0b28725ad64241f7f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b23bb46c8a3061550af-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). They are represented as begotten of Mizraim, \"Mizraim begat Zudim. .... and Pathrusim\" (",
+      "text": "PATHROS"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b23bb46c8a3061550af-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ",
+      "text": "Ge 10:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b23bb46c8a3061550af-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f).",
+      "text": "f; 1Ch 1:11"
+    }
+  ],
+  "source_article_sha256": "a71c52e3ed14d15aabb0bd410afe6c1aeda2a460b1f8887d234445a2d4d5b0c9",
+  "source_key": "PATHRUSIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-3a397e64d2950286c756",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ETHNARCH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a397e64d2950286c756"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a397e64d2950286c756-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ETHNARCH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a397e64d2950286c756-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "eth'-nark ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.11.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a397e64d2950286c756-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin).",
+      "text": "2Co 11:32"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a397e64d2950286c756-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOVERNOR",
+        "target": "#isbe-ebb3fb10139252d6c8bb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a397e64d2950286c756-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOVERNOR"
+    }
+  ],
+  "source_article_sha256": "d703dafe4ae60202e97f0f5173724ed9f099492810e2510095d0dea401c0e716",
+  "source_key": "ETHNARCH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

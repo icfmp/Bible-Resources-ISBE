@@ -1,0 +1,126 @@
+{
+  "article_id": "isbe-36f91c7b98084004d449",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "APOTHECARY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "APOTHECARY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-poth'-e-ka-ri: Found in English Versions of the Bible eight times in the Old Testament and Apocrypha for Hebrew word rendered more accurately \"perfumer\" by the Revised Version (British and American) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.30.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ex 30:25"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.30.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.37.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "37:29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.10.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; though inconsistently retained elsewhere (",
+      "text": "Ec 10:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.16.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the English Revised Version; ",
+      "text": "2Ch 16:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the English Revised Version (compare the margin); Sirach 38:8; 49:1). See ",
+      "text": "Ne 3:8"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PERFUMER",
+        "target": "#isbe-920469ba2b0492ae06ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36f91c7b98084004d449-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PERFUMER"
+    }
+  ],
+  "source_article_sha256": "b40996596057e3ac3ae15e03b1e8a40c5a194a3e557850f340b8ca108a6370cd",
+  "source_key": "APOTHECARY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

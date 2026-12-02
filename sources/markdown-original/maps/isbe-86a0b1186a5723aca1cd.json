@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-86a0b1186a5723aca1cd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AID",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-86a0b1186a5723aca1cd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-86a0b1186a5723aca1cd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AID"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-86a0b1186a5723aca1cd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ad (chazaq, \"to strengthen,\" \"to aid\"): A military term used only once in Old Testament in the King James Version ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.9.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-86a0b1186a5723aca1cd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") and displaced in the Revised Version (British and American) by the literal rendering, \"who strengthened his hands.\" The men of Shechem supported Abimelech in his fratricidal crime, with money, enabling him to hire men to murder his brethren. The fundamental idea in the word, as used in the Old Testament, is \"abounding strength.\"",
+      "text": "Jud 9:24"
+    }
+  ],
+  "source_article_sha256": "76ca2674c558a89ee1e0fdf7a65d700b11be2307d841c95351e6fe3f0218d7c3",
+  "source_key": "AID",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-5bdcaa39e299eca88b6d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOSEROTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOSEROTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mo-se'-roth, mo'-se-roth, -roth (moceroth, \"bonds\"): A desert camp of the Israelites between Hashmonah and Bene-jaakan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 33:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is probably the same as Moserah (",
+      "text": "31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.10.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), though in that passage the name follows Bene-jaakan. There Aaron died and was buried.",
+      "text": "De 10:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WANDERINGS OF ISRAEL",
+        "target": "#isbe-d4d840c0ffe6aad1cb87",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5bdcaa39e299eca88b6d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WANDERINGS OF ISRAEL"
+    }
+  ],
+  "source_article_sha256": "6a8b382f8ded887f7f1b3ea832c4823ae6830c5f8e7e372228b86b27972f430e",
+  "source_key": "MOSEROTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

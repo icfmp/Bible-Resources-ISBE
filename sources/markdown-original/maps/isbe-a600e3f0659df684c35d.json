@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a600e3f0659df684c35d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NAHALLAL; NAHALOL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a600e3f0659df684c35d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a600e3f0659df684c35d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NAHALLAL; NAHALOL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a600e3f0659df684c35d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "na-hal'-al, na'-ha-lol."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a600e3f0659df684c35d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NAHALAL",
+        "target": "#isbe-f82152107d9779fe27ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a600e3f0659df684c35d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NAHALAL"
+    }
+  ],
+  "source_article_sha256": "b38539d166dca08d8797aa628228bde6f20cced3514afe85876da31de837d60d",
+  "source_key": "NAHALLAL; NAHALOL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

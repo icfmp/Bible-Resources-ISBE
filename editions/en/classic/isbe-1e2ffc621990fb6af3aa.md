@@ -1,0 +1,10 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-1e2ffc621990fb6af3aa", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "0b06ab4f21fad0c78c7f6fed309362f16ba69fe8d1644f16db112a97f0111348", "source_key": "JAMES, PROTEVANGELIUM OF", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# JAMES, PROTEVANGELIUM OF
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+See ⟦ISBE:OPEN:3⟧APOCRYPHAL GOSPELS⟦ISBE:CLOSE:3⟧⟦ISBE:FIX:3:tail⟧
+<!-- ISBE-END:2 -->
+

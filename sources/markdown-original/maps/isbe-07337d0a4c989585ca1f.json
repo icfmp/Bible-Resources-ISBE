@@ -1,0 +1,73 @@
+{
+  "article_id": "isbe-07337d0a4c989585ca1f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENSUE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07337d0a4c989585ca1f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07337d0a4c989585ca1f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENSUE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07337d0a4c989585ca1f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "en-su':"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07337d0a4c989585ca1f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Synonymous with \"to pursue,\" \"ensue\" is found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Pet.3.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07337d0a4c989585ca1f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version as a translation of dioko, \"to follow after,\" \"to pursue.\"",
+      "text": "1Pe 3:11"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07337d0a4c989585ca1f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Also in  /APC Judith 9:5, \"such as ensued after\" (ta metepeita, \"the things that follow\")."
+    }
+  ],
+  "source_article_sha256": "30119170b3d4549569ac3022e790c9287176cbee3305983788b273d340ad47e5",
+  "source_key": "ENSUE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

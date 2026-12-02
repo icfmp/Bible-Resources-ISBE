@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-dc79e731d2fa68b99d2c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHUZAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHUZAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ku'-zas, chu'-zas (Chouzas; the King James Version Chuza): The steward of Herod Antipas. In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.8.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " we read that his wife Joanna, \"and Susanna, and many others,\" ministered to Christ and His disciples.",
+      "text": "Lu 8:3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOANNA",
+        "target": "#isbe-ad72e68ac67fc5117843",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "JOANNA"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.24.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc79e731d2fa68b99d2c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 24:10"
+    }
+  ],
+  "source_article_sha256": "1b0ffa7abcfc081ea1a4c8c50c345f2e6104b750d54f7a63606d855bcaace54c",
+  "source_key": "CHUZAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-1821729d50c02dd5fed6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISMAEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1821729d50c02dd5fed6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1821729d50c02dd5fed6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISMAEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1821729d50c02dd5fed6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "is'-ma-el."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1821729d50c02dd5fed6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISHMAEL",
+        "target": "#isbe-199b3a0dec96ae2657a0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1821729d50c02dd5fed6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ISHMAEL"
+    }
+  ],
+  "source_article_sha256": "6d9793efb8926392439e43698bfa4d1c823ba1f69f3d2ffb52ee1cf07ded3077",
+  "source_key": "ISMAEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

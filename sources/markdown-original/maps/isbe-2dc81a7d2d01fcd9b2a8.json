@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-2dc81a7d2d01fcd9b2a8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RAHEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2dc81a7d2d01fcd9b2a8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2dc81a7d2d01fcd9b2a8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RAHEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2dc81a7d2d01fcd9b2a8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ra'-hel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.31.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2dc81a7d2d01fcd9b2a8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version).",
+      "text": "Jer 31:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2dc81a7d2d01fcd9b2a8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RACHEL",
+        "target": "#isbe-f3a63ce4d539ee6ae0fa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2dc81a7d2d01fcd9b2a8-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RACHEL"
+    }
+  ],
+  "source_article_sha256": "1dc6280b88616abf26bb8ade1dafb022178bc3ac86cf2e84e02e19049f0b4a71",
+  "source_key": "RAHEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

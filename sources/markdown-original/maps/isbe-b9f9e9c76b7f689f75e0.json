@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-b9f9e9c76b7f689f75e0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DAN (3)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9f9e9c76b7f689f75e0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9f9e9c76b7f689f75e0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DAN (3)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9f9e9c76b7f689f75e0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.27.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9f9e9c76b7f689f75e0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version). See ",
+      "text": "Eze 27:19"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:VEDAN",
+        "target": "#isbe-bbb8325613d78347d4d4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9f9e9c76b7f689f75e0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "VEDAN"
+    }
+  ],
+  "source_article_sha256": "6b7003d0a6cdda05f6ea00451083415e8b3f66f8ec9fb8e9b98df44a323a110b",
+  "source_key": "DAN (3)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

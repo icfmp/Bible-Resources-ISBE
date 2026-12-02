@@ -1,0 +1,74 @@
+{
+  "article_id": "isbe-4c06e2295203e35b85bf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EANES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c06e2295203e35b85bf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c06e2295203e35b85bf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EANES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c06e2295203e35b85bf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-a-nez (/APC 1Es 9:21):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c06e2295203e35b85bf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "the Revised Version (British and American)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c06e2295203e35b85bf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": null
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MANES",
+        "target": "#isbe-8885d021095725c7619c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c06e2295203e35b85bf-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), the Revised Version, margin \"Harim.\"",
+      "text": "MANES"
+    }
+  ],
+  "source_article_sha256": "d0c6a337a0b539716ab1ab43ef60d338894e3d7c6ddf6760c23b88a1b4747b14",
+  "source_key": "EANES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

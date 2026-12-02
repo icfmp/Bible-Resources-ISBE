@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-efcaa19509e8afdc3f2f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TOLBANES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-efcaa19509e8afdc3f2f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-efcaa19509e8afdc3f2f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TOLBANES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-efcaa19509e8afdc3f2f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "tol'-ba-nez, tol-ba'-nez (Tolbanes): One of the porters who had taken foreign wives (1 Esdras 9:25) = \"Telem\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-efcaa19509e8afdc3f2f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; perhaps identical with the porter Talmon (",
+      "text": "Ezr 10:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.12.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-efcaa19509e8afdc3f2f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 12:25"
+    }
+  ],
+  "source_article_sha256": "3c215a54fa33e1b4bf469ddeea3eff55fb22f16029a0cb97c94bcd6608445271",
+  "source_key": "TOLBANES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

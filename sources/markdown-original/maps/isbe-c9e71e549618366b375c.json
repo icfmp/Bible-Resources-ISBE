@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-c9e71e549618366b375c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EBRONAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EBRONAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-bro'-na:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "In the King James Version ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 33:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")",
+      "text": "35"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "for "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABRONAH",
+        "target": "#isbe-ec42cf10e612b3e5f228",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9e71e549618366b375c-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "ABRONAH"
+    }
+  ],
+  "source_article_sha256": "5b36e3da41611e76521566f4fe35dec42f1c078b1b7d4ae6ed2b8f87caa402bb",
+  "source_key": "EBRONAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

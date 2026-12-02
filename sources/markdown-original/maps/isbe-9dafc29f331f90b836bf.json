@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-9dafc29f331f90b836bf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHIPMASTER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9dafc29f331f90b836bf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9dafc29f331f90b836bf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHIPMASTER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9dafc29f331f90b836bf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ship'-mas-ter."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9dafc29f331f90b836bf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHIPS AND BOATS",
+        "target": "#isbe-a0e9ee48e71703a735c6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9dafc29f331f90b836bf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SHIPS AND BOATS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHOENIX",
+        "target": "#isbe-517a877c6718e65c6b43",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9dafc29f331f90b836bf-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PHOENIX"
+    }
+  ],
+  "source_article_sha256": "3586f51f615d1d27821bc88990de33ce305930ae1c29ec47d0a93d5cb61f116f",
+  "source_key": "SHIPMASTER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

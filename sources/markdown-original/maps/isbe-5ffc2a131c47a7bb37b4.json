@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-5ffc2a131c47a7bb37b4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASAEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5ffc2a131c47a7bb37b4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5ffc2a131c47a7bb37b4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASAEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5ffc2a131c47a7bb37b4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-sa-el, as'-a-el. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASIEL",
+        "target": "#isbe-8a2bca360df7f30b57b4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5ffc2a131c47a7bb37b4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Apocrypha).",
+      "text": "ASIEL"
+    }
+  ],
+  "source_article_sha256": "2ab856300d94e633dd869e4e63ffc9838c18d58e4608f3279e603f78ab2073eb",
+  "source_key": "ASAEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

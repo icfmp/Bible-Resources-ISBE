@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-258d160d3402b1f25db6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LINEAGE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-258d160d3402b1f25db6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-258d160d3402b1f25db6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LINEAGE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-258d160d3402b1f25db6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "lin'-e-aj (patria): Found only once in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.2.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-258d160d3402b1f25db6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version, the Revised Version (British and American) \"family\"), and signifying the line of paternal family descent. A word pregnant in meaning among the Jews, who kept all family records with religious care, as may be seen from the long genealogical records found everywhere in the Old Testament.",
+      "text": "Lu 2:4"
+    }
+  ],
+  "source_article_sha256": "e936c8f45ec249cd5f15699449abc6bc6c5f2a94f6cde268bb5db77a630b78a6",
+  "source_key": "LINEAGE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,18 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-a04f8ea3f2824b082cad", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "2d277d88b1b493cbfa29b02720f161815e59585ec24a4213436afa6cb4bdefa9", "source_key": "JECONIAS", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# JECONIAS
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+jek-o-ni-as (Iechonias):
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+(1) One of the chiliarchs who made great gifts of sheep and calves at the Passover of Josiah (1 Esdras 1:9); called "Conaniah" in ⟦ISBE:KEEP:4:2Ch 35:9⟧⟦ISBE:FIX:4:tail⟧
+<!-- ISBE-END:3 -->
+
+<!-- ISBE-BLOCK:5 -->
+(2) One reading makes Jeconias (not Joachaz) son of Josiah in 1 Esdras 1:34 margin.
+<!-- ISBE-END:5 -->
+

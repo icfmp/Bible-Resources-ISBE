@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-f2931d8a43ce7bac8a0c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PESTLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PESTLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pes'-'l (`eli): A rounded implement of wood or stone used for pounding, bruising, or powdering materials in a mortar. Used only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.27.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The assonance of CS:GreekIT+loimosIT-/CS and CS:GreekIT+limosIT-/CS in these passages (CS:GreekIT+loimosIT-/CS is omitted in the Revised Version (British and American) passage for Mt) occurs in several classical passages, e.g. Herodotus vii.171. The pestilence is said to walk in darkness (",
+      "text": "Pr 27:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.91.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") on account of its sudden onset out of obscurity not associated with any apparent cause.",
+      "text": "Ps 91:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MORTAR",
+        "target": "#isbe-5d1d45867b09bf36a8ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2931d8a43ce7bac8a0c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MORTAR"
+    }
+  ],
+  "source_article_sha256": "55649a1295794569e06fdc08e10c6535b246e465a6df9d925d4f3593686eee77",
+  "source_key": "PESTLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

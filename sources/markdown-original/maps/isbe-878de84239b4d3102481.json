@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-878de84239b4d3102481",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OCCURRENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-878de84239b4d3102481"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-878de84239b4d3102481-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OCCURRENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-878de84239b4d3102481-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-kur'-ent (King James Versions, the English Revised Version, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.5.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-878de84239b4d3102481-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): An obsolete form of \"occurrence\" (so the American Standard Revised Version).",
+      "text": "1Ki 5:4"
+    }
+  ],
+  "source_article_sha256": "d06097ec518860c6ba6533134c877d5e88bcdba407e5364316c5b193e0b41d06",
+  "source_key": "OCCURRENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

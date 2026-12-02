@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-f885ad2764d51d99e9d8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMINADAB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f885ad2764d51d99e9d8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f885ad2764d51d99e9d8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMINADAB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f885ad2764d51d99e9d8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-min'-a-dab (Aminadab): the King James Version: Greek form of Amminadab (which see). Thus the Revised Version (British and American) ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.1.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f885ad2764d51d99e9d8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 1:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f885ad2764d51d99e9d8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:33"
+    }
+  ],
+  "source_article_sha256": "97dcae92ea576320ef62719255c3f48e0d5ec5a0e40438f26ff16f531f555431",
+  "source_key": "AMINADAB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

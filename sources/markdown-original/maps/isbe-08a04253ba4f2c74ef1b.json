@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-08a04253ba4f2c74ef1b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WAY, LITTLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08a04253ba4f2c74ef1b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08a04253ba4f2c74ef1b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WAY, LITTLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08a04253ba4f2c74ef1b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(kibhrah, \"length,\" \"a measure\"): A technical measure of distance in the Hebrew; but it must be considered undefined ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.35.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08a04253ba4f2c74ef1b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 35:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.48.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08a04253ba4f2c74ef1b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, the English Revised Version \"some way,\" the American Standard Revised Version \"some distance\"; 2Ki 5:19, the English Revised Version \"some way,\" the American Revised Version margin \"some distance\"). The Hebrew term kibhrah is also found in Phoenician inscriptions as a measure of distance.",
+      "text": "48:7"
+    }
+  ],
+  "source_article_sha256": "090ffdd78e5306db364e85469d7833bcdb6c0c18de6cf21fc8bb8a46ba0b1101",
+  "source_key": "WAY, LITTLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

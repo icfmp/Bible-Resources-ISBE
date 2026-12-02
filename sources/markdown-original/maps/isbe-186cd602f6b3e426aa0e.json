@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-186cd602f6b3e426aa0e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEDAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-186cd602f6b3e426aa0e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-186cd602f6b3e426aa0e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEDAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-186cd602f6b3e426aa0e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "me'-dan (medhan, \"strife\"): One of the sons of Abraham by Keturah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.25.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-186cd602f6b3e426aa0e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 25:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-186cd602f6b3e426aa0e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The tribe and its place remain unidentified, and the conjecture that the name may be connected with the Midianites is unlikely from the fact that in the list of the sons of Abraham and Keturah Midian is mentioned alongside of Medan.",
+      "text": "1Ch 1:32"
+    }
+  ],
+  "source_article_sha256": "7234b73a7527c1cf799edce71d0307ecb8835e43f786dbd409897cd5e85dba95",
+  "source_key": "MEDAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

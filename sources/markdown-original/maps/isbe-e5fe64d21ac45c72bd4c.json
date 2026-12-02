@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e5fe64d21ac45c72bd4c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KOA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5fe64d21ac45c72bd4c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5fe64d21ac45c72bd4c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KOA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5fe64d21ac45c72bd4c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ko'-a (qoa`): A people named with Pekod and Shoa as enemies of Jerusalem ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.23.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5fe64d21ac45c72bd4c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Their location was probably Northeast of Babylonia.",
+      "text": "Eze 23:23"
+    }
+  ],
+  "source_article_sha256": "459120c84b49c53bcd1a2d2c794210b0f5179468538d5302e942acc043b02bb3",
+  "source_key": "KOA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

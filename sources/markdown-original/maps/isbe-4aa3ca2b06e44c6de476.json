@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4aa3ca2b06e44c6de476",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEATING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4aa3ca2b06e44c6de476"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4aa3ca2b06e44c6de476-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEATING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4aa3ca2b06e44c6de476-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bet'-ing."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4aa3ca2b06e44c6de476-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PUNISHMENTS",
+        "target": "#isbe-e43219a96b52c29bd9b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4aa3ca2b06e44c6de476-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PUNISHMENTS"
+    }
+  ],
+  "source_article_sha256": "34d9dfbc71de1b6c2cf6a851f8625e4adce277c18ee02217e0c93935b3a7b8b5",
+  "source_key": "BEATING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

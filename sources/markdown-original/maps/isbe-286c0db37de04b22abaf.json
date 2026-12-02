@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-286c0db37de04b22abaf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CONSUMPTION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-286c0db37de04b22abaf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-286c0db37de04b22abaf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CONSUMPTION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-286c0db37de04b22abaf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kon-sump'-shun (shachepheth, \"wasting away\"): One of the punishments which was to follow neglect or breach of the law. It may mean pulmonary consumption, which occurs frequently in Palestine; but from its association with fever in the texts, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.26.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-286c0db37de04b22abaf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Le 26:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.28.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-286c0db37de04b22abaf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", it is more likely to be the much more common condition of wasting and emaciation from prolonged or often recurring attacks of malarial fever.",
+      "text": "De 28:22"
+    }
+  ],
+  "source_article_sha256": "b887f5dc9df8f181a6901200adf06c8676eee8c441447a13f08a634a6a96cfd0",
+  "source_key": "CONSUMPTION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

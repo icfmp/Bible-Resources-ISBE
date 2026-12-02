@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-95bd8cf4edaffbd5f0ae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JAASAI; JAASAU",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95bd8cf4edaffbd5f0ae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95bd8cf4edaffbd5f0ae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JAASAI; JAASAU"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95bd8cf4edaffbd5f0ae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ja'-a-si, ja'-a-so."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95bd8cf4edaffbd5f0ae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JAASU",
+        "target": "#isbe-7de16682aebd5575d60f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95bd8cf4edaffbd5f0ae-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JAASU"
+    }
+  ],
+  "source_article_sha256": "ea139a4a93e47ab3d992aa9fc15d0d3c2502c2ad86036328dac24f01a8fb89f3",
+  "source_key": "JAASAI; JAASAU",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

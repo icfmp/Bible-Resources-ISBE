@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-11c80e161e08fdf00b12",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WHITEWASH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WHITEWASH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hwit'wosh: the American Revised Version margin gives \"whitewash\" for \"untempered mortar\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.13.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and 22:28. `Her prophets have daubed for them,' i.e. seconded them, \"with whitewash,\" thus giving \"a slight wall\" (13:10 margin) a specious appearance of strength.",
+      "text": "Eze 13:10"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MORTAR",
+        "target": "#isbe-5d1d45867b09bf36a8ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MORTAR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UNTEMPERED",
+        "target": "#isbe-075a90c071af47982f5e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-11c80e161e08fdf00b12-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UNTEMPERED"
+    }
+  ],
+  "source_article_sha256": "ed92374518f9ec6223b6c54b4c4ed0a7702211dc6a8d540e7d6f0a296b4e8bd0",
+  "source_key": "WHITEWASH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

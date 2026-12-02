@@ -1,0 +1,109 @@
+{
+  "article_id": "isbe-0dd2928a642c81b0e1d4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WEASEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WEASEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Choledh is found only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it stands first in the list of eight unclean \"creeping things that creep upon the earth.\" the King James Version and the Revised Version (British and American) agree in rendering choledh by \"weasel,\" and the Septuagint has gale, \"weasel\" or \"marten.\" According to Gesenius, the Vulgate, Targum, and Talmud support the same rendering. In spite of this array of authorities, it is worth while to consider the claims of the mole-rat, Spalax typhlus, Arabic khuld. This is a very common rodent, similar in appearance and habits to the mole, which does not exist in Palestine. The fact that it burrows may be considered against it, in view of the words, \"that creepeth upon the earth.\" The term \"creeping thing\" is, however, very applicable to it, and the objection seems like a quibble, especially in view of the fact that there is no category of subterranean animals. See ",
+      "text": "Le 11:29"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MOLE",
+        "target": "#isbe-9455f6681430a1d135ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MOLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) The weasel, Mustela vulgaris, has a wide range in Asia, Europe, and North America. It is from 8 to 10 inches long, including the short tail. It is brown above and white below. In the northern part of its range, its whole fur, except the tail, is white in winter. It is active and fearless, and preys upon all sorts of small mammals, birds and insects."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LIZARD",
+        "target": "#isbe-4e00905abf490a7a405c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LIZARD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0dd2928a642c81b0e1d4-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "bf6ec0458008ba80bf5215e7748aa7ce4c087a00c08bcc4e481b1b3c47ece95c",
+  "source_key": "WEASEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

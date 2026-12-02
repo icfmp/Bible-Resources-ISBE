@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-316029d3e994003fc865",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ONIARES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-316029d3e994003fc865"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-316029d3e994003fc865-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ONIARES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-316029d3e994003fc865-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-ni'-a-rez, o-ni-a'-rez: 1 Macc 12:19 the King James Version equals the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARIUS",
+        "target": "#isbe-80e2f8e1c05019fe35ba",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-316029d3e994003fc865-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ARIUS"
+    }
+  ],
+  "source_article_sha256": "8c97e283464199714407c88ae316a7680c85af343b91c2fa278b35a5deadfb52",
+  "source_key": "ONIARES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-b9283aaf3a03de53d487",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPHAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9283aaf3a03de53d487"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9283aaf3a03de53d487-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPHAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9283aaf3a03de53d487-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-fi, e'-fa-i (`ephay, in Qere, `ophai, in Kethibh; Iophe, Ophe, \"gloomy,\" \"obscuring,\" in the Septuagint, Septuagint):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9283aaf3a03de53d487-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "\"The Netophathite,\" whose sons were numbered among \"the captains of the forces\" left in Judah after the carrying away to Babylon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.40.1-Jer.40.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9283aaf3a03de53d487-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ",
+      "text": "Jer 40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.47.1-Jer.47.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9283aaf3a03de53d487-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). His sons assembled at Mizpah with Gedaliah, governor of the scattered Jews, and with him were slain by Ishmael, the son of Nethaniah (Jet 41:3).",
+      "text": "Jer 47"
+    }
+  ],
+  "source_article_sha256": "9311f4de29a7a23506ab8149fe4d3cdb1b15cec10412a13287a97ad6f98845e3",
+  "source_key": "EPHAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

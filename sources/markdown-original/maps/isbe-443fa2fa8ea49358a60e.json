@@ -1,0 +1,97 @@
+{
+  "article_id": "isbe-443fa2fa8ea49358a60e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HORI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HORI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ho'-ri (chori, \"cave-dweller\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A Horite descendant of Esau ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 36:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 1:39"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A Simonite, father of Shaphat, one of the twelve spies ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-443fa2fa8ea49358a60e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 13:5"
+    }
+  ],
+  "source_article_sha256": "92c846122fde27bbb5ffb83d2c6d9451f6f94e8517a2dfac9e8d8819373e369e",
+  "source_key": "HORI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

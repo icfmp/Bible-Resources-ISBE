@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-4ad82c996facf11eef6a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADVERTISE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ad82c996facf11eef6a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ad82c996facf11eef6a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADVERTISE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ad82c996facf11eef6a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ad'-ver-tiz: This word is found twice in the Old Testament: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.24.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ad82c996facf11eef6a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (from Hebrew, ya`ats, \"to advise\") Balsam advises Balak of the future of Israel and its influence upon his kingdom (\"I will advertise thee\"). In the King James Version ",
+      "text": "Nu 24:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ruth.4.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ad82c996facf11eef6a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (from galah 'ozen, \"to uncover the ear,\" \"to reveal\") Boaz in speaking to the nearer kinsman of Ruth: \"I thought to advertise thee\" (the Revised Version, margin \"uncover thine ear\").",
+      "text": "Ru 4:4"
+    }
+  ],
+  "source_article_sha256": "db5758b61e7b1b093e5d61e0459b605771aa758269c1ec770ff83a68fc3030a8",
+  "source_key": "ADVERTISE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

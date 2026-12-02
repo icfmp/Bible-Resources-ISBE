@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d5302d9dcddf6a11946c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EL ELYON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d5302d9dcddf6a11946c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d5302d9dcddf6a11946c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EL ELYON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d5302d9dcddf6a11946c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el e-li'-on."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d5302d9dcddf6a11946c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOD, NAMES OF",
+        "target": "#isbe-034f8be0155dd1f7907b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d5302d9dcddf6a11946c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOD, NAMES OF"
+    }
+  ],
+  "source_article_sha256": "9491f1aba5bfc92dc2b172dc9be9494886f68c943dc8d223445a25941d4cd2f7",
+  "source_key": "EL ELYON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

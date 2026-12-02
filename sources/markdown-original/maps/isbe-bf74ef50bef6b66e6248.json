@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-bf74ef50bef6b66e6248",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SIN OFFERING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bf74ef50bef6b66e6248"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bf74ef50bef6b66e6248-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SIN OFFERING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bf74ef50bef6b66e6248-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SACRIFICE",
+        "target": "#isbe-fbdca113614fa1eea5a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bf74ef50bef6b66e6248-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SACRIFICE"
+    }
+  ],
+  "source_article_sha256": "e5096facad4a095bff971383ab932eda2120b7200be4cc7aeb8a6bf34119dac3",
+  "source_key": "SIN OFFERING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

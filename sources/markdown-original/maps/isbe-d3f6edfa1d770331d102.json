@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-d3f6edfa1d770331d102",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WINTER-HOUSE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3f6edfa1d770331d102"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3f6edfa1d770331d102-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WINTER-HOUSE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3f6edfa1d770331d102-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(beth ha-choreph ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.36.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3f6edfa1d770331d102-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jer 36:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.3.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3f6edfa1d770331d102-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): See under SUMMER-HOUSE. The \"winter-house\" in Jeremiah is that of King Jehoiakim; mention is made of the fire burning in the brazier.",
+      "text": "Am 3:15"
+    }
+  ],
+  "source_article_sha256": "b3a3dd5b906ee7e5470ffaa0494fa8b7cebda2fa0ab50bc88f507aa17279bd9c",
+  "source_key": "WINTER-HOUSE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

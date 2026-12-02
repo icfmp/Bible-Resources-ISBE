@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-cbb765b2a6ce495353ca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BASCAMA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbb765b2a6ce495353ca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbb765b2a6ce495353ca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BASCAMA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbb765b2a6ce495353ca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bas'-ka-ma (Baskama (1 Macc 13:23)): A town located in the country of Gilead, where Tryphon slew Jonathan, the son of Absalom. Compare "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JONATHAN",
+        "target": "#isbe-c882fd8690e7d23c79c5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cbb765b2a6ce495353ca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Apocrypha).",
+      "text": "JONATHAN"
+    }
+  ],
+  "source_article_sha256": "e5fe66a13dcbaa0c98870b016d1182dc4ccd29a18513f5f78de1fd5a5d6b5604",
+  "source_key": "BASCAMA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

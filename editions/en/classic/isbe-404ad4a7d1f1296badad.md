@@ -1,0 +1,18 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-404ad4a7d1f1296badad", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "d7ab210e3c35b8110f36210a0c578a58fa5f7ca9dff03fde710682ee06306f89", "source_key": "ISSUE (OF BLOOD)", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# ISSUE (OF BLOOD)
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+(zobh, zubh; rhusis, haimorrhoos): When used as a description of a bodily affection the word signifies:
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+(1) A discharge, the consequence of uncleanness and sin (⟦ISBE:KEEP:4:Le 15:2 ff;⟧⟦ISBE:KEEP:5:Nu 5:2⟧). As such it was one of the judgments which were to afflict the family of Joab (⟦ISBE:KEEP:6:2Sa 3:29⟧⟦ISBE:FIX:6:tail⟧
+<!-- ISBE-END:3 -->
+
+<!-- ISBE-BLOCK:7 -->
+(2) a hemorrhage, either natural (⟦ISBE:KEEP:8:Le 12:7⟧, where the word used is maqor, literally, a "fountain"), or the consequence of disease (⟦ISBE:KEEP:9:Mt 9:20⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:Mr 5:25⟧⟦ISBE:FIX:10:tail⟧⟦ISBE:KEEP:11:Lu 8:43⟧⟦ISBE:FIX:11:tail⟧
+<!-- ISBE-END:7 -->
+

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-45174a44072462fa8b89",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LEVIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45174a44072462fa8b89"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45174a44072462fa8b89-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LEVIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45174a44072462fa8b89-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "le'-vis (Leuis): 1 Esdras 9:14, properly the Levite of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-45174a44072462fa8b89-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; \"Shabbethai the Levite\" for \"Levis and Sabbateus.\"",
+      "text": "Ezr 10:15"
+    }
+  ],
+  "source_article_sha256": "0c0ea82aafe89bd5cbff0e78f6b6f5d3b8788e90d19aef2aea3082e005327a5e",
+  "source_key": "LEVIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

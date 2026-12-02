@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-e76ad768d16a28719f2d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WINEBIBBER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e76ad768d16a28719f2d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e76ad768d16a28719f2d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WINEBIBBER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e76ad768d16a28719f2d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "win'-bib-er: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.23.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e76ad768d16a28719f2d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", cobhe yauin; in ",
+      "text": "Pr 23:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.11.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e76ad768d16a28719f2d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = ",
+      "text": "Mt 11:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.7.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e76ad768d16a28719f2d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", oinopotes, of habitual wine-drinkers. The accusation was falsely brought against Jesus of being \"a gluttonous man and a winebibber,\" because, unlike John, He ate and drank with others.",
+      "text": "Lu 7:34"
+    }
+  ],
+  "source_article_sha256": "d38abf4ee508fe0a57b5322b616f55f3f2f5e6d349b1eb00c4b8298e3223d72f",
+  "source_key": "WINEBIBBER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

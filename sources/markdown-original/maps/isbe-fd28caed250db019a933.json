@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-fd28caed250db019a933",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RETALIATION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RETALIATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "re-tal-i-a'-shun, re-."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LAW IN THE NEW TESTAMENT",
+        "target": "#isbe-e037836378f607db448d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LAW IN THE NEW TESTAMENT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PUNISHMENTS",
+        "target": "#isbe-e43219a96b52c29bd9b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "PUNISHMENTS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RETRIBUTION",
+        "target": "#isbe-2c3602099cd86f35b483",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd28caed250db019a933-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RETRIBUTION"
+    }
+  ],
+  "source_article_sha256": "5ddd3e8859c3f8f9cc3bfa0c5ee2f0a9b0b998171307498ea2dbb99204cc890d",
+  "source_key": "RETALIATION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

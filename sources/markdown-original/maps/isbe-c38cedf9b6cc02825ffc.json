@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-c38cedf9b6cc02825ffc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MERCHANT; MERCHANTMAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MERCHANT; MERCHANTMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mur'-chant, mur'-chant-man."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COMMERCE",
+        "target": "#isbe-f0a6b382019ace966699",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COMMERCE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MERCHANDISE",
+        "target": "#isbe-5debe755e4dadf1891d7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MERCHANDISE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TRADE",
+        "target": "#isbe-458a9333bc946a0bfaef",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c38cedf9b6cc02825ffc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TRADE"
+    }
+  ],
+  "source_article_sha256": "fd3e260d38e2b48d6a15b3597479a0e39bdd6c2f721534f7f6851f1c50fba085",
+  "source_key": "MERCHANT; MERCHANTMAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

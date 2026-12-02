@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-451361ba4bebf5be0fa3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAGNIFICAT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-451361ba4bebf5be0fa3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-451361ba4bebf5be0fa3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAGNIFICAT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-451361ba4bebf5be0fa3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mag-nif'-i-kat: The name given to the hymn of Mary in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.46-Luke.1.55",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-451361ba4bebf5be0fa3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", commencing \"My soul doth magnify the Lord.\" Three old Latin manuscripts substitute the name \"Elisabeth\" for \"Mary\" in 1:46, but against this is the authority of all Greek manuscripts and other Latin versions. The hymn, modeled in part on that of Hannah in ",
+      "text": "Lu 1:46-55"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.2.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-451361ba4bebf5be0fa3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff, is peculiarly suitable to the circumstances of Mary, and plainly could not have been composed after the actual appearance and resurrection of Christ. Its early date is thus manifest.",
+      "text": "1Sa 2:1"
+    }
+  ],
+  "source_article_sha256": "a6637b45e9bd1455816c700674a8929af53eb11c636d0ffbb99913fb39f81a77",
+  "source_key": "MAGNIFICAT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-b9b5b5d0625c22ec01ec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DAGGER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9b5b5d0625c22ec01ec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9b5b5d0625c22ec01ec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DAGGER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9b5b5d0625c22ec01ec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "dag'-er."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9b5b5d0625c22ec01ec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMOR, ARMS",
+        "target": "#isbe-b38dd2a60d9d538b7677",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b9b5b5d0625c22ec01ec-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ARMOR, ARMS"
+    }
+  ],
+  "source_article_sha256": "a8abaa3dfdec56fa275d6de95247670edb2d9a336aadd17470b0716794fac96d",
+  "source_key": "DAGGER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

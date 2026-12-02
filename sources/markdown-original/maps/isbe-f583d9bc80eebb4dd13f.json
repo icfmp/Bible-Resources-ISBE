@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-f583d9bc80eebb4dd13f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COUSIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COUSIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kuz'-'-n (anepsios): Only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.4.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where Mark is said to be \"cousin\" (Revised Version) to Barnabas, and not as in the King James Version, \"sister's son.\" The renderings \"cousin\" of the King James Version for suggenes, in ",
+      "text": "Col 4:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Lu 1:36"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.58",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " were probably understood at the time of the translation, in the wider, and not in the more restricted, sense of the term, now almost universally prevalent. In view of this the renderings \"kinswoman,\" \"kinsfolk\" in the Revised Version (British and American) are preferable. As a title of honor and dignity, it occurs in 1 Esdras 4:42, etc.",
+      "text": "58"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KINSMAN",
+        "target": "#isbe-aa242bb6e55e6ee059ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f583d9bc80eebb4dd13f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "KINSMAN"
+    }
+  ],
+  "source_article_sha256": "9e9b2383ae45a578720687ea7162f6e6afde08889838b51442be2fbadc80939b",
+  "source_key": "COUSIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

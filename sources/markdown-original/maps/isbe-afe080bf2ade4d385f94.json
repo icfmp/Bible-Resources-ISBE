@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-afe080bf2ade4d385f94",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ITHAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afe080bf2ade4d385f94"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afe080bf2ade4d385f94-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ITHAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afe080bf2ade4d385f94-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ith'-a-i."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afe080bf2ade4d385f94-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ITTAI",
+        "target": "#isbe-c5ff80e118f75e1f90e6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afe080bf2ade4d385f94-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ITTAI"
+    }
+  ],
+  "source_article_sha256": "711af094eb36bc8b4d5421c7e416e74c0c9b33847f86d8e03a4ccdbba5fcc810",
+  "source_key": "ITHAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

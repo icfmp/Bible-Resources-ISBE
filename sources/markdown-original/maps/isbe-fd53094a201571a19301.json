@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-fd53094a201571a19301",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BARTHOLOMEW, GOSPEL OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd53094a201571a19301"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd53094a201571a19301-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BARTHOLOMEW, GOSPEL OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd53094a201571a19301-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCRYPHAL GOSPELS",
+        "target": "#isbe-b1a72dff729f690f524b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd53094a201571a19301-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "APOCRYPHAL GOSPELS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BARTHOLOMEW",
+        "target": "#isbe-b2a599d6dc602ad6fbe7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd53094a201571a19301-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BARTHOLOMEW"
+    }
+  ],
+  "source_article_sha256": "e1d06a116f32212dc64224730ba74cc27bf8d857890bbc9993267ff518d8d482",
+  "source_key": "BARTHOLOMEW, GOSPEL OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

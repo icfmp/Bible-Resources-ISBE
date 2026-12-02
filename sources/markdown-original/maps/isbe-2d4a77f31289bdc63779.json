@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-2d4a77f31289bdc63779",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OREB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d4a77f31289bdc63779"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d4a77f31289bdc63779-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OREB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d4a77f31289bdc63779-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In 2 Esdras 2:33 the King James Version for Mt. "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOREB",
+        "target": "#isbe-a161727521a6f1745a5d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d4a77f31289bdc63779-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see; so the Revised Version (British and American)).",
+      "text": "HOREB"
+    }
+  ],
+  "source_article_sha256": "b9e6c2a7d94ada9394f898c9fecd0f7b448fb495a281b538aa128d8d6329eecd",
+  "source_key": "OREB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

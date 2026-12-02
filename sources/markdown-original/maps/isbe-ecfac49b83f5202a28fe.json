@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-ecfac49b83f5202a28fe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NAARAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecfac49b83f5202a28fe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecfac49b83f5202a28fe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NAARAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecfac49b83f5202a28fe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "na'-a-ri (na`aray): Son of Ezbai, one of David's heroes ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecfac49b83f5202a28fe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In the parallel passage (",
+      "text": "1Ch 11:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ecfac49b83f5202a28fe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), he is called \"Paarai the Arbite.\" The true forms of the name and description are uncertain (see Budde, Richter u. Samuel, and Curtis, Chronicles).",
+      "text": "2Sa 23:35"
+    }
+  ],
+  "source_article_sha256": "1a4daa6df4d0a1ec16d0eb9801e4b07b2e01cc3b7bc448b5a8ba3b054f7b8a4b",
+  "source_key": "NAARAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

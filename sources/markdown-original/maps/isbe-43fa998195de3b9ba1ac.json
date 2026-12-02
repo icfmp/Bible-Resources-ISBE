@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-43fa998195de3b9ba1ac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ATAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fa998195de3b9ba1ac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fa998195de3b9ba1ac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ATAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fa998195de3b9ba1ac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "at'-ar (Atar; the King James Version Jatal = Ater ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fa998195de3b9ba1ac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.45",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43fa998195de3b9ba1ac-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): The sons of Atar (porters) returned with Zerubbabel to Jerusalem (1 Esdras 5:28).",
+      "text": "Ne 7:45"
+    }
+  ],
+  "source_article_sha256": "df394ccc866db3dcd173218f09087acc4fb99313b1dfadfaa6507e54b60c059f",
+  "source_key": "ATAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

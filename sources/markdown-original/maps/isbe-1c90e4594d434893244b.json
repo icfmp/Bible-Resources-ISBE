@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1c90e4594d434893244b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AROM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c90e4594d434893244b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c90e4594d434893244b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AROM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c90e4594d434893244b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-rom (Arom): The sons of Arom returned to Jerusalem with Zerubbabel (1 Esdras 5:16). Omitted in Ezra and Nehemiah. Hashum is found in place of Arom in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c90e4594d434893244b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 2:19"
+    }
+  ],
+  "source_article_sha256": "ca3ac0e61605651e15af4226cc54d98072b45a8737c54824e22c4eb169066d47",
+  "source_key": "AROM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

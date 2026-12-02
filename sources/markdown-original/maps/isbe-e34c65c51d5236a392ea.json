@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-e34c65c51d5236a392ea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAYITH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e34c65c51d5236a392ea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e34c65c51d5236a392ea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAYITH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e34c65c51d5236a392ea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ba'-yith (bayith; the King James Version Bajith, \"house\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.15.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e34c65c51d5236a392ea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): A town in the country of Moab. The reading of the Revised Version, margin, \"Bayith and Dibon are gone up to the high places to weep,\" seems to be the proper rendering of this passage. Duhm et al., by changing the text, read either \"house of\" or \"daughter of.\" The construct of this word beth is frequently used in compound words.",
+      "text": "Isa 15:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e34c65c51d5236a392ea-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETH",
+        "target": "#isbe-90c744d83b840d986eb1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e34c65c51d5236a392ea-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BETH"
+    }
+  ],
+  "source_article_sha256": "257862eba308c681ecb10fbda10f1f835e5be9830808928f204f430aab4bd900",
+  "source_key": "BAYITH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

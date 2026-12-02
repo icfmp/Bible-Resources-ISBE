@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-d827bee5da8aa94b0b1b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SCRABBLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d827bee5da8aa94b0b1b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d827bee5da8aa94b0b1b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SCRABBLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d827bee5da8aa94b0b1b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "skrab'-l: Occurs only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.21.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d827bee5da8aa94b0b1b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", as the translation of tawah: \"David .... feigned himself mad and scrabbled on the doors of the gate.\" \"To scrabble\" (modern English \"scrawl\") is here to make unmeaning marks; tawah means \"to make a mark\" from taw, \"a mark,\" especially as a cross (",
+      "text": "1Sa 21:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.9.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d827bee5da8aa94b0b1b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), a signature (",
+      "text": "Eze 9:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.31.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d827bee5da8aa94b0b1b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", see the Revised Version (British and American)), the name of the Hebrew letter taw (\"t\") originally made in the form of a cross; the Revised Version margin has \"made marks\"; but Septuagint has tumpanizo, \"to beat as a drum,\" which the Vulgate, Ewald, Driver and others follow (\"beat upon\" or \"drummed on the doors of the city,\" which seems more probable).",
+      "text": "Job 31:35"
+    }
+  ],
+  "source_article_sha256": "be167de1f9b10445e736354380aa6a7f6327cf4b71bfcd0e52cb62347dfbb7c6",
+  "source_key": "SCRABBLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

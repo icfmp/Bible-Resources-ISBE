@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-0d77b72c7345b109bffe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FALLING STARS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d77b72c7345b109bffe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d77b72c7345b109bffe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FALLING STARS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d77b72c7345b109bffe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTRONOMY",
+        "target": "#isbe-35ac1588087957ad18a9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d77b72c7345b109bffe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASTRONOMY"
+    }
+  ],
+  "source_article_sha256": "759e54afe6022c275ed12eeadb1444307dbd81a718d9e55cb69c28e1a9d678b2",
+  "source_key": "FALLING STARS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

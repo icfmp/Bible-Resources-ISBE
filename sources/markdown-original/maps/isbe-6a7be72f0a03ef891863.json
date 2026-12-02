@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-6a7be72f0a03ef891863",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOOTHS, FEAST OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a7be72f0a03ef891863"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a7be72f0a03ef891863-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOOTHS, FEAST OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a7be72f0a03ef891863-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FEASTS AND FASTS, I, 2",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a7be72f0a03ef891863-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "FEASTS AND FASTS, I, 2"
+    }
+  ],
+  "source_article_sha256": "04430333e308d1e7472747473c1a2d0d53c45bb948f1b7970db39ffb10d54418",
+  "source_key": "BOOTHS, FEAST OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-955bfd15b3c440062140",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PROCONSUL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PROCONSUL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pro-kon'-sul (anthupatos ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.13.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ac 13:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.18.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); the King James Version deputy).",
+      "text": "18:12"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PROVINCE",
+        "target": "#isbe-1d1c89d4841c989cdc32",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-955bfd15b3c440062140-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PROVINCE"
+    }
+  ],
+  "source_article_sha256": "821b1724ec3fe625db194396a5dec82f254e3fa0b8faf7cbc12a8c1f91dfd2f9",
+  "source_key": "PROCONSUL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

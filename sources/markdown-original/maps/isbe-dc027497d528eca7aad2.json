@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-dc027497d528eca7aad2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HANDSTAFF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc027497d528eca7aad2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc027497d528eca7aad2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HANDSTAFF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc027497d528eca7aad2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hand'-staf (maqqkel yadh): In plural in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.39.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc027497d528eca7aad2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", among weapons of war.",
+      "text": "Eze 39:9"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc027497d528eca7aad2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STAFF",
+        "target": "#isbe-edeea48516c33a2436c2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc027497d528eca7aad2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STAFF"
+    }
+  ],
+  "source_article_sha256": "36e7aa96943a2eb2e6a9f4acc3f82e756b731db0064ab0eb1a801e3a5660d0ea",
+  "source_key": "HANDSTAFF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

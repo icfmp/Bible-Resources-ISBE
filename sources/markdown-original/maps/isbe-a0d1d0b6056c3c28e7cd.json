@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-a0d1d0b6056c3c28e7cd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "INCONTINENCY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a0d1d0b6056c3c28e7cd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a0d1d0b6056c3c28e7cd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "INCONTINENCY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a0d1d0b6056c3c28e7cd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "in-kon'-ti-nen-si (akrasia, \"without control\"): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.7.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a0d1d0b6056c3c28e7cd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", it evidently refers to lack of control in a particular matter, and signifies unchastity. In ",
+      "text": "1Co 7:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a0d1d0b6056c3c28e7cd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Greek word is translated in both the King James Version and the American Standard Revised Version by \"excess.\"",
+      "text": "Mt 23:25"
+    }
+  ],
+  "source_article_sha256": "686adb2d503d7deb5f8ee11fa0b2f2e341f915f4644b4b386a56ed6024010c1a",
+  "source_key": "INCONTINENCY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

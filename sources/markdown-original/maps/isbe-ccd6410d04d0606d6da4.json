@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ccd6410d04d0606d6da4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HEATHEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ccd6410d04d0606d6da4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ccd6410d04d0606d6da4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HEATHEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ccd6410d04d0606d6da4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "he'-th'-n, he'-then."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ccd6410d04d0606d6da4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GENTILES",
+        "target": "#isbe-df95da6b2614c65a3fc8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ccd6410d04d0606d6da4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GENTILES"
+    }
+  ],
+  "source_article_sha256": "2c75f9b5c5f591c136c6a4cc4d7e1c25f6f8460d7a475d6f235f0c369aedc1a6",
+  "source_key": "HEATHEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

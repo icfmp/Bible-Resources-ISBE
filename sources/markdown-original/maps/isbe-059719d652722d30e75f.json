@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-059719d652722d30e75f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CAPHTHORIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-059719d652722d30e75f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-059719d652722d30e75f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CAPHTHORIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-059719d652722d30e75f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kaf'-tho-rim (kaphtorim)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-059719d652722d30e75f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CAPHTORIM",
+        "target": "#isbe-0ae45079f63cff6f5b1d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-059719d652722d30e75f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CAPHTORIM"
+    }
+  ],
+  "source_article_sha256": "b452874b0e9ba7b39ee78a408d5ac0d07f455e0f05ba16aadc179f61c61fe950",
+  "source_key": "CAPHTHORIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

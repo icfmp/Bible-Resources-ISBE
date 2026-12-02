@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-b29248812debc9a4c51f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "INSTRUCTION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "INSTRUCTION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "in-struk'-shun."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CATECHIST",
+        "target": "#isbe-5d849a465c92f66608b9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CATECHIST"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EDUCATION",
+        "target": "#isbe-25c3308bcdc49ca36826",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "EDUCATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SCHOOL",
+        "target": "#isbe-7f9a14089274d0e0866f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b29248812debc9a4c51f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SCHOOL"
+    }
+  ],
+  "source_article_sha256": "f65ed5c1e27b8bfcd4af463d71f8f6601c2075dfa09c0017bbed247c505fe9d3",
+  "source_key": "INSTRUCTION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

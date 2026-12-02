@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-428b11108f515e6dba82",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POOLS OF SOLOMON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-428b11108f515e6dba82"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-428b11108f515e6dba82-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POOLS OF SOLOMON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-428b11108f515e6dba82-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "poolz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-428b11108f515e6dba82-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CISTERN",
+        "target": "#isbe-10e795f5f04e96cbf248",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-428b11108f515e6dba82-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CISTERN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:POOL",
+        "target": "#isbe-597beb62546faf061a6d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-428b11108f515e6dba82-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "POOL"
+    }
+  ],
+  "source_article_sha256": "e69378f5a7d1a37ec654d0afc846c2184ab7103483749e7fb7c9ae9b695c2a1f",
+  "source_key": "POOLS OF SOLOMON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

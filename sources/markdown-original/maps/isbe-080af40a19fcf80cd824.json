@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-080af40a19fcf80cd824",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZAKETAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-080af40a19fcf80cd824"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-080af40a19fcf80cd824-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZAKETAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-080af40a19fcf80cd824-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zar'-e-tan (tsarethan): the King James Version "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.3.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-080af40a19fcf80cd824-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for ",
+      "text": "Jos 3:16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZARETHAN",
+        "target": "#isbe-bf3a26939a9699accd8b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-080af40a19fcf80cd824-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ZARETHAN"
+    }
+  ],
+  "source_article_sha256": "be2f1a9ed6071061059c2264e266c66b57ea5622e69cdcbbff5d3ad87f534518",
+  "source_key": "ZAKETAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

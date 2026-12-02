@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-17172b14cdaab1757f5f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SULPHUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17172b14cdaab1757f5f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17172b14cdaab1757f5f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SULPHUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17172b14cdaab1757f5f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sul'-fur."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17172b14cdaab1757f5f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRIMSTONE",
+        "target": "#isbe-b65b181de614acc09b32",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-17172b14cdaab1757f5f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BRIMSTONE"
+    }
+  ],
+  "source_article_sha256": "4821d1e8ba4161dee248cde6019329d8cb46757d402fa50e3856a7e493ce9ae6",
+  "source_key": "SULPHUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

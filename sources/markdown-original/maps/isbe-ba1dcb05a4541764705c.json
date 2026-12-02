@@ -1,0 +1,97 @@
+{
+  "article_id": "isbe-ba1dcb05a4541764705c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EDER (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EDER (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-der (`edher, \"flock\")."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A Merarite Levite in the days of David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 23:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.24.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); son of Mushi.",
+      "text": "24:30"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A Benjamite ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ba1dcb05a4541764705c-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"Ader\").",
+      "text": "1Ch 8:15"
+    }
+  ],
+  "source_article_sha256": "b37b0d4cf6683b136ddf935dfe4605754a36af8575e9a98da5f7548c1367f202",
+  "source_key": "EDER (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

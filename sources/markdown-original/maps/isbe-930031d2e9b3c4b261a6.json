@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-930031d2e9b3c4b261a6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-930031d2e9b3c4b261a6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-930031d2e9b3c4b261a6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-930031d2e9b3c4b261a6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zer, zer (tser; in Septuagint the verse ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-930031d2e9b3c4b261a6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") reads kai hai poleis teichereis ton Turion, which implies a Hebrew text with ha-tsurim, \"Tyrians\"; this must be an error): One of the fortified cities in Naphtali, named between Ziddim (ChaTTin) and Hammath (el-Chammeh, South of Tiberias). If the text is correct, it must have lain on the slopes West of the Sea of Galilee. It is not identified.",
+      "text": "Jos 19:35"
+    }
+  ],
+  "source_article_sha256": "eebe66bb9c142a83de6cf2d1fa6a7c06c1d1e19fd7c101cafc6634146ea7f5aa",
+  "source_key": "ZER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

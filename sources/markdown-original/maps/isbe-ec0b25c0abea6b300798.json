@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-ec0b25c0abea6b300798",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DIMNAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec0b25c0abea6b300798"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec0b25c0abea6b300798-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DIMNAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec0b25c0abea6b300798-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dim'-na (dimnah, \"dung\"; Damna): A city of the Merarite Levites in the territory of Zebulun ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.21.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec0b25c0abea6b300798-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name is probably a clerical error for Rimmon.",
+      "text": "Jos 21:35"
+    }
+  ],
+  "source_article_sha256": "3d81f845fe3fb00cc49248351862b6a7a27d2d3b8ac602a681f882a92ca5732f",
+  "source_key": "DIMNAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

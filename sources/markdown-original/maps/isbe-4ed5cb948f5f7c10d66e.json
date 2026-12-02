@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-4ed5cb948f5f7c10d66e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ed5cb948f5f7c10d66e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ed5cb948f5f7c10d66e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ed5cb948f5f7c10d66e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sis (Keis): The form given in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.13.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ed5cb948f5f7c10d66e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version for Kish, the father of Saul the first king of Israel (",
+      "text": "Ac 13:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.9.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ed5cb948f5f7c10d66e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f).",
+      "text": "1Sa 9:1"
+    }
+  ],
+  "source_article_sha256": "96565f7e484fcffae948d01d7bbfdda5d74dfa7c8ad1908fedfd6de68baa2181",
+  "source_key": "CIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

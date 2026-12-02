@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-b53ee2cd5a37d9d9eaad",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KOZ",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53ee2cd5a37d9d9eaad"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53ee2cd5a37d9d9eaad-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KOZ"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53ee2cd5a37d9d9eaad-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "koz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53ee2cd5a37d9d9eaad-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAKKOZ",
+        "target": "#isbe-7a1ce31553dd35962e81",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53ee2cd5a37d9d9eaad-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HAKKOZ"
+    }
+  ],
+  "source_article_sha256": "a03f147955215993af9c2d9861966503d2f5dab5bcd351675cfb598c2a365a85",
+  "source_key": "KOZ",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

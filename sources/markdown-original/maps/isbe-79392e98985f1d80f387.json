@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-79392e98985f1d80f387",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PISON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79392e98985f1d80f387"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79392e98985f1d80f387-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PISON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79392e98985f1d80f387-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pi'-son."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79392e98985f1d80f387-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PISHON",
+        "target": "#isbe-6ac7f494ff7a276265ce",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79392e98985f1d80f387-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PISHON"
+    }
+  ],
+  "source_article_sha256": "73c3feeab40d813520185d494cfdf46a0b01cd4e0c0cee07abafd5190c3d29be",
+  "source_key": "PISON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

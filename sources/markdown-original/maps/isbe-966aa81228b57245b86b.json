@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-966aa81228b57245b86b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CONFUSION OF TONGUES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-966aa81228b57245b86b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-966aa81228b57245b86b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CONFUSION OF TONGUES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-966aa81228b57245b86b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BABEL, TOWER OF",
+        "target": "#isbe-87c507d660aa7a4341af",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-966aa81228b57245b86b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BABEL, TOWER OF"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TONGUES, CONFUSION OF",
+        "target": "#isbe-60d9410a5d6dacca9eb6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-966aa81228b57245b86b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": null,
+      "text": "TONGUES, CONFUSION OF"
+    }
+  ],
+  "source_article_sha256": "991660400343de5f31afa48c3ac5c1f69aa10e160d417ff2b736ea996a8456f5",
+  "source_key": "CONFUSION OF TONGUES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

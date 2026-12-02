@@ -1,0 +1,103 @@
+{
+  "article_id": "isbe-0206a70040848ca87bab",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VENGEANCE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VENGEANCE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ven'-jans."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AVENGE",
+        "target": "#isbe-5a3ba28be0d2198d1260",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "AVENGE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOEL",
+        "target": "#isbe-2d4b04789e54d1376132",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "GOEL"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RETRIBUTION",
+        "target": "#isbe-2c3602099cd86f35b483",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "RETRIBUTION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REVENGE",
+        "target": "#isbe-fe487435b406c98bacbe",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0206a70040848ca87bab-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "REVENGE"
+    }
+  ],
+  "source_article_sha256": "a9da056478dc07bcb1c4c87d625bfdc873ba4a3a1a25b8bd1d6cbfdbc283f5bd",
+  "source_key": "VENGEANCE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

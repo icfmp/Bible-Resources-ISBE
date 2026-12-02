@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d08beaace314c0d42f0a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHAMLAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d08beaace314c0d42f0a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d08beaace314c0d42f0a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHAMLAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d08beaace314c0d42f0a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sham'-la-i, sham'-li."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d08beaace314c0d42f0a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SALMAI",
+        "target": "#isbe-3b0c7d1a412814b2eb6d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d08beaace314c0d42f0a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SALMAI"
+    }
+  ],
+  "source_article_sha256": "7bd4c9c12d01d10ab880cb810c9ab81986daf93cb49a68923308a35866ed1c3d",
+  "source_key": "SHAMLAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

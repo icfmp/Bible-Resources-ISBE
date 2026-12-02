@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-99b5ccffa9fca6888548",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUTHEAN; CUTHITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b5ccffa9fca6888548"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b5ccffa9fca6888548-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUTHEAN; CUTHITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b5ccffa9fca6888548-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ku-the'-an, kuth'-it."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b5ccffa9fca6888548-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUTH",
+        "target": "#isbe-4e8c37cb5dd510ba540d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b5ccffa9fca6888548-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CUTH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SAMARITANS",
+        "target": "#isbe-6062647defde0d70b380",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b5ccffa9fca6888548-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SAMARITANS"
+    }
+  ],
+  "source_article_sha256": "d6be52157bf23ab0def78e15a91b732692fa4009ef5a27ab6e5f96e18b23c62d",
+  "source_key": "CUTHEAN; CUTHITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

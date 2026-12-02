@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-34790ea7701b61788729",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TRAGACANTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TRAGACANTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "trag'-a-kanth: For \"spicery\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.37.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version margin gives \"gum tragacanth or storax.\"",
+      "text": "Ge 37:25"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SPICE",
+        "target": "#isbe-a48a2853ce89bde910f0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SPICE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STORAX",
+        "target": "#isbe-7fdc88b60da9078af667",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34790ea7701b61788729-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STORAX"
+    }
+  ],
+  "source_article_sha256": "22561861511f40bbe4658558e8450e1d18d0ee0cf3eedda3ad30bcc08b8647b9",
+  "source_key": "TRAGACANTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

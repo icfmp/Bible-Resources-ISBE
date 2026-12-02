@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-d6e18e0bf1b2e1afbb9d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOANERGES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d6e18e0bf1b2e1afbb9d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d6e18e0bf1b2e1afbb9d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOANERGES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d6e18e0bf1b2e1afbb9d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bo-a-nur'-jez (Boanerges; bene reghesh, \"sons of thunder\"): The surname bestowed by Jesus upon James and John, the sons of Zebedee, when they were ordained to the apostleship ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.3.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d6e18e0bf1b2e1afbb9d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "Mr 3:17"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JAMES",
+        "target": "#isbe-f174423444907a20b051",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d6e18e0bf1b2e1afbb9d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". It has also been regarded as an equivalent of the \"Heavenly Twins,\" the Sons of Zeus or Thunder. According to this interpretation, the name Boanerges would represent the Dioscuri in some form or other of their varied presentation in the cults of the Mediterranean (compare Professor J. Rendel Harris in The Expositor, series vii, III, 146).",
+      "text": "JAMES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d6e18e0bf1b2e1afbb9d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "C. M. Kerr"
+    }
+  ],
+  "source_article_sha256": "a55a3508ec57dec226462b98ad41678a7698ba955ddc2e4aa8b4bdb86e54c946",
+  "source_key": "BOANERGES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-5d963c9b5966af3f7a6a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EMMOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d963c9b5966af3f7a6a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d963c9b5966af3f7a6a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EMMOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d963c9b5966af3f7a6a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "em'-or:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d963c9b5966af3f7a6a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Transliterated from the Greek Emmor, the translation of Hebrew chamor, \"ass\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.7.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5d963c9b5966af3f7a6a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version; the Revised Version (British and American) \"Hamor\", which see).",
+      "text": "Ac 7:16"
+    }
+  ],
+  "source_article_sha256": "ac9e8ee528e234e38f1e616415e5ba822ae5e01a66b536ca89167a15810a95a2",
+  "source_key": "EMMOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

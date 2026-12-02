@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-be20b70125c181f13dd9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHALMAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be20b70125c181f13dd9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be20b70125c181f13dd9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHALMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be20b70125c181f13dd9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shal'-man (shalman): A name of uncertain meaning, found only once in the Old Testament ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hos.10.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be20b70125c181f13dd9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), in connection with a place-name, equally obscure, \"as Shalman destroyed Betharbel.\" Shalman is most commonly interpreted as a contracted form of Shalmaneser, the name of several Assyrian kings. If this explanation is correct, the king referred to cannot be identified. Some have thought of Shalmaneser IV, who is said to have undertaken expeditions against the West in 775 and in 773-772. Others have proposed Shalmaneser V, who attacked Samaria in 725. This, however, is improbable, because the activity of Hosea ceased before Shalmaneser V became king. Shalman has also been identified with Salamanu, a king of Moab in the days of Hosea, who paid tribute to Tiglath-pileser V of Assyria; and with Shalmah, a North Arabian tribe that invaded the Negeb. The identification of BETH-",
+      "text": "Ho 10:14"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARBEL",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be20b70125c181f13dd9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": " (which see) is equally uncertain. From the reference it would seem that the event in question was well known and, therefore, probably one of recent date and considerable importance, but our present historical knowledge does not enable us to connect any of the persons named with the destruction of any of the localities suggested for Beth-arbel. The ancient translations offer no solution; they too seem to have been in the dark.",
+      "text": "ARBEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be20b70125c181f13dd9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "F. C. Eiselen"
+    }
+  ],
+  "source_article_sha256": "673f182b8959c58d4ac9943a1475b681d2639d7dce9165e2ef15198057204165",
+  "source_key": "SHALMAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

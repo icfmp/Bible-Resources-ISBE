@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-e4985a6f52bb0f2ff3e3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CLOPAS; CLEOPHAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4985a6f52bb0f2ff3e3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4985a6f52bb0f2ff3e3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CLOPAS; CLEOPHAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4985a6f52bb0f2ff3e3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "klo'-pas (Klopas): The former in the Revised Version (British and American), the latter in the King James Version, of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.19.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4985a6f52bb0f2ff3e3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", for the name of the husband of one of the women who stood by the cross of Christ. Upon the philological ground of a variety in pronunciation of the Hebrew root, sometimes identified with Alpheus, the father of James the Less. Said by tradition to have been the brother of Joseph, the husband of Mary; see ",
+      "text": "Joh 19:25"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRETHREN OF THE LORD",
+        "target": "#isbe-8d2d140bb8900a48da0e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4985a6f52bb0f2ff3e3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Distinguished from Cleopas, a Greek word, while Clopas is Aramaic",
+      "text": "BRETHREN OF THE LORD"
+    }
+  ],
+  "source_article_sha256": "755fb3f44dc7eec378de4d66f9393dfe4ea1e84ccccfe3888b54f3e87fe0d631",
+  "source_key": "CLOPAS; CLEOPHAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

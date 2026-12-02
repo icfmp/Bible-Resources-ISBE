@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-ef78d163579f4d902cd1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOAH, BOOK (APOCALYPSE) OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef78d163579f4d902cd1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef78d163579f4d902cd1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOAH, BOOK (APOCALYPSE) OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef78d163579f4d902cd1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCALYPTIC LITERATURE",
+        "target": "#isbe-f0b38afc0d791bd97559",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef78d163579f4d902cd1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "APOCALYPTIC LITERATURE"
+    }
+  ],
+  "source_article_sha256": "fa615eb038e76f2308b5edd2fceae461d094222cda219aca844a64facddca40d",
+  "source_key": "NOAH, BOOK (APOCALYPSE) OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

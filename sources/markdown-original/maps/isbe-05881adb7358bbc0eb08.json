@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-05881adb7358bbc0eb08",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "elm:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hos.4.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, but in the Revised Version (British and American)",
+      "text": "Ho 4:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": null
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TEREBINTH",
+        "target": "#isbe-e4bfde09d30faba169af",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05881adb7358bbc0eb08-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "TEREBINTH"
+    }
+  ],
+  "source_article_sha256": "d59db11394de1501c682971813265c3ceab1552fc6f1d7be54d69a897cc1c51c",
+  "source_key": "ELM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

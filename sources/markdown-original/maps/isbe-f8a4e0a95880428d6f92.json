@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-f8a4e0a95880428d6f92",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TITANS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8a4e0a95880428d6f92"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8a4e0a95880428d6f92-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TITANS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8a4e0a95880428d6f92-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ti'-tanz: In Judith 16:7, \"Neither did the sons of the Titans (huioi Titanon) smite him.\" The name of an aboriginal Canaanitish race of reputed giants who inhabited Palestine before the Hebrews, and so used in the sense of \"giants\" in general. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REPHAIM",
+        "target": "#isbe-e326ea60621b8827972b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8a4e0a95880428d6f92-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In ",
+      "text": "REPHAIM"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.5.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8a4e0a95880428d6f92-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Sa 5:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.5.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8a4e0a95880428d6f92-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the \"valley of Rephaim\" is translated by the Septuagint as \"the valley of the Titans.\"",
+      "text": "22"
+    }
+  ],
+  "source_article_sha256": "601322ccffd79d3e17280942d2eb6e9afc584cf6b51923209d0b636241f095e4",
+  "source_key": "TITANS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

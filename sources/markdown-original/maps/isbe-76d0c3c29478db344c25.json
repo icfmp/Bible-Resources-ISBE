@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-76d0c3c29478db344c25",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMALEK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0c3c29478db344c25"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0c3c29478db344c25-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMALEK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0c3c29478db344c25-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "am'-a-lek (`amaleq): The son, by his concubine Timna, of Eliphaz, the eldest son of Esau. He was one of the chiefs (the King James Version dukes) of Edom ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0c3c29478db344c25-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ge 36:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0c3c29478db344c25-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AMALEKITE",
+        "target": "#isbe-6d7de2ab75a6f9b7eeaf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0c3c29478db344c25-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AMALEKITE"
+    }
+  ],
+  "source_article_sha256": "dd1f966a349d73cddb3592d4a4a78747a8bed186c85e5a1747438a7f0dcc4584",
+  "source_key": "AMALEK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

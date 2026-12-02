@@ -1,0 +1,13 @@
+# MEMORIAL; MEMORY
+
+<!-- Historical English source, not a translation. -->
+<!-- Canonical SWORD key and identifiers are in the paired JSON map. -->
+<!-- Source article SHA-256: 48378e629d13e50938e84d56a4ee12d193830751fd3216ce881f82a108a28fbb -->
+
+me-mo'-ri-al, mem'-o-ri ('azkarah, zekher, zekher, zikkaron; mnemosunon): "Memorial" as the translation of 'azkdrah is a sacrificial term, that which brings the offerer into remembrance before God, or brings God into favorable remembrance with the offerer; it is used of the burning of a portion of the meal offering, the Revised Version (British and American) (the King James Version "meat-offering"); better, cereal offering, on the altar (Le 2:2, the Revised Version (British and American) "as the memorial"; Le 2:9,16; 5:12, the Revised Version (British and American) "as"; Le 24:7; Nu 5:26, the Revised Version (British and American) "as"); as the translation of zekher (zekher), zikkaron, it is a memorial in the sense of a remembrance (zekher, zekher, Ex 3:15; the memorial (name) of Yahweh); hence, we have in the Revised Version (British and American) "memorial name" for "remembrance" (Ps 30:4 the American Standard Revised Version; Ps 97:12, the English Revised Version "holy name," marin "Hebrew memorial"; Ps 102:12; 135:13; Isa 26:8; Ho 12:5, the English Revised Version "memorial"); for "memorial" (Es 9:28; Ps 9:6, the American Standard Revised Version "remembrance"); zikkaron, "a remembrance" (Ex 12:14; 13:9; Le 23:24; Nu 5:15 (of the meal offering); Jos 4:7; Ne 2:20; Zec 6:14); the Passover feast was to be in this sense "a memorial .... for ever" (Ex 12:14; 13:9); so also the shema` (De 6:4 f) ; "memorial" occurs in The Wisdom of Solomon 4:1 (mneme), the Revised Version (British and American) "memory"; The Wisdom of Solomon 4:19; Ecclesiasticus 45:1 (mnemosunon); Ecclesiasticus 49:1; 1 Macc 3:7; 12:53, the Revised Version (British and American) "memorial."
+
+"Memorial" occurs in the New Testament as the translation of mnemosunon, "a token of remembrance" (Mt 26:13; Mr 14:9; Ac 10:4, "Thy prayers and thine alms are gone up for a memorial before God," which suggests the sense in which "memorial" was used in the sacrificial ritual, and also the "better sacrifices" of the new dispensation).
+
+Memory is the translation of zekher (zekher) (Ps 109:15; 145:7; Pr 10:7; Ec 9:5; Isa 26:14, the Revised Version (British and American) "remembrance"); it occurs also in 1 Macc 13:29; 2 Macc 7:20. Katecho, "to have or hold fast," is rendered in 1Co 15:2 the King James Version "keep in memory," margin "hold fast," the American Standard Revised Version "hold fast," the English Revised Version "hold it fast," i.e. the word preached to them.
+
+W. L. Walker

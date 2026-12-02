@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-bae6e150ca2502131f7e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEATH, BODY OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bae6e150ca2502131f7e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bae6e150ca2502131f7e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEATH, BODY OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bae6e150ca2502131f7e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BODY OF DEATH",
+        "target": "#isbe-e3a26b3d2381a61fa1d3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bae6e150ca2502131f7e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BODY OF DEATH"
+    }
+  ],
+  "source_article_sha256": "9359a872a95c67dd29a8fecc3772bbcdf2167f192fa1aa6cf61e3f132470076a",
+  "source_key": "DEATH, BODY OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

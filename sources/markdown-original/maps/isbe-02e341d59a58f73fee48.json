@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-02e341d59a58f73fee48",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEBALLAT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02e341d59a58f73fee48"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02e341d59a58f73fee48-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEBALLAT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02e341d59a58f73fee48-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ne-bal'-at (nebhallaT; Naballat): A town occupied by the Benjamites after the exile, named along with Lod and Ono ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.11.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02e341d59a58f73fee48-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is represented by the modern Belt Nebala, 4 miles Northeast of Lydda.",
+      "text": "Ne 11:34"
+    }
+  ],
+  "source_article_sha256": "1a1041508ee55be725f38dab29e32b98c96f4b0ce8038fca261c1c3a82be5e11",
+  "source_key": "NEBALLAT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

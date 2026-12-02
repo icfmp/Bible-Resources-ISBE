@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-315a086f2407d5a3f399",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GOPHER WOOD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GOPHER WOOD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "go'-fer wood (`atse ghopher): The wood from which Noah's ark was made ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.6.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Gopher is a word unknown elsewhere in Hebrew or allied languages. Lagarde considered that it was connected with gophrith, meaning \"brimstone,\" or \"pitch,\" while others connect it with kopher, also meaning \"pitch\"; hence, along both lines, we reach the probability of some resinous wood, and pine, cedar, and cypress have all had their supporters. A more probable explanation is that which connects gopher with the modern Arabic kufa, a name given to the boats made of interwoven willow branches and palm leaves with a coating of bitumen outside, used today on the rivers and canals of Mesopotamia. In the Gilgames story of the flood it is specially mentioned that Noah daubed his ark both inside and out with a kind of bitumen.",
+      "text": "Ge 6:14"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DELUGE OF NOAH",
+        "target": "#isbe-c02650fee90976c583db",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DELUGE OF NOAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-315a086f2407d5a3f399-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "E. W. G. Masterman"
+    }
+  ],
+  "source_article_sha256": "45ae4ab24b95b61be0a937043bbaf853720cc59bc1bfda0fadb2715b3d856b2a",
+  "source_key": "GOPHER WOOD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

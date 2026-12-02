@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-8f58f4d8f619b71d8a44",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TOCHEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f58f4d8f619b71d8a44"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f58f4d8f619b71d8a44-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TOCHEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f58f4d8f619b71d8a44-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "to'-ken (tokhen, \"task,\" \"measure\"; Codex Vaticanus Thokka; Codex Alexandrinus Thochchan): One of the cities of Simeon, mentioned with Rimmen and Ashan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f58f4d8f619b71d8a44-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name does not appear in Joshua's list (",
+      "text": "1Ch 4:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f58f4d8f619b71d8a44-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), but in that place the Septuagint gives Thokka, from which we may infer that the name has fallen out in the Hebrew. It is not identified.",
+      "text": "Jos 19:7"
+    }
+  ],
+  "source_article_sha256": "e898e376bfd57c019f55ec6f353ad35768925bc167e5b09e5d233b12ebcd693a",
+  "source_key": "TOCHEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

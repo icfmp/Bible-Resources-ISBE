@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-8ac8fbfbde620207b769",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENFLAME",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ac8fbfbde620207b769"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ac8fbfbde620207b769-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENFLAME"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ac8fbfbde620207b769-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:INFLAME",
+        "target": "#isbe-fb5c9848c13501f46219",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ac8fbfbde620207b769-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "INFLAME"
+    }
+  ],
+  "source_article_sha256": "8a1189fbef91e7e1ead4fe2d3a82cd07969f0c2dd6d3f6149593cf6d2cfbd7f1",
+  "source_key": "ENFLAME",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

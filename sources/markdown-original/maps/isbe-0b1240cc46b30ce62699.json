@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-0b1240cc46b30ce62699",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "APOSTOLICAL COUNCIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b1240cc46b30ce62699"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b1240cc46b30ce62699-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "APOSTOLICAL COUNCIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b1240cc46b30ce62699-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ap-os-tol'-i-kal koun'-sil: The assembly of the apostles and elders held in Jerusalem (49 AD), an account of which is given in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.15.1-Acts.15.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b1240cc46b30ce62699-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ac 15"
+    }
+  ],
+  "source_article_sha256": "03617d1e3b3d0928dc60bbc2884aec04bbe259eb4dc1a4a5d83cf003087fd01c",
+  "source_key": "APOSTOLICAL COUNCIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

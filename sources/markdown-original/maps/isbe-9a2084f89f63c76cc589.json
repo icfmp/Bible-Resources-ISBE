@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-9a2084f89f63c76cc589",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HOSEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a2084f89f63c76cc589"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a2084f89f63c76cc589-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HOSEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a2084f89f63c76cc589-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ho'-z'-n."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a2084f89f63c76cc589-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BREECHES",
+        "target": "#isbe-e7411237b244202bc194",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a2084f89f63c76cc589-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BREECHES"
+    }
+  ],
+  "source_article_sha256": "87812316bd4bbb6f59387ae92255ca57156c6bd4e5460fc90b4fa9ba999bd637",
+  "source_key": "HOSEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

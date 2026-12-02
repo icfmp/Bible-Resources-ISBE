@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-41db59125f3960275dfe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOOMA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41db59125f3960275dfe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41db59125f3960275dfe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOOMA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41db59125f3960275dfe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "no'-o-ma (Nooma, Codex Vaticanus Ooma; the King James Version Ethma): 1 Esdras 9:35 equals \"Nebo\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41db59125f3960275dfe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", of which it is a corruption.",
+      "text": "Ezr 10:43"
+    }
+  ],
+  "source_article_sha256": "ae7cde20d70dbfa4a311e7f488b5bba14333160cc790807a1d0158b69a2647c5",
+  "source_key": "NOOMA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

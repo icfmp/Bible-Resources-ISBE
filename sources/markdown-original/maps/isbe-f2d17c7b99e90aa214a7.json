@@ -1,0 +1,187 @@
+{
+  "article_id": "isbe-f2d17c7b99e90aa214a7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOHN (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOHN (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(Ioannes): The name of 4 persons:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) JOHN THE "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAPTIST",
+        "target": "#isbe-f510a3e27cf55f182290",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "BAPTIST"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) The apostle, the son of Zebedee, and brother of James (see JOHN, THE APOSTLE)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(3) A relative of Annas the high priest, who sat in the Sanhedrin when Peter and John were tried ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.4.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Lightfoot supposes him to be the Jochanan ben Zacchai of the Talmud, who, however, did not belong to the family of the high priest. Nothing is really known of him.",
+      "text": "Ac 4:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(4) JOHN "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MARK",
+        "target": "#isbe-b6a8193f5bda341ef444",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "MARK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(5) Father of Simon Peter ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.1.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000012"
+      },
+      "ordinal": 11,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Joh 1:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.21.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000013"
+      },
+      "ordinal": 12,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "21:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.21.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000014"
+      },
+      "ordinal": 13,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", margin \"Greek Joanes: called in ",
+      "text": "17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.16.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000015"
+      },
+      "ordinal": 14,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", Jonah\").",
+      "text": "Mt 16:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2d17c7b99e90aa214a7-n000016"
+      },
+      "ordinal": 15,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "S. F. Hunter"
+    }
+  ],
+  "source_article_sha256": "18a6f2d96e7e67eb32c7ec313643bcd022022e60384a74715c534bc126ae34f5",
+  "source_key": "JOHN (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-b2c231dbd78087c1f646",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MISPAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2c231dbd78087c1f646"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2c231dbd78087c1f646-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MISPAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2c231dbd78087c1f646-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mis'-par (micpar): An exile who returned with Zerubbabel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2c231dbd78087c1f646-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). the King James Version spells the name \"Mizpar.\" In the parallel verse of Nehemiah it appears as \"Mispereth\" (",
+      "text": "Ezr 2:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b2c231dbd78087c1f646-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 7:7"
+    }
+  ],
+  "source_article_sha256": "b433e3b57be111e39a81e3e4d4ccf015e1f7c24efede45e82e9d272bfd0e50ed",
+  "source_key": "MISPAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

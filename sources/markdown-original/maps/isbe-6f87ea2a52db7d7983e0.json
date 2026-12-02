@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-6f87ea2a52db7d7983e0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AXLE-TREE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f87ea2a52db7d7983e0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f87ea2a52db7d7983e0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AXLE-TREE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f87ea2a52db7d7983e0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ak'-sil-tre. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEA, THE MOLTEN",
+        "target": "#isbe-4591136d26a7dab42592",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f87ea2a52db7d7983e0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEA, THE MOLTEN"
+    }
+  ],
+  "source_article_sha256": "b5895490db79a0a31a6fc58faf1e602fa3f78a13318d9576cbcdc394cb8113de",
+  "source_key": "AXLE-TREE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

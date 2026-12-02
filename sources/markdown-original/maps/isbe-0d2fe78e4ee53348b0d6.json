@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-0d2fe78e4ee53348b0d6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LOOP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LOOP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "loop (in plural lula'oth ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.26.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ex 26:4 f"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.26.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "10 f"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.36.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "36:11 f"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.36.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): A ring or fold made of blue thread to fasten into the corresponding golden clasps, or taches upon the curtains of the tabernacle, joining them in sets, or pairs.",
+      "text": "17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABERNACLE",
+        "target": "#isbe-83fb3e6453435e8b7d2e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d2fe78e4ee53348b0d6-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TABERNACLE"
+    }
+  ],
+  "source_article_sha256": "82553e2cd42200bb51e040293803bc9a0e4519bac55b341cc2db8b525f054347",
+  "source_key": "LOOP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

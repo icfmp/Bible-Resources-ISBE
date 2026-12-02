@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-d8f253c61dbb51152aa1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STRANGE WIFE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8f253c61dbb51152aa1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8f253c61dbb51152aa1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STRANGE WIFE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8f253c61dbb51152aa1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "\"Strange\" as contrasted with \"an Israelite.\" Such wives are spoken of in the King James Version "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8f253c61dbb51152aa1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ezr 10:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8f253c61dbb51152aa1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the English Revised Version \"strange women,\" the American Standard Revised Version \"foreign women\"; see STRANGER AND SOJOURNER; in the parallel 1 Esdras 8:68-9:37, the King James Version uses \"strange wives\" and \"strange women\" indifferently, and the Revised Version (British and American) here follows the King James Version) as \"wives of the people of the land,\" in taking whom the men of Israel are said to have \"trespassed against their God.\" Accordingly such wives were \"put away.\"",
+      "text": "11"
+    }
+  ],
+  "source_article_sha256": "14f6bab1031c61c1cdb760b3a7aac9e701cb2b64ec2805760b76e6f35f34c958",
+  "source_key": "STRANGE WIFE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

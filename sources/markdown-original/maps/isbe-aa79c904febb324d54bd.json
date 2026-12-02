@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-aa79c904febb324d54bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UTHI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa79c904febb324d54bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa79c904febb324d54bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UTHI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa79c904febb324d54bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "u'-thi (Codex Alexandrinus Outhi; Codex Vaticanus Outou): One of the sons of Bago (Bigvai) who returned at the head of his family with Ezra (1 Esdras 8:40) = \"Uthai\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa79c904febb324d54bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 8:14"
+    }
+  ],
+  "source_article_sha256": "93c0f4af841476a36bb7d78a45689699a8c847b85ac850e54de66bf8edb15821",
+  "source_key": "UTHI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

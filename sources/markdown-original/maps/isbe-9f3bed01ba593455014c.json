@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-9f3bed01ba593455014c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEFENCE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f3bed01ba593455014c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f3bed01ba593455014c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEFENCE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f3bed01ba593455014c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "de-fens'. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COURTS",
+        "target": "#isbe-52e68a8dd3d83899f4cb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f3bed01ba593455014c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", ",
+      "text": "COURTS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDICIAL",
+        "target": "#isbe-52e68a8dd3d83899f4cb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f3bed01ba593455014c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUDICIAL"
+    }
+  ],
+  "source_article_sha256": "d8183e821dbedbd4dc8fa75bed26df8b0798193dbc3ca3c9e95ec125f2420a7c",
+  "source_key": "DEFENCE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

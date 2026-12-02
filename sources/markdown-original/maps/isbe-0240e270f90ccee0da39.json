@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0240e270f90ccee0da39",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIBEATHITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0240e270f90ccee0da39"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0240e270f90ccee0da39-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIBEATHITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0240e270f90ccee0da39-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gib'-e-ath-it."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0240e270f90ccee0da39-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEMAAH",
+        "target": "#isbe-b8dbf09865a4bb70f0ca",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0240e270f90ccee0da39-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHEMAAH"
+    }
+  ],
+  "source_article_sha256": "7847adbf6ba4310621478356b8f459c1da70a85fc3de29de55bc54505aa14945",
+  "source_key": "GIBEATHITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

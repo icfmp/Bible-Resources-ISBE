@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-2119fb3a725074be761a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RABBITH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2119fb3a725074be761a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2119fb3a725074be761a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RABBITH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2119fb3a725074be761a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "rab'-ith (ha-rabbith; Codex Vaticanus Dabeiron; Codex Alexandrinus Rhabboth): A town in the territory of Issachar ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2119fb3a725074be761a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") which is probably represented today by Raba, a village in the southern part of the Gilboa range and North of Ibzaq. The \"ha\" is, of course, the definite article.",
+      "text": "Jos 19:20"
+    }
+  ],
+  "source_article_sha256": "ed5599e7149740f938b5a5fde40dcbba2c9627e7de1999bb07529ec4cf5a86b7",
+  "source_key": "RABBITH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

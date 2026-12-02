@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-786e9a2ce0bbb46f9572",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZIZAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-786e9a2ce0bbb46f9572"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-786e9a2ce0bbb46f9572-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZIZAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-786e9a2ce0bbb46f9572-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zi'-za (zizah; see ZIZA): A Gershonite Levite ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-786e9a2ce0bbb46f9572-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); in verse 10 the name is \"Zina\" (zina'), while the Septuagint and Vulgate (Jerome's Latin Bible, 390-405 A.D.) have \"Ziza\" (Ziza) in both verses, and one Hebrew manuscript has ziza' in ",
+      "text": "1Ch 23:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-786e9a2ce0bbb46f9572-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". We should then probably read ziza' in both verses, i.e. \"Ziza.\"",
+      "text": "1Ch 23:10"
+    }
+  ],
+  "source_article_sha256": "5171cfcdf321c56297d22d790d9dddbc7f3b552847cae6a659ee72bd2ce10ca8",
+  "source_key": "ZIZAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

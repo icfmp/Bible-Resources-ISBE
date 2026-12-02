@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-584b99ce924bcd48a86a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BICHRI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-584b99ce924bcd48a86a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-584b99ce924bcd48a86a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BICHRI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-584b99ce924bcd48a86a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bik'-ri (bikhri, \"first born\"; compare HPN, 88, 102): Father of Sheba who rebelled against David. Bichri is of the house of Benjamin and the word probably means a \"descendant of Becher\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.20.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-584b99ce924bcd48a86a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff). Compare ",
+      "text": "2Sa 20:1"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BECHER 1",
+        "target": "#isbe-6bbca4d87f54f02e9759",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-584b99ce924bcd48a86a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BECHER 1"
+    }
+  ],
+  "source_article_sha256": "5fe1685e1a704fc06196b755cad32f278577c098952de20534f478de895e9e46",
+  "source_key": "BICHRI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

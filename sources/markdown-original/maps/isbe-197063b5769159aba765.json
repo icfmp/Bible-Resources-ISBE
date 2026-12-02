@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-197063b5769159aba765",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PELETHITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-197063b5769159aba765"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-197063b5769159aba765-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PELETHITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-197063b5769159aba765-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pel'-e-thits, pe'-leth-its (pelethi): A company of David's bodyguard, like the "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHERETHITES",
+        "target": "#isbe-8bf83012df4ba9bc0ff9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-197063b5769159aba765-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (",
+      "text": "CHERETHITES"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.8.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-197063b5769159aba765-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Sa 8:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.15.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-197063b5769159aba765-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); probably a corrupt form of \"Philistines.\"",
+      "text": "15:18"
+    }
+  ],
+  "source_article_sha256": "972e8150123f57466c3dd4a7569a4271375f5d79f4f7b6e326394cec2fcd6a20",
+  "source_key": "PELETHITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

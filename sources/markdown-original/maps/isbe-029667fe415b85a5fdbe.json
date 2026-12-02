@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-029667fe415b85a5fdbe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HATSI-HAMMENUCHOTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-029667fe415b85a5fdbe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-029667fe415b85a5fdbe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HATSI-HAMMENUCHOTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-029667fe415b85a5fdbe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hat-si-ham-en-u'-koth: A marginal reading in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.52",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-029667fe415b85a5fdbe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version. It disappears in the Revised Version (British and American), which reads in text, \"half of the MENUHOTH\" (which see) (Hebrew chatsi ha-menuchoth).",
+      "text": "1Ch 2:52"
+    }
+  ],
+  "source_article_sha256": "dbfaab834a410ebd45b6201cf0b62d8367d11604e1c78840c555d08ec634bf1a",
+  "source_key": "HATSI-HAMMENUCHOTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

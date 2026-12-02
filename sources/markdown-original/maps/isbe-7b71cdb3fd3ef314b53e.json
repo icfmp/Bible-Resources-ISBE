@@ -1,0 +1,74 @@
+{
+  "article_id": "isbe-7b71cdb3fd3ef314b53e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ECANUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b71cdb3fd3ef314b53e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b71cdb3fd3ef314b53e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ECANUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b71cdb3fd3ef314b53e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-ka'-nus:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b71cdb3fd3ef314b53e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "the Revised Version (British and American)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b71cdb3fd3ef314b53e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": null
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ETHANUS",
+        "target": "#isbe-eebed12dae2a326d08a7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b71cdb3fd3ef314b53e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ETHANUS"
+    }
+  ],
+  "source_article_sha256": "8119229b16cc170ee00aa0926f5128d7f23d981d1351552557d2711ff6c15de0",
+  "source_key": "ECANUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-814f91c6362bf70be10f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HYRCANUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-814f91c6362bf70be10f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-814f91c6362bf70be10f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HYRCANUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-814f91c6362bf70be10f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "her-ka'-nus (Hurkanos): \"Son of Tobias, a man of great dignity,\" who had a large sum of money deposited in the Temple of Jerusalem when Heliodorus was sent to confiscate it in 187 BC (2 Macc 3:11 ff). Opinions differ as to the identity of this Hyrcanus. with the grandson of Tobias whose birth and history are related at considerable length by Josephus (Ant., XII, iv, 6 ff), or with another of the same name mentioned in Ant, XIII, viii, 4."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-814f91c6362bf70be10f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASMONEANS",
+        "target": "#isbe-812043b2124c2df3f0ec",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-814f91c6362bf70be10f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ASMONEANS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MACCABAEUS",
+        "target": "#isbe-af2c97a836f101c149a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-814f91c6362bf70be10f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MACCABAEUS"
+    }
+  ],
+  "source_article_sha256": "978905b51cfc1aeb91f7e669ee7fe4fa1549b491f64d56762c57f865bc83c499",
+  "source_key": "HYRCANUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

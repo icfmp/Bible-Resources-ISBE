@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-d7a7dd983aae080d7b17",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GAZZAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d7a7dd983aae080d7b17"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d7a7dd983aae080d7b17-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GAZZAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d7a7dd983aae080d7b17-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gaz'-am (gazzam, \"devouring\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d7a7dd983aae080d7b17-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Head of a family of Nethinim who returned from exile ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d7a7dd983aae080d7b17-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:48"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d7a7dd983aae080d7b17-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ";  /APC 1Esdras 5:31, \"Gazera\").",
+      "text": "Ne 7:51"
+    }
+  ],
+  "source_article_sha256": "4db0d933f4af7458788edf447571c19db0ff53552797768009856ea739f9b5ee",
+  "source_key": "GAZZAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

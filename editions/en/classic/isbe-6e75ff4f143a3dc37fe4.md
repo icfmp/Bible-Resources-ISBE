@@ -1,0 +1,18 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-6e75ff4f143a3dc37fe4", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "14b46eb2762fb01e91470bbc694ebbd9408212689c89050a4733fe6bd2e16529", "source_key": "VOW", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# VOW
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+vou (nedher; euche; 'iccar, found only in ⟦ISBE:KEEP:3:Nu 30:6⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:8⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:10⟧ and translated horismos, by the Septuagint: A vow could be positive (nedher) and included all promises to perform certain things for, or bring certain offerings to, God, in return for certain benefits which were hoped for at His hand (⟦ISBE:KEEP:6:Ge 28:20-22⟧, Jacob; ⟦ISBE:KEEP:7:Le 27:2⟧⟦ISBE:FIX:7:tail⟧⟦ISBE:KEEP:8:8⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:Nu 30⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:Jud 11:30⟧, Jephthah; 1Sa 1:11, Hannah; 2Sa 15:8, Absalom; Jon 1:16, vows of heathen); or negative ('iccar), and included promises by which a person bound himself or herself to abstain from certain things (⟦ISBE:KEEP:11:Nu 30:3⟧). Nowhere in the Old Testament do we find the making of vows regarded as a religious duty (⟦ISBE:KEEP:12:De 23:22⟧), but the fulfilling of a vow was considered as a sacred and binding duty (⟦ISBE:KEEP:13:De 23:21-23⟧⟦ISBE:FIX:13:tail⟧⟦ISBE:KEEP:14:Jud 11:35⟧⟦ISBE:FIX:14:tail⟧⟦ISBE:KEEP:15:Ec 5:4⟧; compare ⟦ISBE:KEEP:16:Ps 22:25⟧⟦ISBE:FIX:16:tail⟧⟦ISBE:KEEP:17:66:13⟧⟦ISBE:FIX:17:tail⟧⟦ISBE:KEEP:18:76:11⟧⟦ISBE:FIX:18:tail⟧⟦ISBE:KEEP:19:116:18⟧). A vow was as binding as an oath (see OATH) and therefore to be kept to the letter; and it was not to be lightly made (⟦ISBE:KEEP:20:Pr 20:25⟧). A father could veto a daughter's vow, and a husband a wife's. If a husband did not veto a wife's vow, and then caused her to break it, the sin was his and not hers (Nu 30, passim). It seems that vows were considered binding only when actually uttered (⟦ISBE:KEEP:21:De 23:23⟧). Persons, including one's self, animals, land and other possessions, could be vowed, but all these could be redeemed with money (see JEPHTHAH), which money was to be estimated by the priest, except in the case of a clean animal. In the case of land, houses and unclean animals a fifth part of the estimated value was to be added to make up the redemption money. In the case of land the sum was greater or smaller as the coming year of Jubilee was far off or near (Le 27, passim). Nothing which was by nature holy could be made the object of a vow, e.g. firstlings, tithes, etc. (⟦ISBE:KEEP:22:Le 27:26⟧⟦ISBE:FIX:22:tail⟧⟦ISBE:KEEP:23:28⟧⟦ISBE:FIX:23:tail⟧⟦ISBE:KEEP:24:30⟧); and, on the other hand, an abomination, e.g. the hire of a prostitute, could not be made the object of a vow (⟦ISBE:KEEP:25:De 23:18⟧). In ⟦ISBE:KEEP:26:Mal 1:14⟧ the offering of what was of less value than what had been vowed is vigorously condemned.
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:27 -->
+In the New Testament Jesus refers to vows only to condemn the abuse of them (⟦ISBE:KEEP:28:Mt 15:4-6⟧⟦ISBE:FIX:28:tail⟧⟦ISBE:KEEP:29:Mr 7:10-13⟧; compare Talmud, Nedharim, and see CORBAN). In ⟦ISBE:KEEP:30:Ac 18:18⟧ (compare ⟦ISBE:KEEP:31:Ac 21:23⟧⟦ISBE:FIX:31:tail⟧⟦ISBE:KEEP:32:24⟧) Paul desires to show his Jewish brethren that he is willing to keep the forms of Jewish piety so long as they do not clash with his Christian conscience (compare ⟦ISBE:KEEP:33:1Co 9:21⟧). For the vow of the Nazirite, see ⟦ISBE:OPEN:34⟧NAZIRITE⟦ISBE:CLOSE:34⟧⟦ISBE:FIX:34:tail⟧
+<!-- ISBE-END:27 -->
+
+<!-- ISBE-BLOCK:35 -->
+Paul Levertoff
+<!-- ISBE-END:35 -->
+

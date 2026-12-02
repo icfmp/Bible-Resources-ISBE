@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-9c9bd42aaf9c58163127",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHRISTS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c9bd42aaf9c58163127"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c9bd42aaf9c58163127-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHRISTS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c9bd42aaf9c58163127-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "krists."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c9bd42aaf9c58163127-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHRISTS, FALSE",
+        "target": "#isbe-926b9e332aea5aca54ab",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c9bd42aaf9c58163127-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHRISTS, FALSE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MESSIAH",
+        "target": "#isbe-3cb8a6ea8d29a909935d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c9bd42aaf9c58163127-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MESSIAH"
+    }
+  ],
+  "source_article_sha256": "394f5dab12acd9037db7278148222641d7dc9a2bcee390fced0ef63cc62a4d65",
+  "source_key": "CHRISTS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

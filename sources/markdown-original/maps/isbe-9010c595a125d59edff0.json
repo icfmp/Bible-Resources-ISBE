@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-9010c595a125d59edff0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BITTERNESS, WATER OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9010c595a125d59edff0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9010c595a125d59edff0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BITTERNESS, WATER OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9010c595a125d59edff0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADULTERY (2)",
+        "target": "#isbe-ff2460f7aa7c3e061b8e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9010c595a125d59edff0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ADULTERY (2)"
+    }
+  ],
+  "source_article_sha256": "4915d6ce57f96d3b5bc425ea982f544e068d4a7a080139c1a0dc222ec23db147",
+  "source_key": "BITTERNESS, WATER OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

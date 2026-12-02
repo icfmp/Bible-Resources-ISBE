@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0a2211e447e1c534ca08",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POTTER'S FIELD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2211e447e1c534ca08"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2211e447e1c534ca08-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POTTER'S FIELD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2211e447e1c534ca08-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pot'-erz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2211e447e1c534ca08-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACELDAMA",
+        "target": "#isbe-a278ef9549fe246f6aca",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a2211e447e1c534ca08-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ACELDAMA"
+    }
+  ],
+  "source_article_sha256": "8712cf70292af694a7f61e712ff274ee55f66bb890be12e17c4936bb40f495f7",
+  "source_key": "POTTER'S FIELD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-3f1f97ccc87988aafc88",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHIRAMITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f1f97ccc87988aafc88"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f1f97ccc87988aafc88-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHIRAMITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f1f97ccc87988aafc88-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-hi'-ram-it ('achirami, \"of the family of Ahiram\"; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f1f97ccc87988aafc88-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "Nu 26:38"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AHIRAM",
+        "target": "#isbe-51a38d577ee2adef879f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f1f97ccc87988aafc88-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AHIRAM"
+    }
+  ],
+  "source_article_sha256": "d91f40336e58bf5652aa4d35893c90f9311560967c75476836c2764c77c47f5b",
+  "source_key": "AHIRAMITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

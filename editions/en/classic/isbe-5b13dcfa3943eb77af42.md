@@ -1,0 +1,18 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5b13dcfa3943eb77af42", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "56be55a7ba71c5c20262d1bc321e58cdb9173b09e0340392fc139ce4fdddff0c", "source_key": "GAZERA", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# GAZERA
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+ga-ze'-ra (Gazera):
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+(1) A fortress of Judea (⟦ISBE:KEEP:4:/APC 1Macc 4:15; 7:45⟧); in the Revised Version (British and American) always ⟦ISBE:OPEN:5⟧GAZARA⟦ISBE:CLOSE:5⟧ (which see).
+<!-- ISBE-END:3 -->
+
+<!-- ISBE-BLOCK:6 -->
+(2) Head of a family of temple-servants who returned with Zerubbabel ( /APC 1Esdras 5:31) = "Gazzam" in ⟦ISBE:KEEP:7:Ezr 2:48⟧ and ⟦ISBE:KEEP:8:Ne 7:51⟧⟦ISBE:FIX:8:tail⟧
+<!-- ISBE-END:6 -->
+

@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-9c3ac1e2d397dcad2e87",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AIRUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c3ac1e2d397dcad2e87"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c3ac1e2d397dcad2e87-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AIRUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c3ac1e2d397dcad2e87-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-i'-rus, ar'-us (Iairos): the King James Version, one of the heads of a family of temple servants (1 Esdras 5:31 the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JAIRUS",
+        "target": "#isbe-d0d942d8f0419abeec85",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c3ac1e2d397dcad2e87-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), which returned from Babylon with Zerubbabel; in the Old Testament called Reaiah (",
+      "text": "JAIRUS"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c3ac1e2d397dcad2e87-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:47"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.50",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c3ac1e2d397dcad2e87-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and classed among the Nethinim.",
+      "text": "Ne 7:50"
+    }
+  ],
+  "source_article_sha256": "302ea4922bd269aaaa4c55cac9f4e7c42694d86383e59515c4e826e6de283295",
+  "source_key": "AIRUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

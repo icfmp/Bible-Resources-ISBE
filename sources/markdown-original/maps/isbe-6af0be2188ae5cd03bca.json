@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-6af0be2188ae5cd03bca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6af0be2188ae5cd03bca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6af0be2188ae5cd03bca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6af0be2188ae5cd03bca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ard ('ard, meaning unknown): Either directly or more remotely a son of Benjamin. "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.38-Num.26.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6af0be2188ae5cd03bca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " mentions five sons of Benjamin, together with Ard and Naaman, the sons of Bela, Benjamin's oldest son, counting all seven as ancestors of Benjamite families. In ",
+      "text": "Nu 26:38-40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.1-1Chr.8.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6af0be2188ae5cd03bca-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " Addar and Naaman are mentioned, with others, as sons of Bela, Addar and Ard being apparently the same name with the consonants transposed. In ",
+      "text": "1Ch 8:1-3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6af0be2188ae5cd03bca-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ten sons of Benjamin are counted, including at least the three grandsons, Ard and Naaman and Gera.",
+      "text": "Ge 46:21"
+    }
+  ],
+  "source_article_sha256": "01f487cc60785d46fc5bea9820cc2c0ee8683f93eb8dd1e3626745bd7be14787",
+  "source_key": "ARD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

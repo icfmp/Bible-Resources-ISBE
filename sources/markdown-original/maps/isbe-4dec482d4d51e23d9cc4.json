@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-4dec482d4d51e23d9cc4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GEM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4dec482d4d51e23d9cc4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4dec482d4d51e23d9cc4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GEM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4dec482d4d51e23d9cc4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jem ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.26.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4dec482d4d51e23d9cc4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the English Revised Version \"a bag of gems,\").",
+      "text": "Pr 26:8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4dec482d4d51e23d9cc4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See STONES, PRECIOUS."
+    }
+  ],
+  "source_article_sha256": "ab153d024495ae13630100fd8f98ff12c911188346057f9ca2cd098fd0a9153f",
+  "source_key": "GEM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

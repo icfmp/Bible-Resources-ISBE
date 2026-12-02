@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-fcd672dc338beaa929f8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEA-MEW",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEA-MEW"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "se'-mu (shachaph; laros; Latin, Larus canus): The sea-gull. Used by modern translators in the list of abominations in the place of the cuckoo ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Le 11:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.14.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is very probable that the sea-gull comes closer to the bird intended than the ",
+      "text": "De 14:15"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUCKOO",
+        "target": "#isbe-bd60f5fd1e784ffe8ea0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). The sea-gull is a \"slender\" bird, but not \"lean\" as the root shachaph implies. However, with its stretch of wing and restless flight it gives this impression. Gulls are common all along the Mediterranean coast and around the Sea of Galilee. They are thought to have more intelligence than the average bird, and to share with some eagles, hawks, vultures and the raven the knowledge that if they find mollusk they cannot break they can carry it aloft and drop it on the rocks. Only a wise bird learns this. Most feathered creatures pick at an unyielding surface a few times and then seek food elsewhere. There are two reasons why these birds went on the abomination lists. To a steady diet of fish they add carrion. Then they are birds of such nervous energy, so exhaustless in flight, so daring in flying directly into the face of fierce winds, that the Moslems believed them to be tenanted with the souls of the damned. Moses was reared and educated among the Egyptians, and the laws he formulated often are tinged by traces of his early life. History fails to record any instance of a man reared in Egypt who permitted the killing of a gull, ibis, or hoopoe.",
+      "text": "CUCKOO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcd672dc338beaa929f8-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Gene Stratton-Porter"
+    }
+  ],
+  "source_article_sha256": "3ba6ced94d29bb7d0aa56a02a3fb81b2859d2dd8a71733a7abcfcab161e589b1",
+  "source_key": "SEA-MEW",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

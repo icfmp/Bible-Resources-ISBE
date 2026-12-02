@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f5130899c8338e7e90ac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SUICIDE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5130899c8338e7e90ac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5130899c8338e7e90ac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SUICIDE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5130899c8338e7e90ac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "su'-i-sid."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5130899c8338e7e90ac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRIMES",
+        "target": "#isbe-d1f2dafbed81f130940e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5130899c8338e7e90ac-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CRIMES"
+    }
+  ],
+  "source_article_sha256": "3e9e4ced03fe2bdd6fbfd912baec28f79bee564178886368d9ffa424f8d2196c",
+  "source_key": "SUICIDE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

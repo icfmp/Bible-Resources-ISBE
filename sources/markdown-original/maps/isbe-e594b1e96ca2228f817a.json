@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-e594b1e96ca2228f817a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEASURING REED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEASURING REED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(qeneh hamiddah; kalamos): Used in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.40.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff; 42:16; 45:1; ",
+      "text": "Eze 40:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.11.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Re 11:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.21.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "21:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.21.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The length of the reed is given as 6 cubits, each cubit being a cubit and a palm, i.e. the large cubit of 7 palms, or about 10 ft. See ",
+      "text": "16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUBIT",
+        "target": "#isbe-c26706f209e8f9074fc0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e594b1e96ca2228f817a-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Originally it was an actual reed used for measurements of considerable length, but came at last to be used for a measure of definite length, as indicated by the reference in Ezkiel (compare \"pole\" in English measures).",
+      "text": "CUBIT"
+    }
+  ],
+  "source_article_sha256": "92a9701d04042ce7430adb724f15d69925ee671f21db4674ce87b3ad9c77f194",
+  "source_key": "MEASURING REED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

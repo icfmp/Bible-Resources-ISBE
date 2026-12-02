@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-a5d78d6f2e54e7fd87b3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZEBINA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a5d78d6f2e54e7fd87b3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a5d78d6f2e54e7fd87b3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZEBINA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a5d78d6f2e54e7fd87b3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ze-bi'-na (zebhina', \"bought\"): One of those who had married foreign wives ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a5d78d6f2e54e7fd87b3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); the name is not in 1 Esdras 9:35, and is omitted by the Septuagint's Codex Alexandrinus in Ezra.",
+      "text": "Ezr 10:43"
+    }
+  ],
+  "source_article_sha256": "8a8f8d38d11864e979d192d2ca2306b13e5224587ea6477027b80b242979109b",
+  "source_key": "ZEBINA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

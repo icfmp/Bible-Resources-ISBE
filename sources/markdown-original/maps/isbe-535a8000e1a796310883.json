@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-535a8000e1a796310883",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BURGLARY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-535a8000e1a796310883"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-535a8000e1a796310883-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BURGLARY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-535a8000e1a796310883-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bur'-gla-ri."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-535a8000e1a796310883-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRIMES",
+        "target": "#isbe-d1f2dafbed81f130940e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-535a8000e1a796310883-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CRIMES"
+    }
+  ],
+  "source_article_sha256": "03b11aa4d857993c34325d23d1d10ef7fd3611f52eccf60e03ebb139a6b51cb1",
+  "source_key": "BURGLARY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-cc61981b41ce107afdfa",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHELLUH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cc61981b41ce107afdfa"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cc61981b41ce107afdfa-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHELLUH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cc61981b41ce107afdfa-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kel'-u."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cc61981b41ce107afdfa-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHELUHI",
+        "target": "#isbe-cdde9c9897b07b79177b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cc61981b41ce107afdfa-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHELUHI"
+    }
+  ],
+  "source_article_sha256": "03c4b6007a550bfa67210637efd78e6a1bec927ef879d4167058a4ec5a22e3a9",
+  "source_key": "CHELLUH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

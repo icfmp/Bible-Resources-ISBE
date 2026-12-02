@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-fa863d9e2ca80f3b442c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OLIVE BERRIES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa863d9e2ca80f3b442c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa863d9e2ca80f3b442c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OLIVE BERRIES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa863d9e2ca80f3b442c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ber'-iz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa863d9e2ca80f3b442c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OLIVE TREE",
+        "target": "#isbe-6004c7e5cac6aa02b790",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa863d9e2ca80f3b442c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "OLIVE TREE"
+    }
+  ],
+  "source_article_sha256": "a470ff2fd3ea23c9e8b94231d151b66481cc4829eba803ba5459a297def7c1e2",
+  "source_key": "OLIVE BERRIES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-69a99fd1baf0097fcafb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BALL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69a99fd1baf0097fcafb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69a99fd1baf0097fcafb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BALL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69a99fd1baf0097fcafb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bol (dur): A rare Hebrew word used in this sense only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.22.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69a99fd1baf0097fcafb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and correctly rendered in the American Standard Revised Version \"He will surely wind thee round and round, and toss thee like a ball into a large country.\" De Or, Bottcher, Jastrow, following Talmud, regard the noun as kaddur, but perhaps incorrectly.",
+      "text": "Isa 22:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69a99fd1baf0097fcafb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GAMES",
+        "target": "#isbe-819936ea935ea89ac320",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69a99fd1baf0097fcafb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GAMES"
+    }
+  ],
+  "source_article_sha256": "c871f74ae117d40c81a2c2402cf9c0d568180c32b363e60f1b72e0b9962d0552",
+  "source_key": "BALL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

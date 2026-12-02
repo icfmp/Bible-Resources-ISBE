@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-cd0e74c9f6ef979e3fed",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EUPATOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EUPATOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "u'-pa-tor (Eupator, \"of noble father\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The name given to Antiochus V who had succeeded his father Antiochus IV (Epiphanes), 164 BC, while still a child under the guardianship of Lysias ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.6.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In the absence of Philip, a friend and foster-brother of the child's father, whom on his deathbed he had appointed guardian for his son, Lysias continued his duty as guardian, set the king upon the throne and named him Eupator. Shortly after his accession he collected a large army and marched against Jerusalem, accompanied by Lysias, for the relief of a Syrian garrison that was hard pressed by Judas Maccabeus ( /APC 1Macc 6:19 ff). Judas was repulsed at Bethzacharias and after a severe struggle Bethsura was captured ( /APC 1Macc 6:31-50). The Jewish force in the temple was hard pressed and indeed reduced to the last extremity ( /APC 1Macc 6:53), when Lysias, hearing that his rival Philip had returned from Persia and had made himself master of Antioch (Josephus, Ant, XII, ix, 5 f), made a hasty peace and returned to meet Philip, whom he easily overpowered. In the following year (162 BC) Antiochus and Lysias were put to death by Demetrius Soter, son of Seleucus, in requital of wrongs inflicted upon himself by Antiochus Epiphanes (",
+      "text": "/APC 1Macc 3:32; 6:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.1.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Josephus, Ant, XII, x, 1).",
+      "text": "/APC 1Macc 7:2-4; 2Macc 14:1,2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0e74c9f6ef979e3fed-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "J. Hutchinson"
+    }
+  ],
+  "source_article_sha256": "100d40aa7072d1e8dd06f300b1d489e7c016ef714e7746ac8d9579388ec3c672",
+  "source_key": "EUPATOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

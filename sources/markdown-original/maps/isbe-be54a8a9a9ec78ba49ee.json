@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-be54a8a9a9ec78ba49ee",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OSHEA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OSHEA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "o-she'-a, o'-she-a (the Revised Version (British and American) \"Hoshea\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 13:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): The original name of Joshua, the son of Nun, changed by Moses (",
+      "text": "16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") from Hoshea (hoshea`, \"help\") to Joshua (yehoshua`, \"help of Yahweh\").",
+      "text": "Nu 13:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOSHUA",
+        "target": "#isbe-1ee1f37205abfac77ea9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be54a8a9a9ec78ba49ee-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JOSHUA"
+    }
+  ],
+  "source_article_sha256": "ab7acb5096ead107fed5e02430b2808534c6ed209b674e1f36e9b5a705905154",
+  "source_key": "OSHEA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-d340f502e4cb78ffae8b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELIDAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELIDAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-li'-dad ('elidhadh, \"God has loved\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Prince of Benjamin in the division of the land ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.34.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ");",
+      "text": "Nu 34:21"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "perhaps the same as "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ELDAD",
+        "target": "#isbe-53a47aff5712e7d31071",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d340f502e4cb78ffae8b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ELDAD"
+    }
+  ],
+  "source_article_sha256": "45fc5b8cc5a4ea36cf50a0bcdba800357afd406579d397cf182974a44be24120",
+  "source_key": "ELIDAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

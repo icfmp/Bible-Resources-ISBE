@@ -1,0 +1,79 @@
+{
+  "article_id": "isbe-52a705202f9e746d4e5a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZORITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52a705202f9e746d4e5a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52a705202f9e746d4e5a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZORITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52a705202f9e746d4e5a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zo'-rits (tsor`i; Codex Vaticanus ho Hesarsei; Codex Alexandrinus ho Hesaraei) : In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.54",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52a705202f9e746d4e5a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for \"Zorites\" we should probably read ",
+      "text": "1Ch 2:54"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZORATHITES",
+        "target": "#isbe-ad7e28677152fd5f17b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52a705202f9e746d4e5a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). These formed a half of the inhabitants of ",
+      "text": "ZORATHITES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MANAHATH",
+        "target": "#isbe-a8251bea18ca4f3d3533",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52a705202f9e746d4e5a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "MANAHATH"
+    }
+  ],
+  "source_article_sha256": "aad2511dd38926afc9088c4c4034936e4156df9f92656bd34565f0924af64ce6",
+  "source_key": "ZORITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

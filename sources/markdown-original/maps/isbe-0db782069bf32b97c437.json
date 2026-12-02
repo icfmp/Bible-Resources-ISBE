@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-0db782069bf32b97c437",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARGOB (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db782069bf32b97c437"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db782069bf32b97c437-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARGOB (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db782069bf32b97c437-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ar'-gob ('argobh, \"story\"): A locality or a person mentioned in the obscure passage "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.15.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db782069bf32b97c437-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The context deals with Pekah's conspiracy against Pekahiah; but it is not clear, owing to the state of the text, whether Argob and his associate Arieh (if these are the names of men) were officers of Pekahiah who were slain with him, or fellow- conspirators with Pekah. The vulg takes them as names of places; they may then be considered glosses that have crept into the text. Rashi holds that Argob was the royal palace. Argob is more likely the name of a place than a person. See ",
+      "text": "2Ki 15:25"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARIEH",
+        "target": "#isbe-fe7bf63eb833d19f618e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db782069bf32b97c437-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ARIEH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db782069bf32b97c437-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "H. J. Wolf"
+    }
+  ],
+  "source_article_sha256": "0a993f4305cba50cce1e2b9f7572f121a5f40b3240862e1f1ef3d5a23d6a5a38",
+  "source_key": "ARGOB (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

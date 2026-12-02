@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-137798145b418805aa17",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-137798145b418805aa17"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-137798145b418805aa17-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-137798145b418805aa17-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(katecho): Usually in the sense of \"permit\" (Anglo-Saxon, leetan), but also in Old English with meaning of \"hinder\" (Anglo-Saxon, lettan). This latter sense is found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Thess.2.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-137798145b418805aa17-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, \"Only he who now letteth will let,\" where the Revised Version (British and American) has, \"Only there is one that restraineth now.\"",
+      "text": "2Th 2:7"
+    }
+  ],
+  "source_article_sha256": "9359dc6fa0706e4fc1553700ce3c1c9ec86d5ede6a91f6206f0fd342eea7ec8c",
+  "source_key": "LET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

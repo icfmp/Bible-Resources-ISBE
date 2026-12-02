@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f5b94abd26e767c7b6db",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-EMEK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5b94abd26e767c7b6db"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5b94abd26e767c7b6db-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-EMEK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5b94abd26e767c7b6db-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "beth-e'-mek (beth ha-'emeq; Bethaemek, \"house of the valley\"): A town in the territory of Zebulun ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5b94abd26e767c7b6db-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It has not been identified, but must be sought somewhere East of Acre, not far from Kabul, the ancient Cabul.",
+      "text": "Jos 19:27"
+    }
+  ],
+  "source_article_sha256": "b8d7f95b095eb94f7919c3ba1f11d6d09d8be5ae481c9d1ad5252f9367cf1c36",
+  "source_key": "BETH-EMEK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

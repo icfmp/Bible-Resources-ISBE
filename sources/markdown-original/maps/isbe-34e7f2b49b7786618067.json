@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-34e7f2b49b7786618067",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOTAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34e7f2b49b7786618067"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34e7f2b49b7786618067-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOTAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34e7f2b49b7786618067-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "so'-ti, so'-ta-i, so-ta'-i (coTay): One of those who returned from captivity, being descendants of Solomon's servants ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.55",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34e7f2b49b7786618067-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:55"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.57",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34e7f2b49b7786618067-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 7:57"
+    }
+  ],
+  "source_article_sha256": "ea676da21407c04ad86eb25bc69c295cf19c7e569bb6902808a5ec5fdda9d80f",
+  "source_key": "SOTAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-f3ddbd322d2aa059ab33",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHARATHON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f3ddbd322d2aa059ab33"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f3ddbd322d2aa059ab33-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHARATHON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f3ddbd322d2aa059ab33-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "far'-a-thon (Pharathon): One of the strong cities of Judea fortified by Bacchides during the Maccabean war (1 Macc 9:50). Septuagint reads \"Thamnatha-pharathon\" as the name of one city. Josephus, however (Ant., XIII, i, 3), and Syriac supply the \"and\" between them. The name represents a Hebrew pir`athon. If it is to be taken strictly as in Judean territory, it cannot be identified with "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PIRATHON",
+        "target": "#isbe-50b2c1b0228cb28afbc2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f3ddbd322d2aa059ab33-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) of ",
+      "text": "PIRATHON"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.12.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f3ddbd322d2aa059ab33-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In that case we should probably seek for it with Dr. G.A. Smith in some fortress covering the top of Wady Far`ah.",
+      "text": "Jud 12:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f3ddbd322d2aa059ab33-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "W. Ewing"
+    }
+  ],
+  "source_article_sha256": "4b625eac4d25e771f86a4793c42b7d5f1d6684394dca805f99ddf7a625d61369",
+  "source_key": "PHARATHON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

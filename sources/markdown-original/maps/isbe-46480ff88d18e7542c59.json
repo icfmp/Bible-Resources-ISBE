@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-46480ff88d18e7542c59",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OVERPLUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46480ff88d18e7542c59"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46480ff88d18e7542c59-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OVERPLUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46480ff88d18e7542c59-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o'-ver-plus: "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.25.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46480ff88d18e7542c59-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", for `adhaph, \"excess.\"",
+      "text": "Le 25:27"
+    }
+  ],
+  "source_article_sha256": "b47756cc17c1315b2b67ec3865987e5ae1ca0ac609045ba7a71f868f5c925e47",
+  "source_key": "OVERPLUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

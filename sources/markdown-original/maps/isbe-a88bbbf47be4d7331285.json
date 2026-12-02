@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-a88bbbf47be4d7331285",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RUDE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a88bbbf47be4d7331285"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a88bbbf47be4d7331285-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RUDE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a88bbbf47be4d7331285-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "rood: Not \"impolite\" in English Versions of the Bible (except perhaps 2 Macc 12:14), but \"untrained,\" \"ignorant\"; compare the modern phrase, \"a rude drawing.\" So Sirach 8:4 (apaideutos) and "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.11.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a88bbbf47be4d7331285-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (idiotes, `though I lack technical training in rhetoric'); compare the King James Version and the Revised Version margin Sirach 21:24.",
+      "text": "2Co 11:6"
+    }
+  ],
+  "source_article_sha256": "8f8caa826e7fef96918f8cd33b9f83a509f8971444fe2dc819edbd5538f40887",
+  "source_key": "RUDE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

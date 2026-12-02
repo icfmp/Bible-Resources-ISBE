@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a9fccb6ea97923c568ee",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ESAIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9fccb6ea97923c568ee"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9fccb6ea97923c568ee-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ESAIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9fccb6ea97923c568ee-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-za'-yas."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9fccb6ea97923c568ee-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISAIAH",
+        "target": "#isbe-2b7c969733143f6c8496",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a9fccb6ea97923c568ee-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ISAIAH"
+    }
+  ],
+  "source_article_sha256": "da8da0dd06d815250f9bbc163fb6035af17fa8efb044e7562bad5df44fbbae2d",
+  "source_key": "ESAIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

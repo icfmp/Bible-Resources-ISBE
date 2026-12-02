@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-3f6c7cd886ed45a58827",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POTIPHAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6c7cd886ed45a58827"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6c7cd886ed45a58827-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POTIPHAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6c7cd886ed45a58827-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pot'-i-far (poTiphar; compare Egyptian Potiphera ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.39.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6c7cd886ed45a58827-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f)): A high Egyptian official who became the master of Joseph. It is particularly mentioned that he was an Egyptian, i.e. one of the native Egyptian officials at the Hyksos court.",
+      "text": "Ge 39:1"
+    }
+  ],
+  "source_article_sha256": "59d10c100cf97180b659342a7e75d8e7aeccc4eec01df89400ab8ab612f00c7b",
+  "source_key": "POTIPHAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

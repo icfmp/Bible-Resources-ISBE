@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-84d21f93260776b0657f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZEM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84d21f93260776b0657f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84d21f93260776b0657f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZEM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84d21f93260776b0657f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-zem: the King James Version form for Ezem (thus the Revised Version (British and American)) ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84d21f93260776b0657f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jos 15:29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-84d21f93260776b0657f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "19:3"
+    }
+  ],
+  "source_article_sha256": "96e37cbe1ecf0a538a63775c12e545de6d7cf01a26944c2ffdbd4969888bb1ea",
+  "source_key": "AZEM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

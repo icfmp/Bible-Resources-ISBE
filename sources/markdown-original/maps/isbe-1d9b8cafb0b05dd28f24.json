@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1d9b8cafb0b05dd28f24",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEKEB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d9b8cafb0b05dd28f24"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d9b8cafb0b05dd28f24-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEKEB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d9b8cafb0b05dd28f24-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ne'-keb: This name occurs only in combination with \"Adami\" ('adhami ha-neqebh, \"Adami of the pass\"); Septuagint reads the names of two places: kai Arme kai Nabok (B); kai Armai kai Nakeb ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d9b8cafb0b05dd28f24-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), so we should possibly read \"Adami and Nekeb.\" Neubauer says (Geog. du Talmud, 225) that later the name of Nekeb was Ciyadathah. It may therefore be represented by the modern Seiyadeh, not far from ed-Damieh to the East of Tabor, about 4 miles Southwest of Tiberias. The name of Nekeb, a town in Galilee, appears in the list of Thothmes III.",
+      "text": "Jos 19:33"
+    }
+  ],
+  "source_article_sha256": "092c63c82bed828043ea396ec74cbcbb08d775d2b06be1ab913e161b254583cb",
+  "source_key": "NEKEB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

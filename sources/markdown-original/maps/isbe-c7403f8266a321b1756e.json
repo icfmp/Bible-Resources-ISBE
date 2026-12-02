@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-c7403f8266a321b1756e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SADAMIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7403f8266a321b1756e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7403f8266a321b1756e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SADAMIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7403f8266a321b1756e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sad-a-mi'-as: the King James Version = the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SALEMAS",
+        "target": "#isbe-87c229b51566b50a6adc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7403f8266a321b1756e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "SALEMAS"
+    }
+  ],
+  "source_article_sha256": "6827222c89e7bbf9e75a9212a0ab67f5dbfc382e5599c65712cc06a74d5790a0",
+  "source_key": "SADAMIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

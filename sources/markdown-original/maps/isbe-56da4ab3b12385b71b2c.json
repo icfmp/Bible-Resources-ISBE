@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-56da4ab3b12385b71b2c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOCHO",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56da4ab3b12385b71b2c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56da4ab3b12385b71b2c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOCHO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56da4ab3b12385b71b2c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "so'-ko: Occurs in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56da4ab3b12385b71b2c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) \"Soco.\"",
+      "text": "1Ch 4:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56da4ab3b12385b71b2c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SOCOH",
+        "target": "#isbe-08dc4b78f00288e277ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56da4ab3b12385b71b2c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SOCOH"
+    }
+  ],
+  "source_article_sha256": "5594cc81814b9ab76425a6ee282e20f8e8d989fb454faa083f259f99ee83f243",
+  "source_key": "SOCHO",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

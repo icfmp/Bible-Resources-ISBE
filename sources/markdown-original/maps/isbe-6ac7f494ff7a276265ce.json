@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-6ac7f494ff7a276265ce",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PISHON; PISON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ac7f494ff7a276265ce"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ac7f494ff7a276265ce-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PISHON; PISON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ac7f494ff7a276265ce-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pi'-shon pi'-son (pishon; the King James Version): A river of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EDEN",
+        "target": "#isbe-b8936358679394f0998f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ac7f494ff7a276265ce-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), said to compass the whole land of Havilah where there is gold, bdellium and onyx stone (",
+      "text": "EDEN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.2.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ac7f494ff7a276265ce-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), most probably identified with the Karun River which comes down from the mountains of Media and formerly emptied into the Persian Gulf.",
+      "text": "Ge 2:11"
+    }
+  ],
+  "source_article_sha256": "3a0d010e7e7817c7c6111927532a05ac1ea4c74fcf433d07dc90e354000f2e26",
+  "source_key": "PISHON; PISON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-e28085ff9799cc49b5bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MANIFESTLY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e28085ff9799cc49b5bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e28085ff9799cc49b5bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MANIFESTLY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e28085ff9799cc49b5bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "man'-i-fest-li (mar'eh, \"(in) personal presence\"): Has the meaning of \"by direct vision,\" as in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.13.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e28085ff9799cc49b5bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"face to face,\" stating positively (",
+      "text": "1Co 13:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.12.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e28085ff9799cc49b5bd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") what the next clause states negatively, namely, \"not in dark speeches.\" \"Apparently\" of the King James Version is ambiguous.",
+      "text": "Nu 12:8"
+    }
+  ],
+  "source_article_sha256": "310da3318b577b648093bddfdc5e9171b0aed1044db7f28a512f74d78fe32c42",
+  "source_key": "MANIFESTLY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c76dcda9f5ab96d88772",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PEREZ-UZZA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c76dcda9f5ab96d88772"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c76dcda9f5ab96d88772-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PEREZ-UZZA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c76dcda9f5ab96d88772-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pe-rez-uz'-za."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c76dcda9f5ab96d88772-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UZZA",
+        "target": "#isbe-2174a91f4967f986b01c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c76dcda9f5ab96d88772-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UZZA"
+    }
+  ],
+  "source_article_sha256": "835948ba51d51d7840e25d29dc64b41bee27100ceaa4d682a9611ae72a8d31cb",
+  "source_key": "PEREZ-UZZA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

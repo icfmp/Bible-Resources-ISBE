@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-9874ad55e991915c08b7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ACHSA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9874ad55e991915c08b7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9874ad55e991915c08b7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ACHSA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9874ad55e991915c08b7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ak'-sa: Used in the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.49",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9874ad55e991915c08b7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for ",
+      "text": "1Ch 2:49"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACHSAH",
+        "target": "#isbe-b5c45dcfcbd9d9174a63",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9874ad55e991915c08b7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "ACHSAH"
+    }
+  ],
+  "source_article_sha256": "c0e7eb562fa40af7eaafab1c0c7fdcb4842012102ae13bc631fddfbcc5de78a6",
+  "source_key": "ACHSA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

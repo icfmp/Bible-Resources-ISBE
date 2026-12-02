@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-566a1bd12861f003e677",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NINEVITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-566a1bd12861f003e677"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-566a1bd12861f003e677-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NINEVITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-566a1bd12861f003e677-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "nin'-e-vits (Nineu(e)itai): Only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.11.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-566a1bd12861f003e677-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The parallel passage (",
+      "text": "Lu 11:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.12.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-566a1bd12861f003e677-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), with ",
+      "text": "Mt 12:41"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.11.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-566a1bd12861f003e677-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", has the fuller form, \"men of Nineveh,\" which gives the meaning.",
+      "text": "Lu 11:32"
+    }
+  ],
+  "source_article_sha256": "151c99373456c1054cc8d2544f4179188daca639e7092a916c094b7c0cfafe18",
+  "source_key": "NINEVITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

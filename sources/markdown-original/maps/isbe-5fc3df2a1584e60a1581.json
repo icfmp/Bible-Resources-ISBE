@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-5fc3df2a1584e60a1581",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HERMES (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fc3df2a1584e60a1581"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fc3df2a1584e60a1581-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HERMES (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fc3df2a1584e60a1581-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(Hermes): The name of a Roman Christian, otherwise unknown, to whom Paul sent greetings ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.16.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fc3df2a1584e60a1581-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). \"Hermes is among the commonest slave names. In the household alone probably not less than a score of persons might be counted up from the inscriptions, who bore this name at or about the time when Paul wrote\" (Lightfoot, Philippians, 176).",
+      "text": "Ro 16:14"
+    }
+  ],
+  "source_article_sha256": "939ad32ac568ab031fb1b6dc7467e6a1f2d76eb24f2da19068259191c8a993a0",
+  "source_key": "HERMES (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

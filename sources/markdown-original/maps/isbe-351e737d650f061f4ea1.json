@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-351e737d650f061f4ea1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JECONIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-351e737d650f061f4ea1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-351e737d650f061f4ea1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JECONIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-351e737d650f061f4ea1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jek-o-ni'-a."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-351e737d650f061f4ea1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JEHOIACHIN",
+        "target": "#isbe-918f1b057326fea3160a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-351e737d650f061f4ea1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JEHOIACHIN"
+    }
+  ],
+  "source_article_sha256": "b574427195e087dc022f8ba65b40c02cfbf5dea9368c9e26dd5a7b1072779271",
+  "source_key": "JECONIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

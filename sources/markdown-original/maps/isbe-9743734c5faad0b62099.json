@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-9743734c5faad0b62099",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STRAIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9743734c5faad0b62099"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9743734c5faad0b62099-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STRAIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9743734c5faad0b62099-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "stran (diulizo, \"to strain off,\" \"to filter\"): "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9743734c5faad0b62099-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Ye blind guides, that strain out the gnat, and swallow the camel\" The imagery is that of a drinking-vessel full of liquid, from which tiny impurities are carefully removed while immense masses of other impure matter (",
+      "text": "Mt 23:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9743734c5faad0b62099-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") are overlooked (compare ",
+      "text": "Le 11:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.7.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9743734c5faad0b62099-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f). The first edition of the King James Version read the same as the Revised Version (British and American), but in the later editions a misprint converted \"strain out\" into \"strain at,\" an error that has never been corrected.",
+      "text": "Mt 7:3"
+    }
+  ],
+  "source_article_sha256": "e999711ba13a87603845b91b4ab6158272c24bdea8d41719808ad5f0cdb12b55",
+  "source_key": "STRAIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

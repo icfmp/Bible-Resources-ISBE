@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-13ffc4809a928f6517af",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALMON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ffc4809a928f6517af"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ffc4809a928f6517af-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALMON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ffc4809a928f6517af-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "al'-mon (`almon, \"hidden\"): A Levitical city in the tribe of Benjamin ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.21.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ffc4809a928f6517af-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), the same as \"Allemeth\" the Revised Version (British and American), \"Alemeth\" the King James Version, of ",
+      "text": "Jos 21:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.60",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-13ffc4809a928f6517af-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "1Ch 6:60"
+    }
+  ],
+  "source_article_sha256": "f332757696be8e9d59c54c53564aca2991595fbe75e43924a95387f7c5ce1daa",
+  "source_key": "ALMON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

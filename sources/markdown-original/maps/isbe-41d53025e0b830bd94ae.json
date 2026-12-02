@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-41d53025e0b830bd94ae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHEEP-MASTER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41d53025e0b830bd94ae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41d53025e0b830bd94ae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHEEP-MASTER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41d53025e0b830bd94ae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(noqedh, \"herdsman,\" "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.3.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41d53025e0b830bd94ae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Ki 3:4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41d53025e0b830bd94ae-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See SHEEP-SHEARING."
+    }
+  ],
+  "source_article_sha256": "82d2be8cfd97faf5b76d0fd7fb69bd6ab9e5cb8415ef477db5ed30803ca5a9df",
+  "source_key": "SHEEP-MASTER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

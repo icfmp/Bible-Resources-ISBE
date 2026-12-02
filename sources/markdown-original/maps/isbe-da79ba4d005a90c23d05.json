@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-da79ba4d005a90c23d05",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-MEON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da79ba4d005a90c23d05"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da79ba4d005a90c23d05-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-MEON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da79ba4d005a90c23d05-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "beth-me'-on: A city of Moab ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.48.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da79ba4d005a90c23d05-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), identical with ",
+      "text": "Jer 48:23"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAAL-MEON",
+        "target": "#isbe-2959b77c5feff4960cd0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da79ba4d005a90c23d05-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "BAAL-MEON"
+    }
+  ],
+  "source_article_sha256": "ff505d1759b33b38a0fcbe439a2d839cce74b51eae8c44c9bc3f8e99d8a33bea",
+  "source_key": "BETH-MEON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-59670aeb192c09b37951",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENCAMPMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59670aeb192c09b37951"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59670aeb192c09b37951-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENCAMPMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59670aeb192c09b37951-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "en-kamp'-ment."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59670aeb192c09b37951-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WAR",
+        "target": "#isbe-62645caf16510fd010fe",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-59670aeb192c09b37951-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WAR"
+    }
+  ],
+  "source_article_sha256": "2e2a1a3e3128e74ba75f8baf39f9de449da8879f504431e6eb6bdfa59b28e028",
+  "source_key": "ENCAMPMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

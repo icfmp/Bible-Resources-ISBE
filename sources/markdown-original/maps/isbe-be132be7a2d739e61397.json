@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-be132be7a2d739e61397",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SUSA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be132be7a2d739e61397"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be132be7a2d739e61397-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SUSA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be132be7a2d739e61397-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "su'-sa, soo'-sa (Additions to Esther 11:3)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be132be7a2d739e61397-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHUSHAN",
+        "target": "#isbe-2b70525b821dc2b1645c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-be132be7a2d739e61397-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHUSHAN"
+    }
+  ],
+  "source_article_sha256": "a1bb32f472d519e2cf3a17b03d2fae12f763410fc8d426bfc490fcaca4490df3",
+  "source_key": "SUSA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

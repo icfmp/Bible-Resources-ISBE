@@ -1,0 +1,148 @@
+{
+  "article_id": "isbe-5f2e649cc121e0f280ec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BRINK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BRINK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "brink: saphah, or sepheth = \"the lip,\" \"margin,\" \"bank,\" \"edge\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.41.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 41:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.2.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ex 2:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.7.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); qatseh, or qetseh = \"an extremity,\" \"border,\" \"brim\" (",
+      "text": "7:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.3.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Jos 3:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.3.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.19.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 19:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Dan.12.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Da 12:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRIM",
+        "target": "#isbe-ff36adfd2383a930b27c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f2e649cc121e0f280ec-n000012"
+      },
+      "ordinal": 11,
+      "parent": 10,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BRIM"
+    }
+  ],
+  "source_article_sha256": "b00344a51d8ea9bc5b4be6ee57b566373eb6ff8ea435b71c8c056ceabe09fd03",
+  "source_key": "BRINK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

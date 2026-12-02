@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-4a57bd993bd1485fc338",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EAST COUNTRY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a57bd993bd1485fc338"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a57bd993bd1485fc338-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EAST COUNTRY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a57bd993bd1485fc338-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kun'-tri ('erets mizrach):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a57bd993bd1485fc338-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Lit. \"country of the sunrise\" over against the \"country of the sunset\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.8.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4a57bd993bd1485fc338-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The two together form a poetical expression indicating the whole earth.",
+      "text": "Zec 8:7"
+    }
+  ],
+  "source_article_sha256": "1ce386154f40afd437078a19c37e7645dcb12f5f26592d9b2a532b5bc9129bdb",
+  "source_key": "EAST COUNTRY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

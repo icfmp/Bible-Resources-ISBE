@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0be1f0e12ff2b40e0ceb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TOLAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0be1f0e12ff2b40e0ceb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0be1f0e12ff2b40e0ceb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TOLAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0be1f0e12ff2b40e0ceb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "to-'lad."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0be1f0e12ff2b40e0ceb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ELTOLAD",
+        "target": "#isbe-7d27b7e72002a2b69e49",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0be1f0e12ff2b40e0ceb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ELTOLAD"
+    }
+  ],
+  "source_article_sha256": "bbb1c13804ce1289e2cffc9f986301f1c4594a46c315e5afb44904bcd4313073",
+  "source_key": "TOLAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-d2a3fd9e8d3abb90a85f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THICK TREES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THICK TREES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(`ets `abhoth ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.23.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Le 23:40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): One of the varieties of trees which the Israelites were directed to use at the Feast of Tabernacles; in the latter passage they are expressly directed to make booths with them. According to the Talmudic writings, the \"thick trees\" are myrtles (Suk. 12a; Jer Suk. iii, 53d), and further tradition has prescribed certain special features as to the varieties of myrtle employed, without which they cannot be used in the ritual of the feast. In Sirach 14:18 \"thick tree\" represents dendron dasu, \"leafy tree.\"",
+      "text": "Ne 8:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MYRTLE",
+        "target": "#isbe-22251ecb08e49574bc18",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d2a3fd9e8d3abb90a85f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MYRTLE"
+    }
+  ],
+  "source_article_sha256": "1dacc7b5bc9704818b3033748ed0f0de3605deee5e535b83f9af248d141f31c9",
+  "source_key": "THICK TREES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

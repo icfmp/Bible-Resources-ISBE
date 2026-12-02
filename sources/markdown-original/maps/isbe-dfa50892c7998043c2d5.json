@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-dfa50892c7998043c2d5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DALAIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfa50892c7998043c2d5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfa50892c7998043c2d5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DALAIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfa50892c7998043c2d5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "da-la'-a, da-la-i'-a."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfa50892c7998043c2d5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DELAIAH",
+        "target": "#isbe-fe60855e0c9885e97e5c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfa50892c7998043c2d5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DELAIAH"
+    }
+  ],
+  "source_article_sha256": "9610e0c79a1c56b9631c1733d34ed87333df99cebd1a0baa868adcf8806ba28d",
+  "source_key": "DALAIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

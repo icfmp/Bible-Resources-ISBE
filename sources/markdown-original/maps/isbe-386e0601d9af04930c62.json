@@ -1,0 +1,80 @@
+{
+  "article_id": "isbe-386e0601d9af04930c62",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-386e0601d9af04930c62"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-386e0601d9af04930c62-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-386e0601d9af04930c62-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARK OF BULRUSHES",
+        "target": "#isbe-c28da4be786f24c655d4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-386e0601d9af04930c62-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ARK OF BULRUSHES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARK OF THE COVENANT",
+        "target": "#isbe-2f9dda1991f6691e2574",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-386e0601d9af04930c62-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ARK OF THE COVENANT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARK OF NOAH",
+        "target": "#isbe-7eed1533a321d79e144a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-386e0601d9af04930c62-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": null,
+      "text": "ARK OF NOAH"
+    }
+  ],
+  "source_article_sha256": "72fef12bd0f6470f880bba904edfe9f083adc8d7a4e7a8351ece8965fbc4c571",
+  "source_key": "ARK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

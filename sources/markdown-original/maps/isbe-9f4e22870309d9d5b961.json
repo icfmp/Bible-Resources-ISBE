@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-9f4e22870309d9d5b961",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABISUE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f4e22870309d9d5b961"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f4e22870309d9d5b961-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABISUE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f4e22870309d9d5b961-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-bis'-u-e (Codex Vaticanus, Abisai; Codex Alexandrinus, Abisouai; the King James Version Abisum = Abishua ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f4e22870309d9d5b961-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff; ",
+      "text": "1Ch 6:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.7.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f4e22870309d9d5b961-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") and Abissei (2 Esdras 1:2)): An ancestor of Ezra (1 Esdras 8:2).",
+      "text": "Ezr 7:5"
+    }
+  ],
+  "source_article_sha256": "921df08dcfa2900b0d91b61f5ad7f3b888f02a5ae0d732883feac47737a85851",
+  "source_key": "ABISUE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

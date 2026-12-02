@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-afa3396e985d82d98016",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SALT-WORT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa3396e985d82d98016"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa3396e985d82d98016-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SALT-WORT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa3396e985d82d98016-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "solt'-wurt (malluach, a word connected with melach, \"salt,\" translated halimos; the King James Version, mallows): The halimos of the Greeks is the sea orache, Atriplex halimus, a silvery whitish shrub which flourishes upon the shores of the Dead Sea alongside the rutm (see JUNIPER). Its leaves are oval and somewhat like those of an olive. They have a sour flavor and would never be eaten when better food was obtainable ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.30.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa3396e985d82d98016-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The translation \"mallows\" is due to the apparent similarity of the Hebrew malluach to the Greek malache, which is the Latin malva and English \"mallow.\" Certain species of malva known in Arabic, as khubbazeh, are very commonly eaten by the poor of Palestine.",
+      "text": "Job 30:4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afa3396e985d82d98016-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "E. W. G. Masterman"
+    }
+  ],
+  "source_article_sha256": "6b5444aaa21c46480f5726a31ea619628d85834e2eda2cb6dc0228562cbcc5a4",
+  "source_key": "SALT-WORT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-36dc6613517ef1bf5641",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHERD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36dc6613517ef1bf5641"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36dc6613517ef1bf5641-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHERD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36dc6613517ef1bf5641-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shurd."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36dc6613517ef1bf5641-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:POTSHERD",
+        "target": "#isbe-08bb6ec6acc929e197df",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36dc6613517ef1bf5641-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "POTSHERD"
+    }
+  ],
+  "source_article_sha256": "decf9c455d21e52c92d6fe8c13f2e73271abd6c3342d7183ed70868131098340",
+  "source_key": "SHERD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

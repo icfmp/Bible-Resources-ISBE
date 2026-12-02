@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-aebfd64e93564f52cea9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JONATH ELEM REHOKIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aebfd64e93564f52cea9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aebfd64e93564f52cea9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JONATH ELEM REHOKIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aebfd64e93564f52cea9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jo'-nath e'-lem re-ho'-kim (yonath 'elem rechoqim) (Ps 56, title): \"The silent dove of the far ones\" (i.e. either of far-off lands, or among aliens), or \"The dove of the distant terebinths,\" in either case indicating the tune to the melody of which the psalm was to be sung."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aebfd64e93564f52cea9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PSALMS",
+        "target": "#isbe-37b2a9b3098791cd8edd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aebfd64e93564f52cea9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "PSALMS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SONG",
+        "target": "#isbe-cfc48a68a8f88ffc417a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aebfd64e93564f52cea9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SONG"
+    }
+  ],
+  "source_article_sha256": "c9cefff7755079c1a95d99b8ba54508de99ff32f1f892427a7d54ebc9092e827",
+  "source_key": "JONATH ELEM REHOKIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

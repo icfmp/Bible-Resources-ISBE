@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-007a059312b6d7d35258",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BLOOD, ISSUE OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-007a059312b6d7d35258"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-007a059312b6d7d35258-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BLOOD, ISSUE OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-007a059312b6d7d35258-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ish'-u."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-007a059312b6d7d35258-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BLOODY FLUX",
+        "target": "#isbe-b952be6a40ba4933fc19",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-007a059312b6d7d35258-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BLOODY FLUX"
+    }
+  ],
+  "source_article_sha256": "257e50d07acb6922be8dda90a64ba9e1d87397c8fe69d2532529d6877d05cc22",
+  "source_key": "BLOOD, ISSUE OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

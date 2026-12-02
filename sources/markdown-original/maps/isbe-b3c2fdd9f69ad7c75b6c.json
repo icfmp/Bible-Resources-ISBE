@@ -1,0 +1,934 @@
+{
+  "article_id": "isbe-b3c2fdd9f69ad7c75b6c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COLOSSIANS, EPISTLE TO THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COLOSSIANS, EPISTLE TO THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko-losh'-ans, ko-los'-i-anz: This is one of the group of Paul's epistles known as the Captivity Epistles (see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHILEMON, EPISTLE TO",
+        "target": "#isbe-11881c82750ab4334b73",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", for a discussion of these as a group).",
+      "text": "PHILEMON, EPISTLE TO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "bold",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": null,
+      "text": "I. Authenticity."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "1. External Evidence:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The external evidence for the Epistle to the Colossians, prior to the middle of the 2nd century, is rather indeterminate. In Ignatius and in Polycarp we have here and there phrases and terminology that suggest an acquaintance with Colossians but not much more (Ignat., Ephes., x.3, and Polyc. x.1; compare with "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The phrase in Ep Barnabas, xii, \"in him are all things and unto him are all things,\" may be due to ",
+      "text": "Col 1:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", but it is quite as possibly a liturgical formula. The references in Justin Martyr's Dialogue to Christ as the firstborn (prototokos) are very probably suggested by ",
+      "text": "Col 1:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000011"
+      },
+      "ordinal": 10,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"the firstborn of all creation\" (Dial., 84, 85, 138). The first definite witness is Marcion, who included this epistle in his collection of those written by Paul (Tert., Adv. Marc., v. 19). A little later the Muratorian Fragment mentions Colossians among the Epistles of Paul (10b, l. 21, Colosensis). Irenaeus quotes it frequently and by name (Adv. haer., iii.14, 1). It is familiar to the writers of the following centuries (e.g. Tert., De praescrip., 7; Clement of Alexandria, Strom., I, 1; Orig., Contra Celsum, v. 8).",
+      "text": "Col 1:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000012"
+      },
+      "ordinal": 11,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "2. Internal Evidence:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000013"
+      },
+      "ordinal": 12,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The authenticity was not questioned until the second quarter of the 19th century when Mayerhoff claimed on the ground of style, vocabulary, and thought that it was not by the apostle. The Tubingen school claimed, on the basis of a supposed Gnosticism, that the epistle was the work of the 2nd century and so not Pauline. This position has been thoroughly answered by showing that the teaching is essentially different from the Gnosticism of the 2nd century, especially in the conception of Christ as prior to and greater than all things created (see V below). The attack in later years has been chiefly on the ground of vocabulary and style, the doctrinal position, especially the Christology and the teaching about angels, and the relation to the Ephesian epistle. The objection on the ground of vocabulary and style is based, as is so often the case, on the assumption that a man, no matter what he writes about, must use the same words and style. There are thirty-four words in Colossians which are not in any other New Testament book. When one removes those that are due to the difference in subject-matter, the total is no greater than that of some of the acknowledged epistles. The omission of familiar Pauline particles, the use of genitives, of \"all\" (pas), and of synonyms, find parallels in other epistles, or are due to a difference of subject, or perhaps to the influence on the language of the apostle of his life in Rome (von Soden). The doctrinal position is not at heart contradictory to Paul's earlier teaching (compare Godet, Introduction to the New Testament; Paul's Epistles, 440 f). The Christology is in entire harmony with Php (which see) which is generally admitted as Pauline, and is only a development of the teaching in 1Co (8:6; 15:24-28), especially in respect of the emphasis laid on \"the cosmical activity of the preincarnate Christ.\" Finally, the form in which Paul puts the Christology is that best calculated to meet the false teaching of the Colossian heretics (compare V below). In recent years H. Holtzmann has advocated that this epistle is an interpolated form of an original Pauline epistle to the Colossians, and the work of the author of the Epistle to the Ephesians (which see). A modification of this theory of interpolation has recently been suggested by J. Weiss (Theologische Literaturzeitung, September 29, 1900). Both these theories are too complicated to stand, and even von Soden, who at first followed Holtzmann, has abandoned the position (von Soden, Einleitung., 12); while Sanday (DB2) has shown how utterly untenable it is. Sober criticism today has come to realize that it is impossible to deny the Pauline authorship of this epistle. This position is strengthened by the close relationship between Colossians and Philemon, of which Renan says: \"Paul alone, so it would seem, could have written this little masterpiece\" (Abbott, International Critical Commentary, lviii). If Philemon (which see) stands as Pauline, as it must, then the authenticity of Colossians is established beyond controversy."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000014"
+      },
+      "ordinal": 13,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "bold",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000015"
+      },
+      "ordinal": 14,
+      "parent": 13,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": null,
+      "text": "II. Place and Date."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000016"
+      },
+      "ordinal": 15,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The Pauline authorship being established, it becomes evident at once that the apostle wrote Colossians along with the other Captivity Epistles, and that it is best dated from Rome (see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHILEMON, EPISTLE TO",
+        "target": "#isbe-11881c82750ab4334b73",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000017"
+      },
+      "ordinal": 16,
+      "parent": 15,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and during the first captivity. This would be about 58 or, if the later chronology is preferred, 63 or 64.",
+      "text": "PHILEMON, EPISTLE TO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000018"
+      },
+      "ordinal": 17,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "bold",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000019"
+      },
+      "ordinal": 18,
+      "parent": 17,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": null,
+      "text": "III. Destination."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000020"
+      },
+      "ordinal": 19,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The epistle was written, on the face of it, to the church at "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COLOSSAE",
+        "target": "#isbe-05f060991cc62f992ace",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000021"
+      },
+      "ordinal": 20,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), a town in the Lycus valley where the gospel had been preached most probably by Epaphras (",
+      "text": "COLOSSAE"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000022"
+      },
+      "ordinal": 21,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Col 1:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.4.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000023"
+      },
+      "ordinal": 22,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and where Paul was, himself, unknown personally (",
+      "text": "4:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000024"
+      },
+      "ordinal": 23,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Col 1:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000025"
+      },
+      "ordinal": 24,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000026"
+      },
+      "ordinal": 25,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000027"
+      },
+      "ordinal": 26,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000028"
+      },
+      "ordinal": 27,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). From the epistle it is evident that the Colossian Christians were Gentiles (",
+      "text": "5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000029"
+      },
+      "ordinal": 28,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") for whom, as such, the apostle feels a responsibility (",
+      "text": "Col 1:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000030"
+      },
+      "ordinal": 29,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff). He sends to them Tychicus (",
+      "text": "Col 2:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.4.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000031"
+      },
+      "ordinal": 30,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), who is accompanied by Onesimus, one of their own community (",
+      "text": "Col 4:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.4.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000032"
+      },
+      "ordinal": 31,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and urges them to be sure to read another letter which will reach them from Laodicea (",
+      "text": "Col 4:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.4.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000033"
+      },
+      "ordinal": 32,
+      "parent": 19,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Col 4:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000034"
+      },
+      "ordinal": 33,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "bold",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000035"
+      },
+      "ordinal": 34,
+      "parent": 33,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": null,
+      "text": "IV. Relation to Other New Testament Writings."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000036"
+      },
+      "ordinal": 35,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Beyond the connection with Ephesians (which see) we need notice only the relation between Colossians and Rev. In the letter to Laodicea ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.3.14-Rev.3.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000037"
+      },
+      "ordinal": 36,
+      "parent": 35,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") we have two expressions: \"the beginning of the creation of God,\" and \"I will give to him to sit down with me in my throne,\" in which we have an echo of Colossians which \"suggests an acquaintance with and recognition of the earlier apostle's teaching on the part of John\" (Lightfoot, Colossians, 42, note 5).",
+      "text": "Re 3:14- 21"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000038"
+      },
+      "ordinal": 37,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "bold",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000039"
+      },
+      "ordinal": 38,
+      "parent": 37,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": null,
+      "text": "V. The Purpose."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000040"
+      },
+      "ordinal": 39,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The occasion of the epistle was, we may be sure, the information brought by Epaphras that the church in Colosse was subject to the assault of a body of Judaistic Christians who were seeking to overthrow the faith of the Colossians and weaken their regard for Paul (Zahn). This \"heresy,\" as it is commonly called, has had many explanations. The Tubingen school taught that it was gnostic, and sought to find in the terms the apostle used evidence for the 2nd century composition of the epistle. Pleroma and gnosis (\"fullness\" and \"knowledge\") not only do not require this interpretation, but will not admit it. The very heart of Gnosticism, i.e. theory of emanation and the dualistic conception which regards matter as evil, finds no place in Colossians. The use of pleroma in this and the sister epistle, Eph, does not imply Gnostic views, whether held by the apostle or by the readers of the letters. The significance in Colossians of this and the other words adopted by Gnosticism in later years is quite distinct from that later meaning. The underlying teaching is equally distinct. The Christ of the Colossians is not the aeon Christ of Gnosticism. In Essenism, on the other hand, Lightfoot and certain Germans seek the origin of this heresy. Essenism has certain affinities with Gnosticism on the one side and Judaism on the other. Two objections are raised against this explanation of the origin of the Colossian heresy. In the first place Essenism, as we know it, is found in the neighborhood of the Dead Sea, and there is no evidence for its establishment in the Lycus valley. In the second place, no references are found in Colossians to certain distinct Essene teachings, e.g. those about marriage, washings, communism, Sabbath rules, etc."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000041"
+      },
+      "ordinal": 40,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The Colossian heresy is due to Judaistic influences on the one hand and to native beliefs and superstitions on the other. The Judaistic elements in this teaching are patent, circumcision ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000042"
+      },
+      "ordinal": 41,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), the Law (",
+      "text": "Col 2:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000043"
+      },
+      "ordinal": 42,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Col 2:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000044"
+      },
+      "ordinal": 43,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and special seasons (",
+      "text": "15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000045"
+      },
+      "ordinal": 44,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). But there is more than Judaism in this false teaching. Its teachers look to intermediary spirits, angels whom they worship; and insist on a very strict asceticism. To seek the origin of angel worship in Judaism, as is commonly done, is, as A. L. Williams has shown, to miss the real significance of the attitude of the Jews to angels and to magnify the bitter jeers of Celsus. Apart from phrases used in exorcism and magic he shows us that there is no evidence that the Jew ever worshipped angels (JTS, X, 413 f). This element in the Colossian heresy was local, finding its antecedent in the worship of the river spirits, and in later years the same tendency gave the impulse to the worship of Michael as the patron saint of Colosse (so too Ramsay, Hastings, Dictionary of the Bible (five volumes), under the word \"Colossae\"). The danger of and the falsehood in this teaching were twofold. In the first place it brought the gospel under the bands of the Law once more, not now with the formality of the Galatian opponents, but none the less surely. But as the apostle's readers are Gentiles (",
+      "text": "Col 2:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000046"
+      },
+      "ordinal": 45,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") Paul is not interested in showing the preparatory aspect of the Law. He simply insists to them that they are quite free from all obligations of the Law because Christ, in whom they have been baptized (",
+      "text": "Col 1:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000047"
+      },
+      "ordinal": 46,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), has blotted out all the Law (",
+      "text": "Col 2:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000048"
+      },
+      "ordinal": 47,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The second danger is that their belief in and worship of the heavenly powers, false ideas about Christ and the material world, would develop even further than it had. They, because of their union with Him, need fear no angelic being. Christ has triumphed over them all, leading them as it were captives in His train (",
+      "text": "Col 2:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.2.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000049"
+      },
+      "ordinal": 48,
+      "parent": 40,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), as He conquered on the cross. The spiritual powers cease to have any authority over the Christians. It is to set Christ forward, in this way, as Head over all creation as very God, and out of His relation to the church and to the universe to develop the Christian life, that the apostle writes.",
+      "text": "Col 2:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000050"
+      },
+      "ordinal": 49,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "bold",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000051"
+      },
+      "ordinal": 50,
+      "parent": 49,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": null,
+      "text": "VI. Argument."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000052"
+      },
+      "ordinal": 51,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The argument of the Epistle is as follows:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000053"
+      },
+      "ordinal": 52,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000054"
+      },
+      "ordinal": 53,
+      "parent": 52,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 1:1,2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000055"
+      },
+      "ordinal": 54,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Salutation."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000056"
+      },
+      "ordinal": 55,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000057"
+      },
+      "ordinal": 56,
+      "parent": 55,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 1:3-8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000058"
+      },
+      "ordinal": 57,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Thanksgiving for their faith in Christ, their love for the saints, their hope laid up in heaven, which they had in and through the gospel and of which he had heard from Epaphras."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000059"
+      },
+      "ordinal": 58,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000060"
+      },
+      "ordinal": 59,
+      "parent": 58,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 1:9-13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000061"
+      },
+      "ordinal": 60,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Prayer that they might be filled with the full knowledge of God's will so as to walk worthy of the Lord and to be fruitful in good works, thankful for their inheritance of the kingdom of His Son."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000062"
+      },
+      "ordinal": 61,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000063"
+      },
+      "ordinal": 62,
+      "parent": 61,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 1:14-23"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000064"
+      },
+      "ordinal": 63,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Statement of the Son's position, from whom we have redemption. He is the very image of God, Creator, pre-existent, the Head of the church, preeminent over all, in whom all the fullness (pleroma) dwells, the Reconciler of all things, as also of the Colossians, through His death, provided they are faithful to the hope of the gospel."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000065"
+      },
+      "ordinal": 64,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000066"
+      },
+      "ordinal": 65,
+      "parent": 64,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 1:24-2:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000067"
+      },
+      "ordinal": 66,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "By his suffering he is filling up the sufferings of Christ, of whom he is a minister, even to reveal the great mystery of the ages, that Christ is in them, the Gentiles, the hope of glory, the object of the apostle's preaching everywhere. This explains Paul's interest in them, and his care for them, that their hearts may be strengthened in the love and knowledge of Christ."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000068"
+      },
+      "ordinal": 67,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000069"
+      },
+      "ordinal": 68,
+      "parent": 67,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 2:6-3:4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000070"
+      },
+      "ordinal": 69,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "He then passes to exhortation against those who are leading them astray, these false teachers of a vain, deceiving philosophy based on worldly wisdom, who ignore the truth of Christ's position, as One in whom all the Divine pleroma dwells, and their relation to Him, united by baptism; raised through the faith; quickened and forgiven; who teach the obligation of the observance of various legal practices, strict asceticisms and angel worship. This exhortation is closed with the appeal that as Christ's they will not submit to these regulations of men which are useless, especially in comparison with Christ's power through the Resurrection."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000071"
+      },
+      "ordinal": 70,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000072"
+      },
+      "ordinal": 71,
+      "parent": 70,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 3:5-17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000073"
+      },
+      "ordinal": 72,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Practical exhortations follow to real mortification of the flesh with its characteristics, and the substitution of a new life of fellowship, love and peace."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000074"
+      },
+      "ordinal": 73,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000075"
+      },
+      "ordinal": 74,
+      "parent": 73,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 3:18-4:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000076"
+      },
+      "ordinal": 75,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Exhortation to fulfill social obligations, as wives, husbands, children, parents, slaves and masters."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000077"
+      },
+      "ordinal": 76,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000078"
+      },
+      "ordinal": 77,
+      "parent": 76,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 4:2-6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000079"
+      },
+      "ordinal": 78,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Exhortation to devout and watchful prayer."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000080"
+      },
+      "ordinal": 79,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "rend": "italic",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000081"
+      },
+      "ordinal": 80,
+      "parent": 79,
+      "tag": "{http://www.tei-c.org/ns/1.0}hi",
+      "tail": ":",
+      "text": "Colossians 4:7-18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000082"
+      },
+      "ordinal": 81,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Salutations and greeting."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000083"
+      },
+      "ordinal": 82,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "LITERATURE."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000084"
+      },
+      "ordinal": 83,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Lightfoot, Paul's Epistles to the Colossians and Philemon; Abbott, Ephesians and Colossians, International Critical Commentary; Peake, Colossians, Expositor's Greek Testament; Maclaren, Colossians, Expositor's Bible; Alexander, Colossians and Ephesians, Bible for Home and School; Moule, Colossians, Cambridge Bible; Haupt, Meyer's Krit. u. Exeg. Kom.; von Soden, Hand-Kom. zum New Testament."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c2fdd9f69ad7c75b6c-n000085"
+      },
+      "ordinal": 84,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "C. S. Lewis"
+    }
+  ],
+  "source_article_sha256": "79944884e21b60a5516d12ee6420e501fd290319fa62c1665d3feceeadf3e7e6",
+  "source_key": "COLOSSIANS, EPISTLE TO THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

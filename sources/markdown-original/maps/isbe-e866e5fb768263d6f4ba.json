@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-e866e5fb768263d6f4ba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STEWPAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e866e5fb768263d6f4ba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e866e5fb768263d6f4ba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STEWPAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e866e5fb768263d6f4ba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "stu'-pan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e866e5fb768263d6f4ba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin).",
+      "text": "Le 11:35"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e866e5fb768263d6f4ba-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PAN",
+        "target": "#isbe-e6205bc8ab80302276cc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e866e5fb768263d6f4ba-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PAN"
+    }
+  ],
+  "source_article_sha256": "cefc323f9d312ac02cca753db7ae1f5f3592541b69251d12cb4a632ddf928372",
+  "source_key": "STEWPAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

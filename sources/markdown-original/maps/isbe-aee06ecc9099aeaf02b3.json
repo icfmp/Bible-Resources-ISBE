@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-aee06ecc9099aeaf02b3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHAPT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aee06ecc9099aeaf02b3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aee06ecc9099aeaf02b3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHAPT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aee06ecc9099aeaf02b3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(chathath): The Hebrew term chathath means \"broken,\" \"terrified\" or \"dismayed.\" This term as it occurs in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.14.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aee06ecc9099aeaf02b3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is rendered \"chapt\" in English Versions of the Bible, \"cracked\" in the American Standard Revised Version, and \"dismayed\" in the Revised Version, margin. Inasmuch as the Hebrew term means \"broken,\" it is not incorrectly rendered \"chapt\" or \"chapped,\" which means to be cracked Open.",
+      "text": "Jer 14:4"
+    }
+  ],
+  "source_article_sha256": "9ca8fb24f9345e6277f02bccb69fcd0f982593e1255522d6327f931e167fd234",
+  "source_key": "CHAPT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

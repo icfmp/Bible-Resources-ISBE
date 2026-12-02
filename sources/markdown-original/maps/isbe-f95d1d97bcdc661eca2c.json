@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f95d1d97bcdc661eca2c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PATHEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f95d1d97bcdc661eca2c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f95d1d97bcdc661eca2c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PATHEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f95d1d97bcdc661eca2c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pa-the'-us (Pathaios, Phathaios): One of the Levites who had married a foreign wife (1 Esdras 9:23) equals \"Pethahiah\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f95d1d97bcdc661eca2c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 10:23"
+    }
+  ],
+  "source_article_sha256": "d55e95abf6a878c414428ce585c72042dc806b885dafd85fac831e5b05083e0f",
+  "source_key": "PATHEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

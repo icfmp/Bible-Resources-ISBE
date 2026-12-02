@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e140505c7079c494699c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CASDIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e140505c7079c494699c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e140505c7079c494699c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CASDIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e140505c7079c494699c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kaz'-dim"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e140505c7079c494699c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHESED",
+        "target": "#isbe-4396fc929dcdcfd7f123",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e140505c7079c494699c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHESED"
+    }
+  ],
+  "source_article_sha256": "dcc7d643ecea9415192f0bfbc098a306d59f9de68e1c99982e642bf7a66309e7",
+  "source_key": "CASDIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

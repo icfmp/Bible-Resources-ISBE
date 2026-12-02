@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-07014fb273eab421c7fc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SPAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SPAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(zereth; spithame): A measure of length equal to half a cubit or about 9 in. ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.28.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ex 28:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.39.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "39:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.17.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.). ",
+      "text": "1Sa 17:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lam.2.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version is a mistranslation; see the Revised Version (British and American).",
+      "text": "La 2:20"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07014fb273eab421c7fc-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    }
+  ],
+  "source_article_sha256": "0afc1c5e720ca6b8ac4b2d434ef7ca9b890b13825c4d9001eb02dc0130943bd3",
+  "source_key": "SPAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

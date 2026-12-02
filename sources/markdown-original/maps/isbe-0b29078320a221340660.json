@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-0b29078320a221340660",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AUGUSTAN; AUGUSTAN BAND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b29078320a221340660"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b29078320a221340660-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AUGUSTAN; AUGUSTAN BAND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b29078320a221340660-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-gus'-tan o-gus'-tus-izs See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMY, ROMAN",
+        "target": "#isbe-3c0d1f6f1ab12d7a6aae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0b29078320a221340660-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ARMY, ROMAN"
+    }
+  ],
+  "source_article_sha256": "97c11c340546299bafcdff36c140f08c491aed6ccc8a6cd9719256fddfe91aed",
+  "source_key": "AUGUSTAN; AUGUSTAN BAND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

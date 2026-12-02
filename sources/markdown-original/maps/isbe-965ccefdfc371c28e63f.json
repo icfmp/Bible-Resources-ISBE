@@ -1,0 +1,73 @@
+{
+  "article_id": "isbe-965ccefdfc371c28e63f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENDAMAGE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965ccefdfc371c28e63f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965ccefdfc371c28e63f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENDAMAGE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965ccefdfc371c28e63f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "en-dam'-aj:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965ccefdfc371c28e63f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Archaic for \"damage\"; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.4.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965ccefdfc371c28e63f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version: \"Thou shalt damage the revenue of the kings,\" the Revised Version (British and American) \"It will be hurtful unto the kings\" (Aramaic nezaq);",
+      "text": "Ezr 4:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965ccefdfc371c28e63f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "compare  /APC 1Esdras 6:33."
+    }
+  ],
+  "source_article_sha256": "9c50231e97d11cb5257c242d66b5dccfb41cdb980c8cf992671a3d1257417677",
+  "source_key": "ENDAMAGE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

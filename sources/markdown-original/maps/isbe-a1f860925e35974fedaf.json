@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a1f860925e35974fedaf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASTAROTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1f860925e35974fedaf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1f860925e35974fedaf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASTAROTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1f860925e35974fedaf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "as'-ta-roth. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHTAROTH",
+        "target": "#isbe-c3453a565fc730a85492",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1f860925e35974fedaf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASHTAROTH"
+    }
+  ],
+  "source_article_sha256": "81ad26143ea586fb4c08666b96c7d25ac3bc513d6b0368800f967756dd45a9d1",
+  "source_key": "ASTAROTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

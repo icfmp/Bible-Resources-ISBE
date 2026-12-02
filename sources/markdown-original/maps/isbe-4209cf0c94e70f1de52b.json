@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-4209cf0c94e70f1de52b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOADIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOADIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "no-a-di'-a (no`adhyah, \"tryst of Yah\"; Noadei):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Son of Binnui, one of the Levites to whom Ezra entrusted the gold and silver and sacred vessels which he brought up from Babylon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); also called ",
+      "text": "Ezr 8:33"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MOETH",
+        "target": "#isbe-5110190b9bbaec951618",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), son of Sabannus (1 Esdras 8:63).",
+      "text": "MOETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A prophetess associated with Tobiah and Sanballat in opposition to Nehemiah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.6.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4209cf0c94e70f1de52b-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 6:14"
+    }
+  ],
+  "source_article_sha256": "3a4912af7341d945c4176e26da160b52ea14707dda9999afed000a8ea5123e14",
+  "source_key": "NOADIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

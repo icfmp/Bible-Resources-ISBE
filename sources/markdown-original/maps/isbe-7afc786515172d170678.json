@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-7afc786515172d170678",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TEBAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7afc786515172d170678"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7afc786515172d170678-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TEBAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7afc786515172d170678-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "te'-ba (tebhach): A son of Nahor, the brother of Abraham ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.22.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7afc786515172d170678-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ge 22:24"
+    }
+  ],
+  "source_article_sha256": "b42dc84a47949a1c51080ce262638d666b8bc4b985a24f8d867ac4b01307676b",
+  "source_key": "TEBAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

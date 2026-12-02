@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-7d1cf88c94bbf21357c4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAVVAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAVVAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bav'-a-i (bawway; Septuagint Codex Alexandrinus, Benei; Codex Vaticanus, Bedei; the King James Version Bavai, \"wisher\" (?) ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): Perhaps identical with or a brother of Binnui (",
+      "text": "Ne 3:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "Ne 3:24"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BINNUI",
+        "target": "#isbe-95d01795f42ad526ae6b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Bavvai, \"the son of Henadad, the ruler of half the district of Keilah,\" was of a Levitical family. He is mentioned as one of those who repaired the wall of Jerusalem after the return from Babylon (",
+      "text": "BINNUI"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d1cf88c94bbf21357c4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f).",
+      "text": "Ne 3:17"
+    }
+  ],
+  "source_article_sha256": "8d6515bd107edb1b6d8ece15115b1e0d0a5daea64b2f2e710e3cf986fd86ac5a",
+  "source_key": "BAVVAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

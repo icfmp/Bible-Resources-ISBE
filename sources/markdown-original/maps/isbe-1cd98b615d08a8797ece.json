@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1cd98b615d08a8797ece",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEDIDIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cd98b615d08a8797ece"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cd98b615d08a8797ece-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEDIDIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cd98b615d08a8797ece-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jed-i-di'-a (yedhidh-yah, \"the beloved of Yah\"): The name conferred by God through Nathan upon Solomon at his birth ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.12.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cd98b615d08a8797ece-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Sa 12:25"
+    }
+  ],
+  "source_article_sha256": "8a5cabf8609c50e0ee9539d29d8f36112dc8863ebf7987c4e64d2d9c3996b329",
+  "source_key": "JEDIDIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

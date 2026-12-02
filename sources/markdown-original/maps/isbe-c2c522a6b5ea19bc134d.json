@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c2c522a6b5ea19bc134d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TEHAPHNEHES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2c522a6b5ea19bc134d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2c522a6b5ea19bc134d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TEHAPHNEHES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2c522a6b5ea19bc134d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "te-haf'-ne-hez"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2c522a6b5ea19bc134d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TAHPANHES",
+        "target": "#isbe-8ca054b54bb7c7d42761",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2c522a6b5ea19bc134d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TAHPANHES"
+    }
+  ],
+  "source_article_sha256": "69185dfba7ff710735334fd4e3deed59e9ca3a6ee4e64ded1d1c085dc552b05a",
+  "source_key": "TEHAPHNEHES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

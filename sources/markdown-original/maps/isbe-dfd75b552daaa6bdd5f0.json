@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-dfd75b552daaa6bdd5f0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADAM, CITY OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfd75b552daaa6bdd5f0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfd75b552daaa6bdd5f0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADAM, CITY OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfd75b552daaa6bdd5f0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "('adham, \"red\" or BDB \"made\"): A city in the middle of the Jordan valley near "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZARETHAN",
+        "target": "#isbe-bf3a26939a9699accd8b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfd75b552daaa6bdd5f0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "ZARETHAN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.3.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfd75b552daaa6bdd5f0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), which see. The name probably survives at the Damieh Ford, near the mouth of the Jabbok twenty miles above Jericho. An Arabian historian asserts that about 1265 AD the Jordan was here blocked by a land slide. The inner gorge of the Jordan is here narrow with high banks which would facilitate such an obstruction as permitted the waters to \"pile up\" above to Adam and run out below, permitting Joshua's host to cross on dry land (SWP, II, 15; Wright, SCOTH, 130-34).",
+      "text": "Jos 3:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfd75b552daaa6bdd5f0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "George Frederick Wright"
+    }
+  ],
+  "source_article_sha256": "80ff80239c813ba058cc134c0ff4cd8affbe45acc509c2acd15fc8e015d819c4",
+  "source_key": "ADAM, CITY OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

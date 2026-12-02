@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-91d99ccb25be73c9de02",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOUGHT (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91d99ccb25be73c9de02"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91d99ccb25be73c9de02-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOUGHT (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91d99ccb25be73c9de02-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bout (tawekh, \"bisection,\" \"middle\"): The best part of a sling that contains the stone, \"in the midst of the bought of a sling\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.25.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91d99ccb25be73c9de02-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " King James Version, margin, the King James Version \"out of the middle,\" the Revised Version (British and American) \"from the hollow\").",
+      "text": "1Sa 25:29"
+    }
+  ],
+  "source_article_sha256": "7a33902b87bd9fc4d07a4111d011ae02bf9fb337b8234598d61598222054bee2",
+  "source_key": "BOUGHT (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

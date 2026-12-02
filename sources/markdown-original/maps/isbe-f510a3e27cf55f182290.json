@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f510a3e27cf55f182290",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAPTIST",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f510a3e27cf55f182290"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f510a3e27cf55f182290-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAPTIST"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f510a3e27cf55f182290-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bap'-tist."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f510a3e27cf55f182290-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOHN THE BAPTIST",
+        "target": "#isbe-ecb0c34513aa22a21a85",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f510a3e27cf55f182290-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JOHN THE BAPTIST"
+    }
+  ],
+  "source_article_sha256": "5bfc0279eb90272cc79366083ff285e1fc06bcefc21a96155bcb065e810c4cc9",
+  "source_key": "BAPTIST",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

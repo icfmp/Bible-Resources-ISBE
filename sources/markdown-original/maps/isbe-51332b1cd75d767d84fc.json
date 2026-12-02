@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-51332b1cd75d767d84fc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GREEK VERSIONS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51332b1cd75d767d84fc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51332b1cd75d767d84fc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GREEK VERSIONS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51332b1cd75d767d84fc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEPTUAGINT",
+        "target": "#isbe-7764f1f05582a9ad02dc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51332b1cd75d767d84fc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SEPTUAGINT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:VERSIONS",
+        "target": "#isbe-936ca2ee4e2206be396e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51332b1cd75d767d84fc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "VERSIONS"
+    }
+  ],
+  "source_article_sha256": "8ce06de19fd0121b7d903b78fd4978e8daba7a1b65c159a8311150a33e7a9301",
+  "source_key": "GREEK VERSIONS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

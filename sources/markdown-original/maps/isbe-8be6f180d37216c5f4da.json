@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-8be6f180d37216c5f4da",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADAMAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8be6f180d37216c5f4da"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8be6f180d37216c5f4da-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADAMAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8be6f180d37216c5f4da-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ad'-a-ma ('adhamah; Adami): A fortified city in the territory of Naphtali, named between Chinnereth and Ramah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8be6f180d37216c5f4da-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is probably identical with the modern 'Admah, a ruin on the plateau about 10 miles North of Beisan.",
+      "text": "Jos 19:36"
+    }
+  ],
+  "source_article_sha256": "e60538114437ba6d4cf9c4c17fdb05a6303553563648a446acb86a9c36e9721f",
+  "source_key": "ADAMAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e8a26e9b3bc0d7acc0d4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JAGUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8a26e9b3bc0d7acc0d4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8a26e9b3bc0d7acc0d4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JAGUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8a26e9b3bc0d7acc0d4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ja'-gur (yaghur): An unidentified town on the Edomite frontier of Judah in the South ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8a26e9b3bc0d7acc0d4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jos 15:21"
+    }
+  ],
+  "source_article_sha256": "89bc6ce5651e3ea82788cf3f1a973796539ef9655e4f9164d7470a1f36068da7",
+  "source_key": "JAGUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

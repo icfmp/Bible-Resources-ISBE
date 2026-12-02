@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-24a494e3d4eb1679274a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHARASHIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24a494e3d4eb1679274a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24a494e3d4eb1679274a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHARASHIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24a494e3d4eb1679274a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kar'-a-shim (charashim, \"craftsmen\")."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24a494e3d4eb1679274a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GE-HARASHIM",
+        "target": "#isbe-ff5f1e3e9459c61662c4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24a494e3d4eb1679274a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GE-HARASHIM"
+    }
+  ],
+  "source_article_sha256": "7049e23be41ff80870fd37bfa84a6f9e4ef70eb5b1cba2091d2e4fdeacf7e18b",
+  "source_key": "CHARASHIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

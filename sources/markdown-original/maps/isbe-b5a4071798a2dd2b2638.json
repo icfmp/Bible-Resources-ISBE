@@ -1,0 +1,123 @@
+{
+  "article_id": "isbe-b5a4071798a2dd2b2638",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZACHARIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZACHARIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zak-a-ri'-a (Zacharias; the King James Version, Zacharias):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) The son of Barachiah, who, Jesus says, was slain between the temple and the altar ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 23:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.11.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The allusion seems to be to the murder of Zechariah, the son of Jehoiada (",
+      "text": "Lu 11:51"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.24.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In this case \"Barachiah\" would seem to be a gloss which has crept into the text through confusion with the name of the father of the prophet Zechariah, ",
+      "text": "2Ch 24:20"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BERECHIAH",
+        "target": "#isbe-2861536d2ff412fdfeae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "BERECHIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZECHARIAH",
+        "target": "#isbe-18251a45d9e245121990",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5a4071798a2dd2b2638-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZECHARIAH"
+    }
+  ],
+  "source_article_sha256": "cdb8647b2c23100bb1ec3c656eaed819caceed9839411b783fafea8382257d5c",
+  "source_key": "ZACHARIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

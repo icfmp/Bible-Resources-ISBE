@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-ee037d923264598cc3dd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALMODAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee037d923264598cc3dd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee037d923264598cc3dd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALMODAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee037d923264598cc3dd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "al-mo'-dad ('almodhadh, \"the beloved,\" or, \"God is beloved\"): The first mentioned of the thirteen sons of Joktan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.25-Gen.10.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee037d923264598cc3dd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 10:25-29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.19-1Chr.1.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee037d923264598cc3dd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). A south Arabian name, and pointing to a south Arabian tribe. See ",
+      "text": "1Ch 1:19-23"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABIMAEL",
+        "target": "#isbe-588fae09d58802a85bd5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee037d923264598cc3dd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ABIMAEL"
+    }
+  ],
+  "source_article_sha256": "27641fc200a9ce2e84f0ff268ff48ba2e9ab3d02819ce99d6c39d3560bb3b2ee",
+  "source_key": "ALMODAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

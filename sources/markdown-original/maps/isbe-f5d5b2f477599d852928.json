@@ -1,0 +1,124 @@
+{
+  "article_id": "isbe-f5d5b2f477599d852928",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BLOODTHIRSTY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BLOODTHIRSTY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "blud'-thurs-ti ('anshe damim, \"men of blood\"): This occurs in the King James Version only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.29.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; in the Revised Version (British and American), ",
+      "text": "Pr 29:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.5.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ps 5:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.55.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "55:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.59.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "59:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.139.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "139:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BLOODY",
+        "target": "#isbe-3a7113aa03f9af79b01a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5d5b2f477599d852928-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BLOODY"
+    }
+  ],
+  "source_article_sha256": "31154424d77c10e955001fdf8e49b9327bc72a42ad87542dae909c77835bfd7e",
+  "source_key": "BLOODTHIRSTY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

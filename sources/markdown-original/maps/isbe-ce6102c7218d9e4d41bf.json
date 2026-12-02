@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ce6102c7218d9e4d41bf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RACES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce6102c7218d9e4d41bf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce6102c7218d9e4d41bf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RACES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce6102c7218d9e4d41bf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ras'-iz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce6102c7218d9e4d41bf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABLE OF NATIONS",
+        "target": "#isbe-5a5840b2f1ce8b71ea7e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce6102c7218d9e4d41bf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TABLE OF NATIONS"
+    }
+  ],
+  "source_article_sha256": "b7b96bd5bf64d64bfb9d9368b38fcd263d746333c294591a82d7412c46d4c28d",
+  "source_key": "RACES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

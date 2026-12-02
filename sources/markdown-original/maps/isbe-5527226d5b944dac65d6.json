@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-5527226d5b944dac65d6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADAMI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5527226d5b944dac65d6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5527226d5b944dac65d6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADAMI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5527226d5b944dac65d6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ad'-a-mi; a-da'-mi: Mentioned in the King James Version as a separate name, where the Revised Version (British and American) has "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADAMI-NEKEB",
+        "target": "#isbe-0c23497dafb031fc7aa0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5527226d5b944dac65d6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see (",
+      "text": "ADAMI-NEKEB"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5527226d5b944dac65d6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jos 19:33"
+    }
+  ],
+  "source_article_sha256": "c57b125d5ad0f0f9f7610fd8f9d1deee062fd37fb06a5c5a3507e014cd239d6a",
+  "source_key": "ADAMI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,10 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-4da8fa8f1a1ba52c5164", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "76975efa954c018828ec39f0d655efc14df47b11d1031a2059b43df61328f2be", "source_key": "AHOAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# AHOAH
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+a-ho'-a ('achoah, "brotherly"(?)): A son of Bela of the tribe of Benjamin (⟦ISBE:KEEP:3:1Ch 8:4⟧⟦ISBE:FIX:3:tail⟧
+<!-- ISBE-END:2 -->
+

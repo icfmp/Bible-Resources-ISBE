@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-759de77080208f9e2014",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARARATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759de77080208f9e2014"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759de77080208f9e2014-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARARATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759de77080208f9e2014-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ar'-a-rath: Same as "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARARAT",
+        "target": "#isbe-92a27d03e841632498db",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-759de77080208f9e2014-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ARARAT"
+    }
+  ],
+  "source_article_sha256": "fb3f8b8177f407b9d7e3f1224f19e2e5ccee9b88808e96102f95e5ff3fc1c485",
+  "source_key": "ARARATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

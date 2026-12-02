@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-8a2c097addc93464bc0e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RATHUMUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a2c097addc93464bc0e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a2c097addc93464bc0e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RATHUMUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a2c097addc93464bc0e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ra-thu'-mus (Rhathumos): One of those who joined in writing a letter to protest to Artaxerxes against the Jews (1 Esdras 2:16 ff). In 1 Esdras 2:17 he is styled \"story-writer,\" the Revised Version margin \"recorder\" (ho ta prospiptonta sc. (graphon) = \"Rehum the chancellor\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a2c097addc93464bc0e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", Rathumus being a Greek form of Rehum. In 1 Esdras 2:16 his title appears as an independent proper name, ",
+      "text": "Ezr 4:8"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEELTETHMUS",
+        "target": "#isbe-0ebbe75ce193059167a0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a2c097addc93464bc0e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (here the King James Version margin gives \"Bahumus,\" a misprint), and in 1 Esdras 2:25 R. and Beeltethmus are given as distinct persons.",
+      "text": "BEELTETHMUS"
+    }
+  ],
+  "source_article_sha256": "fa236d9812c8272db1a9f8d9d5c9d6f0fef5159aa69fdfe494496a77f0c66e5b",
+  "source_key": "RATHUMUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

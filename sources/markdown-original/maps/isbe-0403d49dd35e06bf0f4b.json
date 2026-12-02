@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-0403d49dd35e06bf0f4b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KISLEV",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KISLEV"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kis'-lef (kiclew; the King James Version Chisleu, the Revised Version (British and American) \"Chislev\"): The 9th month of the Jewish year, corresponding to December. The word is found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.1.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "Ne 1:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.7.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". The derivation is uncertain.",
+      "text": "Zec 7:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CALENDAR",
+        "target": "#isbe-0ad70264978173874fa5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0403d49dd35e06bf0f4b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CALENDAR"
+    }
+  ],
+  "source_article_sha256": "8a1d3acaca78a0046343015f714d0bb90d1fa4dd44091775e46fdb00e87b7dfe",
+  "source_key": "KISLEV",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-20a7845c54d8ac8d48b9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ATTUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-20a7845c54d8ac8d48b9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-20a7845c54d8ac8d48b9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ATTUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-20a7845c54d8ac8d48b9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "at'-us (1 Esdras 8:29 = "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-20a7845c54d8ac8d48b9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "Ezr 8:2"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HATTUSH",
+        "target": "#isbe-65ac8b543e60c105dcf4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-20a7845c54d8ac8d48b9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HATTUSH"
+    }
+  ],
+  "source_article_sha256": "5d32362106d0d78dad19e0f4ee69826826abf84b6114b358cac0faabb4171038",
+  "source_key": "ATTUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

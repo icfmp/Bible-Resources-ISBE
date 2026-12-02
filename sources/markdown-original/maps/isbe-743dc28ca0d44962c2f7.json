@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-743dc28ca0d44962c2f7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KIRIATH-ARBA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-743dc28ca0d44962c2f7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-743dc28ca0d44962c2f7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KIRIATH-ARBA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-743dc28ca0d44962c2f7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kir-i-ath-ar'-ba."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-743dc28ca0d44962c2f7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HEBRON",
+        "target": "#isbe-03592039da1d3b06ebe5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-743dc28ca0d44962c2f7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HEBRON"
+    }
+  ],
+  "source_article_sha256": "63323d97ef7a566cdfefee5272232f2483ee9c82f6ee1b9c2b340a1e75e193be",
+  "source_key": "KIRIATH-ARBA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

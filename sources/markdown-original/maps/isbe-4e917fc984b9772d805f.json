@@ -1,0 +1,125 @@
+{
+  "article_id": "isbe-4e917fc984b9772d805f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BARREL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BARREL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bar'-el: The word \"barrel\" in the King James Version (see "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.17.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Ki 17:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.17.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.17.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.18.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ": \"The barrel of meal,\" \"fill four barrels with water,\" etc.) stands for the large earthenware jar (so the American Standard Revised Version) used in the East for carrying water from the spring or well, and for storing grain, etc., according to a custom that still persists. It is elsewhere (EV) more fitly rendered \"pitcher.\"",
+      "text": "18:33"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOUSE",
+        "target": "#isbe-3e83712a5c41abe11cf7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "HOUSE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PITCHER",
+        "target": "#isbe-56a168a50f9408bc4e65",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4e917fc984b9772d805f-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.",
+      "text": "PITCHER"
+    }
+  ],
+  "source_article_sha256": "be882d1589a72693e469c3d6f9317e8762c935cd8d2a4ed525baf79335a412dd",
+  "source_key": "BARREL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

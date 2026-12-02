@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-4995f0f1bba94ada9b98",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4995f0f1bba94ada9b98"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4995f0f1bba94ada9b98-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4995f0f1bba94ada9b98-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ur ('ur, \"flame\"; Codex Vaticanus Sthur; Codex Sinaiticus Ora): Father of Eliphal, one of David's \"mighty men,\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4995f0f1bba94ada9b98-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; in the parallel ",
+      "text": "1Ch 11:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4995f0f1bba94ada9b98-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " called \"Ahasbai.\"",
+      "text": "2Sa 23:34"
+    }
+  ],
+  "source_article_sha256": "3284d807de9d0a931827c86d7e4088eb900a42b4ff3bf27fc794b4bbdde65ae9",
+  "source_key": "UR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

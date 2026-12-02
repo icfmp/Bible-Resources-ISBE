@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-82fea1f82a9e7773df0a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LANCE; LANCER; LANCET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82fea1f82a9e7773df0a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82fea1f82a9e7773df0a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LANCE; LANCER; LANCET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82fea1f82a9e7773df0a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "lans, lan'-ser, lan'-set. See ARMOR, III, 4, (3); "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.18.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82fea1f82a9e7773df0a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American) \"lances.\"",
+      "text": "1Ki 18:28"
+    }
+  ],
+  "source_article_sha256": "51d4516cdd47b1d0d87b05fb0b8604171e1b11a9ae28c20faedc62f4a841a1a3",
+  "source_key": "LANCE; LANCER; LANCET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-4bed60f81abd5273ae1e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FOUNTAIN GATE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bed60f81abd5273ae1e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bed60f81abd5273ae1e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FOUNTAIN GATE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bed60f81abd5273ae1e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4bed60f81abd5273ae1e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JERUSALEM"
+    }
+  ],
+  "source_article_sha256": "7deafe0ef569534ce5129b2512d7ed972397a423e6b4b180816887762372b987",
+  "source_key": "FOUNTAIN GATE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

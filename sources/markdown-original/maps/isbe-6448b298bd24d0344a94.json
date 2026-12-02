@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-6448b298bd24d0344a94",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEBIR (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6448b298bd24d0344a94"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6448b298bd24d0344a94-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEBIR (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6448b298bd24d0344a94-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "de'-ber (debhir, or debhir, \"oracle\"): King of Eglon, one of the five Amorite kings whose confederation against Israel was overcome and who were killed by Joshua ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.10.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6448b298bd24d0344a94-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jos 10:3"
+    }
+  ],
+  "source_article_sha256": "8f77c6af05ef664fdc4444be64266b3493d525140ee5d93053df028afdc41b6a",
+  "source_key": "DEBIR (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

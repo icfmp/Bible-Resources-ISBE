@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-424d7eef43ff66bdf88b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GRAECIA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-424d7eef43ff66bdf88b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-424d7eef43ff66bdf88b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GRAECIA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-424d7eef43ff66bdf88b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gre'-sha."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-424d7eef43ff66bdf88b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GREECE",
+        "target": "#isbe-ad69f5ee31567a0bba4b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-424d7eef43ff66bdf88b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GREECE"
+    }
+  ],
+  "source_article_sha256": "31960723283e89f7eaf9a4d6fc3dacd2812e955d235b3853c25103499e8a73b7",
+  "source_key": "GRAECIA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

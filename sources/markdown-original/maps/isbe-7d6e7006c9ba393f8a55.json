@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-7d6e7006c9ba393f8a55",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SECHU",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d6e7006c9ba393f8a55"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d6e7006c9ba393f8a55-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SECHU"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d6e7006c9ba393f8a55-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "se'-ku (sekhu)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d6e7006c9ba393f8a55-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SECU",
+        "target": "#isbe-b8b53519520a6c86469c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7d6e7006c9ba393f8a55-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SECU"
+    }
+  ],
+  "source_article_sha256": "0f4840f5d8d40155ec2722c8d1c85dd3f8a90c3a0b2e015e0a4b78caa1bbdda1",
+  "source_key": "SECHU",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

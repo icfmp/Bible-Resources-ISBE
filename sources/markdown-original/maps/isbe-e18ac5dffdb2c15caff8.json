@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-e18ac5dffdb2c15caff8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MESHOBAB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e18ac5dffdb2c15caff8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e18ac5dffdb2c15caff8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MESHOBAB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e18ac5dffdb2c15caff8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "me-sho'-bab (meshobhabh): A Simeonite ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e18ac5dffdb2c15caff8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). This name heads the list of those who, for the sake of wider pasturelands, occupied a Hamitic settlement in the neighborhood of Gerar (Mount ",
+      "text": "1Ch 4:34"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GEDOR",
+        "target": "#isbe-b410a48e2ef5e1f3e7ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e18ac5dffdb2c15caff8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see)), and a Maonite settlement in Edomite territory (",
+      "text": "GEDOR"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.39-1Chr.4.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e18ac5dffdb2c15caff8-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The latter event is dated in the days of Hezekiah (see Curtis, Chronicles, in the place cited.).",
+      "text": "1Ch 4:39-41"
+    }
+  ],
+  "source_article_sha256": "9dd426322f8aca5029e0983a3f2e52ee1dd709d76900fe586954eaea00e56b62",
+  "source_key": "MESHOBAB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

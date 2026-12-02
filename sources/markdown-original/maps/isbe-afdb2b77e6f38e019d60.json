@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-afdb2b77e6f38e019d60",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-GILGAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afdb2b77e6f38e019d60"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afdb2b77e6f38e019d60-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-GILGAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afdb2b77e6f38e019d60-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "beth-gil'-gal (beth ha-gilgal; Bethaggalgal; the King James Version house of Gilgal): The Gilgal which lay in the plain East of Jericho ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.12.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afdb2b77e6f38e019d60-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 12:29"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afdb2b77e6f38e019d60-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GILGAL",
+        "target": "#isbe-4f7d7dba55dddf5cff6f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-afdb2b77e6f38e019d60-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GILGAL"
+    }
+  ],
+  "source_article_sha256": "eb139289207a1d3c132c4d1e1ead50f8616be71659bf0dc1d5801f08c5e9c4a8",
+  "source_key": "BETH-GILGAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-9408fb74fa2a327022d7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FORTUNATUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9408fb74fa2a327022d7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9408fb74fa2a327022d7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FORTUNATUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9408fb74fa2a327022d7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "for-tu-na'-tus (Phortounatos):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9408fb74fa2a327022d7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "A Roman proper name turned into Gr; same as Latin adjective fortunatus, meaning \"blest,\" or \"fortunate.\" Found only once in the Bible ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.16.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9408fb74fa2a327022d7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Fortunatus, with Stephanas and Achaicus, was an amabassador of the Corinthian church, whose presence at Ephesus refreshed the spirit of the apostle Paul.",
+      "text": "1Co 16:17"
+    }
+  ],
+  "source_article_sha256": "ab34bfb90eea1658dea4e604de105c37ab91d161aace69050e41ad0e4b3c6235",
+  "source_key": "FORTUNATUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

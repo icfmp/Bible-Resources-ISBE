@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-058a0afff78045ae0f8a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MUFFLER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-058a0afff78045ae0f8a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-058a0afff78045ae0f8a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MUFFLER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-058a0afff78045ae0f8a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "muf'-ler (re`alah): The name given to an article of woman's dress in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.3.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-058a0afff78045ae0f8a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". It describes a veil more elaborate and costly than the ordinary. A cognate word in the sense of \"veiled\" is applied in the Mishna (Shabbath, vi.6) to Jewesses from Arabia.",
+      "text": "Isa 3:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-058a0afff78045ae0f8a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRESS",
+        "target": "#isbe-13936ff20d15dc0305d8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-058a0afff78045ae0f8a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DRESS"
+    }
+  ],
+  "source_article_sha256": "798d05308700f7205735d75a0b9c4b2ef830b9d151c3f8e0b55d7e3b5c35e5bf",
+  "source_key": "MUFFLER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

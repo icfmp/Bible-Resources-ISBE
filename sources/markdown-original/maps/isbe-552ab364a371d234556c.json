@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-552ab364a371d234556c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EXACTION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EXACTION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "eg-zak'-shun:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) mashsha' ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.10.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), a demand for money lent on pledge, which the Jews agreed to forego in the seventh year;",
+      "text": "Ne 10:31"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) gerushah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.45.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-552ab364a371d234556c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"your exactions,\" the Revised Version, margin \"expulsions\"), eviction from house and home.",
+      "text": "Eze 45:9"
+    }
+  ],
+  "source_article_sha256": "6d45a1ffb26b8b924ee3990736f1ef884443316c8f66ddc678db5d5ebc07d39e",
+  "source_key": "EXACTION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0a65b7643fb1ae8bbba3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "IVAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a65b7643fb1ae8bbba3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a65b7643fb1ae8bbba3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "IVAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a65b7643fb1ae8bbba3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "i'-va."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a65b7643fb1ae8bbba3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:IVVAH",
+        "target": "#isbe-ed1650cfab96dc9bb53c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a65b7643fb1ae8bbba3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "IVVAH"
+    }
+  ],
+  "source_article_sha256": "c8d83dc1b7058afc75a1d81fe4cb323f23d37b3de8a85c3b780a8ed57f1a7c54",
+  "source_key": "IVAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

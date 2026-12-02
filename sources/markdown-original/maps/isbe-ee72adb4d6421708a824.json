@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-ee72adb4d6421708a824",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANIMAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee72adb4d6421708a824"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee72adb4d6421708a824-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANIMAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee72adb4d6421708a824-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "an'-i-mal: See under the various names and also the general article on "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZOOLOGY",
+        "target": "#isbe-a213cb242f2a4226f31d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee72adb4d6421708a824-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZOOLOGY"
+    }
+  ],
+  "source_article_sha256": "a89513706eff16b152a110abc5c506bfbab17b7b1f19b731b57031c316b113db",
+  "source_key": "ANIMAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

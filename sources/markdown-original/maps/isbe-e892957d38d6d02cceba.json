@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-e892957d38d6d02cceba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHARITABLY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e892957d38d6d02cceba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e892957d38d6d02cceba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHARITABLY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e892957d38d6d02cceba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "char'-i-ta-bli (kata agapen): The Revised Version (British and American), which substitutes \"love\" for \"charity\" regularly, removing the latter word from the vocabulary of Scripture, makes a like change in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.14.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e892957d38d6d02cceba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the only occurrence of \"charitably\" in the King James Version; the Revised Version (British and American) \"in love.\"",
+      "text": "Ro 14:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e892957d38d6d02cceba-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHARITY",
+        "target": "#isbe-44f3fcdd41c21d6ccbf4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e892957d38d6d02cceba-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHARITY"
+    }
+  ],
+  "source_article_sha256": "f97754e62f718ef3828fad9af96a2696443f78911317815019738f6a522d65bc",
+  "source_key": "CHARITABLY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

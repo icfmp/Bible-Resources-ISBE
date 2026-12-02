@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-3de4377e70d2419636c3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEHIDA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3de4377e70d2419636c3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3de4377e70d2419636c3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEHIDA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3de4377e70d2419636c3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "me-hi'-da (mechidha', \"renowned\"; \"Meeda\" (1 Esdras 5:32)): Ancestor and patronymic of a family of Nethinim who came back from Babylon with Zerubbabel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.52",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3de4377e70d2419636c3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:52"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.54",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3de4377e70d2419636c3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 7:54"
+    }
+  ],
+  "source_article_sha256": "d879afa356bfa31d08f99b1aaa3756d610a85b4683e4cac7a48ac81c2cd9988a",
+  "source_key": "MEHIDA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

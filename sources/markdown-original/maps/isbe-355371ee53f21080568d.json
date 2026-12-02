@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-355371ee53f21080568d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WARP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-355371ee53f21080568d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-355371ee53f21080568d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WARP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-355371ee53f21080568d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "worp (shethi ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.13.48-Lev.13.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-355371ee53f21080568d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): The long threads fixed into the loom to form the basis of the web, and into which the woof is wrought from the shuttle. The warp and the woof lying at right angles to one another have in their Hebrew form (shethi we`erebh) given to modern Jewish speech a secret expression to designate the cross.",
+      "text": "Le 13:48-59"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-355371ee53f21080568d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEAVING",
+        "target": "#isbe-195695051e2e1aab6d79",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-355371ee53f21080568d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEAVING"
+    }
+  ],
+  "source_article_sha256": "695f3349b34b837be95412b6f9fd45de42fa14fdd9b61e20d4517f2f65e3298f",
+  "source_key": "WARP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

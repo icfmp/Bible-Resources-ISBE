@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-41f1d0dcf5ab5d867a73",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASHKENAZ",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASHKENAZ"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ash'-ke-naz ('ashkenaz): The name occurs in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 10:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.16.1-1Chr.16.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", in the list of the sons of Japheth as a son of Gomer. See ",
+      "text": "1Ch 16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABLE OF NATIONS",
+        "target": "#isbe-5a5840b2f1ce8b71ea7e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". It occurs also in ",
+      "text": "TABLE OF NATIONS"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.51.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41f1d0dcf5ab5d867a73-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version \"Ashchenaz\") in connection with the kingdoms of Ararat and Minni, which suggests a location about Armenia.",
+      "text": "Jer 51:27"
+    }
+  ],
+  "source_article_sha256": "370548184cce55a67b1105c3a515c3137138a268475c9b190fd1b8cfa93cb820",
+  "source_key": "ASHKENAZ",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6cfe01554265a3251c09",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EZECHIAS; EZECIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cfe01554265a3251c09"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cfe01554265a3251c09-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EZECHIAS; EZECIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cfe01554265a3251c09-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ez-e-ki'-as, ez-e-si'-as."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cfe01554265a3251c09-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EZEKIAS",
+        "target": "#isbe-a05277d7e18200fcd810",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cfe01554265a3251c09-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (3).",
+      "text": "EZEKIAS"
+    }
+  ],
+  "source_article_sha256": "d065ddce24ed0861ba0b34b844ea9d47ca0edae314141ea118b4b012fbf82958",
+  "source_key": "EZECHIAS; EZECIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

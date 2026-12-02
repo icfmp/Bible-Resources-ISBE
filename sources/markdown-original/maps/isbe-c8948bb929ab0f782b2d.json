@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-c8948bb929ab0f782b2d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RHINOCEROS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c8948bb929ab0f782b2d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c8948bb929ab0f782b2d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RHINOCEROS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c8948bb929ab0f782b2d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ri-nos'-er-os: This word is found in the King James Version margin to "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.34.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c8948bb929ab0f782b2d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (\"rhinocerots\") for re'emim, the King James Version \"unicorns,\" the Revised Version (British and American) \"wild-oxen.\" The word is quite inappropriate to the passage, which refers to the land of Edom. The one-horned rhinoceros, Rhinoceros unicornis, is confined to India. Other rhinoceroses are found in India and in equatorial Africa, but it is hardly to be presumed that these animals were meant by the Hebrew writers.",
+      "text": "Isa 34:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c8948bb929ab0f782b2d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UNICORN",
+        "target": "#isbe-dfa4389dbe6b8c375ec2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c8948bb929ab0f782b2d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UNICORN"
+    }
+  ],
+  "source_article_sha256": "ede38e11b69ed4727e748e24caaf036339e8bd7968cf2d2eb4eb19d6fe47c9f2",
+  "source_key": "RHINOCEROS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-2e0ba8128bd2ebfadbc3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AVOUCH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e0ba8128bd2ebfadbc3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e0ba8128bd2ebfadbc3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AVOUCH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e0ba8128bd2ebfadbc3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-vouch': In English Versions of the Bible only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.26.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e0ba8128bd2ebfadbc3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "De 26:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.26.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e0ba8128bd2ebfadbc3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", in the sense of \"to confess,\" \"avow,\" \"publicly and solemnly declare.\" The Hebrew form is likewise unique (Hiph. of 'amar).",
+      "text": "18"
+    }
+  ],
+  "source_article_sha256": "e18cfd8b0483310711e753c5f2337cdf191d39cdea14c4adb45ad62bf950ac2f",
+  "source_key": "AVOUCH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

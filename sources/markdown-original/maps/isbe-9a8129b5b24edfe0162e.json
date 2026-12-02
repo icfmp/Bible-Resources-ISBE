@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-9a8129b5b24edfe0162e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CYPRESS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a8129b5b24edfe0162e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a8129b5b24edfe0162e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CYPRESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a8129b5b24edfe0162e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "si'-pres."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a8129b5b24edfe0162e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOLM-TREE",
+        "target": "#isbe-c47f7d4573da44870dee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a8129b5b24edfe0162e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HOLM-TREE"
+    }
+  ],
+  "source_article_sha256": "6d8514958a49697c149b73a2c6937c6825715b4748097b1b3ac9fe67d1474e73",
+  "source_key": "CYPRESS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

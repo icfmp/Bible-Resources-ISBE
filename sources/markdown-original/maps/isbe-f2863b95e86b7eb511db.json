@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f2863b95e86b7eb511db",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELEPHANTINE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2863b95e86b7eb511db"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2863b95e86b7eb511db-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELEPHANTINE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2863b95e86b7eb511db-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el-e-fan-ti'-ne."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2863b95e86b7eb511db-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEVENEH",
+        "target": "#isbe-3d8a50507baf28ae3c34",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2863b95e86b7eb511db-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEVENEH"
+    }
+  ],
+  "source_article_sha256": "158770e90a7fb3da01e543ae97bd4b38d7fd4e2136d22f15244e89af7fd87843",
+  "source_key": "ELEPHANTINE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

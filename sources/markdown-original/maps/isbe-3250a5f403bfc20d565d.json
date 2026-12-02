@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-3250a5f403bfc20d565d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TILLAGE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3250a5f403bfc20d565d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3250a5f403bfc20d565d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TILLAGE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3250a5f403bfc20d565d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "til'-aj."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3250a5f403bfc20d565d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AGRICULTURE",
+        "target": "#isbe-41c4220f9eeabccf9928",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3250a5f403bfc20d565d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AGRICULTURE"
+    }
+  ],
+  "source_article_sha256": "cd8ba5f93175eecc81d00810ca342347d65fc3941884a8dbed06be75a0eb49a0",
+  "source_key": "TILLAGE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

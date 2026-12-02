@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6d89d47c1409fc4230ea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHALTIEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d89d47c1409fc4230ea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d89d47c1409fc4230ea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHALTIEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d89d47c1409fc4230ea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fal'-ti-el (palTi'el; Syriac \"Psaltiel\"; Vulgate (Jerome's Latin Bible, 390-405 A.D.) and the King James Version Salathiel): \"The captain of the people\" who came to Esdras between his first and second vision (2 Esdras 5:16). Fritzsche (Libri Apocrypha vet. test.) reads \"Phalthiel.\""
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d89d47c1409fc4230ea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PALTIEL",
+        "target": "#isbe-b50291a6efdfc72c2d31",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d89d47c1409fc4230ea-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PALTIEL"
+    }
+  ],
+  "source_article_sha256": "e66f581bc949c90fcff4664e92fe031cc22b7f9a987f8ede24e1c2300fd54da7",
+  "source_key": "PHALTIEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

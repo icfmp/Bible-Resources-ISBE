@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-f0469cbcb741d0b88bf7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REPETITIONS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REPETITIONS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rep-e-tish'-unz: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.6.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " only, \"Use not vain repetitions,\" for battalogeo (so Codex Sinaiticus and Codex Vaticanus), a word found nowhere else and spelled variously in the manuscripts, battologeo in Codices K, L, M; etc., batologeo in Codices F G, blattologeo in Codex Bezae (probably influenced by the Latin blatero, \"talk idly\"); presumably connected with battarizo, \"stammer,\" and perhaps formed under the influence of the Aramaic beta', \"speak carelessly,\" or baTel, \"useless.\" Whether, however battalogeo means the constant repetition of the same phrase or the mechanical recitation of a long series of obscure or meaningless formulas (if, indeed, a distinction between the acts was thought of) cannot be determined. Either practice is abundantly evidenced as a \"heathen\" custom of the day, and either can be classed as \"much speaking.\"",
+      "text": "Mt 6:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PRAYER",
+        "target": "#isbe-0a1ddc93fd7b9728174e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PRAYER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0469cbcb741d0b88bf7-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Burton Scott Easton"
+    }
+  ],
+  "source_article_sha256": "6385a21b89523542b42148986637e139d3c404a69eb355b1aa7c039d0b1b3e0b",
+  "source_key": "REPETITIONS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

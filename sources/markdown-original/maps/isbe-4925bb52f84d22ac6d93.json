@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4925bb52f84d22ac6d93",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REREWARD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4925bb52f84d22ac6d93"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4925bb52f84d22ac6d93-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REREWARD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4925bb52f84d22ac6d93-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rer'-word."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4925bb52f84d22ac6d93-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REARWARD",
+        "target": "#isbe-f93aa2d8f2378ed5fd57",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4925bb52f84d22ac6d93-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "REARWARD"
+    }
+  ],
+  "source_article_sha256": "0bf70e29a5ef7010f13bbd224124f3a8b4f6c07b1b713c0a001e158dd6f19c24",
+  "source_key": "REREWARD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

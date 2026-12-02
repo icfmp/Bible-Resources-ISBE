@@ -1,0 +1,87 @@
+{
+  "article_id": "isbe-0a73225ee082dd66a59b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENJOIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENJOIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "en-join':"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Its usual sense is \"to impose something,\" as a command, a charge or a direction. In this last sense it is used in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.36.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", i.e. \"Who hath directed?\" In ",
+      "text": "Job 36:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.9.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " it means \"to command\"; in ",
+      "text": "Es 9:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Phlm.1.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a73225ee082dd66a59b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"to order\" or \"direct.\"",
+      "text": "Phm 1:8"
+    }
+  ],
+  "source_article_sha256": "fca68acbf1b58cc9fb39c085e0bdd5a3b825babe9a5c92daf6edcd09a6b0c452",
+  "source_key": "ENJOIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

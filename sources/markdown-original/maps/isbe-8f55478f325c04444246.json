@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-8f55478f325c04444246",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEAM; SEAMLESS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f55478f325c04444246"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f55478f325c04444246-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEAM; SEAMLESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f55478f325c04444246-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sem, sem'-les: The coat or inner garment (chiton) of Jesus is described in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.19.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f55478f325c04444246-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as \"without seam\" (arrhaphos), i.e. woven in one piece.",
+      "text": "Joh 19:23"
+    }
+  ],
+  "source_article_sha256": "10aac1bca8ba27f61eeb1f7c622698d154b3629bb10f1c1143ba36e030866531",
+  "source_key": "SEAM; SEAMLESS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

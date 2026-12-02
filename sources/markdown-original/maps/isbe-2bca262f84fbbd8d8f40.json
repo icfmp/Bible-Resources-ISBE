@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-2bca262f84fbbd8d8f40",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WAY, COVERED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bca262f84fbbd8d8f40"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bca262f84fbbd8d8f40-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WAY, COVERED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bca262f84fbbd8d8f40-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COVERED WAY",
+        "target": "#isbe-d9ed61d9cd74f82eab70",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bca262f84fbbd8d8f40-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "COVERED WAY"
+    }
+  ],
+  "source_article_sha256": "668a6723cb463c8bb7997c4e340e64fa151a55a4fd96813f35e2db2dc4f52f9c",
+  "source_key": "WAY, COVERED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

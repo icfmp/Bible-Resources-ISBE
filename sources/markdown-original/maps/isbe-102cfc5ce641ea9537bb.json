@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-102cfc5ce641ea9537bb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHAALBONITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-102cfc5ce641ea9537bb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-102cfc5ce641ea9537bb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHAALBONITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-102cfc5ce641ea9537bb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sha-al-bo'-nit, sha-al'-bo-nit (ha-sha`alboni; ho Salaboneites ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-102cfc5ce641ea9537bb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") Codex Vaticanus ho Homei; Codex Alexandrinus ho Salaboni): Eliahba, one of David's heroes, a native of Shaalbon.",
+      "text": "2Sa 23:32"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-102cfc5ce641ea9537bb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHAALBIM",
+        "target": "#isbe-39d96ead65a8a228b470",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-102cfc5ce641ea9537bb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHAALBIM"
+    }
+  ],
+  "source_article_sha256": "b9f6eb2c704cf8c427e69950ddfdc7c697b567ff1bfd4d9743ae739b90ba1230",
+  "source_key": "SHAALBONITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

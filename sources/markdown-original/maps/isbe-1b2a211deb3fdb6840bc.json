@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-1b2a211deb3fdb6840bc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TEL-HARSHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b2a211deb3fdb6840bc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b2a211deb3fdb6840bc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TEL-HARSHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b2a211deb3fdb6840bc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "tel-har'-sha (tel-charsha'): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b2a211deb3fdb6840bc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:59"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.61",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b2a211deb3fdb6840bc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version in latter, \"'Telharesha,\" tel-ha-re'sha, -har'e-sha), a Babylonian town or village from which Jews who could not show their lineage returned with Zerubbabel. The site is unknown. In 1 Esdras 5:36 it is called \"Thelersas.\"",
+      "text": "Ne 7:61"
+    }
+  ],
+  "source_article_sha256": "710f688889194928757ce3401177fce47fd731618f379b876919c81dfb733c62",
+  "source_key": "TEL-HARSHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

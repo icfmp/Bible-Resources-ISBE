@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-66c2a3def5b81d64a0dd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-MAACAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66c2a3def5b81d64a0dd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66c2a3def5b81d64a0dd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-MAACAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66c2a3def5b81d64a0dd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "beth-ma'-a-ka."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66c2a3def5b81d64a0dd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABEL-BETH-MAACAH",
+        "target": "#isbe-6954c26d1697de571fed",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66c2a3def5b81d64a0dd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ABEL-BETH-MAACAH"
+    }
+  ],
+  "source_article_sha256": "68882f0e83929d9b8fec4b0886021fc0a8dccbbf49fd1b204d7ac7e8e9828578",
+  "source_key": "BETH-MAACAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

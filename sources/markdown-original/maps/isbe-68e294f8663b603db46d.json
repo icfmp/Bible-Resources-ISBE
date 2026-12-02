@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-68e294f8663b603db46d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-HARAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68e294f8663b603db46d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68e294f8663b603db46d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-HARAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68e294f8663b603db46d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "beth-ha'-ran (beth haran): A fenced city East of the Jordan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.32.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68e294f8663b603db46d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") identical with ",
+      "text": "Nu 32:36"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETH-HARAM",
+        "target": "#isbe-0f9a10b6c13e2d251790",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68e294f8663b603db46d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "BETH-HARAM"
+    }
+  ],
+  "source_article_sha256": "ef1e204f16cf0895d2266e2274e2373fc4bb5fb077a8ef5211984424493c5f2f",
+  "source_key": "BETH-HARAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f174865019395bc4e75d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARODI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f174865019395bc4e75d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f174865019395bc4e75d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARODI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f174865019395bc4e75d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ar'-o-di. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AROD",
+        "target": "#isbe-b53e83cce37389c41708",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f174865019395bc4e75d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AROD"
+    }
+  ],
+  "source_article_sha256": "7421f0ec99b70bf055af2e3b39c98815dc9016819c0319d4cb7db0ee629a325a",
+  "source_key": "ARODI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

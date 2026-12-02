@@ -1,0 +1,172 @@
+{
+  "article_id": "isbe-4796a9c40c55cf57b176",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEA-MONSTER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEA-MONSTER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "se'-mon-ster: "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.1.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (tanninim), \"sea monsters,\" the King James Version \"whales,\" Septuagint (ta kete), \"sea-monsters,\" \"huge fish,\" or \"whales.\" ",
+      "text": "Ge 1:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.7.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (tannin), \"sea-monster\" the King James Version \"whale,\" the Septuagint drakon, \"dragon.\" ",
+      "text": "Job 7:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.74.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (tanninim), the American Standard Revised Version and the English Revised Version margin. \"sea-monsters,\" the King James Version and the English Revised Version \"dragons,\" the King James Version margin \"whales\" Septuagint drakontes, \"dragons\" ",
+      "text": "Ps 74:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.148.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (tanninim), \"sea-monsters\" the King James Version and the English Revised Version \"dragons,\" the English Revised Version margin \"sea-monsters\" or \"water-spouts,\" Septuagint drakontes, \"dragons.\" ",
+      "text": "Ps 148:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lam.4.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (tannin) \"jackals,\" the King James Version \"sea monsters\" the King James Version margin \"sea calves,\" Septuagint drakontes. ",
+      "text": "La 4:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.12.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (referring to Jonah) (ketos), English Versions of the Bible \"whale,\" the Revised Version margin \"sea-monster.\" In the Apocrypha, the Revised Version (British and American) changes the King James Version \"whale (ketos) into \"sea-monster\" in Sirach 43:25 but not in So of Three Children verse 57.",
+      "text": "Mt 12:40"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRAGON",
+        "target": "#isbe-74ca12fc08a449976ec8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DRAGON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JACKAL",
+        "target": "#isbe-915dc175966dce4449ad",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000012"
+      },
+      "ordinal": 11,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JACKAL"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WHALE",
+        "target": "#isbe-c1e524f5325e090e0c4b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000013"
+      },
+      "ordinal": 12,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WHALE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4796a9c40c55cf57b176-n000014"
+      },
+      "ordinal": 13,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "935d3380bc4ee452616eef2127ace3cd7c2e14a19155d207ba16916e4c623887",
+  "source_key": "SEA-MONSTER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

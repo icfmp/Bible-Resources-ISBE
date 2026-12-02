@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-688c140d503c1d68fbc6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALOTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-688c140d503c1d68fbc6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-688c140d503c1d68fbc6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALOTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-688c140d503c1d68fbc6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-loth (`aloth): So found in the King James Version and the Revised Version, margin in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-688c140d503c1d68fbc6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the Revised Version (British and American) has ",
+      "text": "1Ki 4:16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEALOTH",
+        "target": "#isbe-471ca5c9de0b63fe9d45",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-688c140d503c1d68fbc6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (be`aloth). A town, or district in northern Palestine, together with Asher under Baana, one of Solomon's twelve civil officers. Conder identifies with the ruin `Alia, near Achzib. There was another Bealoth in southern Palestine (",
+      "text": "BEALOTH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-688c140d503c1d68fbc6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The difference in the form of the word in the King James Version and the Revised Version (British and American) is due to interpretation of the initial \"b\" as the preposition \"in\" in the former, and as part of the word itself in the latter.",
+      "text": "Jos 15:24"
+    }
+  ],
+  "source_article_sha256": "9b10a5c751286083412921b131d17854505ad7077dcce635f3cdaa1b69c47491",
+  "source_key": "ALOTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

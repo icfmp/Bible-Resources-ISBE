@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-951c3e7a1c251ed334d7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COAT OF MAIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951c3e7a1c251ed334d7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951c3e7a1c251ed334d7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COAT OF MAIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951c3e7a1c251ed334d7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mal."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951c3e7a1c251ed334d7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMOR, ARMS",
+        "target": "#isbe-b38dd2a60d9d538b7677",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951c3e7a1c251ed334d7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ARMOR, ARMS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRIGANDINE",
+        "target": "#isbe-31e4b0b6101b6a11405e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-951c3e7a1c251ed334d7-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BRIGANDINE"
+    }
+  ],
+  "source_article_sha256": "613b970aff307875d1ad50cc1a3e282c7646ff9a5d573193033b00a6c0a1a98b",
+  "source_key": "COAT OF MAIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

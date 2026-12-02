@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-c9ffe298dcfd2f8c9879",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TETTER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TETTER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "tet'-er (bohaq; alphos): The term \"freckled spot\" in the King James Version is thus rendered in the Revised Version (British and American). The eruption referred to in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.13.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is a pale white spot on the skin. This is described by Gorraeus as an eruption arising from a diseased state of the system without roughness of skin, scales or ulceration. It did not render the sufferer unclean, although it is difficult of cure. The disease is commonly known by its Latin name vitiligo. Pliny recommended the use of capers and lupins to remove it.",
+      "text": "Le 13:39"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FRECKLED SPOT",
+        "target": "#isbe-c57ec464d89195d6d7d7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FRECKLED SPOT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LEPROSY",
+        "target": "#isbe-dc731151e5fa3a873145",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9ffe298dcfd2f8c9879-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LEPROSY"
+    }
+  ],
+  "source_article_sha256": "cc767a28d14971b35eab468c042283c6def85640a8dc51756de8303e452e18ff",
+  "source_key": "TETTER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

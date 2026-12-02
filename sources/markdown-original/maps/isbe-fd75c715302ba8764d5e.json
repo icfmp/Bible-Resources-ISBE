@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-fd75c715302ba8764d5e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PYRRHUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd75c715302ba8764d5e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd75c715302ba8764d5e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PYRRHUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd75c715302ba8764d5e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pir'-us (Purros, \"fiery-red\"): The name is inserted in the text of the Revised Version (British and American) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.20.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd75c715302ba8764d5e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as that of the father of ",
+      "text": "Ac 20:4"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SOPATER",
+        "target": "#isbe-9d8bff4a961b9acb46d4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fd75c715302ba8764d5e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "SOPATER"
+    }
+  ],
+  "source_article_sha256": "db85f2822366926ebec54da757f604f099b8568b1cc5682439935467a93774e0",
+  "source_key": "PYRRHUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

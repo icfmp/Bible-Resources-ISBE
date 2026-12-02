@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-fc91e4d00cb4bfb2214b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BERODACH-BALADAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc91e4d00cb4bfb2214b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc91e4d00cb4bfb2214b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BERODACH-BALADAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc91e4d00cb4bfb2214b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be-ro'-dak-bal'-a-dan."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc91e4d00cb4bfb2214b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MERODACH-BALADAN",
+        "target": "#isbe-b4758eb75be20ee14b60",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc91e4d00cb4bfb2214b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MERODACH-BALADAN"
+    }
+  ],
+  "source_article_sha256": "436432b56b9ef772a28b1d919015222f92703d89cc8a07535d6c981c65cbda7b",
+  "source_key": "BERODACH-BALADAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

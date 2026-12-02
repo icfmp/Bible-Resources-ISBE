@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-e3007d1ab8ace616921d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZARAKES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3007d1ab8ace616921d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3007d1ab8ace616921d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZARAKES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3007d1ab8ace616921d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zar'-a-kez (Codex Alexandrinus and Fritzsche, Zarakes; Codex Vaticanus and Swete, Zarios; Vulgate (Jerome's Latin Bible, 390-405 A.D.) Zaracelem; the King James Version Zaraces): Occurs in the difficult passage, 1 Esdras 1:38, as the equivalent of Jehoahaz ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.23.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3007d1ab8ace616921d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") and Joahaz (",
+      "text": "2Ki 23:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.36.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3007d1ab8ace616921d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), the brother of Eliakim (Jehoiakim or ",
+      "text": "2Ch 36:4"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOAKIM",
+        "target": "#isbe-fc3d7a738f17e7fb014f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3007d1ab8ace616921d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see)). According to 1 Esdras 1:38, Joakim apparently apprehended his brother, Zarakes, and brought him up out of Egypt, whither he must have been previously taken by Necoh, whereas 2 Kings and 2 Chronicles only state that Necoh took Joahaz (Zarakes) to Egypt.",
+      "text": "JOAKIM"
+    }
+  ],
+  "source_article_sha256": "24b644367bd717d06484693e5cc9aab0a065c51d478e8f41b0995c3f92dde38c",
+  "source_key": "ZARAKES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

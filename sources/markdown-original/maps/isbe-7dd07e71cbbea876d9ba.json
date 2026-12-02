@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-7dd07e71cbbea876d9ba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADAM, BOOKS OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7dd07e71cbbea876d9ba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7dd07e71cbbea876d9ba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADAM, BOOKS OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7dd07e71cbbea876d9ba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Books pretending to give the life and deeds of Adam and other Old Testament worthies existed in abundance among the Jews and the early Christians. The Talmud speaks of a Book of Adam, which is now lost, but which probably furnished some of the material which appears in early Christian writings. The Vita Adami was translated from the Ethiopic by Dillmann (1853), and into English by Malan (The Book of Adam and Eve, London, 1882). The Testament of Adam is a portion of the Vita Adami (published by Renan in 1853) and so probably is the Diatheke ton Protoplaston (Fabricius, II, 83). See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCALYPTIC LITERATURE; APOCRYPHA",
+        "subtype": "compound_target_not_unique",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7dd07e71cbbea876d9ba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "APOCALYPTIC LITERATURE; APOCRYPHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7dd07e71cbbea876d9ba-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "M. O. Evans"
+    }
+  ],
+  "source_article_sha256": "b2f70a0f52ac3f29fad4f56f8d35a041acfeaaac986ca18f726e8f5860725aa7",
+  "source_key": "ADAM, BOOKS OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

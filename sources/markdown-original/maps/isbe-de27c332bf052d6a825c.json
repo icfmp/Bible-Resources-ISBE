@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-de27c332bf052d6a825c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TWELVE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de27c332bf052d6a825c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de27c332bf052d6a825c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TWELVE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de27c332bf052d6a825c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "twelv (shenem `asar; dodeka)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de27c332bf052d6a825c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOSTLE",
+        "target": "#isbe-1c0fae930db6f9fd09c3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de27c332bf052d6a825c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "APOSTLE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NUMBER",
+        "target": "#isbe-a081e07b9a06b9d53a68",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de27c332bf052d6a825c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NUMBER"
+    }
+  ],
+  "source_article_sha256": "f9abf167e61fb1345d9668875098b573379d8c45a3588d7b5ddd18b3995626d1",
+  "source_key": "TWELVE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

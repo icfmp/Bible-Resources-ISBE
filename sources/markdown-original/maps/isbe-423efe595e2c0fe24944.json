@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-423efe595e2c0fe24944",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KISHION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-423efe595e2c0fe24944"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-423efe595e2c0fe24944-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KISHION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-423efe595e2c0fe24944-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kish'-i-on, kish'-yon (qishyon): A city in the territory of Issachar ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-423efe595e2c0fe24944-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), given to the Gershonite Levites (21:28; the King James Version wrongly \"Kishon\"). The parallel passage in ",
+      "text": "Jos 19:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.72",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-423efe595e2c0fe24944-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " reads \"Kedesh\" instead of \"Kishion.\" The true reading is probably qidhshon. Conder suggests a likely identification with Tell Abu Kedes, not far from Taanach.",
+      "text": "1Ch 6:72"
+    }
+  ],
+  "source_article_sha256": "b19782060a8861de3d3aa6d358e59d80f13e115307904651793f452d2bac230b",
+  "source_key": "KISHION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

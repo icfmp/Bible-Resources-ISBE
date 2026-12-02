@@ -1,0 +1,135 @@
+{
+  "article_id": "isbe-b51de87a4e37e1f52655",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPHRON (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPHRON (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-fron ('ephron, \"fawnlike\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The Hittite of whom Abraham bought the field and cave of Machpelah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.23.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ",
+      "text": "Ge 23:8 ff;"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.25.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "25:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.49.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The transaction was conducted in true oriental fashion, with excessive courtesy; but the large sum of 400 shekels' weight of silver was in the end required (compare 33:19; ",
+      "text": "49:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.16.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ki 16:24"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY",
+        "target": "#isbe-ed2fd4e0b79801387d76",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MONEY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY, CURRENT",
+        "target": "#isbe-38e0a971c3a09fd72c29",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b51de87a4e37e1f52655-n000011"
+      },
+      "ordinal": 10,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MONEY, CURRENT"
+    }
+  ],
+  "source_article_sha256": "9943da2659e2a94d9f2b5285e539729fc22f8d07f3700f9944f50d3f57b1f427",
+  "source_key": "EPHRON (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

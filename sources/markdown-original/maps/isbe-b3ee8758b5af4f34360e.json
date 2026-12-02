@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-b3ee8758b5af4f34360e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BISHOPS' BIBLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3ee8758b5af4f34360e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3ee8758b5af4f34360e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BISHOPS' BIBLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3ee8758b5af4f34360e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ENGLISH VERSIONS",
+        "target": "#isbe-dc8de847f0d7958a4b28",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3ee8758b5af4f34360e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ENGLISH VERSIONS"
+    }
+  ],
+  "source_article_sha256": "870c1e894b2763d1950fe735c03b18862bfddeb5229bc4895e4871b21f104be3",
+  "source_key": "BISHOPS' BIBLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

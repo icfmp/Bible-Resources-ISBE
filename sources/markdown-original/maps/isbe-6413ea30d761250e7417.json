@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-6413ea30d761250e7417",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BIRTH-STOOL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BIRTH-STOOL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "burth'-stool: Found only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.1.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", in connection with Hebrew women in Egypt when oppressed by Pharaoh. The Hebrew ('obhnayim) here rendered \"birth-stool\" is used in ",
+      "text": "Ex 1:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.18.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and is there rendered \"potter's wheel.\" The word is used in both places in the dual form, which points, no doubt, to the fact that the potter's wheel was composed of two discs, and suggests that the birth-stool was similarly double.",
+      "text": "Jer 18:3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STOOL",
+        "target": "#isbe-f4e3b1ac2e3cf0958d58",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6413ea30d761250e7417-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STOOL"
+    }
+  ],
+  "source_article_sha256": "52c2364f41de788de9700412c9c137991bdd3bf20695436c0dbb1fc617497a77",
+  "source_key": "BIRTH-STOOL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

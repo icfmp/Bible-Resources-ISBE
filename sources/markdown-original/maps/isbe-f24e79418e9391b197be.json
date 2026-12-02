@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-f24e79418e9391b197be",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ESEK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f24e79418e9391b197be"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f24e79418e9391b197be-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ESEK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f24e79418e9391b197be-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-sek (eseq; Septuagint Adikia):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f24e79418e9391b197be-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "The name given by Isaac to a well dug by his servants, for the use of which the herdsmen of Gerar strove with them-- \"contention\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.26.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f24e79418e9391b197be-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It lay in the neighborhood of Rehoboth and Gerar: but the site is not identified.",
+      "text": "Ge 26:20"
+    }
+  ],
+  "source_article_sha256": "477b701b7b99253e9d6de9b1ae22ae9520487c623deff2cce84e8523132fd8b3",
+  "source_key": "ESEK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-cb4d42b80a1f74c86477",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REESAIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb4d42b80a1f74c86477"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb4d42b80a1f74c86477-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REESAIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb4d42b80a1f74c86477-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "re-e-sa'-yas, re-e-si'-as: the King James Version; the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RESAIAS",
+        "target": "#isbe-0fae399f88737b448367",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb4d42b80a1f74c86477-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "RESAIAS"
+    }
+  ],
+  "source_article_sha256": "ac0926f7eccd8185ed0c890ec1e8a8cbc48ccb98cf6745fdafd31032ff68dbdb",
+  "source_key": "REESAIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

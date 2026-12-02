@@ -1,0 +1,173 @@
+{
+  "article_id": "isbe-7c2d6acc1adefc47a99f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COHORT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COHORT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko'-hort: In the Revised Version, margin of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.27.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 27:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.15.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 15:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.18.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Joh 18:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.18.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.10.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ac 10:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.21.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "21:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the translation of speira (the King James Version and the Revised Version (British and American), \"band\"); the tenth part of a legion; ordinarily about 600 men. In ",
+      "text": "27:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.18.1-John.18.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000011"
+      },
+      "ordinal": 10,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the word seems to be used loosely of a smaller body of soldiers, a detachment, detail.",
+      "text": "Joh 18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000012"
+      },
+      "ordinal": 11,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMY",
+        "target": "#isbe-b315cc65cbb1d433705e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000013"
+      },
+      "ordinal": 12,
+      "parent": 11,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ARMY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAND",
+        "target": "#isbe-52f1b54ce34b64a02f99",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c2d6acc1adefc47a99f-n000014"
+      },
+      "ordinal": 13,
+      "parent": 11,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAND"
+    }
+  ],
+  "source_article_sha256": "948db29d8a7e620928173fbb54a459247b227403333b1ed0229c9f2a128e93e9",
+  "source_key": "COHORT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

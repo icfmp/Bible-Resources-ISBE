@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-64c47cb9f7283bed073f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DIBLAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64c47cb9f7283bed073f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64c47cb9f7283bed073f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DIBLAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64c47cb9f7283bed073f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dib'-la (dibhlah, \"circle\"; Deblatha): The name occurs only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.6.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64c47cb9f7283bed073f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version \"Diblath\"), and the place has not been identified. If the reading is correct it may possibly be represented by Dibl, a village in Upper Galilee, South of Tibnin. But more likely it is a scribal error for Riblah.",
+      "text": "Eze 6:14"
+    }
+  ],
+  "source_article_sha256": "a7d33dec0c4b8011bedd215f407a7e9b283aa09107f6cc588d4416ea6dc38d32",
+  "source_key": "DIBLAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,116 @@
+{
+  "article_id": "isbe-0d8b1eaf613adfeff42e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DOCTOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DOCTOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dok'-ter: (In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.2.46",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " didaskalos) \"doctor\" is equivalent to \"teacher,\" which latter is the translation of the Revised Version (British and American). So in ",
+      "text": "Lu 2:46"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.5.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 5:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.5.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version and the Revised Version (British and American) \"doctors,\" \"doctor,\" of the law (nomodidaskalos). See ",
+      "text": "Ac 5:34"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EDUCATION",
+        "target": "#isbe-25c3308bcdc49ca36826",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "EDUCATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RABBI",
+        "target": "#isbe-f5573a55a017172a080f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "RABBI"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SCRIBES",
+        "target": "#isbe-a5f44d88344d3ffbc090",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0d8b1eaf613adfeff42e-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SCRIBES"
+    }
+  ],
+  "source_article_sha256": "417240d1475fbad0589be59d022d5808b7f0ca1d162fc6d05d365fa4fc3f0ed4",
+  "source_key": "DOCTOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

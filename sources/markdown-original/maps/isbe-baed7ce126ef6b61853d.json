@@ -1,0 +1,134 @@
+{
+  "article_id": "isbe-baed7ce126ef6b61853d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LADAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LADAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "la'-dan (la`dan, the King James Version, Laadan):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A descendant of Ephraim, and an ancestor of Joshua ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 7:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A Levite of the family of Gershon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Ch 23:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.26.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), also called ",
+      "text": "26:21"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LIBNI",
+        "target": "#isbe-121c58ba787e742447c8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baed7ce126ef6b61853d-n000011"
+      },
+      "ordinal": 10,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "LIBNI"
+    }
+  ],
+  "source_article_sha256": "abb982717dae5074dec98e5c455d368d2036ee0ecd31ca118b8f083ef17f3702",
+  "source_key": "LADAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

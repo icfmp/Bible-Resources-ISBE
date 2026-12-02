@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a7c7a12889c0f677d3eb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PILOT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7c7a12889c0f677d3eb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7c7a12889c0f677d3eb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PILOT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7c7a12889c0f677d3eb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pi'-lot."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7c7a12889c0f677d3eb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHIPS AND BOATS",
+        "target": "#isbe-a0e9ee48e71703a735c6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a7c7a12889c0f677d3eb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHIPS AND BOATS"
+    }
+  ],
+  "source_article_sha256": "66232dc9b0c6a2ae9f3e5bfb5e3304d010bcdd35be0590f205ac271aad61e998",
+  "source_key": "PILOT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-ae14994ad261bf768d18",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FIERY SERPENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ae14994ad261bf768d18"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ae14994ad261bf768d18-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FIERY SERPENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ae14994ad261bf768d18-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SERPENT",
+        "target": "#isbe-0af15a4e92e64373a730",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ae14994ad261bf768d18-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SERPENT"
+    }
+  ],
+  "source_article_sha256": "2701ccfa53426030a3e179bf4521f1fe12359e665f24c4b5794ee6311cb4084f",
+  "source_key": "FIERY SERPENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

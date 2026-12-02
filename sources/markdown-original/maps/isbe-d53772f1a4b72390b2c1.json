@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-d53772f1a4b72390b2c1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CORE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d53772f1a4b72390b2c1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d53772f1a4b72390b2c1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CORE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d53772f1a4b72390b2c1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko'-re (Kore): In the King James Version, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jude.1.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d53772f1a4b72390b2c1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", used as a variant for Korah.",
+      "text": "Jude 1:11"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d53772f1a4b72390b2c1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See KORAH, 3."
+    }
+  ],
+  "source_article_sha256": "47458c527053499f20c992589c9edf83c8343a881965200034179285ad10b601",
+  "source_key": "CORE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

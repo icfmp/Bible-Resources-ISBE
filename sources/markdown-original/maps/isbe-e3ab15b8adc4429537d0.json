@@ -1,0 +1,99 @@
+{
+  "article_id": "isbe-e3ab15b8adc4429537d0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEMUEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEMUEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "je-mu'-el (yemu'el, meaning unknown): A \"son\" of Simeon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 46:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.6.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") = \"Nemuel\" in ",
+      "text": "Ex 6:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Nu 26:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "1Ch 4:24"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e3ab15b8adc4429537d0-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "The Syriac version has \"Jemuel\" in the 4 passages, but Gray (H P N, 307, note 6) thinks \"Jemuel\" is more probably a correction in Ge than \"Nemuel\" in Numbers."
+    }
+  ],
+  "source_article_sha256": "6fb45759334e09824a6216dd42c7990212c3b8b3e72ad1609bd9599a7663a78e",
+  "source_key": "JEMUEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

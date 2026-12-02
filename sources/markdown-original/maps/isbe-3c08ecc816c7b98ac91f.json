@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3c08ecc816c7b98ac91f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FOREST OF EPHRAIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c08ecc816c7b98ac91f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c08ecc816c7b98ac91f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FOREST OF EPHRAIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c08ecc816c7b98ac91f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EPHRAIM",
+        "target": "#isbe-3d7830261cfd972afcf0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c08ecc816c7b98ac91f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "EPHRAIM"
+    }
+  ],
+  "source_article_sha256": "132977ebbfa5b89ed09d7df1c57152e38afb65cb51d2cf1bf557d3d28db1928e",
+  "source_key": "FOREST OF EPHRAIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

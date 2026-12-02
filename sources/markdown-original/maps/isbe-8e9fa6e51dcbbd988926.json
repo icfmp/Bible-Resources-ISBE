@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-8e9fa6e51dcbbd988926",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TEAT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TEAT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "tet (shadh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.32.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), dadh (",
+      "text": "Isa 32:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.23.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Eze 23:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.23.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): In all these passages the Revised Version (British and American) has replaced the word by \"breast\" or \"bosom,\" both of which occasionally stand in poetical parallelism. The above passages in Ezekiel are to be understood figuratively of the inclination of Israel to connive at, and take part in, the idolatry of their neighbors. To \"smite upon the breasts\" (",
+      "text": "11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.32.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the King James Version translates wrongly \"lament for the teats\") means \"to mourn and grieve in the ostentatious way of oriental women.\"",
+      "text": "Isa 32:12"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PAP",
+        "target": "#isbe-8cea2477e50693c59e74",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8e9fa6e51dcbbd988926-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PAP"
+    }
+  ],
+  "source_article_sha256": "84e5bba2df258d62eeeb27e6d73a714010138be5769a38384e057955b8157cf7",
+  "source_key": "TEAT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,124 @@
+{
+  "article_id": "isbe-e24c411da6b37b21aa2d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STEEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STEEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "stel: the Revised Version (British and American) substitutes \"brass\" for \"steel\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.22.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Sa 22:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.20.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Job 20:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.18.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ps 18:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.15.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and \"steel\" for \"torches\" in ",
+      "text": "Jer 15:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Nah.2.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Na 2:3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRASS",
+        "target": "#isbe-d9c613f0c3dcbaf8cc4e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e24c411da6b37b21aa2d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BRASS"
+    }
+  ],
+  "source_article_sha256": "b08545940205bb80e82afab56e4b58b6bfee0cb36b9a95dee704a9837d618e2d",
+  "source_key": "STEEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

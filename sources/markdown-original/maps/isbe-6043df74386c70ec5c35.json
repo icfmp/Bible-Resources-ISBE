@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6043df74386c70ec5c35",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PROBATION, SECOND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6043df74386c70ec5c35"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6043df74386c70ec5c35-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PROBATION, SECOND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6043df74386c70ec5c35-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pro-ba'-shun, sek'-und."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6043df74386c70ec5c35-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ESCHATOLOGY OF THE NEW TESTAMENT",
+        "target": "#isbe-404c2c992b8ff9fa72b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6043df74386c70ec5c35-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ESCHATOLOGY OF THE NEW TESTAMENT"
+    }
+  ],
+  "source_article_sha256": "7235e09b1c5a68e1a5e66d6a7764c314f1488c85e1143f7626094651fc5c1472",
+  "source_key": "PROBATION, SECOND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

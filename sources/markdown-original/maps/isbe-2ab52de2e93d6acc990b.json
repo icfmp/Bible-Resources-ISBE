@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-2ab52de2e93d6acc990b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELYMAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ab52de2e93d6acc990b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ab52de2e93d6acc990b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELYMAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ab52de2e93d6acc990b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el'-i-mas (Elumas, \"wise\"; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.13.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ab52de2e93d6acc990b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ac 13:8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ab52de2e93d6acc990b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAR-JESUS",
+        "target": "#isbe-09d1303f1550e965e60f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2ab52de2e93d6acc990b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAR-JESUS"
+    }
+  ],
+  "source_article_sha256": "128a7958c7d7a311289c09db4db4eb5700f108653399a349cb68274a6ee34987",
+  "source_key": "ELYMAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

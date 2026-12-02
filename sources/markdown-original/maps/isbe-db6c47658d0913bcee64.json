@@ -1,0 +1,73 @@
+{
+  "article_id": "isbe-db6c47658d0913bcee64",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EN-HADDAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db6c47658d0913bcee64"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db6c47658d0913bcee64-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EN-HADDAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db6c47658d0913bcee64-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "en-had'-a (`en chaddah, \"swift fountain\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db6c47658d0913bcee64-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "A town in the lot of Issachar mentioned along with En-gannim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db6c47658d0913bcee64-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jos 19:21"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-db6c47658d0913bcee64-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "It is probably identical with Kefr Adan, a village some 3 miles West of Jenin."
+    }
+  ],
+  "source_article_sha256": "f87f2b14bd8d00650438d7a79c2fe422e6265b431e9c9bf4f391ab1fb9ef0b6f",
+  "source_key": "EN-HADDAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

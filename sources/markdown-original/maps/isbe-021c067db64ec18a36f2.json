@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-021c067db64ec18a36f2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHOICE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-021c067db64ec18a36f2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-021c067db64ec18a36f2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHOICE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-021c067db64ec18a36f2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "chois."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-021c067db64ec18a36f2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHOOSE",
+        "target": "#isbe-2b43fd409490e7f83672",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-021c067db64ec18a36f2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHOOSE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WILL",
+        "target": "#isbe-3c380600b2899cf8a412",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-021c067db64ec18a36f2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WILL"
+    }
+  ],
+  "source_article_sha256": "ac0df7bb10ef72d08f43fc042da0d925de58eed2164e46e1bc87522820056cdc",
+  "source_key": "CHOICE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

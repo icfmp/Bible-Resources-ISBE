@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-2cfa8421562135ba442f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DARDA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cfa8421562135ba442f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cfa8421562135ba442f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DARDA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cfa8421562135ba442f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dar'-da (darda`, \"pearl of wisdom\"): One of the wise men to whom Solomon is compared ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cfa8421562135ba442f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). He was either a son of Mahol (ibid.) or a son of Zerah, son of Judah (",
+      "text": "1Ki 4:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cfa8421562135ba442f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the corresponding name in the same list is given as ",
+      "text": "1Ch 2:6"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DARA",
+        "target": "#isbe-1ea0ebec9f7d3ea521fb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2cfa8421562135ba442f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In rabbinic lore the name has been interpreted as dor dea, \"the generation of knowledge\"--the generation of the wilderness.",
+      "text": "DARA"
+    }
+  ],
+  "source_article_sha256": "fc63f93f6466e4584aac52f622fd804755cdae01a26ab8c41edfb23d0c383c27",
+  "source_key": "DARDA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

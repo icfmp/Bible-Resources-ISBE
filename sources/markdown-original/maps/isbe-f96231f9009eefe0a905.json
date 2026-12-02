@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f96231f9009eefe0a905",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OLYMPIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f96231f9009eefe0a905"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f96231f9009eefe0a905-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OLYMPIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f96231f9009eefe0a905-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-lim'-pi-us (Olumpios): An epithet of JUPITER or "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZEUS",
+        "target": "#isbe-b07c61fa634b1c53b3b6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f96231f9009eefe0a905-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) from Mt. Olympus in Thessaly, where the gods held court presided over by Zeus. Antiochus Epiphanes, \"who on God's altars dansed,\" insulted the Jewish religion by dedicating the temple of Jerusalem to Jupiter Olympius, 168 BC (2 Macc 6:2; 1 Macc 1:54 ff).",
+      "text": "ZEUS"
+    }
+  ],
+  "source_article_sha256": "64460824a20bb1cedda3a6539825f5308549eaebd153dd3ebaebcc7f4c9df1c8",
+  "source_key": "OLYMPIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

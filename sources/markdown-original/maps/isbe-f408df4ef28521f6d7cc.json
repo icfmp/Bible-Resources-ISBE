@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-f408df4ef28521f6d7cc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HERMONITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f408df4ef28521f6d7cc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f408df4ef28521f6d7cc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HERMONITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f408df4ef28521f6d7cc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hur'-mon-its: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.42.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f408df4ef28521f6d7cc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, where the Revised Version (British and American) reads \"Hermons.\"",
+      "text": "Ps 42:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f408df4ef28521f6d7cc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HERMON",
+        "target": "#isbe-13aff2c8fa7849389a3f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f408df4ef28521f6d7cc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HERMON"
+    }
+  ],
+  "source_article_sha256": "eae6bd9dd6f5b30d270e2b6f5d29fbbc0bfa301437cb5aa6dd95a951abe12e36",
+  "source_key": "HERMONITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

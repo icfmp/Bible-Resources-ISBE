@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-c0ba68aa6c8ac82d72f0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WILLOWS, THE BROOK OF THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WILLOWS, THE BROOK OF THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Evidently mentioned as the boundary of Moab ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.15.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") and generally identified with the brook Zered.",
+      "text": "Isa 15:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BROOK",
+        "target": "#isbe-f3806016592edb04fbfe",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BROOK"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZERED",
+        "target": "#isbe-35e516da68a624cfffac",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ba68aa6c8ac82d72f0-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZERED"
+    }
+  ],
+  "source_article_sha256": "013514a5506280cf814ea45a285c65c6cc0e3fad9f874a0c9830491800c05b85",
+  "source_key": "WILLOWS, THE BROOK OF THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

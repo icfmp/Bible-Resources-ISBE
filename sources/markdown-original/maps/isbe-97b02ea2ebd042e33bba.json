@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-97b02ea2ebd042e33bba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOSERAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97b02ea2ebd042e33bba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97b02ea2ebd042e33bba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOSERAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97b02ea2ebd042e33bba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mo-se'-ra, mo'-se-ra (mocerah, \"bond\"): Perhaps Moser with the \"he\" of locale (direction), \"to Moser\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.10.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97b02ea2ebd042e33bba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "De 10:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97b02ea2ebd042e33bba-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MOSEROTH",
+        "target": "#isbe-5bdcaa39e299eca88b6d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97b02ea2ebd042e33bba-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MOSEROTH"
+    }
+  ],
+  "source_article_sha256": "0d6ed771882eb72da707ba869ce3b697b9342bdc5362dc2f3d3828253fbb932f",
+  "source_key": "MOSERAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

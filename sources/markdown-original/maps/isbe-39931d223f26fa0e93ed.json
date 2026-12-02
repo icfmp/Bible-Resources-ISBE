@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-39931d223f26fa0e93ed",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BERITH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-39931d223f26fa0e93ed"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-39931d223f26fa0e93ed-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BERITH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-39931d223f26fa0e93ed-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-rith (berith, \"covenant\")."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-39931d223f26fa0e93ed-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAAL-BERITH",
+        "target": "#isbe-cd595078a19d53ed1571",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-39931d223f26fa0e93ed-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAAL-BERITH"
+    }
+  ],
+  "source_article_sha256": "af46ce0ed162f641e1519e9441ce61aa275af6b51cd396c34b7c87b0c7674789",
+  "source_key": "BERITH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

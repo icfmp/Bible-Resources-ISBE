@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-6d308b347ae2acddca24",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BUL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d308b347ae2acddca24"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d308b347ae2acddca24-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BUL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d308b347ae2acddca24-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bul (bul): Name of the 8th month of the Jewish year ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.6.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d308b347ae2acddca24-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is of Phoenician origin and signifies the month of rain, the beginning of the rainy season.",
+      "text": "1Ki 6:38"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d308b347ae2acddca24-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CALENDAR",
+        "target": "#isbe-0ad70264978173874fa5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6d308b347ae2acddca24-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CALENDAR"
+    }
+  ],
+  "source_article_sha256": "9b021a1c6b40397b36303d12aa19a567ab457c616caef71efbf15e1b0700735c",
+  "source_key": "BUL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

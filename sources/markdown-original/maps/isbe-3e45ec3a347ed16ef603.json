@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3e45ec3a347ed16ef603",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RESURRECTION, GOSPEL OF THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e45ec3a347ed16ef603"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e45ec3a347ed16ef603-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RESURRECTION, GOSPEL OF THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e45ec3a347ed16ef603-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCRYPHAL GOSPELS",
+        "target": "#isbe-b1a72dff729f690f524b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e45ec3a347ed16ef603-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "APOCRYPHAL GOSPELS"
+    }
+  ],
+  "source_article_sha256": "efa63d3edcabeb9e3af8b219a39736a174e3bbac951302cb9052228198022ef0",
+  "source_key": "RESURRECTION, GOSPEL OF THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

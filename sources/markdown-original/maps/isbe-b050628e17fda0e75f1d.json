@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-b050628e17fda0e75f1d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BATANAEA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b050628e17fda0e75f1d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b050628e17fda0e75f1d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BATANAEA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b050628e17fda0e75f1d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bat-a-ne'-a: The name used in Greek times for "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BASHAN",
+        "target": "#isbe-232e95a26d7133057c16",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b050628e17fda0e75f1d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), Josephus, Life, II; Ant, XV, x, 1; XVII, ii, 1, \"toparchy of Butanea.\"",
+      "text": "BASHAN"
+    }
+  ],
+  "source_article_sha256": "4d39c183d2f097b0ad13ed5f57697b5279c2afb9b86ce545638d7ddc4e3939d0",
+  "source_key": "BATANAEA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

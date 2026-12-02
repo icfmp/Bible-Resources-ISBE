@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-6786814c3a4a6e3bdbe1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEHOSHABEATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6786814c3a4a6e3bdbe1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6786814c3a4a6e3bdbe1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEHOSHABEATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6786814c3a4a6e3bdbe1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "je-ho-shab'-e-ath (yehoshabh`ath, \"Yahweh is an oath\"): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.22.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6786814c3a4a6e3bdbe1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = ",
+      "text": "2Ch 22:11"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JEHOSHEBA",
+        "target": "#isbe-ff5142fb64fc9ae9f065",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6786814c3a4a6e3bdbe1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) Compare ",
+      "text": "JEHOSHEBA"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.11.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6786814c3a4a6e3bdbe1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "2Ki 11:2"
+    }
+  ],
+  "source_article_sha256": "ce012037dbd112b6eedfa38b917dc27537471db6fd9381756ea36efe4e25dbba",
+  "source_key": "JEHOSHABEATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

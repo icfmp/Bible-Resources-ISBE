@@ -1,0 +1,93 @@
+{
+  "article_id": "isbe-57e75d525783dbea2089",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EVIL SPIRIT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EVIL SPIRIT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DEMON",
+        "target": "#isbe-12e1eac5dd72d5e6080b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DEMON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DEMONIAC",
+        "target": "#isbe-12e1eac5dd72d5e6080b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DEMONIAC"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COMMUNION WITH DEMONS",
+        "target": "#isbe-048b6ec03d64cbde5aae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COMMUNION WITH DEMONS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SATAN",
+        "target": "#isbe-eed767c9e833fc628617",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-57e75d525783dbea2089-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SATAN"
+    }
+  ],
+  "source_article_sha256": "dd61954886430c03dda34b7b960b0143c72e5184c5171ea8dfb28f967cb4f188",
+  "source_key": "EVIL SPIRIT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

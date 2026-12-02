@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-96db5d984cf4b48f271b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GABA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96db5d984cf4b48f271b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96db5d984cf4b48f271b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GABA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96db5d984cf4b48f271b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ga'-ba (gabha' (in pause))."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96db5d984cf4b48f271b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GEBA",
+        "target": "#isbe-04498acbdbd3e5431e2e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96db5d984cf4b48f271b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GEBA"
+    }
+  ],
+  "source_article_sha256": "201630a5f602c44a73e6ff72ea4f674263c283a6e694af44a7bb3325356d57f7",
+  "source_key": "GABA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

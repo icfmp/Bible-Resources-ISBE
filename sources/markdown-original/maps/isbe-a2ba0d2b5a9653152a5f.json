@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a2ba0d2b5a9653152a5f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEZETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2ba0d2b5a9653152a5f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2ba0d2b5a9653152a5f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEZETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2ba0d2b5a9653152a5f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "be'-zeth (Bezeth): A place in the neighborhood of Jerusalem to which Bacchides withdrew and where he slew several deserters (1 Macc 7:19). Possibly the same as Bezetha (see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a2ba0d2b5a9653152a5f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "JERUSALEM"
+    }
+  ],
+  "source_article_sha256": "8ae2878ee80fa7bc40eb44b01cec9c34d68cfc10903580224f116271351299b2",
+  "source_key": "BEZETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

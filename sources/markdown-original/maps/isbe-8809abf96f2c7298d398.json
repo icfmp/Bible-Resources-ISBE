@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-8809abf96f2c7298d398",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHACARETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8809abf96f2c7298d398"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8809abf96f2c7298d398-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHACARETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8809abf96f2c7298d398-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fak'-a-reth (Phakareth, but Codex Vaticanus, followed by Swete, correctly reads Sabeie, together, Codex Alexandrinus followed by the King James Version reading \"sons of Sabie,\" as a distinct family, 1 Esdras 5:34): The same as \"Pochereth-hazzebaim\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.57",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8809abf96f2c7298d398-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 2:57"
+    }
+  ],
+  "source_article_sha256": "911d8e228fdce5540556a5630beeb16b1dada929804ffac6130f6e72e8be5fc7",
+  "source_key": "PHACARETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

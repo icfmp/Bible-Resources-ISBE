@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-18579625c999a2523f19",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETROTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETROTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "be-troth', be-troth' ('dras): On betrothal as a social custom see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MARRIAGE",
+        "target": "#isbe-917e0470ce8379aff66e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Hosea, in his great parable of the prodigal wife, surpassed only by a greater Teacher's parable of the Prodigal Son, uses betrothal as the symbol of Yahweh's pledge of His love and favor to penitent Israel (",
+      "text": "MARRIAGE"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hos.2.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ho 2:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hos.2.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In ",
+      "text": "20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.21.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ex 21:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.21.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18579625c999a2523f19-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American) renders \"espouse\" for the \"betroth\" of the King James Version, the context implying the actual marriage relation.",
+      "text": "9"
+    }
+  ],
+  "source_article_sha256": "0660244cb9e2c59519c25b98fc278b4dbee312027ea197735f142686016e9b9d",
+  "source_key": "BETROTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f18441c735929695564c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "IACIMUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f18441c735929695564c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f18441c735929695564c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "IACIMUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f18441c735929695564c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "i-as'-i-mus."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f18441c735929695564c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALCIMUS",
+        "target": "#isbe-bc7b4afabecc80a86040",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f18441c735929695564c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALCIMUS"
+    }
+  ],
+  "source_article_sha256": "1dc4b1fdfdeed7272fdd59ded638dfe12f0c444ae1e9c239977c88888d035c17",
+  "source_key": "IACIMUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a43ce8743bc94b582d41",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JUDDAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a43ce8743bc94b582d41"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a43ce8743bc94b582d41-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JUDDAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a43ce8743bc94b582d41-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUTTAH",
+        "target": "#isbe-c1b987e430f06387d0dc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a43ce8743bc94b582d41-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUTTAH"
+    }
+  ],
+  "source_article_sha256": "a3c59b50a6a11029e09b9229230669931d584b68566b724bdc0bffa214c619d1",
+  "source_key": "JUDDAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

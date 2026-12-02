@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-920c73b9ab3eb54efc2e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAZER-HATTICON; HAZARHATTICON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-920c73b9ab3eb54efc2e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-920c73b9ab3eb54efc2e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAZER-HATTICON; HAZARHATTICON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-920c73b9ab3eb54efc2e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ha'-zer-hat'-i-kon."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-920c73b9ab3eb54efc2e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAZAR",
+        "target": "#isbe-a7ec84dafab63cb0237f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-920c73b9ab3eb54efc2e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HAZAR"
+    }
+  ],
+  "source_article_sha256": "e1d4c8d7b8a00ae2111e6c59a86eb7a94f35fcfcb42ae9a1ca3deadbcc8f8552",
+  "source_key": "HAZER-HATTICON; HAZARHATTICON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

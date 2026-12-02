@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-0377b0c0d5d4cfa87c38",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KARTAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0377b0c0d5d4cfa87c38"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0377b0c0d5d4cfa87c38-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KARTAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0377b0c0d5d4cfa87c38-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kar'-ta (qartah): A city in the territory of Zebulun, assigned to the Levites ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.21.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0377b0c0d5d4cfa87c38-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is not identified. Possibly it is a variant of KATTATH, or of ",
+      "text": "Jos 21:34"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KARTAN",
+        "target": "#isbe-276c92ceb284e6e94f4c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0377b0c0d5d4cfa87c38-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "KARTAN"
+    }
+  ],
+  "source_article_sha256": "780eec82de97c223b610be8ddeb08fa79a24f92b511f900f91a305122c50de6b",
+  "source_key": "KARTAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

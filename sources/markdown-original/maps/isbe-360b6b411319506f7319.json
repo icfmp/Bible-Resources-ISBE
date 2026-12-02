@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-360b6b411319506f7319",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MISHEAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360b6b411319506f7319"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360b6b411319506f7319-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MISHEAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360b6b411319506f7319-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mish'-e-al."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360b6b411319506f7319-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MISHAL",
+        "target": "#isbe-5b3cd4c5f5b62d3b6e0b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-360b6b411319506f7319-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MISHAL"
+    }
+  ],
+  "source_article_sha256": "46fecf5eedb1c1561b92b22c3c743d149d5e2c8d4e47c7fec4e0ec65755e5da7",
+  "source_key": "MISHEAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-8123283a218967188dae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-TAPPUAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-TAPPUAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "beth-tap'-u-a (beth-tappuach; Beththapphoue, \"place of apples\" (see however "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APPLE",
+        "target": "#isbe-e8d3e544cf35ec6b0e86",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")); A town in the hill country of Judah (",
+      "text": "APPLE"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.53",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), probably near Hebron (el Tappuah, ",
+      "text": "Jos 15:53"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), possibly the same as Tephon (1 Macc 9:50). The village of Tuffuch, 3 1/2 miles Northwest of Hebron, is the probable site; it stands on the edge of a high ridge, surrounded by very fruitful gardens; an ancient highroad runs through the village, and there are many old cisterns and caves. (See PEF, III, 310, 379, Sh XXI.)",
+      "text": "1Ch 2:43"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8123283a218967188dae-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "E. W. G. Masterman"
+    }
+  ],
+  "source_article_sha256": "89ba86a62acbce25bd52402ccf004c85f3f2b9e76f4c3fd0cc0dbe79dfeed04e",
+  "source_key": "BETH-TAPPUAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

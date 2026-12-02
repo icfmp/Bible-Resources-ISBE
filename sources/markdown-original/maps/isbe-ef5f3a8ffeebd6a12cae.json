@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-ef5f3a8ffeebd6a12cae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOMEIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef5f3a8ffeebd6a12cae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef5f3a8ffeebd6a12cae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOMEIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef5f3a8ffeebd6a12cae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "so'-me-is (Someeis; the King James Version Samis): One of the Israelites, who put away their foreign wives (1 Esdras 9:34) = \"Shimei\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef5f3a8ffeebd6a12cae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 10:38"
+    }
+  ],
+  "source_article_sha256": "b31a8e0d7d2cf11e1fe55c66826c8741a3b0436bb3163eb46b7567dd70caa497",
+  "source_key": "SOMEIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-9f0826306d4f8cc61fb0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ESROM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f0826306d4f8cc61fb0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f0826306d4f8cc61fb0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ESROM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f0826306d4f8cc61fb0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "es'-rom, ez'-rom (Esrom):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f0826306d4f8cc61fb0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "the King James Version, the Greek form of Hezron (thus the Revised Version (British and American)) ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.1.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f0826306d4f8cc61fb0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 1:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f0826306d4f8cc61fb0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:33"
+    }
+  ],
+  "source_article_sha256": "59ad90f18acd8b67f0b2363f91b97fae3a2a3bb1c6d221f0eb64aa00a4c4b5c9",
+  "source_key": "ESROM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

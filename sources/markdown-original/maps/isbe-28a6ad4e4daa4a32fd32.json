@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-28a6ad4e4daa4a32fd32",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-EZEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a6ad4e4daa4a32fd32"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a6ad4e4daa4a32fd32-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-EZEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a6ad4e4daa4a32fd32-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "beth-e'-zel (beth ha-'etsel; oikos echomenous autes; literally, \"adjoining house\"): A place named along with other cities in the Philistine plain ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mic.1.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a6ad4e4daa4a32fd32-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The site has not been identified. By some it is thought to be the same as Azel of ",
+      "text": "Mic 1:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.14.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a6ad4e4daa4a32fd32-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; but see ",
+      "text": "Zec 14:5"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AZEL",
+        "target": "#isbe-1d69267d6b842bcbe60e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a6ad4e4daa4a32fd32-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AZEL"
+    }
+  ],
+  "source_article_sha256": "98fb0d9d8eea3114e2bfac2a44c28ece7da97ef6991f0c0acc6dcf26a55f394a",
+  "source_key": "BETH-EZEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

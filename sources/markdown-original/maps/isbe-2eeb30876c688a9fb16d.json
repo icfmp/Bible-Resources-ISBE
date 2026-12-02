@@ -1,0 +1,122 @@
+{
+  "article_id": "isbe-2eeb30876c688a9fb16d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABIEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABIEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "a'-bi-el, ab'-yel, a-bi'-el ('abhi'el, \"my father is God,\" or \"God is father\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A descendant of Benjamin the son of Jacob. Father of Kish the father of King Saul, and also, apparently, the father of Ner the father of Saul's general, Abner ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.9.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Sa 9:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.14.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "14:51"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) One of David's mighty men ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), called ",
+      "text": "1Ch 11:32"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABI-ALBON",
+        "target": "#isbe-af740cdee9dc024c5f45",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see, in ",
+      "text": "ABI-ALBON"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2eeb30876c688a9fb16d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "2Sa 23:31"
+    }
+  ],
+  "source_article_sha256": "2fbec8ae04ff12766e76e7980d9ea2d51db97828e0f9c6912e0408dd7af633b8",
+  "source_key": "ABIEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

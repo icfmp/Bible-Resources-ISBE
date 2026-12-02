@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-5c6ca71f1e079b03551e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COGITATION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c6ca71f1e079b03551e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c6ca71f1e079b03551e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COGITATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c6ca71f1e079b03551e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "koj-i-ta'-shun, ra`yon, \"the act of thinking or reflecting,\" as in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Dan.7.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5c6ca71f1e079b03551e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"my cogitations much troubled me\" (the Revised Version (British and American) \"my thoughts\").",
+      "text": "Da 7:28"
+    }
+  ],
+  "source_article_sha256": "3043a5eedb8738ee5caf579d17695b71070a12efb03ddd5c681993dabf1d256d",
+  "source_key": "COGITATION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

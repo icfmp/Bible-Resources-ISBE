@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-9327aec592242c99b89b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GILEAD, BALM OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9327aec592242c99b89b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9327aec592242c99b89b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GILEAD, BALM OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9327aec592242c99b89b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BALM OF GILEAD",
+        "target": "#isbe-da3fa084295b2c675226",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9327aec592242c99b89b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BALM OF GILEAD"
+    }
+  ],
+  "source_article_sha256": "fba2ed5f678e2c5b5f8b4f6382fa6427c67156f7f3c0bdd0b44f220a196add27",
+  "source_key": "GILEAD, BALM OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

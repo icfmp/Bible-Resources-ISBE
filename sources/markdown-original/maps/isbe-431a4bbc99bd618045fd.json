@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-431a4bbc99bd618045fd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALTANEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-431a4bbc99bd618045fd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-431a4bbc99bd618045fd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALTANEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-431a4bbc99bd618045fd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "al-ta-ne'-us. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MALTANNEUS",
+        "target": "#isbe-4a65c6ab462692407af2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-431a4bbc99bd618045fd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Apocrypha).",
+      "text": "MALTANNEUS"
+    }
+  ],
+  "source_article_sha256": "2425af2bfb5224ebdd283abc2fb379cae8e2ffe220a3fec798e59a332c059da0",
+  "source_key": "ALTANEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

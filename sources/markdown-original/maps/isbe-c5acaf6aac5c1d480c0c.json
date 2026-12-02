@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c5acaf6aac5c1d480c0c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CASPHOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5acaf6aac5c1d480c0c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5acaf6aac5c1d480c0c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CASPHOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5acaf6aac5c1d480c0c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kas'-for (the King James Version Casphon; Kasphor, 1 Macc 5:26; Chasphon, Chasphoth, 5:36; Kaspein, 2 Macc 12:13): A city East of the Jordan captured by Judas Maccabeus (1 Macc 5:36). It is probably identical with Caspis of 2 Macc 12:13. It was a fortress of great strength, with a lake near it. This has led some to think it may be represented by el-Muzerib, an important station on the pilgrim route to Mecca. The ancient name of this city, however, has not been discovered."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5acaf6aac5c1d480c0c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHTAROTH",
+        "target": "#isbe-c3453a565fc730a85492",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5acaf6aac5c1d480c0c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": null,
+      "text": "ASHTAROTH"
+    }
+  ],
+  "source_article_sha256": "eb9be62c026d4b45c8904d0b594ba0c3bb7b59478dcac400d1633a8b4320fe60",
+  "source_key": "CASPHOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

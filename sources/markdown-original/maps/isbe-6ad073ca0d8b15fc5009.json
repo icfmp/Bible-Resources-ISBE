@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-6ad073ca0d8b15fc5009",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HALL, JUDGMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ad073ca0d8b15fc5009"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ad073ca0d8b15fc5009-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HALL, JUDGMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ad073ca0d8b15fc5009-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDGMENT HALL",
+        "target": "#isbe-a33d2794197e4f1d22a3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ad073ca0d8b15fc5009-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JUDGMENT HALL"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PRAETORIUM",
+        "target": "#isbe-e621abd8fab86970efa1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ad073ca0d8b15fc5009-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PRAETORIUM"
+    }
+  ],
+  "source_article_sha256": "c650614a7c4cfa2efb1386257fc33ce7f17ff5c026adbe124a3612353d60d241",
+  "source_key": "HALL, JUDGMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

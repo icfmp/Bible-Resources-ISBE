@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-022895a35610b853f448",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SALLU",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-022895a35610b853f448"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-022895a35610b853f448-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SALLU"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-022895a35610b853f448-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sal'-u."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-022895a35610b853f448-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SALLAI",
+        "target": "#isbe-4489575348d9c59021bf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-022895a35610b853f448-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SALLAI"
+    }
+  ],
+  "source_article_sha256": "a53a4aa3bd4a9ffa5ea06957756d3201433b94a7da2ba79e2e3a328959c05926",
+  "source_key": "SALLU",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

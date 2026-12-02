@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-471e8db65448407dfdfe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZEND-AVESTA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-471e8db65448407dfdfe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-471e8db65448407dfdfe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZEND-AVESTA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-471e8db65448407dfdfe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zend-a-ves'-ta."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-471e8db65448407dfdfe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PERSIAN RELIGION",
+        "target": "#isbe-39749e2ec0189b44a6ea",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-471e8db65448407dfdfe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "PERSIAN RELIGION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZOROASTRIANISM",
+        "target": "#isbe-3bac778054199b2f64d6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-471e8db65448407dfdfe-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZOROASTRIANISM"
+    }
+  ],
+  "source_article_sha256": "3bcc697ac0d029e9811ce4215bcb85144b0e5a2a07998e49386afeb83e87799f",
+  "source_key": "ZEND-AVESTA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-6612e17a058ce2e01572",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SETTLE (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SETTLE (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "set'-'-l (`azarah): For this word in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.43.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Eze 43:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.43.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.43.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.45.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the American Standard Revised Version and the English Revised Version margin substitute more correctly \"ledge.\"",
+      "text": "45:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TEMPLE",
+        "target": "#isbe-9de05beff439add983f2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6612e17a058ce2e01572-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TEMPLE"
+    }
+  ],
+  "source_article_sha256": "b331cfe6ca0f77ab8a21e5fc8553a95edf77ad2a33b1c1151d2f9d828b5c73ab",
+  "source_key": "SETTLE (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

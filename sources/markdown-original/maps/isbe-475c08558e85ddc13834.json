@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-475c08558e85ddc13834",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-475c08558e85ddc13834"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-475c08558e85ddc13834-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-475c08558e85ddc13834-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hin (hin): A liquid measure containing 12 logs, equal to about 8 quarts."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-475c08558e85ddc13834-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-475c08558e85ddc13834-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    }
+  ],
+  "source_article_sha256": "8296f5a585035707ac49edda5fcbf4ed6a509a9f7fedf6439f53439cf7f28a70",
+  "source_key": "HIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

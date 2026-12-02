@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-9c8eb1e7f0d39b925505",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ODOLLAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c8eb1e7f0d39b925505"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c8eb1e7f0d39b925505-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ODOLLAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c8eb1e7f0d39b925505-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-dol'-am (Odollam): The Greek form of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADULLAM",
+        "target": "#isbe-5f35d41f62c7060b214f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9c8eb1e7f0d39b925505-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), found only in 2 Macc 12:38.",
+      "text": "ADULLAM"
+    }
+  ],
+  "source_article_sha256": "99c3e68c71d6490b9509e7f3594b2e108638b8a61ba2db19a8f5c68255c7d020",
+  "source_key": "ODOLLAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

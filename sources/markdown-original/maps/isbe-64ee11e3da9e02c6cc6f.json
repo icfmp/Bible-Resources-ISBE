@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-64ee11e3da9e02c6cc6f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EAST WIND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64ee11e3da9e02c6cc6f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64ee11e3da9e02c6cc6f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EAST WIND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64ee11e3da9e02c6cc6f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WIND",
+        "target": "#isbe-f144dd585ad0aef16303",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64ee11e3da9e02c6cc6f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WIND"
+    }
+  ],
+  "source_article_sha256": "05be7836561b713217993c739103367503851cfa2a3f93afb14826a193b9d4eb",
+  "source_key": "EAST WIND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

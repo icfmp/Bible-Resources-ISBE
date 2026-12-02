@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-29549bc1351b63652b00",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HYACINTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-29549bc1351b63652b00"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-29549bc1351b63652b00-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HYACINTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-29549bc1351b63652b00-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hi'-a-sinth (huakinthos): the Revised Version (British and American) uses this word in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.9.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-29549bc1351b63652b00-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"jacinth,\" with reference, not to stone, but to dark-purple color. In ",
+      "text": "Re 9:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.21.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-29549bc1351b63652b00-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where stone is meant, the Revised Version (British and American) translations \"sapphire.\"",
+      "text": "Re 21:20"
+    }
+  ],
+  "source_article_sha256": "bf4fbab12ca745754c2ecfdfbe8ddc3bf2d378592fd83334813c7f5e22ed92cb",
+  "source_key": "HYACINTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

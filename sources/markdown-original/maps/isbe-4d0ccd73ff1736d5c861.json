@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-4d0ccd73ff1736d5c861",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JUDAEA, WILDERNESS OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0ccd73ff1736d5c861"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0ccd73ff1736d5c861-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JUDAEA, WILDERNESS OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0ccd73ff1736d5c861-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.3.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0ccd73ff1736d5c861-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mt 3:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0ccd73ff1736d5c861-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDAEA",
+        "target": "#isbe-3b0fad2c7cca69ffa9ab",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0ccd73ff1736d5c861-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUDAEA"
+    }
+  ],
+  "source_article_sha256": "717cf96b29aabc3a73b32bd67698dd4b23e5c3838ee659f09cc695093c2835c6",
+  "source_key": "JUDAEA, WILDERNESS OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

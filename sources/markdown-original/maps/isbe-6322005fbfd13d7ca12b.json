@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-6322005fbfd13d7ca12b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOEZER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6322005fbfd13d7ca12b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6322005fbfd13d7ca12b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOEZER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6322005fbfd13d7ca12b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jo-e'-zer (yo`ezer, \"Yahweh is help\"): One of David's Benjamite recruits at Ziklag, though perhaps a Judean ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.12.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6322005fbfd13d7ca12b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "1Ch 12:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Heb.7.1-Heb.7.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6322005fbfd13d7ca12b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).",
+      "text": "Hebrew 7"
+    }
+  ],
+  "source_article_sha256": "78e95e69bc67554c59a2d3ef9d435b6e4401c1b9683b03eb453d118efd8d97fe",
+  "source_key": "JOEZER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

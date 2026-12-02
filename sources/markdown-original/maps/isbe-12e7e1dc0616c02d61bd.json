@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-12e7e1dc0616c02d61bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SCARLET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e7e1dc0616c02d61bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e7e1dc0616c02d61bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SCARLET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e7e1dc0616c02d61bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "skar'-let."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e7e1dc0616c02d61bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COLORS",
+        "target": "#isbe-df5ca5802ae42c7f4f6b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e7e1dc0616c02d61bd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COLORS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DYEING",
+        "target": "#isbe-7fa9433130523d0941a5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e7e1dc0616c02d61bd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DYEING"
+    }
+  ],
+  "source_article_sha256": "a2fa00f49a56134de6f3880c38594e97710b141e84bd6ea188d78cf6fa1c508e",
+  "source_key": "SCARLET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

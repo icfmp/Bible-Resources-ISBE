@@ -1,0 +1,136 @@
+{
+  "article_id": "isbe-374c1c2cd95ce2137b58",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MORTAL; MORTALITY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MORTAL; MORTALITY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mor'-tal, mor-tal'-i-ti (thnetos to thneton): The meaning is \"subject to death\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.6.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ro 6:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.8.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "8:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.15.53",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Co 15:53"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.15.54",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; in ",
+      "text": "54"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.5.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American) has \"what is mortal\"). In ",
+      "text": "2Co 5:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.4.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Hebrew word is 'enosh, \"mortal man.\"",
+      "text": "Job 4:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:IMMORTAL",
+        "target": "#isbe-c7906be03754a9a6823c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-374c1c2cd95ce2137b58-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "IMMORTAL"
+    }
+  ],
+  "source_article_sha256": "8f4e287e1ff1d395b8a9e50a47cd65b869269a749770fae590771e2f97f73489",
+  "source_key": "MORTAL; MORTALITY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

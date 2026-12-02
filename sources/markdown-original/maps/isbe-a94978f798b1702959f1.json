@@ -1,0 +1,87 @@
+{
+  "article_id": "isbe-a94978f798b1702959f1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELISHUA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELISHUA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el-i-shu'-a, e-lish'-u-a ('elishua`, \" `God is rich,\" \"God is salvation\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Son of David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.5.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Sa 5:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.14.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); apparently called Elishama (",
+      "text": "1Ch 14:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.3.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a94978f798b1702959f1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In the latter locus we have most probably a misreading by the copyist of the name Elishua.",
+      "text": "1Ch 3:6"
+    }
+  ],
+  "source_article_sha256": "b6f2e3b0c8a8f5c12f2291abd60b6978cfa23ade9de385947c2c5c80f5e3394f",
+  "source_key": "ELISHUA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

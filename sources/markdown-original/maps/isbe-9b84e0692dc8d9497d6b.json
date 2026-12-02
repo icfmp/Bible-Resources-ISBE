@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-9b84e0692dc8d9497d6b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GREASE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b84e0692dc8d9497d6b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b84e0692dc8d9497d6b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GREASE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b84e0692dc8d9497d6b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gres (chelebh, \"fat,\" \"suet\"): The word occurs once in the metaphorical sense \"prosperous,\" then dull, gross, brutal: \"Their heart is as fat as grease\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.119.70",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b84e0692dc8d9497d6b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare ",
+      "text": "Ps 119:70"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.6.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b84e0692dc8d9497d6b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and see FAT).",
+      "text": "Isa 6:10"
+    }
+  ],
+  "source_article_sha256": "3d7b535eb77d5a0174bbdacc82043cadc740a6956b797ecd9eaf52235b440a8b",
+  "source_key": "GREASE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

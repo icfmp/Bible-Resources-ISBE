@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-79741cc4a86634c037bb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VAMPIRE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79741cc4a86634c037bb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79741cc4a86634c037bb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VAMPIRE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79741cc4a86634c037bb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "vam'-pir (alaqah): the Revised Version margin for \"horseleach\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.30.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79741cc4a86634c037bb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") has \"vampire.\"",
+      "text": "Pr 30:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79741cc4a86634c037bb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HORSELEACH",
+        "target": "#isbe-b2bbfb3590684dc68d2d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79741cc4a86634c037bb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HORSELEACH"
+    }
+  ],
+  "source_article_sha256": "315e7a53e2bebfe3bbe13732b027c96cccc514407c1a3821b99b7dc4c99eb9f4",
+  "source_key": "VAMPIRE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

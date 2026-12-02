@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-23cfde321cc8dbdc9f00",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIBEA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-23cfde321cc8dbdc9f00"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-23cfde321cc8dbdc9f00-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIBEA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-23cfde321cc8dbdc9f00-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gib'-e-a (gibh`a', \"hill\"): A grandson of Caleb ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.49",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-23cfde321cc8dbdc9f00-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). His father was Sheva, whose mother was Maacah, Caleb's concubine (",
+      "text": "1Ch 2:49"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-23cfde321cc8dbdc9f00-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 2:48"
+    }
+  ],
+  "source_article_sha256": "bd9da11293ce274fa54642eb7b325459a359388b467e62f1b48cafd12d8bf86c",
+  "source_key": "GIBEA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

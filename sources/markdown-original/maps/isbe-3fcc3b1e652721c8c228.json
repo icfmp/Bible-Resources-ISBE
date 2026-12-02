@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-3fcc3b1e652721c8c228",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHARPAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3fcc3b1e652721c8c228"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3fcc3b1e652721c8c228-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHARPAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3fcc3b1e652721c8c228-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "far'-par (parpar; Septuagint: Codex Vaticanus Apharpha; Codex Alexandrinus Pharphara): A river of Damascus, mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.5.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3fcc3b1e652721c8c228-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", along with the Abana or Amana.e and James, Psalms of Solomon. xliv ff; Nicolas. Doctrines religieuses des juifs, 48 ff. See ",
+      "text": "2Ki 5:12"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABANAH",
+        "target": "#isbe-1266a9b7377f52f29247",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3fcc3b1e652721c8c228-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ABANAH"
+    }
+  ],
+  "source_article_sha256": "25f4289e8c9d599e3829402668325d82a7362b0f5aef1484ec7ccc6b5d29dcb4",
+  "source_key": "PHARPAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

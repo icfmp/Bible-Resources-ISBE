@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-b463198c1e92954034a6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LAHMAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b463198c1e92954034a6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b463198c1e92954034a6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LAHMAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b463198c1e92954034a6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "la'-mas."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b463198c1e92954034a6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LAHMAM",
+        "target": "#isbe-7bbd107956b3481ec44e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b463198c1e92954034a6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LAHMAM"
+    }
+  ],
+  "source_article_sha256": "625e5df61cf0b0c0408e64dab24f73ca45e24a9d1295617ea8b3c93ee28b7815",
+  "source_key": "LAHMAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

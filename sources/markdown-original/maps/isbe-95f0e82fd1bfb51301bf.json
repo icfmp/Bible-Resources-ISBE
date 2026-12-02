@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-95f0e82fd1bfb51301bf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THRASAEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95f0e82fd1bfb51301bf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95f0e82fd1bfb51301bf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THRASAEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95f0e82fd1bfb51301bf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "thra-se'-us (Codex Alexandrinus Swete and Fritzsche Thrasaios; Codex Venetus Tharsiou; Codex Venetus(a) Tharseou; Conjecture of Dr. Hort Tharsea; the King James Version, Thraseas): The father of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOLLONIUS",
+        "target": "#isbe-0b0143ac4f9b5c545f5c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95f0e82fd1bfb51301bf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (2 Macc 3:5). the Revised Version margin gives \"Or `Thrasca.'\" The Greek text is probably corrupt. Perhaps the true reading is \"Apollonius of Tarsus\".",
+      "text": "APOLLONIUS"
+    }
+  ],
+  "source_article_sha256": "443a950ca1baff0d4fcd4865dda2a2d3dbb2a4b00ccf10f08a86deb2a2f7b1fa",
+  "source_key": "THRASAEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

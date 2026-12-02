@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-9a4a24c18b9e21bd733b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VIOL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VIOL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "vi'-ol (nebhel, nebhel): the King James Version and the Revised Version (British and American) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.14.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 14:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.5.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Am 5:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.6.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; the King James Version alone in ",
+      "text": "6:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.5.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) \"lute.\" \"Viol\" is derived from Latin vitella, a doublet of vitula, a \"viol\"; hence, French vielle, doublet of viole. The viol was a bowed instrument, the parent of the violin tribe, and is not a true equivalent for nebhel.",
+      "text": "Isa 5:12"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MUSIC",
+        "target": "#isbe-08d5f92ca9e9cecc2807",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a4a24c18b9e21bd733b-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MUSIC"
+    }
+  ],
+  "source_article_sha256": "339497984d12b1f6e45497d18f71dcb404e03a291e3f8d89ce66b0f3915462a1",
+  "source_key": "VIOL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

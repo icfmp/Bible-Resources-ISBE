@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-4c499234a93f10ebd09c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STAR IN THE EAST",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c499234a93f10ebd09c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c499234a93f10ebd09c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STAR IN THE EAST"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c499234a93f10ebd09c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STAR OF THE MAGI",
+        "target": "#isbe-37338c9d940c63b719d3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c499234a93f10ebd09c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "STAR OF THE MAGI"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAGI",
+        "target": "#isbe-20bf037582a4cbb54fe4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4c499234a93f10ebd09c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MAGI"
+    }
+  ],
+  "source_article_sha256": "f8f4501d8c12584ef5d236944882f01d918dd03a9d5061c272c50b82b7008917",
+  "source_key": "STAR IN THE EAST",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

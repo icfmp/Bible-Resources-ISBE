@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-388db5106ec6c14552c6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZBUK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-388db5106ec6c14552c6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-388db5106ec6c14552c6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZBUK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-388db5106ec6c14552c6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "az'-buk `azbuk: The father of a certain Nehemiah--not the great governor of the same name, though a contemporary ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-388db5106ec6c14552c6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 3:16"
+    }
+  ],
+  "source_article_sha256": "19e5d3645e942f33f52b789c2dc2c3fad09a732f041c2bc77fcac4b3996264e2",
+  "source_key": "AZBUK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

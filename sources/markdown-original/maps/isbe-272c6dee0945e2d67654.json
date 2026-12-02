@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-272c6dee0945e2d67654",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CANAANITESS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-272c6dee0945e2d67654"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-272c6dee0945e2d67654-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CANAANITESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-272c6dee0945e2d67654-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ka'-nan-it-es."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-272c6dee0945e2d67654-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHUA",
+        "target": "#isbe-4a81f3e8c7dda5d52a02",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-272c6dee0945e2d67654-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SHUA"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BATHSHUA",
+        "target": "#isbe-ce3cf570553aefc6a176",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-272c6dee0945e2d67654-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BATHSHUA"
+    }
+  ],
+  "source_article_sha256": "28734f5e7a49196c92aa037d776b8ba035d7fb9031d4cb235b0a1f236f620ed2",
+  "source_key": "CANAANITESS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

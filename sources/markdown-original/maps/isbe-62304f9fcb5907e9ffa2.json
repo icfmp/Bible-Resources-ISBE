@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-62304f9fcb5907e9ffa2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DOMINION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DOMINION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "do-min'-yun: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eph.1.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Eph 1:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the word so translated (kuriotes) appears to denote a rank or order of angels. The same word is probably to be so interpreted in ",
+      "text": "Col 1:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jude.1.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version and the Revised Version (British and American) \"dominion\"), and in ",
+      "text": "Jude 1:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Pet.2.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the King James Version \"government,\" the Revised Version (British and American) \"dominion\"). See ",
+      "text": "2Pe 2:10"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANGEL",
+        "target": "#isbe-1020e0f51c59096b6195",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-62304f9fcb5907e9ffa2-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ANGEL"
+    }
+  ],
+  "source_article_sha256": "ef1a092b553e81c5b4ea69e98af89d498aa3e7f02f6d0cbc641bf9d641eb79b4",
+  "source_key": "DOMINION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

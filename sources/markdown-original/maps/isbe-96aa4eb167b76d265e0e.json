@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-96aa4eb167b76d265e0e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MEHUNIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96aa4eb167b76d265e0e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96aa4eb167b76d265e0e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MEHUNIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96aa4eb167b76d265e0e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "me-hu'-nim (me`unim)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96aa4eb167b76d265e0e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MEUNIM",
+        "target": "#isbe-8f024d835e4d86b4b073",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96aa4eb167b76d265e0e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MEUNIM"
+    }
+  ],
+  "source_article_sha256": "16317c12e76890829261d54d465e9a890c26516a13d9e2a68acc78ed2b60cca0",
+  "source_key": "MEHUNIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

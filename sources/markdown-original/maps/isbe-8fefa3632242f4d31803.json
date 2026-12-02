@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-8fefa3632242f4d31803",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NORTHEAST, SOUTHEAST",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fefa3632242f4d31803"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fefa3632242f4d31803-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NORTHEAST, SOUTHEAST"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fefa3632242f4d31803-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "These words occur in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.27.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fefa3632242f4d31803-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"if by any means they could reach Phoenix, and winter there; which is a haven of Crete, looking north-east and south-east.\" the Revised Version margin has, \"Greek, down the south-west wind and down the north-west wind,\" which is a literal translation of the Greek: eis Phoinika .... limena tes Kretes bleponta (looking) kata liba (the southwest wind) kai kata choron (the northwest wind). Choros does not appear to occur except here, but the corresponding Latin caurus or corus is found in Caesar, Vergil, and other classical authors. the King James Version has \"lieth toward the south west and north west.\" kata, with a wind or stream, means, \"down the wind or stream,\" i.e. in the direction that it is blowing or flowing, and this interpretation would indicate a harbor open to the East. If lips, and choros, are used here as names of directions rather than of winds, we should expect a harbor open to the West. There is good reason for identifying Phoenix (the King James Version \"Phenice\") with Loutro on the south shore of Crete (EB, under the word \"Phenice\"), whose harbor is open to the East.  See ",
+      "text": "Ac 27:12"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHOENIX",
+        "target": "#isbe-517a877c6718e65c6b43",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fefa3632242f4d31803-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PHOENIX"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fefa3632242f4d31803-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "70331d34b18ba15a6633eeb8ea5e6848d7a4b82b8e4b40617696ba454e76e22e",
+  "source_key": "NORTHEAST, SOUTHEAST",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

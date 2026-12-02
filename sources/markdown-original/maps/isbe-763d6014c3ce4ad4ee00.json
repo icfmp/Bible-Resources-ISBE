@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-763d6014c3ce4ad4ee00",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HELBAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-763d6014c3ce4ad4ee00"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-763d6014c3ce4ad4ee00-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HELBAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-763d6014c3ce4ad4ee00-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hel'-ba (chelbah): A place in the territory assigned to Asher ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.1.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-763d6014c3ce4ad4ee00-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It may be identical with Mahalliba of Sennacherib's prism inscription. The site, however, has not been recovered.",
+      "text": "Jud 1:31"
+    }
+  ],
+  "source_article_sha256": "f258e70ab75aa930771cfb7f541e2501ea06a02e24fc5e4795e90aeeaa6d3887",
+  "source_key": "HELBAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

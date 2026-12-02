@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-b0944d70dbac1460a581",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GOB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0944d70dbac1460a581"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0944d70dbac1460a581-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GOB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0944d70dbac1460a581-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gob (gobh): A place mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.21.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0944d70dbac1460a581-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f as the scene of two of David's battles with the Philistines. The name appears here only. In the parallel passage, ",
+      "text": "2Sa 21:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.20.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b0944d70dbac1460a581-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", it is called Gezer (compare Ant, VII, xii, 2). Certain texts read \"Nob\" for \"Gob,\" while Syriac and Septuagint read \"Gath.\" The latter is probably correct.",
+      "text": "1Ch 20:4"
+    }
+  ],
+  "source_article_sha256": "c982d217944418a8a84c9725c2061aee64251ab4036ab5acf3a6080ca6d525d9",
+  "source_key": "GOB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

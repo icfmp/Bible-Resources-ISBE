@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-430a9bc0e9f28394fdfe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BULL, WILD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-430a9bc0e9f28394fdfe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-430a9bc0e9f28394fdfe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BULL, WILD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-430a9bc0e9f28394fdfe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANTELOPE",
+        "target": "#isbe-8fac9b410eb04c337e48",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-430a9bc0e9f28394fdfe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ANTELOPE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CATTLE",
+        "target": "#isbe-fa5c475e23a90c85805d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-430a9bc0e9f28394fdfe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CATTLE"
+    }
+  ],
+  "source_article_sha256": "82d0ba5329b47dffba1c558acaff64250eb2dcf88adb05c37ee1dec6c3a54fc7",
+  "source_key": "BULL, WILD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

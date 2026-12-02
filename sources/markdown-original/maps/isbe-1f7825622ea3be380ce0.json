@@ -1,0 +1,97 @@
+{
+  "article_id": "isbe-1f7825622ea3be380ce0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PALTI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PALTI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pal'-ti (palTi, \"Yah delivers\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) One of the \"searchers\" of Canaan sent by Moses ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), representing Benjamin in the expedition (13:9).",
+      "text": "Nu 13:9"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) The man to whom Saul gave Michal, David's wife, after the estrangement ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.25.44",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). He is \"the captain of the people\" of 2 Esdras 5:16 (\"Phaltiel,\" margin \"Psaltiel\"). In ",
+      "text": "1Sa 25:44"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.3.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1f7825622ea3be380ce0-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", he is named \"Phaltiel\" (the King James Version), \"Paltiel\" (the Revised Version), and is there mentioned in connection with David's recovery of Michal.",
+      "text": "2Sa 3:15"
+    }
+  ],
+  "source_article_sha256": "3fea1186aee614e00622b5c1dc882c62b1c198811343c376977ff1e4765f2404",
+  "source_key": "PALTI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

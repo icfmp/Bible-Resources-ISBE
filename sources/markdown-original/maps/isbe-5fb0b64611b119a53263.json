@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-5fb0b64611b119a53263",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHAMARIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fb0b64611b119a53263"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fb0b64611b119a53263-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHAMARIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fb0b64611b119a53263-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sham-a-ri'-a, sha-mar'-ya."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fb0b64611b119a53263-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEMARIAH",
+        "target": "#isbe-9fa61f1d6f2b45631a4f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5fb0b64611b119a53263-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHEMARIAH"
+    }
+  ],
+  "source_article_sha256": "18f176ce99487f6d6c67d050b1c3c218cfb69d2dc90f0a965c772c4417f9d75b",
+  "source_key": "SHAMARIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

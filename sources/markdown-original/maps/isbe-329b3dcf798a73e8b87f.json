@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-329b3dcf798a73e8b87f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PYTHON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PYTHON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pi'-thon: Occurs only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.16.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the Revised Version (British and American) reads, \"a certain maid having a spirit of divination (margin \"a spirit, a Python\") met us.\" Puthon, or Putho, is the oldest name of Delphi (or the country about Delphi), in which was situated the famous Delphic Oracle. Consequently \"Pythian spirit\" came to be the generic title of the supposed source of inspiration of diviners, including the slave-girl of the account in Acts. Exactly what facts underlie the narrative it is rather hard to say, but it is evident that the girl was sincere in her conviction that she spoke with Pythian inspiration. Probably she represents some hysterical type, of none too strong mentality, whose confused utterances were taken as coming from some supernatural power. Impressed by Paul's personality, she followed him about, and, when his command came, was in a state of mind that had prepared her to obey it. The narrative, incidentally, gives an interesting sidelight on a society in which a girl with hysteria had a greater commercial value than she had after her cure.",
+      "text": "Ac 16:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIVINATION",
+        "target": "#isbe-79777c12a8f3ad3639c5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DIVINATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-329b3dcf798a73e8b87f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Burton Scott Easton"
+    }
+  ],
+  "source_article_sha256": "6faafaf71f6fc94d29de063b59a19bab92fc2313acdb041ab215b65b0975a9fb",
+  "source_key": "PYTHON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

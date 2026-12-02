@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-5f3dbd1c3aa85b83b3c5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OFTEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f3dbd1c3aa85b83b3c5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f3dbd1c3aa85b83b3c5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OFTEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f3dbd1c3aa85b83b3c5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "of'-n (puknos, \"thick,\" \"close\"): An archaic usage for \"frequent\": \"Thine often infirmities\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Tim.5.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f3dbd1c3aa85b83b3c5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); compare \"by often rumination\" (Shakespeare, As You Like It, IV, i, 18); \"The often round\" (Ben Jonson, The Forest, III); \"Of wrench'd or broken limb--an often chance\" (Tennyson, Gareth and Lynette).",
+      "text": "1Ti 5:23"
+    }
+  ],
+  "source_article_sha256": "9ab03e2f805b069ed33c474ed5364467fd1e9a0c02687e5d929d3652eb528c6a",
+  "source_key": "OFTEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

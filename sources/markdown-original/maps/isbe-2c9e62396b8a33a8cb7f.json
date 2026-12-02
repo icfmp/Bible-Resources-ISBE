@@ -1,0 +1,132 @@
+{
+  "article_id": "isbe-2c9e62396b8a33a8cb7f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEEDLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEEDLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ne'-d'-l (rhaphis): The word \"needle\" occurs only 3 times, namely, in the reference to Christ's use of the proverb: \"It is easier for a camel to go through a needle's eye, than for a rich man to enter into the kingdom of God\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.19.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 19:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.10.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 10:25"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.18.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). This saying ought to be accepted in the same sense as ",
+      "text": "Lu 18:25"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Ye blind guides, that strain out the gnat, and swallow the camel!\" Christ used them to illustrate absurdities. A rabbinical parallel is cited, \"an elephant through a needle's eye.\" Some writers have attempted to show that rhaphis referred to a small gate of a walled oriental city. No evidence of such a use of the word exists in the terms applied today in Biblical lands to this opening. \"Rich man\" here has the connotation of a man bound up in his riches. If a man continues to trust in his earthly possessions to save him, it would be absurd for him to expect to share in the spiritual kingdom where dependence upon the King is a first requisite.",
+      "text": "Mt 23:24"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The fact that needles are not mentioned elsewhere in the Bible should not be taken to indicate that this instrument was not used. Specimens of bone and metal needles of ancient origin show that they were common household objects."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CAMEL",
+        "target": "#isbe-f39f803c2d6402fccfb1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CAMEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c9e62396b8a33a8cb7f-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "James A. Patch"
+    }
+  ],
+  "source_article_sha256": "3dda5eeb357fdfe7239d815a9bd995cd4b7e0b9a0410bb3d9fbddaf932f9bacc",
+  "source_key": "NEEDLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

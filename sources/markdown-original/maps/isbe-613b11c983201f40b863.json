@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-613b11c983201f40b863",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOOTY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOOTY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "boot'-i (baz and baz): \"Booty\" is the translation of baz or baz, usually rendered \"prey\" and \"spoil\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.49.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); of malqoach, \"prey,\" \"booty\" (",
+      "text": "Jer 49:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.31.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"the booty--the rest of the prey,\" the Revised Version (British and American) \"the prey, over and above the booty,\" baz); of meshiccah, \"spoil\" (",
+      "text": "Nu 31:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hab.2.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Hab 2:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.1.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; the Revised Version (British and American) \"spoil\"); of opheleia, \"gain\" (2 Macc 8:20). \"Booty respects what is of personal service to the captor; spoils whatever serves to designate his triumph; prey includes whatever gratifies the appetite and is to be consumed\" (Crabb, English Synonymes). Persons (for slaves, etc.) might be part of the booty.  See also ",
+      "text": "Ze 1:13"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SPOIL",
+        "target": "#isbe-713e9fcf2c23dee617a7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SPOIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-613b11c983201f40b863-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "W. L. Walker"
+    }
+  ],
+  "source_article_sha256": "17b2999b212af624fe0f25b6c9439b531872a0262517683d5cbc5da740c97cdf",
+  "source_key": "BOOTY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

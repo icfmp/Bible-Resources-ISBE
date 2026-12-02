@@ -1,0 +1,124 @@
+{
+  "article_id": "isbe-6bbca4d87f54f02e9759",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BECHER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BECHER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Son of Benjamin ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 46:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Ch 7:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Son of Ephraim whose family is called Becherites (the King James Version \"Bachrites\"), "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "Nu 26:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " called Bered). Compare ",
+      "text": "1Ch 7:20"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BERED",
+        "target": "#isbe-8da63673a871da37df26",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bbca4d87f54f02e9759-n000010"
+      },
+      "ordinal": 9,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BERED"
+    }
+  ],
+  "source_article_sha256": "106dc1fb89a43a50e818ccbb865f8e87c8c3bd42c148186bf6bc516a4fc368ca",
+  "source_key": "BECHER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

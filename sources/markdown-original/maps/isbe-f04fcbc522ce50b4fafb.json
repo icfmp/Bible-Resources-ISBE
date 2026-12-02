@@ -1,0 +1,108 @@
+{
+  "article_id": "isbe-f04fcbc522ce50b4fafb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POUND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POUND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pound (maneh; mna, litra; Latin, libra): Pound does not correctly represent the Hebrew maneh, which was more than a pound (see MANEH). The litra of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.12.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and 19:39 is the Roman pound (libra) of 4,950 grains, which is less than a pound troy, being about 10 1/3 oz. In a monetary sense (its use in ",
+      "text": "Joh 12:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.19.13-Luke.19.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") it is the mna, or maneh, which was either of silver or gold, the former, which is probably the one referred to by Luke, being equal to 6,17 British pounds, or about $33 (in 1915); the latter 102,10 British pounds or $510 (in 1915).",
+      "text": "Lu 19:13-25"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Figurative: \"Pound,\" like \"talent,\" is used in the New Testament for intellectual gifts and spiritual endowments, as in the passage given above."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f04fcbc522ce50b4fafb-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "H. Porter"
+    }
+  ],
+  "source_article_sha256": "3e6e6c0364bb3838d6f1daa3e8e587512f6eb3a5f303481e19ea8b280b5cd1ae",
+  "source_key": "POUND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

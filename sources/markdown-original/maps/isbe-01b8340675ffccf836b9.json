@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-01b8340675ffccf836b9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DISPENSATION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DISPENSATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dis-pen-sa'-shun: The Greek word (oikonomia) so translated signifies primarily, a stewardship, the management or disposition of affairs entrusted to one. Thus "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.9.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"A dispensation of the gospel is committed unto me,\" the Revised Version (British and American) \"I have stewardship entrusted to me.\" The idea is similar in ",
+      "text": "1Co 9:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eph.3.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " parallel ",
+      "text": "Eph 3:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Col.1.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the Revised Version, margin \"stewardship\"). In ",
+      "text": "Col 1:25"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eph.1.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01b8340675ffccf836b9-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " God's own working is spoken of as \"dispensation.\"",
+      "text": "Eph 1:10"
+    }
+  ],
+  "source_article_sha256": "cf6adffaa954ebe411d0aec295b77f041183af80aa03d7a28103b3460d847b28",
+  "source_key": "DISPENSATION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

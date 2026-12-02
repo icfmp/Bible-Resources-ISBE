@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ec994baa32c39128d6e2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MICE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec994baa32c39128d6e2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec994baa32c39128d6e2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MICE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec994baa32c39128d6e2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mis."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec994baa32c39128d6e2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MOUSE",
+        "target": "#isbe-8abdb4ed2c4f2de3565d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec994baa32c39128d6e2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MOUSE"
+    }
+  ],
+  "source_article_sha256": "3b19360a61bd7fda40daf43453a98b8a491c3c3a6e04276fdcc9260cdbcf27c2",
+  "source_key": "MICE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

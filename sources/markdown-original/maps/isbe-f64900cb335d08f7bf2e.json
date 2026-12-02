@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-f64900cb335d08f7bf2e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MATTHAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f64900cb335d08f7bf2e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f64900cb335d08f7bf2e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MATTHAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f64900cb335d08f7bf2e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mat'-than (Textus Receptus Matthan, Westcott and Hort, The New Testament in Greek Maththan): An ancestor of Jesus, grandfather of Joseph the husband of Mary ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.1.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f64900cb335d08f7bf2e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mt 1:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f64900cb335d08f7bf2e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MATTHAT",
+        "target": "#isbe-1f1e8b34a89b3f630692",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f64900cb335d08f7bf2e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MATTHAT"
+    }
+  ],
+  "source_article_sha256": "cf74e4fdd28107a2b911887b1d9ea1556328b8c91ef07890fb985488830ac1aa",
+  "source_key": "MATTHAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

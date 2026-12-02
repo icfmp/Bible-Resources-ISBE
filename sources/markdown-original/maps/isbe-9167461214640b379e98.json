@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-9167461214640b379e98",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALEPPO",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9167461214640b379e98"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9167461214640b379e98-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALEPPO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9167461214640b379e98-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-lep'-o. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEREA",
+        "target": "#isbe-b5ccc6e349690ebecbf1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9167461214640b379e98-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BEREA"
+    }
+  ],
+  "source_article_sha256": "4d897c80e006df24c434ae37a5e2acb5f660ec06d829213530c62edaa61d080d",
+  "source_key": "ALEPPO",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-ee1c8d676aee499f3d02",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHEKEL OF THE SANCTUARY; SACRED SHEKEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee1c8d676aee499f3d02"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee1c8d676aee499f3d02-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHEKEL OF THE SANCTUARY; SACRED SHEKEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee1c8d676aee499f3d02-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(sheqel ha-qodhesh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.7.1-Num.7.89",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee1c8d676aee499f3d02-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " passim)): The same as the silver shekel mentioned under ",
+      "text": "Nu 7"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEKEL",
+        "target": "#isbe-63e1267e6a4245054fc3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee1c8d676aee499f3d02-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), except in ",
+      "text": "SHEKEL"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.38.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ee1c8d676aee499f3d02-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it is used in measuring gold. The term is used for offerings made for sacred purposes.",
+      "text": "Ex 38:24"
+    }
+  ],
+  "source_article_sha256": "645e69d47a7ef048151a6d519ed2530875485074b5a992f0277635d7e6a4fa22",
+  "source_key": "SHEKEL OF THE SANCTUARY; SACRED SHEKEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

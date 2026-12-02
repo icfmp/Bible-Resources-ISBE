@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-32eff2eb7ba947470ce3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THEODOTION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32eff2eb7ba947470ce3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32eff2eb7ba947470ce3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THEODOTION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32eff2eb7ba947470ce3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "the-o-do'-shi-un."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32eff2eb7ba947470ce3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LANGUAGE OF THE NEW TESTAMENT",
+        "target": "#isbe-6a592bb73ce70dcdef5a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32eff2eb7ba947470ce3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LANGUAGE OF THE NEW TESTAMENT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEPTUAGINT",
+        "target": "#isbe-7764f1f05582a9ad02dc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32eff2eb7ba947470ce3-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEPTUAGINT"
+    }
+  ],
+  "source_article_sha256": "65d6aec8558ce56537ee24e12e7717c5494af55518650527843fda10e2de75c3",
+  "source_key": "THEODOTION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

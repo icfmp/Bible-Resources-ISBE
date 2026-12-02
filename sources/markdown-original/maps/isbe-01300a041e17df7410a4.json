@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-01300a041e17df7410a4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COUNCIL; COUNCILLOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COUNCIL; COUNCILLOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "koun'-sil, koun'-siler (sumboulion): An assembly of advisers ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.25.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); a body of those taking counsel (see Schurer's Jewish People in the Time of Christ, I (1), 60). Distinguished from sunedrion, the supreme court of the Jews, by being of a less formal character, i.e. less of an institution. For \"council\" in the latter sense, its most frequent use, see ",
+      "text": "Ac 25:12"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SANHEDRIN",
+        "target": "#isbe-0abb283244cfb8799c13",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". A councilor (Greek bouleutes) was a member of the Sanhedrin. Applied to Joseph of Arimathea (",
+      "text": "SANHEDRIN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.15.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 15:43"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.23.50",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01300a041e17df7410a4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In the King James Version \"counsellor.\"",
+      "text": "Lu 23:50"
+    }
+  ],
+  "source_article_sha256": "c2d2d919567a2740ec3392111aa5cb9444e9729af18272b2581ea83d991d4dc9",
+  "source_key": "COUNCIL; COUNCILLOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

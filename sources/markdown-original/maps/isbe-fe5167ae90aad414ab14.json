@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-fe5167ae90aad414ab14",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JETUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JETUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "je'-tur (yeTur, meaning uncertain): a \"son\" of Ishmael ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.25.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " parallel ",
+      "text": "Ge 25:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); against this clan the two and a half tribes warred (",
+      "text": "1Ch 1:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.5.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f); they are the Itureans of New Testament times.",
+      "text": "1Ch 5:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ITURAEA",
+        "target": "#isbe-9d7d8e492304e351d16a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe5167ae90aad414ab14-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ITURAEA"
+    }
+  ],
+  "source_article_sha256": "a49afd4a1b612f09242e98849354b15c85d9f87cf47c8710a3236a7641ba2170",
+  "source_key": "JETUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

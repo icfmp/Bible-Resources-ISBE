@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-00ef757349b7e44265de",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THRACIA; THRACIAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00ef757349b7e44265de"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00ef757349b7e44265de-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THRACIA; THRACIAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00ef757349b7e44265de-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "thra'-shi-a, thra'-shan (Thrakia): The name given to the country lying between the rivers Strymon and Danube. Mention is made of a Thracian horseman in 2 Macc 12:35. The cavalry of this fierce people were in demand as mercenaries in all countries. In 46 AD Thrace became the name of a Roman province. Some have sought a connection between Thracia and the "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIRAS",
+        "target": "#isbe-3884ca8da5d2ad9dda87",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00ef757349b7e44265de-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) of ",
+      "text": "TIRAS"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00ef757349b7e44265de-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", but the identification is conjectural.",
+      "text": "Ge 10:2"
+    }
+  ],
+  "source_article_sha256": "bc0e6e7d2c6a29dba9ee2893bc41f13a7fb22f5418eaab58e98161558620e7ac",
+  "source_key": "THRACIA; THRACIAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-32a075cd424e63b8716f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FACT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32a075cd424e63b8716f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32a075cd424e63b8716f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FACT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32a075cd424e63b8716f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Lit. \"a deed.\""
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32a075cd424e63b8716f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "The word occurs only in the heading of the chapter, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.10.1-2Kgs.10.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-32a075cd424e63b8716f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, \"Jehu excuseth the fact by the prophecy of Elijah,\" and in 2 Macc 4:36, with reference to the murder of Onias, \"certain of the Greeks that abhorred the fact (the deed) also\" (summisoponerounton, literally, \"hating wickedness together with (others)),\" the Revised Version (British and American) \"the Greeks also joining with them in hatred of the wickedness.\"",
+      "text": "2Ki 10"
+    }
+  ],
+  "source_article_sha256": "c562781ba8f1950f638cfda72de12fdb86d39cd37849a745e0d03b730800d8da",
+  "source_key": "FACT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

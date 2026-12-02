@@ -1,0 +1,124 @@
+{
+  "article_id": "isbe-08625fdc778e67d45eb5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BULWARK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BULWARK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bool'-wark: The word represents several Hebrew terms (chel, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.26.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; chelah, ",
+      "text": "Isa 26:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.48.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; matsodh, ",
+      "text": "Ps 48:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.9.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; matsor, ",
+      "text": "Ec 9:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.20.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In ",
+      "text": "De 20:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.26.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the word is translated in the Revised Version (British and American) \"battlements.\"",
+      "text": "2Ch 26:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FORTIFICATION",
+        "target": "#isbe-7cea1a4550651b1f552f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-08625fdc778e67d45eb5-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FORTIFICATION"
+    }
+  ],
+  "source_article_sha256": "06b63ebe28a199f4f93c17f7601df7e867e7324a2ea82e32e5f8f0252d62e341",
+  "source_key": "BULWARK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

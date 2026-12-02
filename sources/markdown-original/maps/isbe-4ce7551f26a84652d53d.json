@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-4ce7551f26a84652d53d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PRINCIPLES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PRINCIPLES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "prin'-si-p'-lz: Found twice ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Heb.5.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Heb 5:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Heb.6.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The Greek word (stoicheion) is also translated in the King James Version as \"elements\" and \"rudiments.\" As rendered in He, its meaning is clearly related to the elementary knowledge of Christian truth or doctrine.",
+      "text": "6:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ELEMENTS",
+        "target": "#isbe-cebf1fd02972a3e1f0d5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ELEMENTS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RUDIMENTS",
+        "target": "#isbe-fc59531adc3b04f3e915",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4ce7551f26a84652d53d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RUDIMENTS"
+    }
+  ],
+  "source_article_sha256": "3387bb9392ad757c8a10b9a15bcd1e75d682c1456e2580d4f2f50625c8c76033",
+  "source_key": "PRINCIPLES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c5c10a1525dcf84f3a4d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOTE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5c10a1525dcf84f3a4d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5c10a1525dcf84f3a4d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOTE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5c10a1525dcf84f3a4d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mot (karphos): A minute piece of anything dry or light, as straw, chaff, a splinter of wood, that might enter the eye. Used by Jesus in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.7.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5c10a1525dcf84f3a4d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff; ",
+      "text": "Mt 7:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.6.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c5c10a1525dcf84f3a4d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " f in contrast with \"beam,\" to rebuke officiousness in correcting small faults of others, while cherishing greater ones of our own.",
+      "text": "Lu 6:41"
+    }
+  ],
+  "source_article_sha256": "6c0ee272713ee53bec51fe3d347383b8f07607c391e27a2be0d3332d8e1e6d20",
+  "source_key": "MOTE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

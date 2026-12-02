@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-78115a664c4d6b6437ad",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SIXTY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78115a664c4d6b6437ad"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78115a664c4d6b6437ad-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SIXTY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78115a664c4d6b6437ad-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "siks'-ti (shishshim; hexekonta)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78115a664c4d6b6437ad-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NUMBER",
+        "target": "#isbe-a081e07b9a06b9d53a68",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78115a664c4d6b6437ad-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NUMBER"
+    }
+  ],
+  "source_article_sha256": "15add77e3fd80193b0cac67efe7ece9853475986ca9730518e74bae478afaf85",
+  "source_key": "SIXTY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

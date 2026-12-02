@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-a6b301efb692ade65317",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMANA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a6b301efb692ade65317"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a6b301efb692ade65317-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMANA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a6b301efb692ade65317-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ma'-na, ('amanah): A mountain mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Song.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a6b301efb692ade65317-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " along with Lebanon, Senir and Hermon. The name probably means the \"firm,\" or \"constant.\" \"From the top of Amana\" is mistranslated by the Septuagint apo arches pisteos. The Amana is most naturally sought in the Anti-Lebanon, near the course of the river Abana, or Amana (see ",
+      "text": "So 4:8"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABANAH",
+        "target": "#isbe-1266a9b7377f52f29247",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a6b301efb692ade65317-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Another possible identification is with Mt. Amanus in the extreme north of Syria.",
+      "text": "ABANAH"
+    }
+  ],
+  "source_article_sha256": "e4489e629384a928675c2bed01b6da63677db271fbcf58ecc9903ed1d89d896d",
+  "source_key": "AMANA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

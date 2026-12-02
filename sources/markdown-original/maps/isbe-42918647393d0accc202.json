@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-42918647393d0accc202",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAY TREE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42918647393d0accc202"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42918647393d0accc202-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAY TREE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42918647393d0accc202-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ba'-tre' (the King James Version only; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.37.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-42918647393d0accc202-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; 'ezrach): The word means \"native,\" \"indigenous,\" and the Revised Version (British and American) translations \"a green tree in its native soil.\"",
+      "text": "Ps 37:35"
+    }
+  ],
+  "source_article_sha256": "8ef0d18ceae22e5dea4e3b934961819c017e776c1188684c8bbb93a7db15f7a6",
+  "source_key": "BAY TREE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

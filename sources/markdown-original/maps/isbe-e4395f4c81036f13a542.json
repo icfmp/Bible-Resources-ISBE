@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e4395f4c81036f13a542",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEMELLIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4395f4c81036f13a542"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4395f4c81036f13a542-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEMELLIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4395f4c81036f13a542-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "se-mel'-i-us: the King James Version = the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SAMELLIUS",
+        "target": "#isbe-1a21d06056cd9b4cf453",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4395f4c81036f13a542-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "SAMELLIUS"
+    }
+  ],
+  "source_article_sha256": "c22d392a33ff8aa0410962fe1de9263b97f8a8d9f6b7cdbdcb7ef16f75e73b36",
+  "source_key": "SEMELLIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c57c4bc0ea3f3fec8b06",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DRACHMA; DRAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57c4bc0ea3f3fec8b06"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57c4bc0ea3f3fec8b06-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DRACHMA; DRAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57c4bc0ea3f3fec8b06-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "drak'-ma, (drachme): The word is used in the Septuagint as the rendering of beqa`, \"half-shekel,\" which must refer to the light standard for the shekel, as its weight was about 62 grains. In the New Testament the word occurs only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.15.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57c4bc0ea3f3fec8b06-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Lu 15:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.15.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c57c4bc0ea3f3fec8b06-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it is rendered \"a piece of silver\" (m \"drachma\"). It was commonly taken as equivalent to the Roman denarius, though not strictly so.",
+      "text": "9"
+    }
+  ],
+  "source_article_sha256": "c8ae9d6c461e3e0f9e4439e1eb6e29f5ca296b2c7bd2cb4c180e96bc60f08e07",
+  "source_key": "DRACHMA; DRAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

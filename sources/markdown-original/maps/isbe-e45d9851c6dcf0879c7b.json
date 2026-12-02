@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e45d9851c6dcf0879c7b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GARMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e45d9851c6dcf0879c7b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e45d9851c6dcf0879c7b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GARMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e45d9851c6dcf0879c7b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gar'-ment."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e45d9851c6dcf0879c7b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRESS",
+        "target": "#isbe-13936ff20d15dc0305d8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e45d9851c6dcf0879c7b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DRESS"
+    }
+  ],
+  "source_article_sha256": "b1f46714ac0ce0e41e448deefb9963cbd6495cd1741bdd9d346a347489e1df9b",
+  "source_key": "GARMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

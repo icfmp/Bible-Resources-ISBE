@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-ff2b124696803099083f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOSOLLAMUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOSOLLAMUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mo-sol'-a-mus:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) the King James Version \"Mosollam\" (Mosollamos), one of the three \"assessors\" appointed to the two commissioners in the inquiry made about \"strange wives\" (1 Esdras 9:14) = \"Meshullam\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 10:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) the King James Version \"Mosollamon,\" one of those sent by Ezra to the captain Loddeus to obtain men who could execute the priest's office (1 Esdras 8:44 (Septuagint 43)) = \"Meshullam\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff2b124696803099083f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Codex Vaticanus reads also Mesolabon, in 1 Esdras 8:44).",
+      "text": "Ezr 8:16"
+    }
+  ],
+  "source_article_sha256": "db178d6b480b20e3121d0cc01f4d1635a1ba79034602486e926aebb912871a2a",
+  "source_key": "MOSOLLAMUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

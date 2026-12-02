@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-2b80307742f63b14a9d6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SWIFT BEASTS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SWIFT BEASTS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(kirkaroth ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.66.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): the King James Version and the English Revised Version \"swift beasts,\" the English Revised Version margin and the American Standard Revised Version \"dromedaries.\" In ",
+      "text": "Isa 66:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mic.1.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (rekhesh) a horse is meant, the Revised Version (British and American) \"swift steed.\"",
+      "text": "Mic 1:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CAMEL",
+        "target": "#isbe-f39f803c2d6402fccfb1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CAMEL"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HORSE",
+        "target": "#isbe-d3b67440bad59bb60d18",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b80307742f63b14a9d6-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HORSE"
+    }
+  ],
+  "source_article_sha256": "63eccf271d69b64b35ca1cac6103101485a21bba676d130cc001edafe0d29033",
+  "source_key": "SWIFT BEASTS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

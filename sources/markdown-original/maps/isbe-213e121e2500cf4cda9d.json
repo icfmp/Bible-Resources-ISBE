@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-213e121e2500cf4cda9d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZALMONAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZALMONAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zal-mo'na (tsalmonah, \"gloomy\"): A desert camp of the Israelites, the first after Mt. Hor ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 33:41"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name \"suggests some gloomy valley leading up to the Edomite plateau.\"",
+      "text": "42"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WANDERINGS OF ISRAEL",
+        "target": "#isbe-d4d840c0ffe6aad1cb87",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-213e121e2500cf4cda9d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WANDERINGS OF ISRAEL"
+    }
+  ],
+  "source_article_sha256": "df5cebac0ff62ecb8616ab3eab39f5fcc503d61d9e97c2ee7b1c55e87ecfa6ea",
+  "source_key": "ZALMONAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

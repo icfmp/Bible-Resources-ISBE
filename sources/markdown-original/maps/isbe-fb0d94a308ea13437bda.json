@@ -1,0 +1,74 @@
+{
+  "article_id": "isbe-fb0d94a308ea13437bda",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EZIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb0d94a308ea13437bda"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb0d94a308ea13437bda-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EZIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb0d94a308ea13437bda-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-zi'-as:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb0d94a308ea13437bda-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "the Revised Version (British and American)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb0d94a308ea13437bda-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": null
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OZIAS",
+        "target": "#isbe-e4a85353cc42b6ac599b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb0d94a308ea13437bda-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "OZIAS"
+    }
+  ],
+  "source_article_sha256": "57e8519baefd4ae11d389da3771e2ea182b7e84f8dfb3b48ae8cecdc8fc7ad88",
+  "source_key": "EZIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

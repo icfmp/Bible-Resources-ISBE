@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c0eebca26c64dfbe88a5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CASPIN; CASPIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0eebca26c64dfbe88a5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0eebca26c64dfbe88a5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CASPIN; CASPIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0eebca26c64dfbe88a5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kas'-pin, kas'-pis."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0eebca26c64dfbe88a5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CASPHOR",
+        "target": "#isbe-c5acaf6aac5c1d480c0c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0eebca26c64dfbe88a5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CASPHOR"
+    }
+  ],
+  "source_article_sha256": "6d9351b9115544e63baf816fdaab82343bdf089a0890d8104c8f29a649629c75",
+  "source_key": "CASPIN; CASPIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

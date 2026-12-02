@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-6437febe07c3ced7d598",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOTBAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6437febe07c3ced7d598"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6437febe07c3ced7d598-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOTBAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6437febe07c3ced7d598-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jot'-ba (yoTbah, \"pleasantness\"): The home of Meshullemeth, the mother of King Amon, daughter of Haruz ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.21.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6437febe07c3ced7d598-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It may be the same as ",
+      "text": "2Ki 21:19"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOTBATHAH",
+        "target": "#isbe-8a5bf7d4651c39f844c1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6437febe07c3ced7d598-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "JOTBATHAH"
+    }
+  ],
+  "source_article_sha256": "11052a678d4df91316fa72eb11d87208b2aa3c7d0a6f9f6048cc38e7e47bf92a",
+  "source_key": "JOTBAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

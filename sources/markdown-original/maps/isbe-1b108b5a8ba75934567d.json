@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-1b108b5a8ba75934567d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MARTYR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b108b5a8ba75934567d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b108b5a8ba75934567d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MARTYR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b108b5a8ba75934567d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mar'-ter (martus, Aeolic martur): One who gives heed, and so, a \"witness,\" so translated in numerous passages, both as of one bearing testimony, and also as of one who is a spectator of anything (see WITNESS). In the King James Version rendered \"martyr\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.22.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b108b5a8ba75934567d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"thy martyr Stephen\"; and ",
+      "text": "Ac 22:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.2.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1b108b5a8ba75934567d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Antipas my faithful martyr\"; also 17:6, \"the blood of the martyrs of Jesus,\" where alone the American Standard Revised Version retains \"martyrs.\" These 3 passages are the beginning of the use of the word \"martyr\" for such witnesses as were faithful even unto death, its uniform modern use.",
+      "text": "Re 2:13"
+    }
+  ],
+  "source_article_sha256": "c0c50d131693e1127811064e08f53b022f662ba53bd2a01251975bebc289f786",
+  "source_key": "MARTYR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

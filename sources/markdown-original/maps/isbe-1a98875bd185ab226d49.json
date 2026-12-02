@@ -1,0 +1,109 @@
+{
+  "article_id": "isbe-1a98875bd185ab226d49",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EZBON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EZBON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ez'-bon:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) ('etsbon; Peshitta, 'etsba`on; Septuagint Thasoban): A son of Gad ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") = Ozni of ",
+      "text": "Ge 46:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (see OZNI).",
+      "text": "Nu 26:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) ('etsbon; Septuagint Asebon): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is said to be a grandson of Benjamin. Curtis (Ch., 148) holds that the genealogical table there is that of Zebulun and not Benjamin, and says that Ezbon suggests Ibzan (",
+      "text": "1Ch 7:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.12.8-Judg.12.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a98875bd185ab226d49-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), a minor judge of Bethlehem of Zebulun (Moore, Judges, 310).",
+      "text": "Jud 12:8-10"
+    }
+  ],
+  "source_article_sha256": "1d70fafd6694071ccca89e877a748e2c416c3835c7dac1a84eac4ec94e9848ca",
+  "source_key": "EZBON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

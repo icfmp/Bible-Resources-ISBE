@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-216fe5e83cee33779929",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DREDGE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-216fe5e83cee33779929"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-216fe5e83cee33779929-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DREDGE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-216fe5e83cee33779929-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "drej: A mixture of oats and barley ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.24.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-216fe5e83cee33779929-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version margin; the King James Version \"corn\"; the Revised Version (British and American) \"provender\"). The Hebrew word is belil, usually \"mixed grain,\" ZDMG, XLVIII, 236: grain not ground and boiled in water. Compare ",
+      "text": "Job 24:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.6.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-216fe5e83cee33779929-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Job 6:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.30.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-216fe5e83cee33779929-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Isa 30:24"
+    }
+  ],
+  "source_article_sha256": "778b2b21a15841ccac8d3d79a755e5897227f7218aec0e699933e8bb4d55c45f",
+  "source_key": "DREDGE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

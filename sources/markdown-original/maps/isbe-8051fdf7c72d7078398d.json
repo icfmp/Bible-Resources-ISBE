@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-8051fdf7c72d7078398d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CONVULSING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8051fdf7c72d7078398d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8051fdf7c72d7078398d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CONVULSING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8051fdf7c72d7078398d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kon-vuls'-ing ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.1.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8051fdf7c72d7078398d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin (the King James Version torn)).",
+      "text": "Mr 1:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8051fdf7c72d7078398d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UNCLEAN SPIRIT",
+        "target": "#isbe-6ec8ab00ef2970281bd2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8051fdf7c72d7078398d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UNCLEAN SPIRIT"
+    }
+  ],
+  "source_article_sha256": "2ac9c9566de380afe27b7b98f3cc4cd7dab6a79b4c91edbc45130859d1c23dd7",
+  "source_key": "CONVULSING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

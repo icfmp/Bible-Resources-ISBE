@@ -1,0 +1,145 @@
+{
+  "article_id": "isbe-8b3b56b2ef35dbe4f224",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MARE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MARE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mar"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) cucah, \"steed,\" the King James Version \"company of horses\"; Septuagint he hippos, \"mare\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Song.1.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ");",
+      "text": "So 1:9"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) bene ha-rammakhim, \"bred of the stud,\" the King James Version and the Revised Version margin \"young dromedaries\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.8.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); compare Arabic ramakat, \"mare\"): The word \"mare\" does not occur in English Versions of the Bible, but in ",
+      "text": "Es 8:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Song.1.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " we find cucah, the feminine of cuc, \"horse,\" and in ",
+      "text": "So 1:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.8.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000009"
+      },
+      "ordinal": 8,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", bene ha-rammakhim is by some translated \"sons of mares.\"",
+      "text": "Es 8:10"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CAMEL",
+        "target": "#isbe-f39f803c2d6402fccfb1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CAMEL"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HORSE",
+        "target": "#isbe-d3b67440bad59bb60d18",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b3b56b2ef35dbe4f224-n000012"
+      },
+      "ordinal": 11,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HORSE"
+    }
+  ],
+  "source_article_sha256": "34b558a1291eee0b8b85252dbfd8d06f33b6b034acc781f22019cabd3ee8420f",
+  "source_key": "MARE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

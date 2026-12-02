@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-ceaf93718ce18c66a7bc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISRAELITE; ISRAELITISH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISRAELITE; ISRAELITISH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "iz'-ra-el-it, iz'-rael-it-ish: Belonging to the tribes of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISRAEL",
+        "target": "#isbe-2dc5e5ec98e98d488730",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). Occurs 4 times in the New Testament: of Nathanael (",
+      "text": "ISRAEL"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.1.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); used by Paul (",
+      "text": "Joh 1:47"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.9.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ro 9:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.11.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "11:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.11.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ceaf93718ce18c66a7bc-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Co 11:22"
+    }
+  ],
+  "source_article_sha256": "71738ee6480a1c489346fb82a56144723fba57690385c6b47225e786dfdb075a",
+  "source_key": "ISRAELITE; ISRAELITISH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

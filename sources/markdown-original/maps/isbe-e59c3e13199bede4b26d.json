@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-e59c3e13199bede4b26d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SABIE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59c3e13199bede4b26d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59c3e13199bede4b26d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SABIE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59c3e13199bede4b26d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sa'-bi-e (Sabeie, or Sabie; the King James Version Sabi): In 1 Esdras 5:34 both the King James Version and the Revised Version (British and American), following Codex Alexandrinus, read \"the sons of Phacareth, the sons of Sabie\" (the King James Version \"Sabi\") for the \"Pochereth-hazzebaim\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.57",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59c3e13199bede4b26d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:57"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e59c3e13199bede4b26d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Codex Vaticanus reads correctly as one proper name: \"Phacareth Sabie.\"",
+      "text": "Ne 7:59"
+    }
+  ],
+  "source_article_sha256": "f23fdb78d0af81e1520153d0d8fc6a951c08046306352cc06484e97624b7023e",
+  "source_key": "SABIE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

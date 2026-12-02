@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-8154728fdc0ea323b63b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AKKAD; AKKADIANS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8154728fdc0ea323b63b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8154728fdc0ea323b63b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AKKAD; AKKADIANS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8154728fdc0ea323b63b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ak'-ad, a-ka'-di-ans. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACCAD",
+        "target": "#isbe-91b0827f296c31bc8d0a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8154728fdc0ea323b63b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ACCAD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACCADIANS",
+        "target": "#isbe-91b0827f296c31bc8d0a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8154728fdc0ea323b63b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ACCADIANS"
+    }
+  ],
+  "source_article_sha256": "a069d626ce215d133ea8321574a414807450998315f8f4c64a1f35ec7cc58432",
+  "source_key": "AKKAD; AKKADIANS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

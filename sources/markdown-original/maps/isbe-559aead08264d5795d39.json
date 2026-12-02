@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-559aead08264d5795d39",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "A",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559aead08264d5795d39"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559aead08264d5795d39-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "A"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559aead08264d5795d39-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALEPH",
+        "target": "#isbe-52fb6c182914a4628ab9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559aead08264d5795d39-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ALEPH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHABET",
+        "target": "#isbe-6f4a155cce32a191369f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-559aead08264d5795d39-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALPHABET"
+    }
+  ],
+  "source_article_sha256": "5e7f74c39a1f80b055c568c16df0b2667887c4a500022da03959988e7aeae158",
+  "source_key": "A",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-7143977e3a8927f0c24f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TESTAMENT, NEW, CANON OF THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7143977e3a8927f0c24f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7143977e3a8927f0c24f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TESTAMENT, NEW, CANON OF THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7143977e3a8927f0c24f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CANON OF THE NEW TESTAMENT",
+        "target": "#isbe-4b4c7dac361e26d51d8a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7143977e3a8927f0c24f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CANON OF THE NEW TESTAMENT"
+    }
+  ],
+  "source_article_sha256": "417cea1cf83b362c2a27e3de438958f688ee931d3c0a5273968ddc94e274bf36",
+  "source_key": "TESTAMENT, NEW, CANON OF THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

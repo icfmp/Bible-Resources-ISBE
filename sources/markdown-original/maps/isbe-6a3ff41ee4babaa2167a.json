@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6a3ff41ee4babaa2167a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COLA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a3ff41ee4babaa2167a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a3ff41ee4babaa2167a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COLA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a3ff41ee4babaa2167a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko'-la."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a3ff41ee4babaa2167a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHOLA",
+        "target": "#isbe-1b10dc8dc85c26d0a7a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a3ff41ee4babaa2167a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHOLA"
+    }
+  ],
+  "source_article_sha256": "97071278c2510e21bdcd81cfe5da20580c738f8ed032c6cf421c67164b03880e",
+  "source_key": "COLA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

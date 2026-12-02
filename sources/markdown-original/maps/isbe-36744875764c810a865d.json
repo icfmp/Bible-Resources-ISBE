@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-36744875764c810a865d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHERUB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36744875764c810a865d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36744875764c810a865d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHERUB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36744875764c810a865d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ke'-rub (kerubh, Cheroub, Charoub): A place in Babylonia from which people whose genealogies had fallen into confusion went up at the return from exile ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36744875764c810a865d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:59"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.61",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36744875764c810a865d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); unidentified. In 1 Esdras 5:36 we read \"Charaathalan leading them, and Allar,\" a phrase that seems to have arisen through confusion of the names in the passages cited above.",
+      "text": "Ne 7:61"
+    }
+  ],
+  "source_article_sha256": "a5221e0a0fed48a6722bb75f2541ed21038fc4d436ad9376b0f64a7befb9c4fe",
+  "source_key": "CHERUB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

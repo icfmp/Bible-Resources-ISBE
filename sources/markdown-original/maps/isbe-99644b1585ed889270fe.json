@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-99644b1585ed889270fe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BUCKET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99644b1585ed889270fe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99644b1585ed889270fe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BUCKET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99644b1585ed889270fe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "buk'-et (deli): The word is found only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.40.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99644b1585ed889270fe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 40:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.24.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99644b1585ed889270fe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", in the latter passage in a figurative use. The bucket was doubtless a waterskin with two cross-pieces at the top to fit it for use in drawing water, like those now in use in Palestine. The ordinary word for water-skin is a different one (no'dh).",
+      "text": "Nu 24:7"
+    }
+  ],
+  "source_article_sha256": "e41f2cef46fc40cb6d2f5bc441eb2be0a0af80d6b0254e6ba43548c99b85071b",
+  "source_key": "BUCKET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-b5841c3ec844dd3c6017",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASAHIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASAHIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "as-a-hi'-a (`asayah, \"Yahweh hath made\"; the King James Version form; the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASAIAH",
+        "target": "#isbe-e9cad274fe4e5ee34452",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): \"The king's servant\" sent by Josiah with Hilkiah, the priest, and others to inquire of Yahweh concerning the words of the book found in the temple (",
+      "text": "ASAIAH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.22.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Ki 22:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.22.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.34.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5841c3ec844dd3c6017-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Ch 34:20"
+    }
+  ],
+  "source_article_sha256": "47774ccc19dc3b9ad81feb8d90ccf84b3f469f7562ef40d54f785eb9a9789063",
+  "source_key": "ASAHIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

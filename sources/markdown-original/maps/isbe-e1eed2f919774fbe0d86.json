@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e1eed2f919774fbe0d86",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JONATHAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1eed2f919774fbe0d86"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1eed2f919774fbe0d86-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JONATHAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1eed2f919774fbe0d86-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jon'-a-thas (Swete reads Iathan, in Codex Vaticanus; Nathan, in Codex Sinaticus): The Latin form of the common name \"Jonathan\" (Tobit 5:13). See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JATHAN",
+        "target": "#isbe-e88e3123e942f4f21a8e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1eed2f919774fbe0d86-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". It is sometimes represented as Nathan.",
+      "text": "JATHAN"
+    }
+  ],
+  "source_article_sha256": "090bf0f60ae37ba6ad4ba130666426c9b24518b186d4bd063eb02dbd8fa0333f",
+  "source_key": "JONATHAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

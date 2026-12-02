@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-81bdd162247a065149e7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SILOAM, TOWERIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81bdd162247a065149e7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81bdd162247a065149e7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SILOAM, TOWERIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81bdd162247a065149e7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81bdd162247a065149e7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JERUSALEM"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SILOAM",
+        "target": "#isbe-ed3b1ec802aa72037d9a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81bdd162247a065149e7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SILOAM"
+    }
+  ],
+  "source_article_sha256": "5d8893a72ff25523a7cd65f3b8c4d896c4534dc3dd09d91ed883150654d29735",
+  "source_key": "SILOAM, TOWERIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

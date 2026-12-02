@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-4badac514a069451c26d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANGLING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4badac514a069451c26d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4badac514a069451c26d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANGLING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4badac514a069451c26d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "an'-gling: Angling, i.e. fishing with a hook or angle, was little known among the ancients. The fish were chiefly taken by casting nets, etc. (see "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.13.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4badac514a069451c26d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Compare e.g. \"Then did Deucalion first the art invent of angling\" (Davors, Secret of Angling, I). See ",
+      "text": "Mt 13:47"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NET",
+        "target": "#isbe-e2ffa4f10657fdc49780",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4badac514a069451c26d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NET"
+    }
+  ],
+  "source_article_sha256": "a18a2c5ff3b92a485e545f8431d53a6011d5b8148a6ea035327b558ce7d679e7",
+  "source_key": "ANGLING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

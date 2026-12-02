@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-bd8ff6626ddad4d58394",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHISLOTH-TABOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd8ff6626ddad4d58394"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd8ff6626ddad4d58394-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHISLOTH-TABOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd8ff6626ddad4d58394-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kis-loth-ta'-bor, kiz'-loth."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd8ff6626ddad4d58394-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHESULLOTH",
+        "target": "#isbe-809b6efb63dce2a2c871",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd8ff6626ddad4d58394-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHESULLOTH"
+    }
+  ],
+  "source_article_sha256": "1573f0bb14e228064647b3a17899d8e6ad881728f3cdea2a90c5dd88319b8b6a",
+  "source_key": "CHISLOTH-TABOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

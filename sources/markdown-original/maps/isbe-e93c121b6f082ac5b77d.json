@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-e93c121b6f082ac5b77d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JAPHLET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93c121b6f082ac5b77d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93c121b6f082ac5b77d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JAPHLET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93c121b6f082ac5b77d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jaf'-let (yaphleT, \"he escapes\"(?)): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93c121b6f082ac5b77d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Ch 7:32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93c121b6f082ac5b77d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", a \"son\" of Heber, an Asherite.",
+      "text": "33"
+    }
+  ],
+  "source_article_sha256": "c48765e250847cfa4ca9ba9478cb510b5a6c551f3e6d92c976f2271f22bef4c7",
+  "source_key": "JAPHLET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

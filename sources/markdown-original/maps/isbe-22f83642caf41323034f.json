@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-22f83642caf41323034f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHRUB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22f83642caf41323034f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22f83642caf41323034f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHRUB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22f83642caf41323034f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shrub (siach ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.21.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22f83642caf41323034f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).",
+      "text": "Ge 21:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22f83642caf41323034f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See BUSH, (2)."
+    }
+  ],
+  "source_article_sha256": "e2af57590df9003c9997198244c4172a4eb4035827b8eb34c84c2123deb7a19a",
+  "source_key": "SHRUB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-ed67364b9d2ea30cb732",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ed67364b9d2ea30cb732"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ed67364b9d2ea30cb732-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ed67364b9d2ea30cb732-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kub (kubh; the King James Version Chub): The word occurs only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.30.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ed67364b9d2ea30cb732-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". There it is almost certainly a corruption, and we should read, as in Septuagint, \"Lub,\" i.e. Libya. Libya, in the earlier part of the same verse (the King James Version), is a mistr of \"Put,\" thus correctly rendered in the Revised Version (British and American).",
+      "text": "Eze 30:5"
+    }
+  ],
+  "source_article_sha256": "d79b5049debe66f60f30952375c0c2d85734c9c8cbc789010b83aee50969e0ff",
+  "source_key": "CUB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

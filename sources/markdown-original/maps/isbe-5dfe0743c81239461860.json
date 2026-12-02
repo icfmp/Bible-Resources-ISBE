@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-5dfe0743c81239461860",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMATHEIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5dfe0743c81239461860"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5dfe0743c81239461860-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMATHEIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5dfe0743c81239461860-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "am-a-the'-is. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EMATHEIS",
+        "target": "#isbe-78f7ad9f6d5977751b04",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5dfe0743c81239461860-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "EMATHEIS"
+    }
+  ],
+  "source_article_sha256": "a86579221f27cd6b79fae714720a532d715a0dcfd0100381fd3e47a36c9fed22",
+  "source_key": "AMATHEIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-2e9f07a2431183cbafdb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELIADUN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e9f07a2431183cbafdb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e9f07a2431183cbafdb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELIADUN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e9f07a2431183cbafdb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-li'-a-dun, the Revised Version (British and American)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e9f07a2431183cbafdb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": null
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ILIADUN",
+        "target": "#isbe-e74ffefc799d395ede42",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e9f07a2431183cbafdb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ILIADUN"
+    }
+  ],
+  "source_article_sha256": "8d00f9c60f8fc67cf371f254fcf88452b13372bf67990bf1358b25e23c75b91d",
+  "source_key": "ELIADUN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

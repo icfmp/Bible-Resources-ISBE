@@ -1,0 +1,50 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-efddfa114d9851af1964", "language": "fr", "preserve": {"1:text": "Unchanged legacy target retained without editorial approval; verify against source during comparative review."}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "afdda2f5f42b4671fb3914d3bd012f245c1d3193c378cee10541d3e229e21339", "source_key": "ABLUTION", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# ABLUTION
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+ab-lu'-shun : Le rite des ablutions destinées à la purification religieuse paraît avoir été pratiqué, sous une forme ou une autre, dans tous les pays et à toutes les époques. Les prêtres d'Égypte l'observaient scrupuleusement (Hérodote, II, 37). Les Grecs recevaient cet avertissement : « Ne verse jamais, le matin, le vin noir en l'honneur de Zeus avec des mains non lavées » (Hésiode, Les Travaux et les Jours, v. 722 ; comparer Homère, Iliade, VI, 266 ; Odyssée, IV, 759). Les Romains l'observaient aussi (Virgile, Énéide, II, 217), de même que les peuples orientaux en général, autrefois comme aujourd'hui (comparer Coran, sourate 5:8, etc.). Les ablutions, qu'elles soient destinées à la propreté réelle ou à la purification rituelle, tiennent une place importante dans la vie et les cérémonies juives. Nul ne pouvait entrer dans un lieu saint ni s'approcher de Dieu par la prière ou le sacrifice sans avoir d'abord accompli le rite de l'ablution, parfois appelé « sanctification » (⟦ISBE:KEEP:3:Ex 19:10⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:1Sa 16:5⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:2Ch 29:5⟧ ; comparer Josèphe, Ant., XIV, xi, 5).
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:6 -->
+La loi biblique et la loi rabbinique reconnaissent trois sortes de lavages :
+<!-- ISBE-END:6 -->
+
+<!-- ISBE-BLOCK:7 -->
+(1) le lavage des mains ;
+<!-- ISBE-END:7 -->
+
+<!-- ISBE-BLOCK:8 -->
+(2) le lavage des mains et des pieds ;
+<!-- ISBE-END:8 -->
+
+<!-- ISBE-BLOCK:9 -->
+(3) l'immersion de tout le corps dans l'eau. (1 et 2 correspondent au grec nipto ; 3 au grec louo.)
+<!-- ISBE-END:9 -->
+
+<!-- ISBE-BLOCK:10 -->
+Les Écritures présentent davantage qu'un simple écho d'une pratique universelle. Les rabbins prétendaient trouver un fondement au lavage cérémoniel des mains en ⟦ISBE:KEEP:11:Le 15:11⟧. Les paroles de David : « Je lave mes mains dans l'innocence, et je fais le tour de ton autel, ô Yahvé » (⟦ISBE:KEEP:12:Ps 26:6⟧ ; comparer ⟦ISBE:KEEP:13:Ps 73:13⟧), leur semblaient autoriser la conclusion que l'ablution des mains était nécessaire avant tout acte saint. C'est donc cette forme d'ablution que les Juifs pratiquent le plus universellement et avec le plus grand scrupule. Avant tout repas comprenant du pain, comme avant la prière ou tout acte d'adoration, les mains doivent être solennellement lavées dans de l'eau pure ; il en va de même après toute fonction corporelle impure ou tout contact avec un objet impur. Ces lavages des mains provenaient probablement, à l'origine, du fait que les anciens mangeaient avec les doigts et n'avaient donc d'abord qu'un but de propreté physique. Ils prirent ensuite un caractère cérémoniel et devinrent singulièrement obligatoires. Le Talmud montre abondamment que manger sans s'être lavé les mains finit par être considéré comme une faute de la plus haute gravité, « équivalant à commettre un acte d'impudicité ou un autre crime grave ». Akiba, emprisonné, préféra se priver de l'eau qu'on lui donnait pour étancher sa soif plutôt que de négliger le rite de l'ablution (`Er. 216). Selon la Mishna, on ne pouvait s'en dispenser que dans des circonstances extrêmes, comme sur un champ de bataille. Siméon, l'Essénien, surnommé « le Saint » (Toseph. Kelim, I, 6), entra dans le lieu saint sans s'être lavé les mains et prétendit que sa vie ascétique le rendait plus saint que le grand prêtre. Il fut excommunié pour avoir sapé l'autorité des Anciens (comparer `Eduy. 5 6).
+<!-- ISBE-END:10 -->
+
+<!-- ISBE-BLOCK:14 -->
+La Loi ne prescrit le lavage des mains et des pieds qu'à ceux qui s'apprêtent à exercer des fonctions sacerdotales (comparer, par contraste, Coran, sourate 5:8 : « Lorsque vous vous préparez à la prière, lavez vos visages et vos mains jusqu'aux coudes, et essuyez vos têtes et vos pieds jusqu'aux chevilles » ; Hughes, Dict. of Islam). Ainsi, lorsque Moïse, Aaron ou tout prêtre subalterne désirait entrer dans le sanctuaire (Tabernacle) ou s'approcher de l'autel, il devait laver ses mains et ses pieds à la cuve placée entre le Tabernacle et l'autel (⟦ISBE:KEEP:15:Ex 30:19⟧⟦ISBE:FIX:15:tail⟧⟦ISBE:KEEP:16:40:31⟧). La même règle s'appliquait au Temple de Jérusalem. Le lavage du corps entier est toutefois la forme d'ablution que la Loi exige de la manière la plus précise et la plus stricte. Les cas où l'immersion de tout le corps est commandée, pour la purification ou la consécration, sont très nombreux. La Loi prescrivait, par exemple, qu'aucun lépreux ni aucune autre personne impure de la descendance d'Aaron ne devait manger des aliments saints avant d'avoir lavé son corps entier dans l'eau (⟦ISBE:KEEP:17:Le 22:4-6⟧) ; que quiconque avait été en contact avec une personne atteinte d'un écoulement impur, ou avec un objet utilisé par elle, devait laver tout son corps (⟦ISBE:KEEP:18:Le 15:5-10⟧) ; qu'une personne souffrant d'un écoulement impur (⟦ISBE:KEEP:19:Le 15:16⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:18⟧) ; qu'une femme ayant ses règles (⟦ISBE:KEEP:21:2Sa 11:2⟧⟦ISBE:FIX:21:tail⟧⟦ISBE:KEEP:22:4⟧), ainsi que toute personne l'ayant touchée, elle ou quelque objet qu'elle avait utilisé, devaient également immerger tout leur corps dans l'eau (⟦ISBE:KEEP:23:Le 15:19-27⟧) ; que le grand prêtre officiant au jour des Expiations (⟦ISBE:KEEP:24:Le 16:24-28⟧), le prêtre chargé de la génisse rousse (⟦ISBE:KEEP:25:Nu 19:7⟧⟦ISBE:FIX:25:tail⟧⟦ISBE:KEEP:26:8⟧⟦ISBE:FIX:26:tail⟧⟦ISBE:KEEP:27:19⟧) et chaque prêtre lors de son installation (⟦ISBE:KEEP:28:Ex 29:4⟧⟦ISBE:FIX:28:tail⟧⟦ISBE:KEEP:29:40:12⟧) devaient laver tout leur corps dans l'eau. Comparer les « diverses ablutions » (immersions) mentionnées en ⟦ISBE:KEEP:30:Heb 9:10⟧ et voir Broadus à propos de ⟦ISBE:KEEP:31:Mt 15:2-20⟧, avec la note de bas de page. (Pour une autre interprétation du bain, voir Kennedy dans HDB, I, p. 257 et suiv.)
+<!-- ISBE-END:14 -->
+
+<!-- ISBE-BLOCK:32 -->
+Le bain au sens moderne, sans caractère religieux, est rarement mentionné dans les Écritures (⟦ISBE:KEEP:33:Ex 2:5⟧ : la fille du Pharaon ; ⟦ISBE:KEEP:34:2Sa 11:2⟧ : Bath-Schéba, selon la Revised Version britannique et américaine ; et le cas intéressant de ⟦ISBE:KEEP:35:1Ki 22:38⟧). Les bains publics n'apparaissent pour la première fois qu'à l'époque grecque, où ils faisaient partie du « lieu d'exercice » (1 Maccabées 1:14) ; de nombreux vestiges de bâtiments de ce genre subsistent de l'époque romaine. On a récemment découvert à Guézer, en Palestine, un remarquable ensemble de salles de bains associé à un bâtiment supposé être le palais construit par Simon Maccabée (Kennedy, avec illustrations, dans PEFS, 1905, p. 294 et suiv.). Le rite de l'ablution était également observé parmi les premiers chrétiens. Eusèbe (Historia Ecclesiastica, X, 4, 40) rapporte que les églises chrétiennes étaient dotées de fontaines ou de bassins d'eau, à l'imitation de la coutume juive de mettre une cuve à la disposition des prêtres. Les Constitutions apostoliques (VIII, 32) prescrivent : « Que tous les fidèles [...] lorsqu'ils s'éveillent, avant de se mettre au travail, prient après s'être lavés » (nipsamenoi).
+<!-- ISBE-END:32 -->
+
+<!-- ISBE-BLOCK:36 -->
+L'attitude de Jésus envers la loi rabbinique des ablutions est significative. Marc (7:3) prépare le récit en expliquant : « Les pharisiens et tous les Juifs ne mangent pas sans s'être lavé les mains jusqu'au poignet » (pugme). (Voir LTJM, II, 11.) Selon ⟦ISBE:KEEP:37:Mt 15:1-20⟧ et ⟦ISBE:KEEP:38:Mr 7:1-23⟧, des pharisiens et des scribes venus de Jérusalem, c'est-à-dire parmi les plus stricts, avaient vu certains disciples de Jésus manger du pain sans s'être lavé les mains. Ils lui demandèrent : « Pourquoi tes disciples transgressent-ils la tradition des anciens ? Car ils ne se lavent pas les mains lorsqu'ils mangent du pain. » La réponse de Jésus fut, pour les Juifs et même pour ses propres disciples, extraordinairement surprenante, paradoxale et révolutionnaire (comparer ⟦ISBE:KEEP:39:Mt 12:8⟧). Ils ne pouvaient manquer de comprendre qu'elle concernait non seulement le lavage des mains, mais toute la question des aliments purs et impurs, l'une des parties les plus essentielles de la Loi à leurs yeux (comparer ⟦ISBE:KEEP:40:Ac 10:14⟧). Jésus constatait que la multitude des Juifs, tout autant que les pharisiens, veillait scrupuleusement à la pureté cérémonielle tout en négligeant la pureté intérieure. Ici, comme dans le Sermon sur la montagne et dans son enseignement sur le sabbat (⟦ISBE:KEEP:41:Mt 12:1⟧ et suiv.), il voulait les conduire au sens plus profond et plus véritable de la Loi, préparant ainsi la voie à l'abandon non seulement des traditions des anciens qui annulaient les commandements de Dieu, mais même, au besoin, des cérémonies prescrites par la Loi, afin que celle-ci soit « accomplie » dans ses principes et sa signification supérieurs. Il proclame ici un principe qui touche au cœur même de la vraie religion en disant : « Ésaïe a bien prophétisé à votre sujet, hypocrites » (⟦ISBE:KEEP:42:Mr 7:6-13⟧) — vous qui faites grand étalage de votre dévotion envers Dieu et insistez avec force sur les formes extérieures de son service, alors qu'au fond vous ne l'aimez pas, rendant la parole de Dieu sans effet à cause de votre tradition !
+<!-- ISBE-END:36 -->
+
+<!-- ISBE-BLOCK:43 -->
+BIBLIOGRAPHIE.
+<!-- ISBE-END:43 -->
+
+<!-- ISBE-BLOCK:44 -->
+Pour une liste des autorités plus anciennes, voir McClintock et Strong, Cyclopedia ; Nowack, Biblische Archaeologie, II, p. 275–299 ; et Spitzer, Ueber Baden und Bader bei den alten Hebraern, 1884. George B. Eager
+<!-- ISBE-END:44 -->
+

@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-ec119a169b95796a3765",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SNEEZE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SNEEZE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "snez (zorer, Pho`el-form zarar): \"The child sneezed seven times, and the child opened his eyes\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.4.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). \"Sneezing,\" better \"snorting,\" is found in the description of Leviathan (the crocodile): \"His sneezings (`atsishah) flash forth light, and his eyes are like the eyelids of the morning\" (",
+      "text": "2Ki 4:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.41.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "Job 41:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Heb.10.1-Heb.10.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).",
+      "text": "Hebrew 10"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NEESING",
+        "target": "#isbe-87876fe0cc5a998a7cf7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec119a169b95796a3765-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NEESING"
+    }
+  ],
+  "source_article_sha256": "6b883b475bce8272f4f553710e67d779bc699178b13a829d5b9159e92793f61d",
+  "source_key": "SNEEZE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

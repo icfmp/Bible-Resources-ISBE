@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-a591653db7c02c3222be",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RAMPART",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RAMPART"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ram'-part ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lam.2.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "La 2:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Nah.3.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Na 3:8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FORTIFICATION",
+        "target": "#isbe-7cea1a4550651b1f552f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a591653db7c02c3222be-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FORTIFICATION"
+    }
+  ],
+  "source_article_sha256": "165209f7b2bf10ae653251c874009793ca94db601619bc3a299238d793c748ff",
+  "source_key": "RAMPART",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

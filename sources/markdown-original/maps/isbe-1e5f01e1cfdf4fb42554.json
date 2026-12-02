@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-1e5f01e1cfdf4fb42554",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAGOAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e5f01e1cfdf4fb42554"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e5f01e1cfdf4fb42554-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAGOAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e5f01e1cfdf4fb42554-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ba-go'as Bagoas: The eunuch in charge of the household of Holofernes whom the latter engaged to bring Judith to his palace (Judith 12:11 ff; 13:1,3; 14:14). Compare "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDITH",
+        "target": "#isbe-4163cd8e3cca294c6a6a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e5f01e1cfdf4fb42554-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUDITH"
+    }
+  ],
+  "source_article_sha256": "bf306ddf0d303af10087b0d39b5f4c822f454ba2c539c1e52fe58a16898b20d7",
+  "source_key": "BAGOAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

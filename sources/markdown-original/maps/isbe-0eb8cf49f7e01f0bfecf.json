@@ -1,0 +1,136 @@
+{
+  "article_id": "isbe-0eb8cf49f7e01f0bfecf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COCK-CROWING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COCK-CROWING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kok'-kro-ing (alektorophonia): An indefinite hour of the night between midnight and morning ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.13.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), referred to by all the evangelists in their account of Peter's denial (",
+      "text": "Mr 13:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.26.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Mt 26:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.26.74",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "74"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.14.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 14:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.22.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 22:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.13.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is derived from the habit of the cock to crow especially toward morning.",
+      "text": "Joh 13:38"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COCK",
+        "target": "#isbe-bde274fa5e50a230dab7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0eb8cf49f7e01f0bfecf-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "COCK"
+    }
+  ],
+  "source_article_sha256": "3a67b33e5daa469301b7bb317f9142b1bf64a6896d6282a7b79b3da212d32238",
+  "source_key": "COCK-CROWING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

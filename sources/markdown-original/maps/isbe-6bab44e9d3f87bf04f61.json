@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6bab44e9d3f87bf04f61",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PINE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bab44e9d3f87bf04f61"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bab44e9d3f87bf04f61-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PINE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bab44e9d3f87bf04f61-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pin."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bab44e9d3f87bf04f61-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PINING SICKNESS",
+        "target": "#isbe-bace66429fad1856876c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bab44e9d3f87bf04f61-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PINING SICKNESS"
+    }
+  ],
+  "source_article_sha256": "efe6a369087514e0b076050b7a87429048d6c277ce9c232e63c752ed4550662d",
+  "source_key": "PINE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-06f038a1e27469146081",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPHES-DAMMIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPHES-DAMMIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-fes-dam'-im ('ephec dammim):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Some spot between Socoh and Azekah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.17.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") where the Philistines were encamped; called in ",
+      "text": "1Sa 17:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Pas- dammin.\" Ephes\" end of\" or \"boundary\" and the whole word may mean the \"boundary of blood.\" The deep red color of the newly plowed earth in this situation is noticeable and may have given origin to the idea of \"blood\" (compare ",
+      "text": "1Ch 11:13"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADUMMIM",
+        "target": "#isbe-50376127dd7b7b2e52b4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Cheyne suggests that from 'adhummin, to dammim, is an easy step, and that the former, meaning \"red brown earth,\" may have been the original. No other satisfactory locality has been found to explain the name or fix the site.",
+      "text": "ADUMMIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06f038a1e27469146081-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "E. W. G. Masterman"
+    }
+  ],
+  "source_article_sha256": "101ac8c122329219e524daf870f1f116b764579e95cc06d50112e23fed7d1587",
+  "source_key": "EPHES-DAMMIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

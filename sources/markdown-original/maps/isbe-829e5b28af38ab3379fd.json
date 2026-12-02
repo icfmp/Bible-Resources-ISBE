@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-829e5b28af38ab3379fd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "or: The word is used once for either ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.26.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and is still in poetic use in this sense; as in, \"Without or wave or wind\" (Coleridge); \"Or the bakke or some bone he breketh in his dzouthe\" (Piers Plowman (B), VII, 93; compare Merchant of Venice, III, ii, 65). It is also used with \"ever\" for before (",
+      "text": "1Sa 26:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.90.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Ecclesiasticus 18:19), which the American Standard Revised Version substitutes in ",
+      "text": "Ps 90:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.12.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (compare 12:1,2); ",
+      "text": "Ec 12:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Song.6.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "So 6:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Dan.6.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-829e5b28af38ab3379fd-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Da 6:24"
+    }
+  ],
+  "source_article_sha256": "b537e16bd70aa0d6d91f49903d6f0069895cd42157555bf42e06880c947d881a",
+  "source_key": "OR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

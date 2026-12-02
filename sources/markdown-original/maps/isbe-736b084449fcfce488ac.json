@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-736b084449fcfce488ac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHENICE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-736b084449fcfce488ac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-736b084449fcfce488ac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHENICE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-736b084449fcfce488ac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "fe-ni'-se."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-736b084449fcfce488ac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHOENICIA",
+        "target": "#isbe-98d8934ba95519e5c552",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-736b084449fcfce488ac-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "PHOENICIA"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHOENIX",
+        "target": "#isbe-517a877c6718e65c6b43",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-736b084449fcfce488ac-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PHOENIX"
+    }
+  ],
+  "source_article_sha256": "66c23a2e8345cb40e9e127279c41c3421d3c7e449284566364604e81e96ed50e",
+  "source_key": "PHENICE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

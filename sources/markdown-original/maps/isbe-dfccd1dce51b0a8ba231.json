@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-dfccd1dce51b0a8ba231",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOUTH RAMOTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfccd1dce51b0a8ba231"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfccd1dce51b0a8ba231-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOUTH RAMOTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfccd1dce51b0a8ba231-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RAMOTH",
+        "target": "#isbe-8f73fcd263571dab513f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dfccd1dce51b0a8ba231-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RAMOTH"
+    }
+  ],
+  "source_article_sha256": "322af01ab01f12b69969ed6c4078e20b4163c3e725acaf03fcaf50753884b7ba",
+  "source_key": "SOUTH RAMOTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

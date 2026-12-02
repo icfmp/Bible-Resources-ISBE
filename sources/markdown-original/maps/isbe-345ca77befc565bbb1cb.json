@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-345ca77befc565bbb1cb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALLIED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALLIED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-lid' (qarobh, \"near,\" as in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.45.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 45:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.13.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.): ",
+      "text": "Ex 13:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.13.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " refers either to family ties, as in ",
+      "text": "Ne 13:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ruth.2.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-345ca77befc565bbb1cb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", or to intimate association.",
+      "text": "Ru 2:20"
+    }
+  ],
+  "source_article_sha256": "d28baacb23499068c557ecc649444524ad4b64e12d8684694c0ab799d6a64001",
+  "source_key": "ALLIED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

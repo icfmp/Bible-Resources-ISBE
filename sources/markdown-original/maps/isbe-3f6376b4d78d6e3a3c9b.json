@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-3f6376b4d78d6e3a3c9b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VAHEB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6376b4d78d6e3a3c9b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6376b4d78d6e3a3c9b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VAHEB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6376b4d78d6e3a3c9b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "va'-heb (wahebh; Zoob): The name occurs in a quotation from the book of the Wars of Yahweh in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.21.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6376b4d78d6e3a3c9b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". See ",
+      "text": "Nu 21:14"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SUPHAH",
+        "target": "#isbe-ba3bd5630a8f899cf1c9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3f6376b4d78d6e3a3c9b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". It was apparently in Amorite territory. It is not identified.",
+      "text": "SUPHAH"
+    }
+  ],
+  "source_article_sha256": "706adaf37129e8bf067779ab1dd7fdb186aa111e3bcc62a032bbed66d1db8ac3",
+  "source_key": "VAHEB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

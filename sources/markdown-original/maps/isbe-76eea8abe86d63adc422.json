@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-76eea8abe86d63adc422",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EXTINCT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76eea8abe86d63adc422"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76eea8abe86d63adc422-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EXTINCT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76eea8abe86d63adc422-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.17.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76eea8abe86d63adc422-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"My days are extinct\" (za`akh (in Niphal)) and in ",
+      "text": "Job 17:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.43.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76eea8abe86d63adc422-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"They are extinct\" (da`akh), the word \"extinct\" should be recognized as a form of the participle, equivalent to \"extinguished,\" so that in both passages an action, not merely a state, is indicated.",
+      "text": "Isa 43:17"
+    }
+  ],
+  "source_article_sha256": "54d37aa9418c8c80fb57dcad5602d91f920efbfb2acc0af3722246c89cc76fbb",
+  "source_key": "EXTINCT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

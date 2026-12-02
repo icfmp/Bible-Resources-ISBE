@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-ad21ae4fe7dea1baff45",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABISUM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad21ae4fe7dea1baff45"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad21ae4fe7dea1baff45-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABISUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad21ae4fe7dea1baff45-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ab'-i-sum. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABISUE",
+        "target": "#isbe-9f4e22870309d9d5b961",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad21ae4fe7dea1baff45-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Apocrypha).",
+      "text": "ABISUE"
+    }
+  ],
+  "source_article_sha256": "978a14565741acac37f6f5dae38f0201a093f7c281914832e437db87c830cfd0",
+  "source_key": "ABISUM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

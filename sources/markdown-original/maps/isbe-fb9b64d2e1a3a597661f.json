@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-fb9b64d2e1a3a597661f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AWL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb9b64d2e1a3a597661f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb9b64d2e1a3a597661f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AWL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb9b64d2e1a3a597661f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ol martsea`: \"Bore his ear through with an awl\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.21.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb9b64d2e1a3a597661f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ex 21:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.15.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb9b64d2e1a3a597661f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The ear was pierced as being the organ of hearing, thus signifying the servant's promise of obedience. See ",
+      "text": "De 15:17"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BORE",
+        "target": "#isbe-202cd1f16b16ab55b33e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb9b64d2e1a3a597661f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BORE"
+    }
+  ],
+  "source_article_sha256": "1db685f20c65b095f4963cedff6a2cd8a397ab85e05c03e9e3a7b4d772c6a189",
+  "source_key": "AWL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

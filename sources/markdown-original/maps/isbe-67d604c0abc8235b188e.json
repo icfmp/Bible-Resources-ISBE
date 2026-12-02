@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-67d604c0abc8235b188e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JORAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67d604c0abc8235b188e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67d604c0abc8235b188e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JORAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67d604c0abc8235b188e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jo'-ra (yorah meaning uncertain, perhaps \"harvest-born\"): A family which returned with Zerubbabel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67d604c0abc8235b188e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") = \"Chariph\" of ",
+      "text": "Ezr 2:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-67d604c0abc8235b188e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = \"Arsiphurith\" (the King James Version \"Arzephurith\") of 1 Esdras 5:16.",
+      "text": "Ne 7:24"
+    }
+  ],
+  "source_article_sha256": "a11c22b3d095b5d0e010092dddb8793af24f749f651507dfdbe08cbfe8593669",
+  "source_key": "JORAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

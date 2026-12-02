@@ -1,0 +1,97 @@
+{
+  "article_id": "isbe-15dbbf76d422a6696c4f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHLAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHLAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "a'-li ('achlay \"O would that!\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A Son of Sheshan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") or according to ",
+      "text": "1Ch 2:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " a daughter of Sheshan, for here we read: \"Now Sheshan had no sons, but daughters.\"",
+      "text": "1Ch 2:34"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) The father of Zabad, a soldier in David's army ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-15dbbf76d422a6696c4f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 11:41"
+    }
+  ],
+  "source_article_sha256": "d52c09a709ba67ec38fc63f1dc098f188c932066ec305dff39c0e875db57afec",
+  "source_key": "AHLAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

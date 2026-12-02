@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-de3401d8cd886b4e2e04",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ESHEAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de3401d8cd886b4e2e04"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de3401d8cd886b4e2e04-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ESHEAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de3401d8cd886b4e2e04-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "esh'-e-an, e'-she-an."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de3401d8cd886b4e2e04-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ESHAN",
+        "target": "#isbe-affd99b1c43d36845b79",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-de3401d8cd886b4e2e04-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ESHAN"
+    }
+  ],
+  "source_article_sha256": "90962df180089461b8ab911bdd0f269d0c015d4c15d29624879d8a469d7ee9c5",
+  "source_key": "ESHEAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

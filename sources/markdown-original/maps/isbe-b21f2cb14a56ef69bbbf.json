@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-b21f2cb14a56ef69bbbf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GESHAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b21f2cb14a56ef69bbbf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b21f2cb14a56ef69bbbf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GESHAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b21f2cb14a56ef69bbbf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ge'-shan (geshan, \"firm,\" \"strong\"): A descendant of Judah through Caleb ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b21f2cb14a56ef69bbbf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The King James Version has \"Gesham,\" but not in the original 1611 edition.",
+      "text": "1Ch 2:47"
+    }
+  ],
+  "source_article_sha256": "31076ec5c33bae0823f9f7b8ee8e04411b62b97be1cd44d7d9781ec105e0d952",
+  "source_key": "GESHAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

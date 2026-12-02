@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-06affc55b9381bc846cc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARCHITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARCHITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ar'-kits (ha-'arki; the King James Version Archi): A clan mentioned in connection with the marking of the southern boundary of Joseph ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.16.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The phrase (gebhul ha-'arki `aTaroth) offers difficulties, and it has been suggested that the order of the last two words be changed to read \"the border of Ataroth-of-the-Archites.\" See ",
+      "text": "Jos 16:2"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ATAROTH",
+        "target": "#isbe-24765cd277cd8f2e5695",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". G. A. Smith identifies Ataroth with the present Atara on the high road from Jerusalem to Bethel, three and one-half miles South of Bethel and six East of th e upper Beth-horon. Hushai, the \"friend\" of David, was an Arcbite (",
+      "text": "ATAROTH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.16.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Sa 16:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-06affc55b9381bc846cc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "H. J. Wolf"
+    }
+  ],
+  "source_article_sha256": "33fffb7dd6e7eb12fae26e9140c3ce46acf6bb9efd6e14f8c8ac266c9a75551a",
+  "source_key": "ARCHITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-80ed1bcdafe98b459e90",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WORTHIES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80ed1bcdafe98b459e90"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80ed1bcdafe98b459e90-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WORTHIES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80ed1bcdafe98b459e90-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "wur'-thiz ('addir, \"majestic,\" \"noble\" (compare "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.5.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80ed1bcdafe98b459e90-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.)):In ",
+      "text": "Jud 5:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Nah.2.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80ed1bcdafe98b459e90-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"He shall recount his worthies\" (margin \"gallants\"), the English Revised Version \"He remembereth his worthies,\" the American Standard Revised Version \"He remembereth his nobles.\" As Massoretic Text stands, the Assyrian king hurriedly summons his commanders to repel the assault, but the passage is obscure and the text quite possibly in need of emendation.",
+      "text": "Na 2:5"
+    }
+  ],
+  "source_article_sha256": "2277aa6f6e0957aca3b638c3edd7febaea17c786b002161c9dae3355f12b3038",
+  "source_key": "WORTHIES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

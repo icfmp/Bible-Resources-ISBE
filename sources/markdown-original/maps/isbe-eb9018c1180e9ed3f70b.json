@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-eb9018c1180e9ed3f70b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MARCHESHVAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb9018c1180e9ed3f70b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb9018c1180e9ed3f70b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MARCHESHVAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb9018c1180e9ed3f70b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mar-chesh'-van."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb9018c1180e9ed3f70b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIME",
+        "target": "#isbe-5888675d99b95617ba8c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb9018c1180e9ed3f70b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIME"
+    }
+  ],
+  "source_article_sha256": "51d2d5de7213564868cf59c76fa5bd655ae75b29d00a437d73e9a682062d2467",
+  "source_key": "MARCHESHVAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

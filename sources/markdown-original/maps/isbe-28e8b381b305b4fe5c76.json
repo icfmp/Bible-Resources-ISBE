@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-28e8b381b305b4fe5c76",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KERIOTH-HEZRON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28e8b381b305b4fe5c76"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28e8b381b305b4fe5c76-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KERIOTH-HEZRON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28e8b381b305b4fe5c76-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ke'-ri-oth-hez'-ron (qeriyoth chetsron; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28e8b381b305b4fe5c76-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " says, \"The same is Hazor\"; the King James Version \"Kerioth and Hezron which is Hazor\"): One of the cities in the \"south\" of Judah. Robinson (BR, II, 101) identifies it with the ruined site of Kuryatain, 4 1/2 miles North of Tell `Arad. It has been suggested that Kerioth was the birth place of JUDAS ",
+      "text": "Jos 15:25"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISCARIOT",
+        "target": "#isbe-5283f4b81d681d52cae8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28e8b381b305b4fe5c76-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). Compare KERIOTH, 2.",
+      "text": "ISCARIOT"
+    }
+  ],
+  "source_article_sha256": "1d0adc4d36835b9a918338b528d2caa117aabacaa04a84b45caf135f43bc8bd7",
+  "source_key": "KERIOTH-HEZRON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

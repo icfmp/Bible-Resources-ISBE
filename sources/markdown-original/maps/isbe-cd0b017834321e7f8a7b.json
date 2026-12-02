@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-cd0b017834321e7f8a7b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GABRIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0b017834321e7f8a7b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0b017834321e7f8a7b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GABRIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0b017834321e7f8a7b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ga'-bri-as (Gabrias): Brother of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GABAEL",
+        "target": "#isbe-a57361b769efca67c7f9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0b017834321e7f8a7b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "GABAEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cd0b017834321e7f8a7b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In  /APC Tobit 4:20 he is described as his father. The readings are uncertain."
+    }
+  ],
+  "source_article_sha256": "d8714baa906d00a6c050ed1870db5a0d762c327f6749f48c0f746f09bcc6d226",
+  "source_key": "GABRIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

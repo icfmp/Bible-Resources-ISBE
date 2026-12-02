@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3a765c5a8d6d1513e2aa",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AGATE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a765c5a8d6d1513e2aa"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a765c5a8d6d1513e2aa-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AGATE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a765c5a8d6d1513e2aa-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:STONES, PRECIOUS",
+        "target": "#isbe-65af5f8ff491c5fed3e7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3a765c5a8d6d1513e2aa-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "STONES, PRECIOUS"
+    }
+  ],
+  "source_article_sha256": "7b803c45a683a486ab26569aa803a38bb8d27ba0b896544d1b39453eac9d29d9",
+  "source_key": "AGATE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

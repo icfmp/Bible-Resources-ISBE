@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-d4e9d4a21abf0ee26e9e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JETHETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d4e9d4a21abf0ee26e9e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d4e9d4a21abf0ee26e9e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JETHETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d4e9d4a21abf0ee26e9e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "je'-theth (yetheth, meaning unknown): a chief (or clan) of Edom ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d4e9d4a21abf0ee26e9e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " parallel ",
+      "text": "Ge 36:40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d4e9d4a21abf0ee26e9e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), but probably a mistake for \"Jether\" = \"Ithran\" (",
+      "text": "1Ch 1:51"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d4e9d4a21abf0ee26e9e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ge 36:26"
+    }
+  ],
+  "source_article_sha256": "015ec3f813e716befe8a69a6ae7ac980bee7eb35f560912e99e01578f96ad976",
+  "source_key": "JETHETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

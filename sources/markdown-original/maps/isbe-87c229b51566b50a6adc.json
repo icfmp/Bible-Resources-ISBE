@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-87c229b51566b50a6adc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SALEMAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87c229b51566b50a6adc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87c229b51566b50a6adc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SALEMAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87c229b51566b50a6adc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sal'-e-mas, sa-le'-mas (Latin Salame; the King James Version Sadamias): An ancestor of Ezra (2 Esdras 1:1) = \"Shallum\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.7.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87c229b51566b50a6adc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; called also \"Salem\" in 1 Esdras 8:1.",
+      "text": "Ezr 7:2"
+    }
+  ],
+  "source_article_sha256": "c6a8851d40964b7eaca5956ed8e72eba50d29ce71aa53a6c38410a91c93b83c0",
+  "source_key": "SALEMAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

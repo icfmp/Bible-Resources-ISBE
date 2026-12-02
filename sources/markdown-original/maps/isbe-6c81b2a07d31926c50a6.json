@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-6c81b2a07d31926c50a6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHOROS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c81b2a07d31926c50a6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c81b2a07d31926c50a6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHOROS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c81b2a07d31926c50a6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fo'-ros (Phoros; Codex Vaticanus (Swete) Phares (1 Esdras 8:30, where the King James Version Pharez)): Name of one of the families, part of whom went up from the exile with Zerubbabel (1 Esdras 5:9) and part with Ezra (8:30 the Revised Version (British and American)) equals \"Parosh\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c81b2a07d31926c50a6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6c81b2a07d31926c50a6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and some members of which had taken \"strange wives\" (1 Esdras 9:26).",
+      "text": "8:3"
+    }
+  ],
+  "source_article_sha256": "bf87b3acf4b11f3ad17976da31884d89704b0f45fb07dc63a8ae261b5c4ba093",
+  "source_key": "PHOROS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

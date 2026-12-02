@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-e93a91c5a9239874a952",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GEDERITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93a91c5a9239874a952"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93a91c5a9239874a952-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GEDERITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93a91c5a9239874a952-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ge'-der-it, ge-de'-rit (gedheri): Inhabitant of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GEDER",
+        "target": "#isbe-302414514b219cd066f8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93a91c5a9239874a952-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see (",
+      "text": "GEDER"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.27.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93a91c5a9239874a952-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 27:28"
+    }
+  ],
+  "source_article_sha256": "a12bddaa03bff5430d4b715be481eacda777549bedc469e92d37849890ae0dd3",
+  "source_key": "GEDERITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

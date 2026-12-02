@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-9f79fb1c60d4e23a11c0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADORAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f79fb1c60d4e23a11c0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f79fb1c60d4e23a11c0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADORAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f79fb1c60d4e23a11c0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-do'-ram. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADONIRAM",
+        "target": "#isbe-8843e85dfd8f862eb52a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9f79fb1c60d4e23a11c0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ADONIRAM"
+    }
+  ],
+  "source_article_sha256": "0ce8daf0974298af05b8c888adb38c3212329fd7d3eb2ac160d0cab2df17e76c",
+  "source_key": "ADORAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

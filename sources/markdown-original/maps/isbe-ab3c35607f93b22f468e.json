@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ab3c35607f93b22f468e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CITRON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab3c35607f93b22f468e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab3c35607f93b22f468e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CITRON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab3c35607f93b22f468e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sit'-run."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab3c35607f93b22f468e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APPLE",
+        "target": "#isbe-e8d3e544cf35ec6b0e86",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ab3c35607f93b22f468e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "APPLE"
+    }
+  ],
+  "source_article_sha256": "21dd64b49c256d628ad8ad3d03d4c907762ce6f31e9a46f7c4d63e79bf3ef7bb",
+  "source_key": "CITRON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

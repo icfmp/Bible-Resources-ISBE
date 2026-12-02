@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-d15b2dea88037b976bb6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d15b2dea88037b976bb6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d15b2dea88037b976bb6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d15b2dea88037b976bb6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sop (psomion): A thin, wafer-like piece of bread dipped into the common dish as a sort of improvised spoon, is thus designated in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.13.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d15b2dea88037b976bb6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff.",
+      "text": "Joh 13:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d15b2dea88037b976bb6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MORSEL",
+        "target": "#isbe-2f32998c1598ec1ba8d9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d15b2dea88037b976bb6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MORSEL"
+    }
+  ],
+  "source_article_sha256": "cd730b6f8a7ba956e34f2df8055b7167e81be588f130ced4e2e90810fdbd2974",
+  "source_key": "SOP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

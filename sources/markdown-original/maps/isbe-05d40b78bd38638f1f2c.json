@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-05d40b78bd38638f1f2c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BANUAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05d40b78bd38638f1f2c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05d40b78bd38638f1f2c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BANUAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05d40b78bd38638f1f2c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ban'-u-as (1 Esdras 5:26): A misprint for "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BANNAS",
+        "target": "#isbe-eae678fe7df38aceda42",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-05d40b78bd38638f1f2c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Revised Version), which see.",
+      "text": "BANNAS"
+    }
+  ],
+  "source_article_sha256": "e205880b78bf30ca94733bd3283b86273e4206103a79fa14ae3f348e67f54e68",
+  "source_key": "BANUAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

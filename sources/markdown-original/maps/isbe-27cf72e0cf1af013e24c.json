@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-27cf72e0cf1af013e24c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LANTERN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27cf72e0cf1af013e24c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27cf72e0cf1af013e24c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LANTERN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27cf72e0cf1af013e24c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "lan'-tern (phanos, phaino, \"to give light\"): Lanterns were carried by the mob which arrested Jesus in Gethsemane ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.18.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27cf72e0cf1af013e24c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", probably better \"torches\"). The word \"lantern\" in the time of early versions had a much wider significance than now. The Romans, however, had lanterns in the times of Christ, made by use of translucent skins, bladders, or thin plates of horn.",
+      "text": "Joh 18:3"
+    }
+  ],
+  "source_article_sha256": "7234b74cbc5023ebfe272c511195a2da006cd2872a16808a3374539524235675",
+  "source_key": "LANTERN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

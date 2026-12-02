@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-a90a83777461f0536bec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "INFLAMMATION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a90a83777461f0536bec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a90a83777461f0536bec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "INFLAMMATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a90a83777461f0536bec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "in-fla-ma'-shun (dalleqeth; rhigos): Only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.28.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a90a83777461f0536bec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", was considered by Jewish writers as \"burning fever,\" by Septuagint as a form of ague. Both this and typhoid fever are now, and probably were, among the commonest of the diseases of Palestine. See ",
+      "text": "De 28:22"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FEVER",
+        "target": "#isbe-720653a204d2f11f9b5f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a90a83777461f0536bec-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In ",
+      "text": "FEVER"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.13.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a90a83777461f0536bec-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version has \"inflammation\" as the rendering of tsarebheth, which Septuagint reads charakter, and for which the proper English equivalent is \"scar,\" as in the Revised Version (British and American).",
+      "text": "Le 13:28"
+    }
+  ],
+  "source_article_sha256": "1efbc043388f6a90ef6caff335bc2f8874ae1d2648741c8262421ba4d771fb76",
+  "source_key": "INFLAMMATION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

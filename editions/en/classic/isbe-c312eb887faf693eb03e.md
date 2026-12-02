@@ -1,0 +1,30 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c312eb887faf693eb03e", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "7f019cbc958c5d1b1d9ec94e1d5e2ad281b2c06fb74a93b503f326190915fc58", "source_key": "SACRIFICE, HUMAN", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# SACRIFICE, HUMAN
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+hu'-man: As an expression of religious devotion, human sacrifice has been widespread at certain stages of the race's development. The tribes of Western Asia were deeply affected by the practice, probably prior to the settlement of the Hebrews in Palestine, and it continued at least down to the 5th century BC. At times of great calamity, anxiety and danger, parents sacrificed their children as the greatest and most costly offering which they could make to propitiate the anger of the gods and thus secure their favor and help. There is no intimation in the Bible that enemies or captives were sacrificed; only the offering of children by their parents is mentioned. The belief that this offering possessed supreme value is seen in ⟦ISBE:KEEP:3:Mic 6:6⟧ f, where the sacrifice of the firstborn is the climax of a series of offerings which, in a rising scale of values, are suggested as a means of propitiating the angry Yahweh. A striking example of the rite as actually practiced is seen in ⟦ISBE:KEEP:4:2Ki 3:27⟧, where Mesha the king of Moab (made famous by the Moabite Stone), under the stress of a terrible siege, offered his eldest son, the heir-apparent to the throne, as a burnt offering upon the wall of Kir-hareseth. As a matter of fact this horrid act seems to have had the effect of driving off the allies.
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:5 -->
+Human sacrifice was ordinarily resorted to, no doubt, only in times of great distress, but it seems to have been practiced among the old Canaanitish tribes with some frequency (⟦ISBE:KEEP:6:De 12:31⟧). The Israelites are said to have borrowed it from their Canaanite neighbors (⟦ISBE:KEEP:7:2Ki 16:3⟧⟦ISBE:FIX:7:tail⟧⟦ISBE:KEEP:8:2Ch 28:3⟧), and as a matter of fact human sacrifices were never offered to Yahweh, but only to various gods of the land. The god who was most frequently worshipped in this way was Moloch or Molech, the god of the Ammonites (⟦ISBE:KEEP:9:2Ki 23:10⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:Le 18:21⟧⟦ISBE:FIX:10:tail⟧⟦ISBE:KEEP:11:20:2⟧), but from Jeremiah we learn that the Phoenician god Baal was, at least in the later period of the history, also associated with Molech in receiving this worship (⟦ISBE:KEEP:12:Jer 19:5⟧⟦ISBE:FIX:12:tail⟧⟦ISBE:KEEP:13:31:35⟧⟦ISBE:FIX:13:tail⟧
+<!-- ISBE-END:5 -->
+
+<!-- ISBE-BLOCK:14 -->
+As in the case of the Canaanites, the only specific cases of human sacrifice mentioned among the Israelites are those of the royal princes, sons of Ahaz and Manasseh, the two kings of Judah who were most deeply affected by the surrounding heathen practices and who, at the same time, fell into great national distress (⟦ISBE:KEEP:15:2Ki 16:3⟧⟦ISBE:FIX:15:tail⟧⟦ISBE:KEEP:16:2Ch 28:3⟧⟦ISBE:FIX:16:tail⟧⟦ISBE:KEEP:17:2Ki 21:6⟧⟦ISBE:FIX:17:tail⟧⟦ISBE:KEEP:18:2Ch 33:6⟧). But it is clear from many general statements that the custom was widespread among the masses of the people as well. It is forbidden in the Mosaic legislation (⟦ISBE:KEEP:19:Le 18:21⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:20:2-5⟧⟦ISBE:FIX:20:tail⟧⟦ISBE:KEEP:21:De 18:10⟧); it is said in ⟦ISBE:KEEP:22:2Ki 17:17⟧ that the sacrifice of sons and daughters was one of the causes of the captivity of the ten tribes. Jeremiah charges the people of the Southern Kingdom with doing the same thing (⟦ISBE:KEEP:23:Jer 7:31⟧⟦ISBE:FIX:23:tail⟧⟦ISBE:KEEP:24:19:5⟧⟦ISBE:FIX:24:tail⟧⟦ISBE:KEEP:25:31:35⟧); with these general statements agree ⟦ISBE:KEEP:26:Isa 57:5⟧⟦ISBE:FIX:26:tail⟧⟦ISBE:KEEP:27:Eze 16:2⟧ f; 20:31; 23:37; ⟦ISBE:KEEP:28:Ps 106:37⟧ f. A study of these passages makes it certain that in the period immediately before the captivity of Judah, human sacrifice was by no means confined to the royal family, but was rather common among the people. Daughters as well as sons were sacrificed. It is mentioned only once in connection with the Northern Kingdom, and then only in the summary of the causes of their captivity (⟦ISBE:KEEP:29:2Ki 17:17⟧), but the Southern Kingdom in its later years was evidently deeply affected. There were various places where the bloody rite was celebrated (⟦ISBE:KEEP:30:Jer 19:5⟧), but the special high place, apparently built for the purpose, was in the Valley of Tophet or Hinnom (ge-hinnom, Gehenna) near Jerusalem (⟦ISBE:KEEP:31:2Ch 28:3⟧⟦ISBE:FIX:31:tail⟧⟦ISBE:KEEP:32:33:6⟧). This great high place, built for the special purpose of human sacrifice (⟦ISBE:KEEP:33:Jer 7:31⟧⟦ISBE:FIX:33:tail⟧⟦ISBE:KEEP:34:32:35⟧), was defiled by the good king Josiah in the hope of eradicating the cruel practice (⟦ISBE:KEEP:35:2Ki 23:10⟧⟦ISBE:FIX:35:tail⟧
+<!-- ISBE-END:14 -->
+
+<!-- ISBE-BLOCK:36 -->
+The Biblical writers without exception look upon the practice with horror as the supreme point of national and religious apostasy, and a chief cause of national disaster. They usually term the rite "passing through fire," probably being unwilling to use the sacred term "sacrifice" in reference to such a revolting custom. There is no evidence of a continuance of the practice in captivity nor after the return. It is said, however, that the heathen Sepharvites, settled by the Assyrian kings in the depopulated territory of the Northern Kingdom, "burnt their children in the fire to Adrammelech and Anammelech, the gods of Sepharvaim" (⟦ISBE:KEEP:37:2Ki 17:31⟧). The practice is not heard of again, and probably rapidly died out. The restored Israelites were not affected by it.
+<!-- ISBE-END:36 -->
+
+<!-- ISBE-BLOCK:38 -->
+Compare SACRIFICE (Old Testament), VI, 10.
+<!-- ISBE-END:38 -->
+
+<!-- ISBE-BLOCK:39 -->
+William Joseph McGlothlin
+<!-- ISBE-END:39 -->
+

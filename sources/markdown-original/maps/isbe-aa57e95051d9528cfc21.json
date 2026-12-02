@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-aa57e95051d9528cfc21",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BONNET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BONNET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bon'-et: In the King James Version the designation of the special headdress of the rank and file of the priesthood, the Revised Version (British and American) \"head-tire\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.28.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It consisted of a long swath of fine white linen wound around the head in oriental fashion. The Hebrew word found in ",
+      "text": "Ex 28:40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.29.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American), \"to bind head-tires,\" literally \"to wind head-tires,\" means, in the light of usage, \"to form an egg-shaped turban.\" Compare Josephus, Ant, III, vii, 3; and see Rich, Dict. Roman and Greek Ant, under the word pileus, for illustration of the egg- shaped cap of Ulysses, with which Jerome compared the priestly turban.",
+      "text": "Ex 29:9"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRESS",
+        "target": "#isbe-13936ff20d15dc0305d8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DRESS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MITRE",
+        "target": "#isbe-137af6cbaa9aa3ad3914",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa57e95051d9528cfc21-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.",
+      "text": "MITRE"
+    }
+  ],
+  "source_article_sha256": "351382dd375ddafff4fb3e1723a0e4664244181650530ba3b14a56e84399adb8",
+  "source_key": "BONNET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

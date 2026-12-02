@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-8063361d87920dd9e2a1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEHEZKEL; JEHEZEKEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEHEZKEL; JEHEZEKEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "je-hez'-kel (Revised Version (British and American)), je-hez'-e-kel (the King James Version) (yechezqe'l \"God strengthens\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A priest of David's time ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.24.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 24:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Jehezkel in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.1.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " King James Version margin, for ",
+      "text": "Eze 1:3"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EZEKIEL",
+        "target": "#isbe-eed11679bb52e44852b8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8063361d87920dd9e2a1-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "EZEKIEL"
+    }
+  ],
+  "source_article_sha256": "7a2cffaef1d857bce91cb4b856d5608c24d91cf999b6bd9278db7eadb6c3e1d6",
+  "source_key": "JEHEZKEL; JEHEZEKEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

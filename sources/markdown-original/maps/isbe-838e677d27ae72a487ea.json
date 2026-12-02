@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-838e677d27ae72a487ea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DALMATIA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-838e677d27ae72a487ea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-838e677d27ae72a487ea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DALMATIA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-838e677d27ae72a487ea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "dal-ma'-shi-a (Dalmatia, \"deceitful\"): A district of the Roman empire lying on the eastern shore of the Adriatic. Writing from Rome to Timothy during his second imprisonment (in 66 or 67 AD, according to Ramsay's chronology), Paul records the departure of Titus to Dalmatia ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Tim.4.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-838e677d27ae72a487ea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). No mention is made of his special mission, and we cannot tell whether his object was to traverse regions hitherto unevangelized or to visit churches already formed. Nor can we determine with certainty the meaning of the word Dalmatia as here used. Originally it denoted the land of the barbarous Dalmatae or Delmatae, a warlike Illyrian tribe subjugated by the Romans after a long and stubborn resistance; it was then applied to the southern portion of the Roman province of Illyricum, lying between the river Titius (modern Kerka) and the Macedonian frontier; later the name was extended to the entire province. On the whole it seems most probable that the apostle uses it in this last sense. See further under the word ",
+      "text": "2Ti 4:10"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ILLYRICUM",
+        "target": "#isbe-6febe56e24d92ae5ed5c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-838e677d27ae72a487ea-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ILLYRICUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-838e677d27ae72a487ea-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Marcus N. Tod"
+    }
+  ],
+  "source_article_sha256": "3c91ff0ed8114138b9aef2a3b208b6d5c0f3d61467684ab3f426149840158cbb",
+  "source_key": "DALMATIA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

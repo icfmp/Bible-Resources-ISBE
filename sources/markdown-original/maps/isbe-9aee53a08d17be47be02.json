@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-9aee53a08d17be47be02",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MENNA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aee53a08d17be47be02"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aee53a08d17be47be02-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MENNA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aee53a08d17be47be02-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "men'-a (Menna Westcott and Hort, The New Testament in Greek, Tregelles, Tischendorf; Mainan Textus Receptus of the New Testament; the King James Version Menan): An ancestor of Jesus, a great-grandson of David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aee53a08d17be47be02-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:31"
+    }
+  ],
+  "source_article_sha256": "ac444fa055b61842a0eaf259fdb43028d28f7a46172c3127c45307be2f466868",
+  "source_key": "MENNA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3c127374d2c837569af4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANTI-LIBANUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c127374d2c837569af4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c127374d2c837569af4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANTI-LIBANUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c127374d2c837569af4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "an-ti-lib'-a-nus. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LEBANON",
+        "target": "#isbe-7274b6e3ea15401a66f5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c127374d2c837569af4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LEBANON"
+    }
+  ],
+  "source_article_sha256": "7a1098408abc248d97c59842112ec073d028b42e37468394999582784a897855",
+  "source_key": "ANTI-LIBANUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

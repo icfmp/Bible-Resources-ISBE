@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-304b0936d4a7a2ae696d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHASSARON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-304b0936d4a7a2ae696d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-304b0936d4a7a2ae696d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHASSARON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-304b0936d4a7a2ae696d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fas'-a-ron: King James Version = Revised Version "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PHASSURUS",
+        "target": "#isbe-c73a04095b731e121e21",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-304b0936d4a7a2ae696d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "PHASSURUS"
+    }
+  ],
+  "source_article_sha256": "b42b6b2f68578db2fcce51a9e19bdb2bb139d7c2fb2f5c22ea60a1f5b945f1d9",
+  "source_key": "PHASSARON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

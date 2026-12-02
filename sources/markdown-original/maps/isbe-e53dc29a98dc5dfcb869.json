@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e53dc29a98dc5dfcb869",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BATH-ZACHARIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e53dc29a98dc5dfcb869"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e53dc29a98dc5dfcb869-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BATH-ZACHARIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e53dc29a98dc5dfcb869-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bath-zak-a-ri'-as."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e53dc29a98dc5dfcb869-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETH-ZACHARIAS",
+        "target": "#isbe-d4952b6760718bc631ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e53dc29a98dc5dfcb869-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BETH-ZACHARIAS"
+    }
+  ],
+  "source_article_sha256": "48fb1ab5ae6ef5a7eb9096bff2459248638c9d3304db9e9086489ebb2446fcaa",
+  "source_key": "BATH-ZACHARIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

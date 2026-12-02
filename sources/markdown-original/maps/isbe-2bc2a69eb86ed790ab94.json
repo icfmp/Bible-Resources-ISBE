@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-2bc2a69eb86ed790ab94",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZIPHION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZIPHION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zif'-i-on (tsiphyon, \"gaze\" (?) (BDB)): A \"son\" of Gad ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") = \"Zephon\" of ",
+      "text": "Ge 46:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Nu 26:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZAPHON",
+        "target": "#isbe-f349e30b42ac1fbb4811",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ZAPHON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZEPHONITES",
+        "target": "#isbe-252e07262a575a349042",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bc2a69eb86ed790ab94-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZEPHONITES"
+    }
+  ],
+  "source_article_sha256": "00ee0ede55a7f67f893247a8cfe48809480d0c5204d8935170e3e732c1628108",
+  "source_key": "ZIPHION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

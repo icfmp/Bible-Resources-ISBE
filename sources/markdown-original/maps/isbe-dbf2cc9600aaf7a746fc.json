@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-dbf2cc9600aaf7a746fc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SENUAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dbf2cc9600aaf7a746fc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dbf2cc9600aaf7a746fc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SENUAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dbf2cc9600aaf7a746fc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "se-nu'-a, sen'-u-a (cenu'ah): In the King James Version \"A Benjamite\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.11.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dbf2cc9600aaf7a746fc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); the Revised Version (British and American) has \"Hassenuah,\" transliterating the definite article the King James Version is to be preferred (compare ",
+      "text": "Ne 11:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.9.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dbf2cc9600aaf7a746fc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 9:7"
+    }
+  ],
+  "source_article_sha256": "6312be84aa1611dd259650ff346256e4c8d9b82306de3c1b699f7fc408c32d0a",
+  "source_key": "SENUAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

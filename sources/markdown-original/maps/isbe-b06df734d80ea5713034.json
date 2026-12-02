@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-b06df734d80ea5713034",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RABBONI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RABBONI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rab-o'-ni, rab-o'-ni (rhabboni, \"my great master\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.10.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); rhabbouni (Westcott-Hort rhabbounei), (",
+      "text": "Mr 10:51"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.20.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).of agoraios (literally, \"lounger in the market place\"), in ",
+      "text": "Joh 20:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.17.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it replaces \"baser sort\" of the King James Version. It has the common meaning of an unruly, lawless set who are ready to join a mob.",
+      "text": "Ac 17:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RABBI",
+        "target": "#isbe-f5573a55a017172a080f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b06df734d80ea5713034-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RABBI"
+    }
+  ],
+  "source_article_sha256": "7ab9f9f62813202aaeabe28e440d6440fb89bee213f829cf8307757a66ba5e05",
+  "source_key": "RABBONI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

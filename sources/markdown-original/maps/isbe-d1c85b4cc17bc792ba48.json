@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-d1c85b4cc17bc792ba48",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHILOAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1c85b4cc17bc792ba48"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1c85b4cc17bc792ba48-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHILOAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1c85b4cc17bc792ba48-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shi-lo'-a, shi-lo'-a ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.8.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1c85b4cc17bc792ba48-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Isa 8:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1c85b4cc17bc792ba48-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SILOAM",
+        "target": "#isbe-ed3b1ec802aa72037d9a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1c85b4cc17bc792ba48-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SILOAM"
+    }
+  ],
+  "source_article_sha256": "42ec01f197f9f90764734fb8c25168f59aca2e6d73a1a463ed63ae7fea7970f1",
+  "source_key": "SHILOAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

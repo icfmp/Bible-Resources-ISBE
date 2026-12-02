@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-4577627dc2861cef941e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ETHER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ETHER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e'-ther (`ether; Ather):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "A town in Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), near Libnah, assigned to Simeon (",
+      "text": "Jos 15:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Kh. el `Atr (identical in spelling with Ether) is possibly the site.",
+      "text": "Jos 19:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4577627dc2861cef941e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "It is near Beit Jibrin and is described as \"an ancient site: cisterns, foundations, quarried rock and terraces\" (PEF, III, 261, 279)."
+    }
+  ],
+  "source_article_sha256": "79c46abb5246d637b4a7a77b487654ecc784d1ff5729fff462cf14be2053574f",
+  "source_key": "ETHER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

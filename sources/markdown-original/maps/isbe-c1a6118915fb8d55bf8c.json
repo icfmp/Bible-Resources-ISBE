@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c1a6118915fb8d55bf8c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SPINDLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1a6118915fb8d55bf8c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1a6118915fb8d55bf8c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SPINDLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1a6118915fb8d55bf8c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "spin'-d'-l."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1a6118915fb8d55bf8c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SPINNING",
+        "target": "#isbe-abbe45744e4737cde548",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1a6118915fb8d55bf8c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SPINNING"
+    }
+  ],
+  "source_article_sha256": "64a9e4cf8c1041aa08f737751da0d18cde520ddc4b28f122d999823fe6668916",
+  "source_key": "SPINDLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

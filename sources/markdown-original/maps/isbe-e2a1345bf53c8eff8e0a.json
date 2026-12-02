@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-e2a1345bf53c8eff8e0a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PENKNIFE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e2a1345bf53c8eff8e0a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e2a1345bf53c8eff8e0a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PENKNIFE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e2a1345bf53c8eff8e0a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pen'-nif ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.36.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e2a1345bf53c8eff8e0a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jer 36:23"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e2a1345bf53c8eff8e0a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PEN",
+        "target": "#isbe-d04c6baa6fa79ab601a5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e2a1345bf53c8eff8e0a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PEN"
+    }
+  ],
+  "source_article_sha256": "bd5b142a90d374fbc28b3ef85d5f3e9bad60647617ca204b03b935d783f7f58c",
+  "source_key": "PENKNIFE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

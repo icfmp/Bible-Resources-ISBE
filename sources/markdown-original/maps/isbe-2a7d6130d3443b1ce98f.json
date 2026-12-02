@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-2a7d6130d3443b1ce98f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GREYHOUND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a7d6130d3443b1ce98f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a7d6130d3443b1ce98f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GREYHOUND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a7d6130d3443b1ce98f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gra'-hound."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a7d6130d3443b1ce98f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DOG",
+        "target": "#isbe-6237ac702a421096cf4f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2a7d6130d3443b1ce98f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DOG"
+    }
+  ],
+  "source_article_sha256": "c49cd2d747abf649154bca71ae62c55ba72b10614e5495bac6fa1dedfffef085",
+  "source_key": "GREYHOUND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

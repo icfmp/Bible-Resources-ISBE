@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-6a73ae9a3f135053c482",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PELETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PELETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pe'-leth (peleth, \"swiftness\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) Father of On, one of the rebels against Moses and Aaron ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.16.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); probably same as ",
+      "text": "Nu 16:1"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PALLU",
+        "target": "#isbe-9f2e2e53b777c7c9e02a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "PALLU"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A descendant of Jerahmeel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a73ae9a3f135053c482-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 2:33"
+    }
+  ],
+  "source_article_sha256": "b2c657b26089d94cc05fe9f7ad75fcfc0e147793f759487b977512cbccec37d2",
+  "source_key": "PELETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

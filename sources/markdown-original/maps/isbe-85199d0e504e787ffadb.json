@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-85199d0e504e787ffadb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEW TESTAMENT LANGUAGE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-85199d0e504e787ffadb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-85199d0e504e787ffadb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEW TESTAMENT LANGUAGE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-85199d0e504e787ffadb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LANGUAGE OF THE NEW TESTAMENT",
+        "target": "#isbe-6a592bb73ce70dcdef5a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-85199d0e504e787ffadb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LANGUAGE OF THE NEW TESTAMENT"
+    }
+  ],
+  "source_article_sha256": "eab76bb6f6e5031ef2416ec59222c67d3e858e3556a96df80b0f62bff8a896da",
+  "source_key": "NEW TESTAMENT LANGUAGE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

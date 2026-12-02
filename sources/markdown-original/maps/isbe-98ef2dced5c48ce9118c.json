@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-98ef2dced5c48ce9118c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMBUSHMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-98ef2dced5c48ce9118c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-98ef2dced5c48ce9118c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMBUSHMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-98ef2dced5c48ce9118c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "am'-boosh-ment (as above) has now disappeared in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.20.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-98ef2dced5c48ce9118c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the Revised Version (British and American) gives for \"ambushment\" \"liers-in-wait.\" It still remains in ",
+      "text": "2Ch 20:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.13.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-98ef2dced5c48ce9118c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " where both the King James Version and the Revised Version (British and American) render the Hebrew noun \"ambushment.\"",
+      "text": "2Ch 13:13"
+    }
+  ],
+  "source_article_sha256": "7dc5b7ec2c2485360b78519459e4997d2a26846a18429d077d96402832caa6a4",
+  "source_key": "AMBUSHMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6b2ea0c1c8c418764690",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHALIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b2ea0c1c8c418764690"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b2ea0c1c8c418764690-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHALIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b2ea0c1c8c418764690-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sha'-lim."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b2ea0c1c8c418764690-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHAALIM",
+        "target": "#isbe-a8536c0b04eaaaf798cf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b2ea0c1c8c418764690-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHAALIM"
+    }
+  ],
+  "source_article_sha256": "9900fe729987114c28a64b11c81513909976377a3e9a79354b28b2ca0b0ef9d6",
+  "source_key": "SHALIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

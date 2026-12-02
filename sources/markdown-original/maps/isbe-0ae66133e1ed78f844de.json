@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-0ae66133e1ed78f844de",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HOME-BORN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ae66133e1ed78f844de"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ae66133e1ed78f844de-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HOME-BORN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ae66133e1ed78f844de-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hom'-born ('ezrach): A native-born Hebrew, as contrasted with a foreigner of different blood. The same Hebrew word is found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.16.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ae66133e1ed78f844de-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Le 16:29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.18.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ae66133e1ed78f844de-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and elsewhere, but is translated differently. Home-born in ",
+      "text": "18:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ae66133e1ed78f844de-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is a translation of the phrase yelidh bayith, where it means a person free-born as contrasted with a slave.",
+      "text": "Jer 2:14"
+    }
+  ],
+  "source_article_sha256": "9b75f3f63930feced87b66578e008a2205dfc88b5f4640bbb460cb6fdd3d29e5",
+  "source_key": "HOME-BORN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

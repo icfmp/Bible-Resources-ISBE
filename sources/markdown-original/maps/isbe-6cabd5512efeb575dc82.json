@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6cabd5512efeb575dc82",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HARP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cabd5512efeb575dc82"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cabd5512efeb575dc82-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HARP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cabd5512efeb575dc82-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "harp."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cabd5512efeb575dc82-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MUSIC",
+        "target": "#isbe-08d5f92ca9e9cecc2807",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6cabd5512efeb575dc82-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MUSIC"
+    }
+  ],
+  "source_article_sha256": "a2c4e1ff0a101dc215b47ed906404d9aa29a2a9ddb5e29cd5da3e543e603f883",
+  "source_key": "HARP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

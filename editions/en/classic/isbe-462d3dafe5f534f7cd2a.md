@@ -1,0 +1,10 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-462d3dafe5f534f7cd2a", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "8da112618510c23746fd9a3dd814e9b37a64645f2bd89ee94a958a854d34863c", "source_key": "HADID", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# HADID
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+ha'-did (chadhidh): A city in Benjamin (⟦ISBE:KEEP:3:Ne 11:33⟧ f) named with Lod and Ono (⟦ISBE:KEEP:4:Ezr 2:33⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Ne 7:37⟧), probably identical with Adida Septuagint Hadida) of 1 Macc 12:38; 13:13, "over against the plain," which was fortified by Simon Maccabeus. It is represented by the modern el-Chaditheh, about 3 miles Northeast of Lydda.
+<!-- ISBE-END:2 -->
+

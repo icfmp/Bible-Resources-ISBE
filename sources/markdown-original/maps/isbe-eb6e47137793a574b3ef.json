@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-eb6e47137793a574b3ef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WENCH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb6e47137793a574b3ef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb6e47137793a574b3ef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WENCH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb6e47137793a574b3ef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "wench, wensh (shiphchah): The word \"wench\" is found only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.17.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eb6e47137793a574b3ef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, where the Revised Version (British and American) has \"maid-servant.\" The Hebrew word shiphchah here used is a common term for maid-servant, female slave. the King James Version used the word \"wench\" to convey the meaning maid-servant, which was a common use of the word at that time, but it is now practically obsolete.",
+      "text": "2Sa 17:17"
+    }
+  ],
+  "source_article_sha256": "e521bacd905a8926a951ca3a3f87865a3a22b7b876a122c237973a37d1e704fa",
+  "source_key": "WENCH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

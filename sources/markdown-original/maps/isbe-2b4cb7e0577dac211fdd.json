@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-2b4cb7e0577dac211fdd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELYON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b4cb7e0577dac211fdd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b4cb7e0577dac211fdd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELYON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b4cb7e0577dac211fdd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-li'-on."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b4cb7e0577dac211fdd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EL ELYON",
+        "target": "#isbe-d5302d9dcddf6a11946c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b4cb7e0577dac211fdd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "EL ELYON"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOD, NAMES OF",
+        "target": "#isbe-034f8be0155dd1f7907b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2b4cb7e0577dac211fdd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOD, NAMES OF"
+    }
+  ],
+  "source_article_sha256": "0373d6cf59dab59ed197405d70bb1d59207d6116904ccd8db806f976d142a290",
+  "source_key": "ELYON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

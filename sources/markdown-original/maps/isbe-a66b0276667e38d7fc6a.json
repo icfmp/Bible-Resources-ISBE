@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-a66b0276667e38d7fc6a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPHRAIM, MOUNT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a66b0276667e38d7fc6a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a66b0276667e38d7fc6a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPHRAIM, MOUNT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a66b0276667e38d7fc6a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(har 'ephrayim):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a66b0276667e38d7fc6a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Means that part of the mountain which fell to Ephraim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.50",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a66b0276667e38d7fc6a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.). The natives speak today of Jebel Nablus, Jebel Cafed, etc., meaning that section of the central range which is subject to each city. It is better therefore to retain the rendering of the King James Version, and not to read with the Revised Version (British and American) \"hill-country of Ephraim.\"",
+      "text": "Jos 19:50"
+    }
+  ],
+  "source_article_sha256": "ef684d529b5258558abab89d0a04307fcb22a95a1707c1106a5936c0b6ab966b",
+  "source_key": "EPHRAIM, MOUNT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

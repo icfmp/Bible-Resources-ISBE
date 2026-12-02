@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-9b6ce8030760dea56f2b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TIMON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b6ce8030760dea56f2b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b6ce8030760dea56f2b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TIMON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b6ce8030760dea56f2b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ti'-mon (Timon): One of \"the seven\" chosen to relieve the apostles by attending to \"the daily ministration\" to the poor of the Christian community in Jerusalem ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.6.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b6ce8030760dea56f2b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name is Greek, but as Nicolaus is distinguished from the remaining six as a proselyte, Timon and the others were probably Jews by birth.",
+      "text": "Ac 6:5"
+    }
+  ],
+  "source_article_sha256": "46c139ac0b60078663feffb58d61179fe3434e8a41f1c16af22ba5baadfa5edd",
+  "source_key": "TIMON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

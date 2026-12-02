@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-a1af3eb6ef17bf8f6875",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CYAMON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1af3eb6ef17bf8f6875"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1af3eb6ef17bf8f6875-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CYAMON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1af3eb6ef17bf8f6875-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "si'-a-mon (Kuamon, Judith 7:3): Probably identical with "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOKNEAM",
+        "target": "#isbe-67bcb2f8c2c568f2f083",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1af3eb6ef17bf8f6875-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "JOKNEAM"
+    }
+  ],
+  "source_article_sha256": "2a398062874b458d0443dedc5a7f4d1e90ae36061639c7ae43e76b65b2f4ac8f",
+  "source_key": "CYAMON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

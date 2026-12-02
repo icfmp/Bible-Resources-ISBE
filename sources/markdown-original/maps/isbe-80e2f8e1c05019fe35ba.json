@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-80e2f8e1c05019fe35ba",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80e2f8e1c05019fe35ba"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80e2f8e1c05019fe35ba-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80e2f8e1c05019fe35ba-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ri'-us, a'-ri-us (Ares): The reading of the Vulgate (Jerome's Latin Bible, 390-405 A.D.) adopted in the Revised Version (British and American) for the former reading Areus and Areios of Josephus. A king of Sparta (309-265 BC) who wrote the letter to Onias, the high priest, given in 1 Macc 12:7,20-23. There were two Spartan kings named Arius, and three high priests named Onias. Chronology requires the letter mentioned to have been written by Arius I to Onias I, most probably in the interval between 309 and 300 BC. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LACEDAEMONIANS",
+        "target": "#isbe-b41d40985c036c67b3db",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-80e2f8e1c05019fe35ba-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LACEDAEMONIANS"
+    }
+  ],
+  "source_article_sha256": "049084a29e6a67c3e46f12eb02f95d104c215b6f368cfc7809ee5fedea376328",
+  "source_key": "ARIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

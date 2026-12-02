@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-79a82aaeb6e105414db4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AGADE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a82aaeb6e105414db4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a82aaeb6e105414db4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AGADE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a82aaeb6e105414db4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ag'-a-de: Ancient name for Akkad (or "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACCAD",
+        "target": "#isbe-91b0827f296c31bc8d0a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a82aaeb6e105414db4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see), one of the chief cities of Babylonia (",
+      "text": "ACCAD"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a82aaeb6e105414db4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and the capital city of Sargon, who lived and ruled in Babylonia circa 3500 BC. Together with Shunir it formed part of one of the royal titles: \"kings of Shunir (Sumer) and Accad.\"",
+      "text": "Ge 10:10"
+    }
+  ],
+  "source_article_sha256": "f1ee42aaceffe2cd4394991b50fba33c7334cd6b28c3b5d82316538bf04c4207",
+  "source_key": "AGADE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

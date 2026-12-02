@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-b5eb63609be837420b11",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JUDA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5eb63609be837420b11"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5eb63609be837420b11-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JUDA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5eb63609be837420b11-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "joo'-da: "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5eb63609be837420b11-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, see JUTTAH; ",
+      "text": "Lu 1:39"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5eb63609be837420b11-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", see JODA; 3:30, see ",
+      "text": "Lu 3:26"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDAS",
+        "target": "#isbe-557260dc06cd33bd7ffc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5eb63609be837420b11-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUDAS"
+    }
+  ],
+  "source_article_sha256": "b247874ad0d64c731c2082c808536ec0505ac2a848b6114732bbcc3df8c0a61e",
+  "source_key": "JUDA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

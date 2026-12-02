@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-48937d417032893c6d4f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DINAITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-48937d417032893c6d4f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-48937d417032893c6d4f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DINAITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-48937d417032893c6d4f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "di'-na-its (dinaye'): A people mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.4.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-48937d417032893c6d4f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", as settled in the city of Samaria by Osnappar (Assurbanipal). The identification is uncertain.",
+      "text": "Ezr 4:9"
+    }
+  ],
+  "source_article_sha256": "eb6c30c27760d848190e058d10d6b441c95c46e55171567e6cfc40745044d0ff",
+  "source_key": "DINAITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

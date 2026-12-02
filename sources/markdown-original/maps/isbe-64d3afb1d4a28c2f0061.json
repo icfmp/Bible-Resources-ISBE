@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-64d3afb1d4a28c2f0061",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BISHOPRICK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BISHOPRICK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bish'-up-rik (episkope; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.1.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, quoted from ",
+      "text": "Ac 1:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.109.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): the Revised Version (British and American) \"office,\" margin, \"overseership.\"",
+      "text": "Ps 109:8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BISHOP",
+        "target": "#isbe-cdec2e6b8ba4e0891817",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64d3afb1d4a28c2f0061-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BISHOP"
+    }
+  ],
+  "source_article_sha256": "590271cf2405c9e063a86d6e8a1489693e24de0cdb100a838834b715429c1064",
+  "source_key": "BISHOPRICK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

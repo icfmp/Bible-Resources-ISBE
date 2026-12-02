@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-7f9a14089274d0e0866f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SCHOOL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f9a14089274d0e0866f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f9a14089274d0e0866f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SCHOOL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f9a14089274d0e0866f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "skool (schole)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f9a14089274d0e0866f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TYRANNUS",
+        "target": "#isbe-d0a938cec7db951b4b00",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7f9a14089274d0e0866f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TYRANNUS"
+    }
+  ],
+  "source_article_sha256": "f772b78f28daf8c9fa6794b5b4b09c08a70349e21b5d1f4dba4eda6dfaa63a5b",
+  "source_key": "SCHOOL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

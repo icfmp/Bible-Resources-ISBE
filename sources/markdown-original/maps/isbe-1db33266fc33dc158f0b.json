@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1db33266fc33dc158f0b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOLLIFY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db33266fc33dc158f0b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db33266fc33dc158f0b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOLLIFY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db33266fc33dc158f0b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mol'-i-fi (from rakhakh, \"to be soft\"): \"To make soft,\" used in modern English only figuratively, as \"His anger was mollified.\" English Versions of the Bible, however, uses the word literally in its two occurrences: "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.1.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db33266fc33dc158f0b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"wounds, and bruises .... neither bound up, neither mollified with oil\"; The Wisdom of Solomon 16:12, \"mollifying plaister.\" Neither occurrence of the word is changed by the Revised Version (British and American).",
+      "text": "Isa 1:6"
+    }
+  ],
+  "source_article_sha256": "e4acffda97444f9cc6fd01e921c87bf3b4788132ba0ced6bc202f4ba299a497e",
+  "source_key": "MOLLIFY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

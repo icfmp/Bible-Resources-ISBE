@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-44d72913066e5a62295f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHELANITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-44d72913066e5a62295f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-44d72913066e5a62295f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHELANITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-44d72913066e5a62295f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "she'-lan-its, she-la'-nits."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-44d72913066e5a62295f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHELAH",
+        "target": "#isbe-dc9e3209e5362a81829c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-44d72913066e5a62295f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHELAH"
+    }
+  ],
+  "source_article_sha256": "45eedbb9fd2e4275a614a3fc6f9fa2cd48ea5a5ab238efd6006c9716ddda40e1",
+  "source_key": "SHELANITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

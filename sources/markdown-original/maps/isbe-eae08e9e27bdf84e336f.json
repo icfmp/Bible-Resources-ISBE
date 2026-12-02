@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-eae08e9e27bdf84e336f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TILON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eae08e9e27bdf84e336f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eae08e9e27bdf84e336f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TILON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eae08e9e27bdf84e336f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ti'-lon (tilon; Kethibh, Qere; Codex Vaticanus Inon; Codex Alexandrinus Thilan; Lucian Tholeim: A son of Shimon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-eae08e9e27bdf84e336f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 4:20"
+    }
+  ],
+  "source_article_sha256": "2f022a17dc58b517f486a74533a4fbb107e8c27835a599d10011e3a42065edf6",
+  "source_key": "TILON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

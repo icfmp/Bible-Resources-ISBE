@@ -1,0 +1,142 @@
+{
+  "article_id": "isbe-53daa4f4c9bcd15b5a4d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SCENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SCENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sent:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Hos.14.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"The scent (margin \"his memorial\") thereof shall be as the wine of Lebanon.\" \"Scent\" is used for zekher (so Massoretic Text, but the pointing is uncertain), properly \"memorial,\" whence the Revised Version margin. The English translation comes through the Septuagint which took z-k-r as \"offering of sweet savor,\" and so \"sweet savor.\" For the \"wine of Lebanon\" see ",
+      "text": "Ho 14:7"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WINE",
+        "target": "#isbe-62e40ad496f152600255",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". If this translation is not right, the alternative is \"memorial\" in the sense of \"renown.\"",
+      "text": "WINE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.14.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Job 14:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.48.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for reach, \"odor.\" \"Scent\" of the water in ",
+      "text": "Jer 48:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.14.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is poetic for \"contact with.\"",
+      "text": "Job 14:9"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000011"
+      },
+      "ordinal": 10,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(3) The Wisdom of Solomon 11:18 the King James Version has \"filthy scents of scattered smoke,\" where \"scent\" is used in the obsolete sense of \"disagreeable odor.\" The translation is, however, very loose, and \"scents\" is a gloss; the Revised Version (British and American) \"noisome smoke.\""
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-53daa4f4c9bcd15b5a4d-n000012"
+      },
+      "ordinal": 11,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Burton Scott Easton"
+    }
+  ],
+  "source_article_sha256": "81b6e93289223bd825845c182df96015d3d972ac006c7655fd54ec9e3cef3c1b",
+  "source_key": "SCENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

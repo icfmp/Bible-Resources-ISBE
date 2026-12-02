@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e08f9619f848e45ebe4d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EXCHANGE; EXCHANGER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e08f9619f848e45ebe4d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e08f9619f848e45ebe4d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EXCHANGE; EXCHANGER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e08f9619f848e45ebe4d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "eks-chanj', eks-chan'-jer."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e08f9619f848e45ebe4d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BANK, BANKING",
+        "target": "#isbe-35dc096dce8c0f078b9f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e08f9619f848e45ebe4d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BANK, BANKING"
+    }
+  ],
+  "source_article_sha256": "67f02aa5ecfcdc543fe201be12bf2b7211affbcf80064f451fc34b69917146c9",
+  "source_key": "EXCHANGE; EXCHANGER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

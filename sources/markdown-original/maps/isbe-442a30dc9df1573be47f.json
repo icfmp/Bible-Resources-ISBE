@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-442a30dc9df1573be47f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MIGDAL-EDER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-442a30dc9df1573be47f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-442a30dc9df1573be47f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MIGDAL-EDER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-442a30dc9df1573be47f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mig-dal-e-der."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-442a30dc9df1573be47f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EDER",
+        "target": "#isbe-6ead8f75fb6d276ccbe6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-442a30dc9df1573be47f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "EDER"
+    }
+  ],
+  "source_article_sha256": "69473cd6121562badc332a07bfb4e48f1771c6b4b9a5fbe4dfa0b4b50fda8b62",
+  "source_key": "MIGDAL-EDER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

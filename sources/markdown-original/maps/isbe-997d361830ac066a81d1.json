@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-997d361830ac066a81d1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAZELELPONI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-997d361830ac066a81d1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-997d361830ac066a81d1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAZELELPONI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-997d361830ac066a81d1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "haz-el-el-po'-ni."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-997d361830ac066a81d1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAZZELELPONI",
+        "target": "#isbe-e09b050c343cc5e61433",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-997d361830ac066a81d1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HAZZELELPONI"
+    }
+  ],
+  "source_article_sha256": "30347e2a0cca66ef4266a99333f1bf838eb715da8be721f31b20105e0abd869e",
+  "source_key": "HAZELELPONI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

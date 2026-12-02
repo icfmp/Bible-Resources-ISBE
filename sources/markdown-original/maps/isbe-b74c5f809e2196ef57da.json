@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-b74c5f809e2196ef57da",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CALKER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b74c5f809e2196ef57da"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b74c5f809e2196ef57da-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CALKER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b74c5f809e2196ef57da-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kok'-er."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b74c5f809e2196ef57da-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHIPS AND BOATS",
+        "target": "#isbe-a0e9ee48e71703a735c6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b74c5f809e2196ef57da-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHIPS AND BOATS"
+    }
+  ],
+  "source_article_sha256": "b5c1d80d984cc04d490c5f16f323161af86e1bec73b336e719639a51f77b32a1",
+  "source_key": "CALKER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

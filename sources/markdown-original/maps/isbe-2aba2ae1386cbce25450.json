@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-2aba2ae1386cbce25450",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DESTRUCTION, CITY OF HELIOPOLIS OR CITY OF THE SUN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2aba2ae1386cbce25450"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2aba2ae1386cbce25450-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DESTRUCTION, CITY OF HELIOPOLIS OR CITY OF THE SUN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2aba2ae1386cbce25450-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.19.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2aba2ae1386cbce25450-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "Isa 19:18"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTRONOMY",
+        "target": "#isbe-35ac1588087957ad18a9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2aba2ae1386cbce25450-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", sec. I, 2; IR-HA-HERES; ON.",
+      "text": "ASTRONOMY"
+    }
+  ],
+  "source_article_sha256": "07b13459b3470f37fe51e8b51a44416a4f7f08dca9af580628f69a6f232ff7e6",
+  "source_key": "DESTRUCTION, CITY OF HELIOPOLIS OR CITY OF THE SUN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

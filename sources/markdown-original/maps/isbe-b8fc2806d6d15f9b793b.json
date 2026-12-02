@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-b8fc2806d6d15f9b793b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHIPHTAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b8fc2806d6d15f9b793b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b8fc2806d6d15f9b793b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHIPHTAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b8fc2806d6d15f9b793b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "shif'-tan (shiphTan; Codex Vaticanus Sabatha; Codex Alexandrinus Sabathan, F, Saphatan, Lucian, ((S)ephatha): An Ephraimite prince ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.34.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b8fc2806d6d15f9b793b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 34:24"
+    }
+  ],
+  "source_article_sha256": "795b9efebd6ce9d8bd0a704fe76dad5293d4e3393b77166ab096507cf99a8799",
+  "source_key": "SHIPHTAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

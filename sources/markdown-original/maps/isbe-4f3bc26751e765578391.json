@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-4f3bc26751e765578391",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANER (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3bc26751e765578391"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3bc26751e765578391-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANER (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3bc26751e765578391-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-ner (`aner, meaning doubtful): A Levitical town in Manasseh, West of the Jordan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.70",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3bc26751e765578391-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Gesenius and others identified it with Taanach of ",
+      "text": "1Ch 6:70"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.21.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4f3bc26751e765578391-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". There is, however, no agreement as to its location.",
+      "text": "Jos 21:25"
+    }
+  ],
+  "source_article_sha256": "ada86db2e9a5458d7267035f6d5d694760307aaf0777f54cf03bc8a314c08985",
+  "source_key": "ANER (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

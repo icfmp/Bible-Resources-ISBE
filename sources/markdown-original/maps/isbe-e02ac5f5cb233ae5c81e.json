@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-e02ac5f5cb233ae5c81e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIMEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e02ac5f5cb233ae5c81e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e02ac5f5cb233ae5c81e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIMEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e02ac5f5cb233ae5c81e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ge'-mel, gim'-el (\"g\"): The 3rd letter of the Hebrew alphabet, and used as such to designate the 3rd part of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.119.1-Ps.119.176",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e02ac5f5cb233ae5c81e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; transliterated in this Encyclopedia with the dagesh as \"g\", and without the dagesh as \"gh\" (aspirated \"g\"). It came also to be used for the number three (3), and with the dieresis for 3,000. For name, etc., see ",
+      "text": "Ps 119"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHABET",
+        "target": "#isbe-6f4a155cce32a191369f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e02ac5f5cb233ae5c81e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALPHABET"
+    }
+  ],
+  "source_article_sha256": "c7c2cbaccde94bd423e2d0f992ac371b991940282e3a741827f29bcaf24490ad",
+  "source_key": "GIMEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

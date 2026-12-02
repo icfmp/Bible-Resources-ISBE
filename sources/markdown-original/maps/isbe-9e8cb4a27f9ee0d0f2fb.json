@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-9e8cb4a27f9ee0d0f2fb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DALETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e8cb4a27f9ee0d0f2fb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e8cb4a27f9ee0d0f2fb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DALETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e8cb4a27f9ee0d0f2fb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "da'-leth (...): The 4th letter of the Hebrew alphabet, and as such used in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.119.1-Ps.119.176",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e8cb4a27f9ee0d0f2fb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " to designate the 4th section; transliterated in this Encyclopedia with the dagesh as d, and, without, as dh ( = th in \"the\"). It came also to be used for the number four (4), and with the dieresis for 4,000. With the apostrophe it is sometimes used as abbreviation for the tetragrammaton. For name, etc., see ",
+      "text": "Ps 119"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHABET",
+        "target": "#isbe-6f4a155cce32a191369f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e8cb4a27f9ee0d0f2fb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALPHABET"
+    }
+  ],
+  "source_article_sha256": "42bf96617ed24123ff11890888612720f70d141e9980f44fc6a888eaf87ffcf1",
+  "source_key": "DALETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

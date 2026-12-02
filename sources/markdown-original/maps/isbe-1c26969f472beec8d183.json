@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-1c26969f472beec8d183",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ADITHAIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c26969f472beec8d183"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c26969f472beec8d183-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ADITHAIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c26969f472beec8d183-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ad-i-tha'-im (`adhithayim \"double ornament, passage, or prey\"): A city in \"the lowland\" (Shephelah, not as the King James Version \"valley\") of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c26969f472beec8d183-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Site unknown, but possibly same as ",
+      "text": "Jos 15:36"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADIDA",
+        "target": "#isbe-5e08ab0d0a6504195168",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c26969f472beec8d183-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ADIDA"
+    }
+  ],
+  "source_article_sha256": "6dcb011112526059fe34c420a106364e8f207ca679fd32c207b23b3cf65502d0",
+  "source_key": "ADITHAIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

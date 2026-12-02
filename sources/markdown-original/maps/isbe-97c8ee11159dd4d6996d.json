@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-97c8ee11159dd4d6996d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAGGADA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97c8ee11159dd4d6996d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97c8ee11159dd4d6996d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAGGADA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97c8ee11159dd4d6996d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ha-ga'-da"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97c8ee11159dd4d6996d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TALMUD",
+        "target": "#isbe-979fc22184a2a463dc04",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97c8ee11159dd4d6996d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TALMUD"
+    }
+  ],
+  "source_article_sha256": "ee491361bf79f81c1e0e4a834065e5c6f084e8c21eeff4f13238f79b1e888dcb",
+  "source_key": "HAGGADA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-52465d569d82dbd7e3db",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52465d569d82dbd7e3db"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52465d569d82dbd7e3db-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52465d569d82dbd7e3db-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(A, Ban; B, Bainan; 1 Esdras 5:37 = Tobiah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.60",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52465d569d82dbd7e3db-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:60"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.62",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52465d569d82dbd7e3db-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); some manuscripts of the Septuagint read Boua): The descendants of Ban were not able to trace their ancestry to show \"how they were of Israel.\"",
+      "text": "Ne 7:62"
+    }
+  ],
+  "source_article_sha256": "5bafb3aa02449215db8551a526afd746ca77363b6734d0f226d7b9dcdf7b099c",
+  "source_key": "BAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

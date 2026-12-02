@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-ec50a6915029d6f5d98d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEKA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec50a6915029d6f5d98d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec50a6915029d6f5d98d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEKA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec50a6915029d6f5d98d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be'-ka (beqa`, \"half\"): Half a shekel, the amount contributed by each male of the Israelites for the use of the Sanctuary ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.38.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec50a6915029d6f5d98d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Its value varied according to the standard used, but on the ordinary, or Phoenician, standard it would represent about 122 grams.",
+      "text": "Ex 38:26"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec50a6915029d6f5d98d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WEIGHTS AND MEASURES",
+        "target": "#isbe-074179b44d8aa9747381",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ec50a6915029d6f5d98d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WEIGHTS AND MEASURES"
+    }
+  ],
+  "source_article_sha256": "f3847ad2f68871133f8940f0affd086a052d207029f7cfc75e4571a3a3a70d30",
+  "source_key": "BEKA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

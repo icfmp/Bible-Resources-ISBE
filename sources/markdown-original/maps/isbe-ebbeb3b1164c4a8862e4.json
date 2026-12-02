@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ebbeb3b1164c4a8862e4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HADAREZER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ebbeb3b1164c4a8862e4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ebbeb3b1164c4a8862e4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HADAREZER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ebbeb3b1164c4a8862e4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "had-ar-e'-zer."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ebbeb3b1164c4a8862e4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HADADEZER",
+        "target": "#isbe-70606a7256acec7ae1d1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ebbeb3b1164c4a8862e4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HADADEZER"
+    }
+  ],
+  "source_article_sha256": "50ec953a13864687e9e0eb3f9b8633849b88cc1247fc791b433415fbc659b054",
+  "source_key": "HADAREZER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

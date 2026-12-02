@@ -1,0 +1,14 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-d2edc157acfb6e65bc8f", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "913b8c8a4b7a56dc57cbe27b83c09482ff1b60f0d560d53bef5f1976ee9e97fc", "source_key": "EZRI", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# EZRI
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+ez'-ri (`ezri, "my help"; Ezrai, or Ezdri):
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+"Ezri, the son of Chelub," appointed by David to be superintendent of agriculture (⟦ISBE:KEEP:4:1Ch 27:26⟧⟦ISBE:FIX:4:tail⟧
+<!-- ISBE-END:3 -->
+

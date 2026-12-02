@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-4b4feba70f84e3b199a3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ACIPHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b4feba70f84e3b199a3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b4feba70f84e3b199a3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ACIPHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b4feba70f84e3b199a3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "as'-i-fa. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ACHIPHA",
+        "target": "#isbe-db37ff646343a04004c4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b4feba70f84e3b199a3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ACHIPHA"
+    }
+  ],
+  "source_article_sha256": "0982e8be97888dcbeddf663dbd4cf3f59941424bf7d540a1c7b3b684942aa827",
+  "source_key": "ACIPHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

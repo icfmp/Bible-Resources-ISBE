@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-5a6d875c80fe37a4123c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GARIZIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a6d875c80fe37a4123c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a6d875c80fe37a4123c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GARIZIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a6d875c80fe37a4123c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gar'-i-zim."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a6d875c80fe37a4123c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GERIZIM",
+        "target": "#isbe-00e9aade75b7d5e27e93",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a6d875c80fe37a4123c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GERIZIM"
+    }
+  ],
+  "source_article_sha256": "e81d74d103baaecd6c52610d70b0800d0a8b18b4800205df32b7f705b024fa55",
+  "source_key": "GARIZIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

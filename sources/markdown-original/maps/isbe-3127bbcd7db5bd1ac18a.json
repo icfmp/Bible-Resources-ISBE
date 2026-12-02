@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3127bbcd7db5bd1ac18a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FIRE, UNQUENCHABLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3127bbcd7db5bd1ac18a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3127bbcd7db5bd1ac18a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FIRE, UNQUENCHABLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3127bbcd7db5bd1ac18a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:UNQUENCHABLE FIRE",
+        "target": "#isbe-deb300e471977852bdd3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3127bbcd7db5bd1ac18a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "UNQUENCHABLE FIRE"
+    }
+  ],
+  "source_article_sha256": "25b8215ebdca6f394d721cb8ea5a3dcd606d9b72d19f4f1fbfaec2e92b95c431",
+  "source_key": "FIRE, UNQUENCHABLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-9e98206bbf17b7d92d6b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UNLEAVENED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UNLEAVENED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "un-lev'-'-nd."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LEAVEN",
+        "target": "#isbe-ac5a948be2e337295c02",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LEAVEN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PASSOVER",
+        "target": "#isbe-309725234ed3f53f8643",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "PASSOVER"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SACRIFICE",
+        "target": "#isbe-fbdca113614fa1eea5a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9e98206bbf17b7d92d6b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SACRIFICE"
+    }
+  ],
+  "source_article_sha256": "13aaca689e36c3520ebed4e472c5d9cd65150b8fa53e6fcc1fdf26a7d16c554f",
+  "source_key": "UNLEAVENED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

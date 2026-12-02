@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-293fd1c95f5c2b92567c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GOAH; GOATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-293fd1c95f5c2b92567c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-293fd1c95f5c2b92567c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GOAH; GOATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-293fd1c95f5c2b92567c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "go'-a, go'-ath (go`ah; the King James Version; Septuagint reads ex eklekton lithon): A place named in describing the boundaries of Jerusalem as restored in the \"days to come\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.31.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-293fd1c95f5c2b92567c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). If Gareb is the Northeast hill, then probably Goah is to be identified with the Northwest hill, which is called by Josephus \"the camp of the Assyrians\" (BJ, V, vii, 3; xii, 2).",
+      "text": "Jer 31:39"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-293fd1c95f5c2b92567c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-293fd1c95f5c2b92567c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JERUSALEM"
+    }
+  ],
+  "source_article_sha256": "571a78742c381c447a07236facf31e433e425f271cf725949d64387544ae5452",
+  "source_key": "GOAH; GOATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

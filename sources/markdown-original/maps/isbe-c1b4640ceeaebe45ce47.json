@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c1b4640ceeaebe45ce47",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PEKOD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1b4640ceeaebe45ce47"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1b4640ceeaebe45ce47-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PEKOD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1b4640ceeaebe45ce47-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pe'-kod (peqodh): A name applied in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.50.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1b4640ceeaebe45ce47-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "Jer 50:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.23.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c1b4640ceeaebe45ce47-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " to the Chaldeans. Various English Versions of the Bible (margins) in the former passage gives the meaning as \"visitation.\"",
+      "text": "Eze 23:23"
+    }
+  ],
+  "source_article_sha256": "2d0dfa151c94af672ebc30979b8404ae711ba347a9a7f52b3521e5cb4f21b12c",
+  "source_key": "PEKOD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

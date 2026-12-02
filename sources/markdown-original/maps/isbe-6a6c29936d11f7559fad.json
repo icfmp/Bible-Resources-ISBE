@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-6a6c29936d11f7559fad",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HARHUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a6c29936d11f7559fad"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a6c29936d11f7559fad-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HARHUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a6c29936d11f7559fad-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "har'-hur (charchur, \"free-born\" or \"fever\"; \"Hasour): One of the Nethinim whose descendants came from Babylon with Zerubbabel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a6c29936d11f7559fad-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:51"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.53",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6a6c29936d11f7559fad-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ";  /APC 1Esdras 5:31).",
+      "text": "Ne 7:53"
+    }
+  ],
+  "source_article_sha256": "0c2910dabc6cc32e11afe481749a94b53257d46fa86aaffc4e07af149d6b7049",
+  "source_key": "HARHUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

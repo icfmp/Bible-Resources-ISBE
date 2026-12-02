@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-6ed3eeaa8b893ca7b49c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CANTICLES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ed3eeaa8b893ca7b49c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ed3eeaa8b893ca7b49c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CANTICLES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ed3eeaa8b893ca7b49c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kan'-ti-k'-lz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ed3eeaa8b893ca7b49c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SONG OF SONGS",
+        "target": "#isbe-0737f7d85a930b4fb514",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6ed3eeaa8b893ca7b49c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SONG OF SONGS"
+    }
+  ],
+  "source_article_sha256": "f8627439391c1dd0ae2b05cdc222c54db0598bb8c3e4691fcd0fc797c8e404b0",
+  "source_key": "CANTICLES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

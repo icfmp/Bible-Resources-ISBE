@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-43f5052e2c27a5548ba0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COOKING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43f5052e2c27a5548ba0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43f5052e2c27a5548ba0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COOKING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43f5052e2c27a5548ba0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kook'-ing."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43f5052e2c27a5548ba0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FOOD",
+        "target": "#isbe-c296849c776bc901618f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-43f5052e2c27a5548ba0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FOOD"
+    }
+  ],
+  "source_article_sha256": "e9c629fb36c5fa746e480dfa65464cd0c1eb9a90aa0fe532f54a11f112b1815d",
+  "source_key": "COOKING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

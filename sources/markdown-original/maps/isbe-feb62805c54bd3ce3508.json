@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-feb62805c54bd3ce3508",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETHEL, MOUNT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-feb62805c54bd3ce3508"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-feb62805c54bd3ce3508-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETHEL, MOUNT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-feb62805c54bd3ce3508-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(har beth-'el; Baithel louza ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.13.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-feb62805c54bd3ce3508-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) \"the mount of Bethel\"; ",
+      "text": "1Sa 13:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.16.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-feb62805c54bd3ce3508-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")): The hill which stretches from the North of the town to Tell `Acur. The road to Shechem lies along the ridge. An army in possession of these heights easily commanded the route from north to south.",
+      "text": "Jos 16:1"
+    }
+  ],
+  "source_article_sha256": "752c56a7168da83f460408056a0c97927f1fce55d17a16b5c47ccc5f0cdac0dd",
+  "source_key": "BETHEL, MOUNT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

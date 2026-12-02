@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-a4527e5364303a48c6ca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HOMAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4527e5364303a48c6ca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4527e5364303a48c6ca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HOMAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4527e5364303a48c6ca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ho'-mam (chomam, \"destruction\"): A Horite descendant of Esau ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4527e5364303a48c6ca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name appears in ",
+      "text": "1Ch 1:39"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a4527e5364303a48c6ca-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " as \"Heman.\"",
+      "text": "Ge 36:22"
+    }
+  ],
+  "source_article_sha256": "6daccc1cf9f90e504a414d8e1a1d23a22506969e75f26771ab44b4ad789683df",
+  "source_key": "HOMAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

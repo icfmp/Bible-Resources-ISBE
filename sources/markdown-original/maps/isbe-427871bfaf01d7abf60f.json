@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-427871bfaf01d7abf60f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "STEALING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-427871bfaf01d7abf60f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-427871bfaf01d7abf60f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "STEALING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-427871bfaf01d7abf60f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ste'-ling."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-427871bfaf01d7abf60f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRIMES",
+        "target": "#isbe-d1f2dafbed81f130940e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-427871bfaf01d7abf60f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CRIMES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PUNISHMENTS",
+        "target": "#isbe-e43219a96b52c29bd9b2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-427871bfaf01d7abf60f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PUNISHMENTS"
+    }
+  ],
+  "source_article_sha256": "f94ef4a65bda279261f62324c2862c0e9d2e70f093b3585e1bfb1242c4eee145",
+  "source_key": "STEALING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-df4a1188f0df8d80610a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JUDAS, NOT ISCARIOT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JUDAS, NOT ISCARIOT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(Ioudas ouch ho Iskariotes): One of the Twelve Apostles ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.14.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Joh 14:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDAS OF JAMES",
+        "target": "#isbe-9a016973431f54021ddf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JUDAS OF JAMES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LEBBAEUS",
+        "target": "#isbe-daef309c9650890fa73f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LEBBAEUS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:THADDAEUS",
+        "target": "#isbe-0b44ce2151f10d5f4d32",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df4a1188f0df8d80610a-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "THADDAEUS"
+    }
+  ],
+  "source_article_sha256": "36ee82dc1d529e30b132390a6fb6fccb490c2e953b8caba33ed1d8b070b1048b",
+  "source_key": "JUDAS, NOT ISCARIOT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

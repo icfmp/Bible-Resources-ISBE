@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-5268a9770eb84546da01",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RAMOTH (3)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5268a9770eb84546da01"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5268a9770eb84546da01-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RAMOTH (3)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5268a9770eb84546da01-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.28.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5268a9770eb84546da01-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " King James Version margin).",
+      "text": "Job 28:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5268a9770eb84546da01-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See STONES, PRECIOUS."
+    }
+  ],
+  "source_article_sha256": "5ee85372a4d9db3ee69cca79d26e7066802dcf7d811360da45aa48b9e377d796",
+  "source_key": "RAMOTH (3)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

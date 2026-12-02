@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-7ff4298ddf3f63f9f26e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LOW COUNTRY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ff4298ddf3f63f9f26e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ff4298ddf3f63f9f26e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LOW COUNTRY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ff4298ddf3f63f9f26e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEPHELAH",
+        "target": "#isbe-6bf7f0af95027c84d5c3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ff4298ddf3f63f9f26e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHEPHELAH"
+    }
+  ],
+  "source_article_sha256": "88127a93378a90344f51e940871ef29e58138788e6370226b381a4fb40903652",
+  "source_key": "LOW COUNTRY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-c12ab7d6477abc6cf1c3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOPHAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c12ab7d6477abc6cf1c3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c12ab7d6477abc6cf1c3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOPHAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c12ab7d6477abc6cf1c3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "no'-fa (nophach; the Septuagint does not transliterate): A city mentioned only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.21.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c12ab7d6477abc6cf1c3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (see NOBAH). Septuagint reads: kai hai gunaikes eti prosexekausan pur epi Moab, \"and the women besides (yet) kindled a fire at (against) Moab.\" The text has evidently suffered corruption.",
+      "text": "Nu 21:30"
+    }
+  ],
+  "source_article_sha256": "2fb279ea07fd05b2b41b55f76f7db83b4683f5c195d482c965083dde8fdedaf0",
+  "source_key": "NOPHAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

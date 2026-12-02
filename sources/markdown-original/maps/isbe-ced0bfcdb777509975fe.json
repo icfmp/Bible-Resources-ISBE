@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-ced0bfcdb777509975fe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HASHEM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ced0bfcdb777509975fe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ced0bfcdb777509975fe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HASHEM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ced0bfcdb777509975fe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ha'-shem (hashem): The \"sons of Hashem\" are mentioned ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ced0bfcdb777509975fe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") among David's mighty men. The parallel passage (",
+      "text": "1Ch 11:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ced0bfcdb777509975fe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") has \"sons of Jashen.\"",
+      "text": "2Sa 23:32"
+    }
+  ],
+  "source_article_sha256": "1f9accf71b86f7c409d24822c0aac85661f19929e2aacad5b5f6a9cb9006bee0",
+  "source_key": "HASHEM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

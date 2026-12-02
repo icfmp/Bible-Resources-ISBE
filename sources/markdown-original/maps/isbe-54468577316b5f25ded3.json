@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-54468577316b5f25ded3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BASHAN-HAVVOTH-JAIR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54468577316b5f25ded3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54468577316b5f25ded3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BASHAN-HAVVOTH-JAIR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54468577316b5f25ded3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ba'-shan-hav'-oth-ja'-ir (bashan chawwoth ya'ir)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54468577316b5f25ded3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAVVOTH-JAIR",
+        "target": "#isbe-29be813c891fd945a7c1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54468577316b5f25ded3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HAVVOTH-JAIR"
+    }
+  ],
+  "source_article_sha256": "4fcd4a6c7c9acec8b742c1e49fcb20c51a0d8670492753ea8d6a869cd8107ca2",
+  "source_key": "BASHAN-HAVVOTH-JAIR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

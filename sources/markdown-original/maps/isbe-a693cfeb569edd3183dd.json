@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-a693cfeb569edd3183dd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FORAY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a693cfeb569edd3183dd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a693cfeb569edd3183dd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FORAY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a693cfeb569edd3183dd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "for'-a ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.3.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a693cfeb569edd3183dd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Sa 3:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a693cfeb569edd3183dd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WAR",
+        "target": "#isbe-62645caf16510fd010fe",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a693cfeb569edd3183dd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WAR"
+    }
+  ],
+  "source_article_sha256": "312168ad044bb6d53c763905b82f0248d7913a0040700db94c96a04c1eb674ce",
+  "source_key": "FORAY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

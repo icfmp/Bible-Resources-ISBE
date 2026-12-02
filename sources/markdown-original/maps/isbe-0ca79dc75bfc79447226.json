@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-0ca79dc75bfc79447226",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZEBUDAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ca79dc75bfc79447226"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ca79dc75bfc79447226-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZEBUDAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ca79dc75bfc79447226-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ze-bu'-da."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ca79dc75bfc79447226-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZEBIDAH",
+        "target": "#isbe-974293b2f1af7d985888",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0ca79dc75bfc79447226-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZEBIDAH"
+    }
+  ],
+  "source_article_sha256": "2a9fb20e15f5a318a51f97d255c9d7dbbcf76b9daa3880aab3bc6d4446fbf55e",
+  "source_key": "ZEBUDAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

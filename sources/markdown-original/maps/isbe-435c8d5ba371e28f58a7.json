@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-435c8d5ba371e28f58a7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LEEKS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-435c8d5ba371e28f58a7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-435c8d5ba371e28f58a7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LEEKS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-435c8d5ba371e28f58a7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "leks (chatsir; ta prasa): This word, elsewhere translated \"grass,\" is in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.11.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-435c8d5ba371e28f58a7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " rendered \"leeks\" in all the ancient VSS, on account of its association with garlic and onions; such a use of the word occurs in the Talmud The leek (Allium porrum) is much grown today in Palestine, while in ancient Egypt this vegetable was renowned.",
+      "text": "Nu 11:5"
+    }
+  ],
+  "source_article_sha256": "08da08282a4240d6b87e8bff28eb284074a481d94eba628b8a3f3bae68e81056",
+  "source_key": "LEEKS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

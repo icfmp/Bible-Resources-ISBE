@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-ce7c614db4727dbada05",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PETHUEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce7c614db4727dbada05"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce7c614db4727dbada05-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PETHUEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce7c614db4727dbada05-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pe-thu'-el (pethu'el, \"God's opening\"): Father of Joe the prophet ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Joel.1.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce7c614db4727dbada05-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Joe 1:1"
+    }
+  ],
+  "source_article_sha256": "ac00243470edba4caed8b78f53420b7d3006948f196b46cdc2548e49cc310047",
+  "source_key": "PETHUEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

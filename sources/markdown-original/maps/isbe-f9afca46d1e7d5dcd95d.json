@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f9afca46d1e7d5dcd95d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SODERING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9afca46d1e7d5dcd95d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9afca46d1e7d5dcd95d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SODERING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9afca46d1e7d5dcd95d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sod'-er-ing (debheq): the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.41.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9afca46d1e7d5dcd95d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) \"soldering,\" of smith work.",
+      "text": "Isa 41:7"
+    }
+  ],
+  "source_article_sha256": "142258fa3eabdb7d0cec95605e1201f1af9e00754592a456d147e43b7a755836",
+  "source_key": "SODERING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

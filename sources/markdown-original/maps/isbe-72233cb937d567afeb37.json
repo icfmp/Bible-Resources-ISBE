@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-72233cb937d567afeb37",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEZIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72233cb937d567afeb37"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72233cb937d567afeb37-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEZIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72233cb937d567afeb37-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "je-zi'-a."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72233cb937d567afeb37-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:IZZIAH",
+        "target": "#isbe-a993122b1d32eec4e1de",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72233cb937d567afeb37-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "IZZIAH"
+    }
+  ],
+  "source_article_sha256": "83573cd8c67a1dfb069f3f0b46c53657393770843dff49058147bbf6be038841",
+  "source_key": "JEZIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

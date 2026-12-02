@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-f7bf9e7457007caa463b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TERAPHIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TERAPHIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ter'-a-fim."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTROLOGY",
+        "target": "#isbe-cb90e8487204688dd11f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ASTROLOGY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIVINATION",
+        "target": "#isbe-79777c12a8f3ad3639c5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DIVINATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:IMAGES",
+        "target": "#isbe-fd8cc9c5db7978c59e7c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f7bf9e7457007caa463b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "IMAGES"
+    }
+  ],
+  "source_article_sha256": "ec21505b4e41f402d3037cbbbf0805e66d949a7e07b8e3e745678afaf8686e35",
+  "source_key": "TERAPHIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

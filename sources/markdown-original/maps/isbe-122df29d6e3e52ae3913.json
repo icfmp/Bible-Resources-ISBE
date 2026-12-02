@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-122df29d6e3e52ae3913",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHERAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-122df29d6e3e52ae3913"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-122df29d6e3e52ae3913-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHERAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-122df29d6e3e52ae3913-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ke'-ran (keran): A Horite clan-name, occurring in the genealogy of Seir, the Horite ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-122df29d6e3e52ae3913-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), and in the parallel list in ",
+      "text": "Ge 36:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.41",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-122df29d6e3e52ae3913-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Dillmann derives it from kar, \"a lamb.\"",
+      "text": "1Ch 1:41"
+    }
+  ],
+  "source_article_sha256": "7b002d5612e654474457b1f185ed00d6ec7ad08583af70de461c5091200620bc",
+  "source_key": "CHERAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

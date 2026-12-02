@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-f08c93c10a0636727f0a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SWEET CANE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f08c93c10a0636727f0a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f08c93c10a0636727f0a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SWEET CANE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f08c93c10a0636727f0a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "swet kan."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f08c93c10a0636727f0a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REED",
+        "target": "#isbe-50c462086f9a9857fddf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f08c93c10a0636727f0a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "REED"
+    }
+  ],
+  "source_article_sha256": "1dd665876751a23fec2ffe72307613ce54a2f8ffca3795f0149161fb0f7da866",
+  "source_key": "SWEET CANE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

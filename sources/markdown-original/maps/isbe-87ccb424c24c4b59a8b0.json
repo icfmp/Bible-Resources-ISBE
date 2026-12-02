@@ -1,0 +1,111 @@
+{
+  "article_id": "isbe-87ccb424c24c4b59a8b0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BABBLER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BABBLER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bab'-ler ba`al ha-lashon; the King James Version of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.10.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " literally, \"master of the tongue\"; the Revised Version (British and American) ",
+      "text": "Ec 10:11"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHARMER",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": "; lapistes, the King James Version of Ecclesiasticus 20:7; the Revised Version (British and American) ",
+      "text": "CHARMER"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRAG",
+        "target": "#isbe-8b2a6536307a20071c50",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; spermologos; the King James Version and the Revised Version (British and American) of ",
+      "text": "BRAG"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.17.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ": The latter Greek word is used of birds, such as the crow, that live by picking up small seeds (sperma, \"20 seed,\" legein, \"to gather\"), and of men, for \"hangers on\" and \"parasites\" who obtained their living by picking up odds and ends off merchants' carts in harbors and markets. It carries the \"suggestion of picking up refuse and scraps, and in the literature of plagiarism without the capacity to use correctly\" (Ramsay). The Athenian philosophers in calling Paul a spermologos, or \"ignorant plagiarist,\" meant that he retailed odds and ends of knowledge which he had picked up from others, without possessing himself any system of thought or skill of language--without culture. In fact it was a fairly correct description of the Athenian philosophers themselves in Paul's day.",
+      "text": "Ac 17:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Ramsay, Paul the Traveler and Roman Citizen, 141 ff."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87ccb424c24c4b59a8b0-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "T. Rees"
+    }
+  ],
+  "source_article_sha256": "407d29355773794cea9737f6021dc1c87263ab7c83bba65e0adb5392eddc80e8",
+  "source_key": "BABBLER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

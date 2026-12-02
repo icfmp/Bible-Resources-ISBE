@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-2bbd7bb4f6ffef8e260d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BACCHURUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bbd7bb4f6ffef8e260d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bbd7bb4f6ffef8e260d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BACCHURUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bbd7bb4f6ffef8e260d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ba-ka'-rus: Bakchouros: One of the \"holy singers\" who put away his \"strange wife\" (1 Esdras 9:24). Omitted in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.1-Ezra.10.44",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2bbd7bb4f6ffef8e260d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 10"
+    }
+  ],
+  "source_article_sha256": "54cea8a94c38f23c3245aef6387c54c466907e4697877a28160a71f35e3ed8a4",
+  "source_key": "BACCHURUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

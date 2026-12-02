@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-b7ca819545dbb78e43f6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISH-TOB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISH-TOB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ish'-tob ('ish Tobh, the American Standard Revised Version \"the men of Tob\"): A place in Palestine, probably a small kingdom, large enough, however, to supply at least 12,000 men of valor to the children of Ammorn in their struggle against Joab, David's general ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.10.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Sa 10:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.10.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISH",
+        "target": "#isbe-b4aca09382852d164bb3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b7ca819545dbb78e43f6-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ISH"
+    }
+  ],
+  "source_article_sha256": "ddb386fed39b96bed93aeff68280aff0d3a21e62753757c1fd8774b4a346f789",
+  "source_key": "ISH-TOB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-b5b8bdb74c091364606c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ABRAHAM, BOOK OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5b8bdb74c091364606c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5b8bdb74c091364606c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ABRAHAM, BOOK OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5b8bdb74c091364606c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:APOCALYPTIC LITERATURE",
+        "target": "#isbe-f0b38afc0d791bd97559",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b5b8bdb74c091364606c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "APOCALYPTIC LITERATURE"
+    }
+  ],
+  "source_article_sha256": "a9517f639c0efe510710eb806427c3aa93cb65c550b257f494eb1df5563cfaf7",
+  "source_key": "ABRAHAM, BOOK OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

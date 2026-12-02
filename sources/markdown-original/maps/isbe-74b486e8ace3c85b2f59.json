@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-74b486e8ace3c85b2f59",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TIMAEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-74b486e8ace3c85b2f59"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-74b486e8ace3c85b2f59-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TIMAEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-74b486e8ace3c85b2f59-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ti-me'-us (Timaios ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.10.46",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-74b486e8ace3c85b2f59-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); English Versions of the Bible, \"Timaeus\").",
+      "text": "Mr 10:46"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-74b486e8ace3c85b2f59-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BARTIMAEUS",
+        "target": "#isbe-ab6036315f0f30f32b66",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-74b486e8ace3c85b2f59-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BARTIMAEUS"
+    }
+  ],
+  "source_article_sha256": "c2115896aac5081d079a06cd5818fe579d604427a8763d98bf3e7f4986f58925",
+  "source_key": "TIMAEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

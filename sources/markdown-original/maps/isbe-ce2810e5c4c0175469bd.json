@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-ce2810e5c4c0175469bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DELILAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce2810e5c4c0175469bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce2810e5c4c0175469bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DELILAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce2810e5c4c0175469bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "de-li'-la (delilah, \"dainty one,\" perhaps; Septuagint Daleida, Dalida): The woman who betrayed Samson to the Philistines ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.16.1-Judg.16.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce2810e5c4c0175469bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). She was presumably a Philistine, though that is not expressly stated. She is not spoken of as Samson's wife, though many have understood the account in that way. The Philistines paid her a tremendously high price for her services. The account indicates that for beauty, personal charm, mental ability, self-command, nerve, she was quite a wonderful woman, a woman to be admired for some qualities which she exhibits, even while she is to be utterly disapproved. See ",
+      "text": "Jud 16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SAMSON",
+        "target": "#isbe-c1582eed67e020219670",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce2810e5c4c0175469bd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SAMSON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ce2810e5c4c0175469bd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Willis J. Beecher"
+    }
+  ],
+  "source_article_sha256": "a6bb7a51aaa93c97b701dbd67a10f8ccc5312a6f272db9516790b198d80cc1fc",
+  "source_key": "DELILAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

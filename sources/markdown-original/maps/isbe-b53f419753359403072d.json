@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-b53f419753359403072d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PENSION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53f419753359403072d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53f419753359403072d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PENSION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53f419753359403072d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pen'-shun (1 Esdras 4:56, the King James Version \"and he commanded to give to all that kept the city pensions and wages\"; kleros, \"allotted portion,\" usually (here certainly) of lands (the Revised Version (British and American) \"lands\")): Literally it means simply \"payment,\" and the King James Version seems to have used the word in order to avoid any specialization of kleros. There is no reference to payment for past services."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53f419753359403072d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LOT",
+        "subtype": "ambiguous_numbered_headword",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b53f419753359403072d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "LOT"
+    }
+  ],
+  "source_article_sha256": "b642e6460dcfd3811fc916cf9710a3fb53ccb9b7a8d694e3e267754e48bdbe32",
+  "source_key": "PENSION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

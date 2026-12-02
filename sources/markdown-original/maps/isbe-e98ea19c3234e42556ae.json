@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e98ea19c3234e42556ae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DUE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e98ea19c3234e42556ae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e98ea19c3234e42556ae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DUE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e98ea19c3234e42556ae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "du. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DUTY",
+        "target": "#isbe-f3778d33963911a54440",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e98ea19c3234e42556ae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DUTY"
+    }
+  ],
+  "source_article_sha256": "9ebd459caea737ba9aed5a5eccc9894bc845cb8830f52b00b65933a68b32c1ec",
+  "source_key": "DUE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

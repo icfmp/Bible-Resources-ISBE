@@ -1,0 +1,123 @@
+{
+  "article_id": "isbe-02fa56cb9c2bad94bb3d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELISABETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELISABETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-liz'-a-beth (Elisabet, Westcott and Hort Eleisdbet, from Heb 'elishebha` (Elisheba), \"God is (my) oath,\" i.e. a worshipper of God):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Wife of Zacharias the priest and mother of John the Baptist ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff). Elisabeth herself was of priestly lineage and a \"kinswoman\" (the King James Version ",
+      "text": "Lu 1:5"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COUSIN",
+        "target": "#isbe-f583d9bc80eebb4dd13f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see) of the Virgin Mary (",
+      "text": "COUSIN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), of whose visit to Elisabeth a remarkable account is given in ",
+      "text": "Lu 1:36"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.1.39-Luke.1.56",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Lu 1:39-56"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZACHARIAS",
+        "target": "#isbe-ce7d82bdbe25d8da64a1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02fa56cb9c2bad94bb3d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZACHARIAS"
+    }
+  ],
+  "source_article_sha256": "ef0c01dd27da16cde98fa1c10583ae38f0f1a2e418156444927071fb4a8f2464",
+  "source_key": "ELISABETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

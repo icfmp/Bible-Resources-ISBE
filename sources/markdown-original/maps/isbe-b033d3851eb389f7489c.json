@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-b033d3851eb389f7489c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TUTOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TUTOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "tu'-ter: In modern English an \"instructor,\" more particularly a private instructor, but the word properly means a \"guardian.\" Hence its use in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.4.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version for epitropos, here \"guardian\" (so the Revised Version (British and American)), and ",
+      "text": "Ga 4:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.4.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Co 4:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.3.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ga 3:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.3.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American) for paidagogos.",
+      "text": "25"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SCHOOLMASTER",
+        "target": "#isbe-9ae35aa7a611a62444f6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b033d3851eb389f7489c-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SCHOOLMASTER"
+    }
+  ],
+  "source_article_sha256": "372bcffd0dc781b03578a9071907861563662ca1a6282b96d1b6f6da43ac4119",
+  "source_key": "TUTOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

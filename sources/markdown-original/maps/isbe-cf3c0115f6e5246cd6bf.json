@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-cf3c0115f6e5246cd6bf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "URBANE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf3c0115f6e5246cd6bf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf3c0115f6e5246cd6bf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "URBANE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf3c0115f6e5246cd6bf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ur'-ban, -ban'."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf3c0115f6e5246cd6bf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:URBANUS",
+        "target": "#isbe-b1a15ac1bfbda3bbe0fb",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf3c0115f6e5246cd6bf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "URBANUS"
+    }
+  ],
+  "source_article_sha256": "e6a3cca13359e3f659e12d7ddb9aae155ab23217455b17f8112617a732e88334",
+  "source_key": "URBANE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

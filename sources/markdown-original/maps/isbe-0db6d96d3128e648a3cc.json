@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-0db6d96d3128e648a3cc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DISEASES OF THE EYE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db6d96d3128e648a3cc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db6d96d3128e648a3cc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DISEASES OF THE EYE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db6d96d3128e648a3cc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EYES, DISEASES OF THE",
+        "target": "#isbe-54a21d5bf75041ba88c4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0db6d96d3128e648a3cc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "EYES, DISEASES OF THE"
+    }
+  ],
+  "source_article_sha256": "bab9e78e5081c57e8999d3b695634c01f419e8806c0dbbbc3afe785e7d151b64",
+  "source_key": "DISEASES OF THE EYE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

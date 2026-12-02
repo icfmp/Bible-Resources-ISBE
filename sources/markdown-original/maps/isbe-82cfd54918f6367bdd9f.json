@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-82cfd54918f6367bdd9f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEAD, BAPTISM FOR THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82cfd54918f6367bdd9f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82cfd54918f6367bdd9f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEAD, BAPTISM FOR THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82cfd54918f6367bdd9f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BAPTISM FOR THE DEAD",
+        "target": "#isbe-ba59d3050f1af6bdede6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82cfd54918f6367bdd9f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BAPTISM FOR THE DEAD"
+    }
+  ],
+  "source_article_sha256": "5c2390cbc627f154051e433cf46cb1ef5cb48d392f7b14c1c407ee1c248ace1d",
+  "source_key": "DEAD, BAPTISM FOR THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

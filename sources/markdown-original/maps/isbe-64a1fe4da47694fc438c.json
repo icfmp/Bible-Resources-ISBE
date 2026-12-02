@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-64a1fe4da47694fc438c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JECHOLIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64a1fe4da47694fc438c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64a1fe4da47694fc438c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JECHOLIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64a1fe4da47694fc438c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "jek-o-li'-a (yekholyahu; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.15.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64a1fe4da47694fc438c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version = yekholyah, Qere in ",
+      "text": "2Ki 15:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.26.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-64a1fe4da47694fc438c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Yah is able\" or \"Yah has been able\"): The mother of King Uzziah (Azariah) of Judah. The Revised Version (British and American) has \"Jecoliah\" in 2Ki and so the King James Version in 2 Ch.",
+      "text": "2Ch 26:3"
+    }
+  ],
+  "source_article_sha256": "191d3f93ed44bcce65546c309e1327abe102ec45bb59c64efbe20f069c6e0465",
+  "source_key": "JECHOLIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

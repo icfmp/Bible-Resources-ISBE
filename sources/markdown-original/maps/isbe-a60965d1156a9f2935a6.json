@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-a60965d1156a9f2935a6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THRUM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a60965d1156a9f2935a6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a60965d1156a9f2935a6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THRUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a60965d1156a9f2935a6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "thrum: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.38.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a60965d1156a9f2935a6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American) reads \"He will cut me off from the loom,\" margin \"thrum.\" \"Thrum\" is a technical term of weavers, denoting the threads of the warp hanging down in a loom, suiting dallah, \"that which hangs down\" (",
+      "text": "Isa 38:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Song.7.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a60965d1156a9f2935a6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"hair\"). A misinterpretation of \"hanging down\" is responsible for the King James' \"pining sickness.\"",
+      "text": "So 7:5"
+    }
+  ],
+  "source_article_sha256": "8f8243fd05f2bd76fc8e6be56c9b64ee2dbf96130ec79e3322b6265858561a8c",
+  "source_key": "THRUM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

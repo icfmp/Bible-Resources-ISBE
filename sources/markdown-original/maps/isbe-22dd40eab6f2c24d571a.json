@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-22dd40eab6f2c24d571a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIRDLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22dd40eab6f2c24d571a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22dd40eab6f2c24d571a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIRDLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22dd40eab6f2c24d571a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gur'-d'-l."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22dd40eab6f2c24d571a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARMOR",
+        "target": "#isbe-b38dd2a60d9d538b7677",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22dd40eab6f2c24d571a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ARMOR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRESS",
+        "target": "#isbe-13936ff20d15dc0305d8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-22dd40eab6f2c24d571a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DRESS"
+    }
+  ],
+  "source_article_sha256": "8d86baa06d23a04790330671bfddf32263180e43b9ef4fea58c0bbdbea38620c",
+  "source_key": "GIRDLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

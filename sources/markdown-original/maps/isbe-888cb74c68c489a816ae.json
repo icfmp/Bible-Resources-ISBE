@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-888cb74c68c489a816ae",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PANNAG",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-888cb74c68c489a816ae"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-888cb74c68c489a816ae-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PANNAG"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-888cb74c68c489a816ae-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pan'-ag (pannagh; kasia; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.27.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-888cb74c68c489a816ae-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin, \"Perhaps a kind of confection\"): One of the articles of commerce of Judah and Israel. The kasia of the Septuagint is said to be a shrub similar to the laurel. Nothing is known of the nature of pannag. Cheyne (EB, 3555) thinks the Heb letters have got misplaced and should be gephen, \"vine,\" and he would join to it the debhash, \"honey,\" which follows in the verse, giving a translation \"grape honey,\" the ordinary dibbs of Palestine--an extremely likely article of commerce.",
+      "text": "Eze 27:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-888cb74c68c489a816ae-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HONEY",
+        "target": "#isbe-4970631d26623a122f1a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-888cb74c68c489a816ae-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HONEY"
+    }
+  ],
+  "source_article_sha256": "7602ccd401c3abe9569ec549ef5e6ebf249eed75baf0eaf852787fce7b8e5e5f",
+  "source_key": "PANNAG",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

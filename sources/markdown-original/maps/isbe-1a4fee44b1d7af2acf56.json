@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-1a4fee44b1d7af2acf56",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZARA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a4fee44b1d7af2acf56"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a4fee44b1d7af2acf56-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZARA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a4fee44b1d7af2acf56-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "az'-a-ra. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASARA",
+        "target": "#isbe-64f83ccda9903b888a33",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a4fee44b1d7af2acf56-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASARA"
+    }
+  ],
+  "source_article_sha256": "b7abc75af7e55f2872105cfaa7d155a5f477e63a6b5ff66cd8ccd4d94a715213",
+  "source_key": "AZARA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

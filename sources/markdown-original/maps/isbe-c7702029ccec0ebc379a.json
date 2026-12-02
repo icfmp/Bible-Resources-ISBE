@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c7702029ccec0ebc379a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CARNION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7702029ccec0ebc379a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7702029ccec0ebc379a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CARNION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7702029ccec0ebc379a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kar'-ni-on."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7702029ccec0ebc379a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CARNAIM",
+        "target": "#isbe-31ee3e5b713dda73e472",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c7702029ccec0ebc379a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CARNAIM"
+    }
+  ],
+  "source_article_sha256": "da8a501bcdae71f942cd139c37ce6b8dd3fecc7c74dd378cab1b972ed1ffa9e7",
+  "source_key": "CARNION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

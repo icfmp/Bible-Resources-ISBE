@@ -1,0 +1,125 @@
+{
+  "article_id": "isbe-ea640155e8ec749c1bbe",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZEBEDEE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZEBEDEE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zeb'-e-de (zibhdi, \"the gift of God\"; Zebedaios): The father of the apostles James and John ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.1.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") and a fisherman on the Sea of Galilee (",
+      "text": "Mr 1:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.1.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), the husband of Salome (",
+      "text": "Mr 1:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.27.56",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; compare ",
+      "text": "Mt 27:56"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.16.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Mr 16:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JAMES",
+        "target": "#isbe-f174423444907a20b051",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JAMES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SALOME",
+        "target": "#isbe-0c922e5f1876fa43e4fc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea640155e8ec749c1bbe-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SALOME"
+    }
+  ],
+  "source_article_sha256": "11e4945e590e4a82dc3989587c2c82d5d5150ab60d73b87a7da85de3b9b2a0e1",
+  "source_key": "ZEBEDEE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

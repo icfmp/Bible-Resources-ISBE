@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-8f2aa79dbe782a408a0d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PISPA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f2aa79dbe782a408a0d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f2aa79dbe782a408a0d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PISPA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f2aa79dbe782a408a0d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pis'-pa (picpa', \"dipersion,\" the King James Version Pispah): A son of Jether, an Asherite ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8f2aa79dbe782a408a0d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 7:38"
+    }
+  ],
+  "source_article_sha256": "09274478d1b870025d1490d9d1e4d8412468a797a9a3c255be1e288966645ca2",
+  "source_key": "PISPA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

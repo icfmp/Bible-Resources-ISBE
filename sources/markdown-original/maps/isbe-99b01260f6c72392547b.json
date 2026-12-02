@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-99b01260f6c72392547b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COFFIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b01260f6c72392547b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b01260f6c72392547b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COFFIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b01260f6c72392547b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kof'-in."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b01260f6c72392547b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHEST",
+        "target": "#isbe-6acd9e97df272ec898fa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b01260f6c72392547b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHEST"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BURIAL",
+        "target": "#isbe-e04fdea9c2198a73a7dd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99b01260f6c72392547b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BURIAL"
+    }
+  ],
+  "source_article_sha256": "0e462fc1a564bbadd09f6f80bb0684f5697f04aee80752d3568cbd5d59c222fe",
+  "source_key": "COFFIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

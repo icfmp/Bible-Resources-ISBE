@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c40bea006f266cb6085c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-PALET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c40bea006f266cb6085c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c40bea006f266cb6085c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-PALET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c40bea006f266cb6085c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "beth-pa'-let."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c40bea006f266cb6085c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETH-PELET",
+        "target": "#isbe-d353a1ed1688566286d5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c40bea006f266cb6085c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BETH-PELET"
+    }
+  ],
+  "source_article_sha256": "a23f4d3238a8bdcb63ca014f4d9a7db5fd1617a955cf6565eb616d2819ab884b",
+  "source_key": "BETH-PALET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

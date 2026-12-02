@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-60b5f936306a4edfdbf4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZORZELLEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZORZELLEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zor-zel'-e-us (Zorzelleos, Codex Vaticanus (and Swete) Phaezeldaios; Fritzsche, Berzellaios; the King James Version Berzelus; the Revised Version margin \"Phaezeldaeus\"): The father of Augia, the wife of Jaddus, head of a family that \"usurped the office of the priesthood\" in the return under Zerubbabel (1 Esdras 5:38); \"Barzillai\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.61",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:61"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.63",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 7:63"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BARZILLAI",
+        "target": "#isbe-16e54df91c8f723d5a4d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-60b5f936306a4edfdbf4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BARZILLAI"
+    }
+  ],
+  "source_article_sha256": "b0bd60d515403e31d78d4d60af820927cf32dd394f586162abe92a9a45dbbee6",
+  "source_key": "ZORZELLEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

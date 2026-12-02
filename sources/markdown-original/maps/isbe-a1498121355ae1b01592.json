@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a1498121355ae1b01592",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RECHAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1498121355ae1b01592"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1498121355ae1b01592-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RECHAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1498121355ae1b01592-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "re'-ka (rekhah)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1498121355ae1b01592-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RECAH",
+        "target": "#isbe-e544a9890ed6fe25317b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a1498121355ae1b01592-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RECAH"
+    }
+  ],
+  "source_article_sha256": "5ebc38080689f05405c252b24dac1b5d5d7b9917d88423af745dcee289e7b64a",
+  "source_key": "RECHAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

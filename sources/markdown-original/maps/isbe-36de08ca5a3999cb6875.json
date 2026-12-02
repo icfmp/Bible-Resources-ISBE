@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-36de08ca5a3999cb6875",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KESITAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36de08ca5a3999cb6875"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36de08ca5a3999cb6875-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KESITAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36de08ca5a3999cb6875-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kes'-i-ta, ke-se'-ta (qesiTah)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36de08ca5a3999cb6875-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PIECE OF MONEY",
+        "target": "#isbe-8f844912b35ceda1fdaa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36de08ca5a3999cb6875-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PIECE OF MONEY"
+    }
+  ],
+  "source_article_sha256": "3f3ed81383c762bbb912746f05730a909e790262a4ab6e6e7aca40cc62b82a5a",
+  "source_key": "KESITAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

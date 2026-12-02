@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-5446cb6fded66dfa2260",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GEBIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5446cb6fded66dfa2260"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5446cb6fded66dfa2260-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GEBIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5446cb6fded66dfa2260-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ge'-bim (gebhim, \"trenches\"): A place named only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.10.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5446cb6fded66dfa2260-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Some would place it at Jebia, identifying it with the Geba of Eusebius, 5 Roman miles from Gophna (modern Jifneh), on the way to Shechem. Its place, however, in the order of names, after Anathoth, seems to point to some position South of that village, to the Northeast of Jerusalem.",
+      "text": "Isa 10:31"
+    }
+  ],
+  "source_article_sha256": "b6b76254cb9d1c01e0dc4f8e505a65d975096b0322993384e30002fabfb4c2c3",
+  "source_key": "GEBIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

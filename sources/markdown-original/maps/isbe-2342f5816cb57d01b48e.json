@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-2342f5816cb57d01b48e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMERCE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2342f5816cb57d01b48e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2342f5816cb57d01b48e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMERCE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2342f5816cb57d01b48e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-murs': Found in the King James Version only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.22.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2342f5816cb57d01b48e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"And they shall amerce him in an hundred shekels of silver.\" Amerce is a legal term derived from the French (a = \"at\"; merci = \"mercy,\" i.e. literally, \"at the mercy\" (of the court)). Here it is used of the imposing of a fine, according to the Law of Moses, upon the man who has been proven by the Elders to have brought a false charge against the virginity of the maid he has married by saying to the father, \"I found not thy daughter a maid.\"",
+      "text": "De 22:19"
+    }
+  ],
+  "source_article_sha256": "30f230ef9bf2be7bae313bd91f3eecd1fa86dbee5cb6bc25b1d96cb5afe47970",
+  "source_key": "AMERCE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

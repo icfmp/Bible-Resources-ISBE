@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-fb035c809e246851efb1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOSOR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOSOR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bo'-sor (Bosor):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A city named among those taken by Judas Maccabeus \"in the land of Gilead\" (1 Macc 5:26,36). From the towns named it is evident that this phrase is elastic, covering territory beyond what is usually called the land of Gilead. Possibly therefore Bosor may be identical with Bucr el-Chariri, in the Luchf, Southeast of el-Leja'."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Pet.2.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, the Greek form of ",
+      "text": "2Pe 2:15"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEOR",
+        "target": "#isbe-7046c4e9550e28f9586d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fb035c809e246851efb1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "BEOR"
+    }
+  ],
+  "source_article_sha256": "23788d4e34c99f4951c24fd81b761515247e878ab203330fa43545d4ff41fa61",
+  "source_key": "BOSOR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-7a8b0580288d0edacce6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHIUN (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHIUN (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ki'-un ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.5.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version): Called in ",
+      "text": "Am 5:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.7.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"Rephan\" (Rhemphan) the planet Saturn.",
+      "text": "Ac 7:43"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTROLOGY",
+        "target": "#isbe-cb90e8487204688dd11f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7a8b0580288d0edacce6-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASTROLOGY"
+    }
+  ],
+  "source_article_sha256": "3217c67b743a7a7f5ca820d8d5815a8bc847c2bcd1fc277f8e7404db9be6b248",
+  "source_key": "CHIUN (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

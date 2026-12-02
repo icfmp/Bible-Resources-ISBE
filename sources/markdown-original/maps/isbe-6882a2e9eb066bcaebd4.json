@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-6882a2e9eb066bcaebd4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARAM-DAMMESEK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6882a2e9eb066bcaebd4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6882a2e9eb066bcaebd4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARAM-DAMMESEK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6882a2e9eb066bcaebd4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ram-dam'-es-ek: Syria of Damascus, conquered by David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.8.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6882a2e9eb066bcaebd4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Sa 8:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.8.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6882a2e9eb066bcaebd4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "6"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SYRIA",
+        "target": "#isbe-812473480a8bacdba584",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6882a2e9eb066bcaebd4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SYRIA"
+    }
+  ],
+  "source_article_sha256": "25941d5559343b186161ab5a9b2ad54875662e8efa5c90ac17850cb0c0aef713",
+  "source_key": "ARAM-DAMMESEK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

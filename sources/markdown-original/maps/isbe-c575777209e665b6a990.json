@@ -1,0 +1,102 @@
+{
+  "article_id": "isbe-c575777209e665b6a990",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SCARLET (WORM)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SCARLET (WORM)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(tola`ath shani ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.25.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.)): Cermes vermilio, a scale insect from which a red dye is obtained.",
+      "text": "Ex 25:4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COLOR",
+        "target": "#isbe-df5ca5802ae42c7f4f6b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COLOR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DYEING",
+        "target": "#isbe-7fa9433130523d0941a5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DYEING"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WORM",
+        "target": "#isbe-222aa9e0375a47e8cb7f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c575777209e665b6a990-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WORM"
+    }
+  ],
+  "source_article_sha256": "a7f96d5447691a1565bc4a5a0a603640e9cac37f6744be78506498ac87d94da8",
+  "source_key": "SCARLET (WORM)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

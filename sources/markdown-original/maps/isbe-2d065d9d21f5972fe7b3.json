@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-2d065d9d21f5972fe7b3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UNCLOTHED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d065d9d21f5972fe7b3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d065d9d21f5972fe7b3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UNCLOTHED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d065d9d21f5972fe7b3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "un-klothd'."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d065d9d21f5972fe7b3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CLOTHED UPON",
+        "target": "#isbe-2fa5600cb9a8e26b1d01",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d065d9d21f5972fe7b3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CLOTHED UPON"
+    }
+  ],
+  "source_article_sha256": "02f770474e893862a7c5bebf363e1f2fc512c94ea76d39b5298e8bc54ec94ee4",
+  "source_key": "UNCLOTHED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

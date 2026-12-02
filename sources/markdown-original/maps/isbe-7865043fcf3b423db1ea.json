@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-7865043fcf3b423db1ea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PEDIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7865043fcf3b423db1ea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7865043fcf3b423db1ea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PEDIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7865043fcf3b423db1ea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ped'-i-as, pe-di'-as (Pedias; Codex Alexandrinus Paideias; the King James Version by mistake Pelias): One of those who had taken \"strange wives\" (1 Esdras 9:34) equals \"Bedeiah\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7865043fcf3b423db1ea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 10:35"
+    }
+  ],
+  "source_article_sha256": "37a30700a77abab6e374907d8d6ee53050c1f1efec073cd641c8daa8d55738fa",
+  "source_key": "PEDIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-e1431e12a8028380c0e6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DRINK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1431e12a8028380c0e6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1431e12a8028380c0e6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DRINK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1431e12a8028380c0e6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FOOD",
+        "target": "#isbe-c296849c776bc901618f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1431e12a8028380c0e6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FOOD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRINK, STRONG",
+        "target": "#isbe-84cdf558d90498b2b625",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1431e12a8028380c0e6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DRINK, STRONG"
+    }
+  ],
+  "source_article_sha256": "303202c520174a262194a2de31ef21fe8ab5731bc7ad4137e75b1ed88c3009f7",
+  "source_key": "DRINK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

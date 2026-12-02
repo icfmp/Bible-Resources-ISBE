@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-3099f55e17af0bdb5a69",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COLLOP",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3099f55e17af0bdb5a69"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3099f55e17af0bdb5a69-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COLLOP"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3099f55e17af0bdb5a69-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kol'-up (pimah): A slice of meat or \"fat,\" the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.15.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3099f55e17af0bdb5a69-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"maketh collops of fat (thick folds of flesh) on his flanks,\" said of the \"wicked man.\" the American Standard Revised Version reads \"(hath) gathered fat upon his loins.\"",
+      "text": "Job 15:27"
+    }
+  ],
+  "source_article_sha256": "5dede351712bd4d14ad5ad6219428721cee03595b41e38e0c75e93976d0ec332",
+  "source_key": "COLLOP",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

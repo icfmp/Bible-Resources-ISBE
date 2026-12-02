@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-25b8f7791e0f6974dd7b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SANASIB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25b8f7791e0f6974dd7b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25b8f7791e0f6974dd7b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SANASIB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25b8f7791e0f6974dd7b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "san'-a-sib (Fritzsche, Sanasib, but Codex Vaticanus and Swete, Sanabeis; Codex Alexandrinus Anaseib): Found only in 1 Esdras 5:24, where the sons of Jeddu, the son of Jesus, are a priestly family returning \"among the sons of Sanasib.\" The name is not found in the parallel "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25b8f7791e0f6974dd7b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:36"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25b8f7791e0f6974dd7b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and is perhaps preserved in the Vulgate (Jerome's Latin Bible, 390-405 A.D.) \"Eliasib.\"",
+      "text": "Ne 7:39"
+    }
+  ],
+  "source_article_sha256": "1f86c4a6f35409bcd7b45567386b01a757952c044d2b2a8c53c8fe1b1e9843f7",
+  "source_key": "SANASIB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

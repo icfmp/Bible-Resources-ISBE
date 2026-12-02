@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-df351099d017052c003f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DESTINY, (MENI)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df351099d017052c003f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df351099d017052c003f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DESTINY, (MENI)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df351099d017052c003f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "des'-ti-ni: A god of Good Luck, possibly the Pleiades."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df351099d017052c003f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASTROLOGY",
+        "target": "#isbe-cb90e8487204688dd11f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df351099d017052c003f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", 10; ",
+      "text": "ASTROLOGY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MENI",
+        "target": "#isbe-14be92d07048d0f74b0f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df351099d017052c003f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MENI"
+    }
+  ],
+  "source_article_sha256": "b3622db9ae62b0cd0b0d5761768bafc98c232913cc151c5ec31c326c75575375",
+  "source_key": "DESTINY, (MENI)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

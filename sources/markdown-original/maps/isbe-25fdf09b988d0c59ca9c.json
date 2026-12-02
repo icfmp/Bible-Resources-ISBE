@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-25fdf09b988d0c59ca9c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASOM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25fdf09b988d0c59ca9c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25fdf09b988d0c59ca9c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASOM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25fdf09b988d0c59ca9c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-som (H, Asom) = Hashum ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-25fdf09b988d0c59ca9c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): The sons of Asom put away their \"strange wives\" (1 Esdras 9:33).",
+      "text": "Ezr 10:33"
+    }
+  ],
+  "source_article_sha256": "e058191090e4504456cbfe5ddd405ffbe7fb5614f45fab33c7366329781b7c0e",
+  "source_key": "ASOM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

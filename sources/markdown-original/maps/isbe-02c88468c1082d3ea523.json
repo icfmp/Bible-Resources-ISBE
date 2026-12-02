@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-02c88468c1082d3ea523",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SERAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c88468c1082d3ea523"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c88468c1082d3ea523-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SERAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c88468c1082d3ea523-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "se'-ra (serach, \"abundance\"): Daughter of Asher ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c88468c1082d3ea523-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 46:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.46",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c88468c1082d3ea523-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"Sarah\"; ",
+      "text": "Nu 26:46"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-02c88468c1082d3ea523-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 7:30"
+    }
+  ],
+  "source_article_sha256": "4b007bb2b55212cc8f55a8c87199e112143fdebe21f88fd630e0b6d7d18d1757",
+  "source_key": "SERAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

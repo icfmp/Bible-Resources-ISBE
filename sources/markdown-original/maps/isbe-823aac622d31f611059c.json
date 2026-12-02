@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-823aac622d31f611059c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DAY OF CHRIST",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-823aac622d31f611059c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-823aac622d31f611059c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DAY OF CHRIST"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-823aac622d31f611059c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DAY OF THE LORD",
+        "target": "#isbe-7105a034fb850a5783a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-823aac622d31f611059c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DAY OF THE LORD"
+    }
+  ],
+  "source_article_sha256": "0a1815a738475dbab82734e7984f86616dd35c094b46babab1318840cad366ee",
+  "source_key": "DAY OF CHRIST",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

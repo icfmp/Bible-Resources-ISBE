@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-6b152362f03d367a6d8c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MERIBATH-KADESH; MERIBOTH-KADESH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MERIBATH-KADESH; MERIBOTH-KADESH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mer'-i-bath-ka'-desh, mer'-i-both-k ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.48.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Eze 48:28"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.47.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): The southern limit of Ezekiel's ideal land of Israel.",
+      "text": "47:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MERIBAH",
+        "target": "#isbe-b2a322e1eefbd904daac",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b152362f03d367a6d8c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MERIBAH"
+    }
+  ],
+  "source_article_sha256": "a876b85944666859177d3228ce2ec55f8ffa8c910e1d1f94a93f44ee10f454ec",
+  "source_key": "MERIBATH-KADESH; MERIBOTH-KADESH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

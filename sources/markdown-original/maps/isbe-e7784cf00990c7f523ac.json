@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e7784cf00990c7f523ac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WAYMARK",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7784cf00990c7f523ac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7784cf00990c7f523ac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WAYMARK"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7784cf00990c7f523ac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "wa'-mark (tsyun): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.31.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e7784cf00990c7f523ac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Set thee up waymarks,\" explained by the parallel, \"Make thee guide-posts\" (the King James Version \"Make thee high heaps\"). A sign or guiding mark on the highway.",
+      "text": "Jer 31:21"
+    }
+  ],
+  "source_article_sha256": "eb3dde0e9d3bb83d13dd9ea5ef9ba2e1e13610362b935a2769b6c4b7437c8896",
+  "source_key": "WAYMARK",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

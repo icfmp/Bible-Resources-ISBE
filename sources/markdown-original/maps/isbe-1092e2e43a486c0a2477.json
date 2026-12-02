@@ -1,0 +1,206 @@
+{
+  "article_id": "isbe-1092e2e43a486c0a2477",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RECORD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RECORD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rek'-ord, rek'-ord:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) The English word, where it occurs in the Old Testament and the New Testament in the sense of testimony, is translated in the Revised Version (British and American) \"witness\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.30.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "De 30:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.31.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "31:28"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.1.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Joh 1:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.1.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "32"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.8.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000009"
+      },
+      "ordinal": 8,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "8:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.8.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000010"
+      },
+      "ordinal": 9,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.10.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000011"
+      },
+      "ordinal": 10,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.). See ",
+      "text": "Ro 10:2"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WITNESS",
+        "target": "#isbe-238ee60d26b4e278d392",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000012"
+      },
+      "ordinal": 11,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". But in ",
+      "text": "WITNESS"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.16.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000013"
+      },
+      "ordinal": 12,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"my record,\" the Revised Version (British and American) has \"he that voucheth for me.\"",
+      "text": "Job 16:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000014"
+      },
+      "ordinal": 13,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.4.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000015"
+      },
+      "ordinal": 14,
+      "parent": 13,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 4:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.6.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000016"
+      },
+      "ordinal": 15,
+      "parent": 13,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (dokhran, dikhron), and ",
+      "text": "6:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.6.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1092e2e43a486c0a2477-n000017"
+      },
+      "ordinal": 16,
+      "parent": 13,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (zikkaron), the word denotes Persian state chronicles; compare 1 Macc 14:23; 2 Macc 2:1.",
+      "text": "Es 6:1"
+    }
+  ],
+  "source_article_sha256": "cfb68dfc53b5ed1f79dff26d44e955e3b34ffeaa3a07ebb7c471486bf32ac013",
+  "source_key": "RECORD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

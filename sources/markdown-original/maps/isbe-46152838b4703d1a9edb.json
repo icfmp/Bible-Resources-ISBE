@@ -1,0 +1,132 @@
+{
+  "article_id": "isbe-46152838b4703d1a9edb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELIADA; ELIADAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELIADA; ELIADAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-li'-a-da, ('elyadha`, \"God is knowing.\" Compare HPN, 219, 266, 301; Epidae, or Elidae):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) One of the sons of David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.5.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Sa 5:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.3.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; called ",
+      "text": "1Ch 3:8"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEELIADA",
+        "target": "#isbe-3bb6222ee0f7c1242712",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", 1Ch 14:7 (which see)).",
+      "text": "BEELIADA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) A descendant of Benjamin and a captain in the army of Jehoshaphat, commander of 200,000 men ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.17.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Ch 17:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(3) Father of Rezon, an \"adversary\" of Solomon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.11.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-46152838b4703d1a9edb-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"Eliadah\").",
+      "text": "1Ki 11:23"
+    }
+  ],
+  "source_article_sha256": "1131c85eb31e294cb2eb24e7c22fa7830ba71c0b2ef2437e2e69fdab55189f59",
+  "source_key": "ELIADA; ELIADAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

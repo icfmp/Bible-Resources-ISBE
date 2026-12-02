@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-408eccf23640ae2cdb9f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JUDAS, THE LORD'S BROTHER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-408eccf23640ae2cdb9f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-408eccf23640ae2cdb9f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JUDAS, THE LORD'S BROTHER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-408eccf23640ae2cdb9f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDE",
+        "target": "#isbe-305a51453aa192f150b6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-408eccf23640ae2cdb9f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUDE"
+    }
+  ],
+  "source_article_sha256": "3e3b34d3146c7ac758f5bbb35645066f6c9c7d04b59496653f8c0651c82b5609",
+  "source_key": "JUDAS, THE LORD'S BROTHER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

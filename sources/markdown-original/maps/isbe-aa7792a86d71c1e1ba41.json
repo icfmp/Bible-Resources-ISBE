@@ -1,0 +1,548 @@
+{
+  "article_id": "isbe-aa7792a86d71c1e1ba41",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAR (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAR (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bar (substantive):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) beriach = \"a bolt\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.26.26-Exod.26.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ex 26:26-29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.35.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "35:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.36.31-Exod.36.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "36:31-34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.39.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "39:33"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.40.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000009"
+      },
+      "ordinal": 8,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "40:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.3.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000010"
+      },
+      "ordinal": 9,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Nu 3:36"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.4.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000011"
+      },
+      "ordinal": 10,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "4:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.3.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000012"
+      },
+      "ordinal": 11,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "De 3:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.16.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000013"
+      },
+      "ordinal": 12,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jud 16:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.23.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000014"
+      },
+      "ordinal": 13,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Sa 23:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000015"
+      },
+      "ordinal": 14,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ki 4:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.8.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000016"
+      },
+      "ordinal": 15,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Ch 8:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.14.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000017"
+      },
+      "ordinal": 16,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "14:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000018"
+      },
+      "ordinal": 17,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ne 3:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000019"
+      },
+      "ordinal": 18,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.13-Neh.3.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000020"
+      },
+      "ordinal": 19,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "13-15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.38.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000021"
+      },
+      "ordinal": 20,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"bars and doors\" for the sea (the bank or shore of the sea); ",
+      "text": "Job 38:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.107.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000022"
+      },
+      "ordinal": 21,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ps 107:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.147.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000023"
+      },
+      "ordinal": 22,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"the bars of thy gates\": the walls of the city were now rebuilt and its gates only closed and barred by night (see ",
+      "text": "147:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000024"
+      },
+      "ordinal": 23,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); ",
+      "text": "Ne 7:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.18.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000025"
+      },
+      "ordinal": 24,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"bars of a castle\"; ",
+      "text": "Pr 18:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.45.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000026"
+      },
+      "ordinal": 25,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 45:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.49.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000027"
+      },
+      "ordinal": 26,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jer 49:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.51.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000028"
+      },
+      "ordinal": 27,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "51:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lam.2.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000029"
+      },
+      "ordinal": 28,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "La 2:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.38.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000030"
+      },
+      "ordinal": 29,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): meaning \"a rock in the sea\" (",
+      "text": "Eze 38:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jonah.2.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000031"
+      },
+      "ordinal": 30,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Jon 2:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000032"
+      },
+      "ordinal": 31,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) moT = \"a staff,\" \"stick,\" \"pole\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.4.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000033"
+      },
+      "ordinal": 32,
+      "parent": 31,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 4:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.4.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000034"
+      },
+      "ordinal": 33,
+      "parent": 31,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin); \"strong fortification and great impediment\" (",
+      "text": "12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.45.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000035"
+      },
+      "ordinal": 34,
+      "parent": 31,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 45:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.1.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000036"
+      },
+      "ordinal": 35,
+      "parent": 31,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"the bolt of Damascus\": no need here to render prince, as some do (G. A. Smith in the place cited.)).",
+      "text": "Am 1:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000037"
+      },
+      "ordinal": 36,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(3) badh = \"staff,\" \"part of body,\" \"strength\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.17.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000038"
+      },
+      "ordinal": 37,
+      "parent": 36,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"bars of Sheol\": the gates of the world of the dead; compare ",
+      "text": "Job 17:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.38.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000039"
+      },
+      "ordinal": 38,
+      "parent": 36,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; some read, \"Will the bars of Sheol fall?\").",
+      "text": "Isa 38:10"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000040"
+      },
+      "ordinal": 39,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(4) meTil = \"something hammered out, a (forged) bar\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.40.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000041"
+      },
+      "ordinal": 40,
+      "parent": 39,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Job 40:18"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000042"
+      },
+      "ordinal": 41,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DOOR",
+        "target": "#isbe-931c04975068cc4fdac0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000043"
+      },
+      "ordinal": 42,
+      "parent": 41,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DOOR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GATE",
+        "target": "#isbe-dd3bfe5f7da1dd252da7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000044"
+      },
+      "ordinal": 43,
+      "parent": 41,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "GATE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOUSE",
+        "target": "#isbe-3e83712a5c41abe11cf7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000045"
+      },
+      "ordinal": 44,
+      "parent": 41,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HOUSE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aa7792a86d71c1e1ba41-n000046"
+      },
+      "ordinal": 45,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Frank E. Hirsch"
+    }
+  ],
+  "source_article_sha256": "75d513c467a64c667c57d97ebf0b0e24687233369b005d5befeb9a652725b842",
+  "source_key": "BAR (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

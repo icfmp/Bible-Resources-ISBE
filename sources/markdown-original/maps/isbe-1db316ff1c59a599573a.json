@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-1db316ff1c59a599573a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEPHIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db316ff1c59a599573a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db316ff1c59a599573a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEPHIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db316ff1c59a599573a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ne'-fis."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db316ff1c59a599573a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NIPHIS",
+        "target": "#isbe-a02159a3ddf592e156f1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1db316ff1c59a599573a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NIPHIS"
+    }
+  ],
+  "source_article_sha256": "862d0bbca1ea250c4225c012bb8f953fd067700caaab51cc59bfca3d8ecf9288",
+  "source_key": "NEPHIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

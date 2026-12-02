@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-ea6d891269072ef0cad4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CANKERED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea6d891269072ef0cad4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea6d891269072ef0cad4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CANKERED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea6d891269072ef0cad4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kan'-kerd ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jas.5.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea6d891269072ef0cad4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American), \"rusted\").",
+      "text": "Jas 5:3"
+    }
+  ],
+  "source_article_sha256": "3c62c4f2fb98e7d74576c5dbee0a24cdcbe7a6e0dd2ff2abecd85e4bc9b4e2ba",
+  "source_key": "CANKERED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

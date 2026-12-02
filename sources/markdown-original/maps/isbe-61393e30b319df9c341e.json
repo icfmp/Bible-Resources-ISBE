@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-61393e30b319df9c341e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHOLIBAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61393e30b319df9c341e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61393e30b319df9c341e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHOLIBAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61393e30b319df9c341e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ho'-li-ba. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OHOLIBAH",
+        "target": "#isbe-0f20a8e368625274842b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61393e30b319df9c341e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "OHOLIBAH"
+    }
+  ],
+  "source_article_sha256": "431e5f768286d95456e4ef2414438205a947010cfe2bf275de91a35e60b952ea",
+  "source_key": "AHOLIBAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

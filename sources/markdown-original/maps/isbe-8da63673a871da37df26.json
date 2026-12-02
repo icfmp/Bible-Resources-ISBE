@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-8da63673a871da37df26",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BERED (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8da63673a871da37df26"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8da63673a871da37df26-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BERED (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8da63673a871da37df26-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "be'-red (beredh, \"hail,\" from a Hebrew root meaning \"to be cold\"): The son of Shuthelah of the house of Ephraim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8da63673a871da37df26-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Compare ",
+      "text": "1Ch 7:20"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BECHER",
+        "target": "#isbe-6bbca4d87f54f02e9759",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8da63673a871da37df26-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BECHER"
+    }
+  ],
+  "source_article_sha256": "1d55f85b927d137877578f99e278907f2e88d948e253c3e80c63c28345dfeec0",
+  "source_key": "BERED (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

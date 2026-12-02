@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-844856e74397741ca1fa",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PURSLAIN; JUICE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-844856e74397741ca1fa"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-844856e74397741ca1fa-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PURSLAIN; JUICE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-844856e74397741ca1fa-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "purs'-lan, joos, jus."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-844856e74397741ca1fa-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUICE",
+        "target": "#isbe-a3f461e6fad2b355b3cd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-844856e74397741ca1fa-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUICE"
+    }
+  ],
+  "source_article_sha256": "dab71e3bc579989185ad5d432643148aea8f005a465e5913b49cea70c95451c6",
+  "source_key": "PURSLAIN; JUICE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

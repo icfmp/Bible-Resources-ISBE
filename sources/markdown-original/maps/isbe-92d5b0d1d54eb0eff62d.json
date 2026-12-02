@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-92d5b0d1d54eb0eff62d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZOREAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92d5b0d1d54eb0eff62d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92d5b0d1d54eb0eff62d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZOREAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92d5b0d1d54eb0eff62d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "zo'-re-a (tsor`ah): the King James Version of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92d5b0d1d54eb0eff62d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for ",
+      "text": "Jos 15:33"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZORAH",
+        "target": "#isbe-8112663801fa9667f38b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-92d5b0d1d54eb0eff62d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ZORAH"
+    }
+  ],
+  "source_article_sha256": "f972f16bd659b71fcfd89bac8a16234e84a140a4cda10478d3de5435bde4de7d",
+  "source_key": "ZOREAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

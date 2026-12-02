@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-da8561c4ca454006d561",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da8561c4ca454006d561"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da8561c4ca454006d561-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da8561c4ca454006d561-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "be'-ten (beTen; Batne): A city of Asher mentioned between Hall and Achshaph ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-da8561c4ca454006d561-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Eusebius, Onomasticon places it 8 Roman miles East of Ptolemais, giving it the name Bethseten. It may be identical with the modern village el-B`aneh, but no certainty is possible.",
+      "text": "Jos 19:25"
+    }
+  ],
+  "source_article_sha256": "f2718f7b835cc4d2335c93fc10e47a37bc3892e339b747fe4dd83c75c3a9a7d0",
+  "source_key": "BETEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

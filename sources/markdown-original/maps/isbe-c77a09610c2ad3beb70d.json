@@ -1,0 +1,98 @@
+{
+  "article_id": "isbe-c77a09610c2ad3beb70d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HENA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HENA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "he'-na (hena`; Ana): Named in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.19.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", as one of the cities destroyed by Sennacherib along with Sepharvaim. It does not appear in a similar connection in 17:24. The text is probably corrupt. No reasonable identification has been proposed. Cheyne (Encyclopaedia Biblica, under the word) says of the phrase \"Hena and Ivah\" that \"underlying this is a witty editorial suggestion that the existence of cities called h-n-` and `-w-h respectively has passed out of mind (compare ",
+      "text": "2Ki 19:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.9.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (7)), for hena` we`iwwah, clearly means `he has driven away and overturned' (so Targum, Symmachus).\" He would drop out h-n-`. Hommel (Expositors Times, IX, 330) thinks that here we have divine names; Hena standing for the Arabic star-name al-han`a, and Ivvah for al-`awwa'u.",
+      "text": "Ps 9:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:IVAH",
+        "target": "#isbe-0a65b7643fb1ae8bbba3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "IVAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c77a09610c2ad3beb70d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "W. Ewing"
+    }
+  ],
+  "source_article_sha256": "6960a0a5bab347c219b3455e522edc2d6873eca2b31c37c8f31f9080c0e47eb1",
+  "source_key": "HENA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

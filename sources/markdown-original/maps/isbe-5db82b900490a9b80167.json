@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-5db82b900490a9b80167",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HEBRONITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5db82b900490a9b80167"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5db82b900490a9b80167-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HEBRONITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5db82b900490a9b80167-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "he'-brun-its (chebhroni): A family of Levites, descendants of Hebron, third son of Kohath ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.3.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5db82b900490a9b80167-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Nu 3:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.58",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5db82b900490a9b80167-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.).",
+      "text": "26:58"
+    }
+  ],
+  "source_article_sha256": "2885f5d51256a3ddeaddb8d0635b4cded82089d66f50642be9cf303412e806b9",
+  "source_key": "HEBRONITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

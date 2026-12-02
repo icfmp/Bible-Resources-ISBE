@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-b912db4e92d9d2039885",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WEDDING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b912db4e92d9d2039885"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b912db4e92d9d2039885-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WEDDING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b912db4e92d9d2039885-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MARRIAGE",
+        "target": "#isbe-917e0470ce8379aff66e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b912db4e92d9d2039885-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MARRIAGE"
+    }
+  ],
+  "source_article_sha256": "c246e02754d27cce1913d3c33d0474b6f397df7605b07f7782748119ebd807d8",
+  "source_key": "WEDDING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

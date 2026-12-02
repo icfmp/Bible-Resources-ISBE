@@ -1,0 +1,246 @@
+{
+  "article_id": "isbe-e95f000e0be57b53dac1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ANCIENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ANCIENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "an'-shent: This word renders several Hebrew words:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) qedhem, which denotes \"beforetime,\" \"yore\"; generally the remote past (compare "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.33.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"ancient mountains\"; ",
+      "text": "De 33:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.5.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", Kishon, the \"ancient river\"; ",
+      "text": "Jud 5:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.19.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"ancient kings\").",
+      "text": "Isa 19:11"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) zaqen, \"old\" in years. Whereas the King James Version generally renders the word by \"old\" (or \"elders\" when the plural form is found) in six cases \"ancient\" is used and \"ancients\" in nine cases. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANCIENTS",
+        "target": "#isbe-c4b30549c52a30e9322f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ANCIENTS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(3) `olam, which denotes \"long duration\" --past or future. In regard to the past it suggests remote antiquity. The connotation may be discovered in such expressions as: \"the years of ancient times\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.77.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); \"ancient land-mark\" or \"paths\" (",
+      "text": "Ps 77:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.22.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000012"
+      },
+      "ordinal": 11,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Pr 22:28"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.18.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000013"
+      },
+      "ordinal": 12,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); \"ancient people\" or \"nation\" (",
+      "text": "Jer 18:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.44.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000014"
+      },
+      "ordinal": 13,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 44:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.5.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000015"
+      },
+      "ordinal": 14,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); \"ancient high places\" (",
+      "text": "Jer 5:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.36.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000016"
+      },
+      "ordinal": 15,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Eze 36:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000017"
+      },
+      "ordinal": 16,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(4) `attiq. This word--really Aramaic--comes from a stem which means \"to advance,\" i.e. in age; hence old, aged ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.3.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000018"
+      },
+      "ordinal": 17,
+      "parent": 16,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 3:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000019"
+      },
+      "ordinal": 18,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(5) yashish, literally, \"weak,\" \"impotent,\" hence decrepit aged; a rare and poetical word, and found only in Job. It is rendered \"ancient\" only in one instance ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.12.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000020"
+      },
+      "ordinal": 19,
+      "parent": 18,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version).",
+      "text": "Job 12:12"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e95f000e0be57b53dac1-n000021"
+      },
+      "ordinal": 20,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Thomas Lewis"
+    }
+  ],
+  "source_article_sha256": "14cabb63e14fd3b91b805e4420bccce31bf8f2bfdeb603cbdc02b10d9d9e414b",
+  "source_key": "ANCIENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

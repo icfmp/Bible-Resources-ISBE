@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c3fdb178779d8f305609",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISHUAI, ISHUI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3fdb178779d8f305609"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3fdb178779d8f305609-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISHUAI, ISHUI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3fdb178779d8f305609-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ish'-u-i, ish'-u-i (yishwi \"level\")."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3fdb178779d8f305609-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISHVI",
+        "target": "#isbe-db7c6a341fa44144d502",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3fdb178779d8f305609-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ISHVI"
+    }
+  ],
+  "source_article_sha256": "3d11db50162bcd2d2b6fff133c46a4cae6054fe1bdc8e1f121e3571f485648f2",
+  "source_key": "ISHUAI, ISHUI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

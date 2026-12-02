@@ -1,0 +1,86 @@
+{
+  "article_id": "isbe-a84028eacdc8b2ade9d9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GARLAND",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GARLAND"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gar'-land (stemma, \"wreath\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "Mentioned only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.14.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it is said that the priest of Jupiter brought oxen and garlands unto the gates with which to offer sacrifices unto Barnabas and Paul. The rendering \"oxen and garlands,\" instead of \"oxen garlanded,\" seems to imply that the garlands were for the priests and altar and worshippers themselves, as well as for the victims sacrificed. Only occasionally did the Hebrews use such ornaments for themselves, and that almost altogether in their later history.",
+      "text": "Ac 14:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CROWN",
+        "target": "#isbe-08bb962ac96ba4a9e6a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a84028eacdc8b2ade9d9-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CROWN"
+    }
+  ],
+  "source_article_sha256": "1743ba409b15125737f93c58eab6e189f6a8b188c4a78ab54d7629672d240d34",
+  "source_key": "GARLAND",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

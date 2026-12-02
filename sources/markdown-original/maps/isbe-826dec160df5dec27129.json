@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-826dec160df5dec27129",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "POET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-826dec160df5dec27129"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-826dec160df5dec27129-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "POET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-826dec160df5dec27129-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "po'-et (poietes, \"a maker\"): Occurs in this sense only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.17.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-826dec160df5dec27129-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where Paul quotes from the general expression of Greek mythology. The quotation if intended to be exact is probably from Aratus, as the words of Paul in his speech at Athens precisely agree with the opening words of the Phaenomena by Aratus. A similar but not identical expression is found in the Hymn to Zeus by Cleanthes. Aratus in his poem endeavors to posit Jupiter as the father and controller of all things, and worthy to be worshipped. In both his poem and that of Cleanthes, but especially in the latter, there is a true and lofty note of spiritual devotion. Paul takes this praise and devotion offered by the Greek poets to their unknown or fictitious gods and bestows it upon the one true God whom he declared unto the people of Athens.",
+      "text": "Ac 17:28"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-826dec160df5dec27129-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "C. E. Schenk"
+    }
+  ],
+  "source_article_sha256": "a4acd8ec5dbe514f0613f433985b891c1437b0ba0f348c013a59bb7634508dc9",
+  "source_key": "POET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

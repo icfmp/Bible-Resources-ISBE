@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-03fd19b7f25ac9cb4573",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZEPHON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03fd19b7f25ac9cb4573"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03fd19b7f25ac9cb4573-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZEPHON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03fd19b7f25ac9cb4573-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ze'-fon."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03fd19b7f25ac9cb4573-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZIPHION",
+        "target": "#isbe-2bc2a69eb86ed790ab94",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-03fd19b7f25ac9cb4573-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZIPHION"
+    }
+  ],
+  "source_article_sha256": "bff48ce21cfa4c2b999c4604f8b603f3b01c54bc47f92dce026e48d0430fc8c9",
+  "source_key": "ZEPHON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

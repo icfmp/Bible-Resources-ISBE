@@ -1,0 +1,80 @@
+{
+  "article_id": "isbe-24f02f5f01404f69ed74",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WOT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24f02f5f01404f69ed74"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24f02f5f01404f69ed74-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WOT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24f02f5f01404f69ed74-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WIST",
+        "target": "#isbe-78f36e5f77f8f067d385",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24f02f5f01404f69ed74-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "WIST"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WITTY",
+        "target": "#isbe-6437e688dfee7e47442a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24f02f5f01404f69ed74-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "WITTY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WOT",
+        "target": "#isbe-24f02f5f01404f69ed74",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-24f02f5f01404f69ed74-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WOT"
+    }
+  ],
+  "source_article_sha256": "af109fd5444accaadad98418893c7677959114bfe53c5971b9e78261ba466d8b",
+  "source_key": "WOT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

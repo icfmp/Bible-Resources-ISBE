@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f85012837d3a7279adaf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TIMOTHY, EPISTLES TO",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f85012837d3a7279adaf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f85012837d3a7279adaf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TIMOTHY, EPISTLES TO"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f85012837d3a7279adaf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PASTORAL EPISTLES",
+        "target": "#isbe-199b5420e17ee869ee7e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f85012837d3a7279adaf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PASTORAL EPISTLES"
+    }
+  ],
+  "source_article_sha256": "0b5d487934f753682196ec077022d9b37b1eb00316ed753a68ea3091a33fa829",
+  "source_key": "TIMOTHY, EPISTLES TO",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

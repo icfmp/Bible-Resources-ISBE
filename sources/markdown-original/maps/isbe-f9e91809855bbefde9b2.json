@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-f9e91809855bbefde9b2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GAI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9e91809855bbefde9b2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9e91809855bbefde9b2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GAI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9e91809855bbefde9b2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ga'-i (gay'):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9e91809855bbefde9b2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In the Revised Version (British and American) of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.17.52",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f9e91809855bbefde9b2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"valleys.\" the Revised Version, margin notes: \"The Syriac and some editions of the Septuagint have Gath\" (thus also Wellhausen, Budde, Driver, etc.).",
+      "text": "1Sa 17:52"
+    }
+  ],
+  "source_article_sha256": "3e93506a890582034896e89893684b8d1b2780ebad4799c3481ed43c225d642c",
+  "source_key": "GAI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

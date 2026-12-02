@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-305b24f1266ca011a692",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZACCHUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-305b24f1266ca011a692"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-305b24f1266ca011a692-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZACCHUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-305b24f1266ca011a692-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zak'-ur."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-305b24f1266ca011a692-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZACCUR",
+        "target": "#isbe-9deebcf1caa386f7fcc4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-305b24f1266ca011a692-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZACCUR"
+    }
+  ],
+  "source_article_sha256": "70f8de3e42da15b2b2a88a56ea0b83dfa8f8d93b6fa47a2c250b93cc13e6b4b6",
+  "source_key": "ZACCHUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

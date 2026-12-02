@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-8feb61cc31e4a689c01b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SEM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8feb61cc31e4a689c01b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8feb61cc31e4a689c01b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SEM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8feb61cc31e4a689c01b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sem (Sem): the King James Version from the Greek form of Shem; thus the Revised Version (British and American) ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8feb61cc31e4a689c01b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:36"
+    }
+  ],
+  "source_article_sha256": "9c039fde49f911cd08b2c84f5f2236d353d2b990943ab1ecefb324234c864171",
+  "source_key": "SEM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

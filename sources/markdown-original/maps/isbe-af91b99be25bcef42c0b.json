@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-af91b99be25bcef42c0b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GROSS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GROSS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gros (`araphel): Used twice with \"darkness\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.60.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Isa 60:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.13.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In the New Testament the verb pachuno, \"to make fat,\" is applied twice to \"making gross\" the heart (",
+      "text": "Jer 13:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.13.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 13:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.28.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ac 28:27"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GREASE",
+        "target": "#isbe-9b84e0692dc8d9497d6b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-af91b99be25bcef42c0b-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GREASE"
+    }
+  ],
+  "source_article_sha256": "16f737e490c160c87c32da603fd864cd988b8ab7e5a13a8f6facdb4cdc47ff76",
+  "source_key": "GROSS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

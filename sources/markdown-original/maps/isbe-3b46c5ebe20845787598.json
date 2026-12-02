@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-3b46c5ebe20845787598",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DIVES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b46c5ebe20845787598"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b46c5ebe20845787598-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DIVES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b46c5ebe20845787598-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "di'-vez. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LAZARUS",
+        "target": "#isbe-262d07cd0136a5488fae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b46c5ebe20845787598-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LAZARUS"
+    }
+  ],
+  "source_article_sha256": "911c990e610038b024cfe9824cf78d34efb8e8e8eb76ddf0e076df4b53ab2039",
+  "source_key": "DIVES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

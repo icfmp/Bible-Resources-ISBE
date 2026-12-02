@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-2c57b4d9f3f3bc531b2d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARNA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c57b4d9f3f3bc531b2d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c57b4d9f3f3bc531b2d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARNA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c57b4d9f3f3bc531b2d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ar'-na (Latin Arna): One of the ancestors of Ezra given in 2 Esdras 1:2, evidently identical with Zerahiah of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.7.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c57b4d9f3f3bc531b2d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and Zaraias of 1 Esdras 8:2.",
+      "text": "Ezr 7:4"
+    }
+  ],
+  "source_article_sha256": "1a609a7ad1a365e629320579be63150b9cda70bab69744fd5917709af0c884ae",
+  "source_key": "ARNA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

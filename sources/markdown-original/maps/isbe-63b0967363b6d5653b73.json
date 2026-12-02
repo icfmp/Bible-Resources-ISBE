@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-63b0967363b6d5653b73",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHIPHMITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-63b0967363b6d5653b73"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-63b0967363b6d5653b73-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHIPHMITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-63b0967363b6d5653b73-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shif'-mit."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-63b0967363b6d5653b73-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEPHAM",
+        "target": "#isbe-460c758895b396c98028",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-63b0967363b6d5653b73-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "SHEPHAM"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SIPHMOTH",
+        "target": "#isbe-41c6c68293d2e51029c0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-63b0967363b6d5653b73-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SIPHMOTH"
+    }
+  ],
+  "source_article_sha256": "0f7fb56ca91a12b46723f38b7a7110d685329082cc7b4fb9ee847baa540e7e3b",
+  "source_key": "SHIPHMITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,146 @@
+{
+  "article_id": "isbe-f0ae476b14dd4c52915a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAHLI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAHLI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ma'-li (machli, \"a sick or weak one\"'):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A son of Merari ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.6.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version Mahali; ",
+      "text": "Ex 6:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.3.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), grandson of Levi and founder of the Levitical family of ",
+      "text": "Nu 3:20"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAHLITES",
+        "target": "#isbe-c020d0c10c2fa8256b7b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "MAHLITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) A son of Mushi, Mahli's brother, bears the same name ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.6.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 6:47"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.23.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "23:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.24.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000011"
+      },
+      "ordinal": 10,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Compare ",
+      "text": "24:30"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0ae476b14dd4c52915a-n000012"
+      },
+      "ordinal": 11,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and 1 Esdras 8:47.",
+      "text": "Ezr 8:18"
+    }
+  ],
+  "source_article_sha256": "66c99a2623e2900e40836aac0d7fd170352ad72081a37957098d1b9a4fa78d06",
+  "source_key": "MAHLI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

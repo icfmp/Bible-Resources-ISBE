@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-2c52dfa70892c3e2832a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DISPUTATION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c52dfa70892c3e2832a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c52dfa70892c3e2832a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DISPUTATION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c52dfa70892c3e2832a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dis-pu-ta'-shun: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.15.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c52dfa70892c3e2832a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) reads \"questioning\" for the King James Version \"disputation\" (Greek suzetesis). In ",
+      "text": "Ac 15:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.14.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2c52dfa70892c3e2832a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"doubtful disputations\" becomes in the Revised Version (British and American) \"decision of scruples\" (Greek diakriseis dialogismon, literally, \"discussions of doubts\"). The Greek in neither case implies what the word \"dispute\" has come to mean in modern English, but rather \"to discuss\" or \"argue.\"",
+      "text": "Ro 14:1"
+    }
+  ],
+  "source_article_sha256": "ab9ca24647ab64672c1b44bf07f8f67ad7a77402b1af73d3fe93fb9c0ed47e9b",
+  "source_key": "DISPUTATION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

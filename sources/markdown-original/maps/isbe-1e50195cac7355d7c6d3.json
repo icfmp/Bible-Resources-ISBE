@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-1e50195cac7355d7c6d3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SALE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e50195cac7355d7c6d3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e50195cac7355d7c6d3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SALE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e50195cac7355d7c6d3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sal (mimkar): The word is used: (1) in the sense of the transaction ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.25.50",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e50195cac7355d7c6d3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); (2) in the sense of the limit of time involved in the transaction (",
+      "text": "Le 25:50"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.25.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e50195cac7355d7c6d3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); (3) in the sense of the price paid in the transaction (",
+      "text": "Le 25:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.18.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1e50195cac7355d7c6d3-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), though it may be the same as (1) above.",
+      "text": "De 18:8"
+    }
+  ],
+  "source_article_sha256": "6f8a1c78b03d0f3debf840cf61f9360e419d9b4da56123e57416921c68b46d15",
+  "source_key": "SALE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

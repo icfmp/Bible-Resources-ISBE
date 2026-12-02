@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-3dcfa12bece95c859dd7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELIHOREPH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3dcfa12bece95c859dd7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3dcfa12bece95c859dd7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELIHOREPH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3dcfa12bece95c859dd7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el-i-ho'-ref ('elichoreph, \"God of autumn\"?):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3dcfa12bece95c859dd7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "A scribe of Solomon and son of Shisha ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3dcfa12bece95c859dd7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ki 4:3"
+    }
+  ],
+  "source_article_sha256": "5dab78469d667eb1a6637ada34716a0f8770d5e13346d9257ba54fd70850067b",
+  "source_key": "ELIHOREPH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

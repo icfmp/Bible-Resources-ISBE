@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1cbf2d0618052945b054",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SAMMUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cbf2d0618052945b054"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cbf2d0618052945b054-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SAMMUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cbf2d0618052945b054-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sam'-us (Codex Alexandrinus Sammous; Codex Vaticanus Sammou): One of those who stood on Ezra's right hand as he expounded the Law (1 Esdras 9:43) = \"Shema\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1cbf2d0618052945b054-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 8:4"
+    }
+  ],
+  "source_article_sha256": "af2f74527604b1725c3c2f807ca67bd72790d9be741c776272c364faa77d9647",
+  "source_key": "SAMMUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

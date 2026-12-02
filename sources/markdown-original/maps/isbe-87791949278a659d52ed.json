@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-87791949278a659d52ed",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TWINE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TWINE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "twin (shazar, \"to be twined\"): The word is used in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.26.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff; 36:8 ff, etc., of the \"fine twined linen\" used for the curtains and hangings of the tabernacle, and for parts of the priests' dress. It denotes linen the finely spun threads of which consisted of two or more smaller threads twined together.",
+      "text": "Ex 26:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LINEN",
+        "target": "#isbe-c56ce15d9a23b0dc9c48",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "LINEN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABERNACLE",
+        "target": "#isbe-83fb3e6453435e8b7d2e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-87791949278a659d52ed-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TABERNACLE"
+    }
+  ],
+  "source_article_sha256": "64384a876cd68b1e9ad0ba159cee7d68a8f7dc6bd99b9e52f7868edc1aa20c27",
+  "source_key": "TWINE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

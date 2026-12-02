@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-6e648a89656d8b7407a9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GABATHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6e648a89656d8b7407a9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6e648a89656d8b7407a9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GABATHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6e648a89656d8b7407a9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gab'-a-tha (Gabatha): A eunuch of Mardocheus (Additions to  "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.10.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6e648a89656d8b7407a9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Esther 10:1"
+    }
+  ],
+  "source_article_sha256": "77bf60041dcbc1dcded7457913856ef7792ac96c14847f481e43aebb172fd242",
+  "source_key": "GABATHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

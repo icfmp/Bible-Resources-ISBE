@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e0a740f59bbf21cc681c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LEES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e0a740f59bbf21cc681c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e0a740f59bbf21cc681c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LEES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e0a740f59bbf21cc681c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "lez."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e0a740f59bbf21cc681c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WINE",
+        "target": "#isbe-62e40ad496f152600255",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e0a740f59bbf21cc681c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WINE"
+    }
+  ],
+  "source_article_sha256": "0e6872ff178c912aa6900954d8329feb0f5da5dc6990179bdb788fa606ff8fb5",
+  "source_key": "LEES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

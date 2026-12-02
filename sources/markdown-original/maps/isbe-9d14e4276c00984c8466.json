@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-9d14e4276c00984c8466",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REGION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d14e4276c00984c8466"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d14e4276c00984c8466-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REGION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d14e4276c00984c8466-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "re'-jun: A \"district,\" as in modern English. The word \"region\" is used by English Versions of the Bible interchangeably with \"country,\" \"coasts,\" etc., for various Hebrew and Greek terms, but \"region round about\" is usually in the King James Version and invariably in the Revised Version (British and American) the translation of perichoros, \"surrounding country.\" For a possible technical use of \"region\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.16.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d14e4276c00984c8466-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and the Revised Version (British and American) 18:23.",
+      "text": "Ac 16:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d14e4276c00984c8466-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GALATIA",
+        "target": "#isbe-aae2c3021022b0f92b47",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9d14e4276c00984c8466-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GALATIA"
+    }
+  ],
+  "source_article_sha256": "bce971b6ea1a6800de94e1c8d8bdd3a2fed6c5f98c97c918ab8a71a22b7fa672",
+  "source_key": "REGION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

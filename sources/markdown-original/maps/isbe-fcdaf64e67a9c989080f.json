@@ -1,0 +1,129 @@
+{
+  "article_id": "isbe-fcdaf64e67a9c989080f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WALL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WALL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "wol."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ARCHITECTURE",
+        "target": "#isbe-5ce41bc339da446ef1cf",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ARCHITECTURE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CITY",
+        "target": "#isbe-31a5fbc075a79de045a6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CITY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FORTIFICATION",
+        "target": "#isbe-7cea1a4550651b1f552f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FORTIFICATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOUSE",
+        "target": "#isbe-3e83712a5c41abe11cf7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "HOUSE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000009"
+      },
+      "ordinal": 8,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JERUSALEM"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:VILLAGE",
+        "target": "#isbe-4b240b45879bfc8d68aa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcdaf64e67a9c989080f-n000010"
+      },
+      "ordinal": 9,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "VILLAGE"
+    }
+  ],
+  "source_article_sha256": "3630f9e929c55b4927fd0174306c528e1b8cc2a5853156e22d7953b6c74d7cff",
+  "source_key": "WALL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

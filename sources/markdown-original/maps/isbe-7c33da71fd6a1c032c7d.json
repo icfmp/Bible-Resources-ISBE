@@ -1,0 +1,103 @@
+{
+  "article_id": "isbe-7c33da71fd6a1c032c7d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NATIONS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NATIONS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "na'-shunz."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GENTILES",
+        "target": "#isbe-df95da6b2614c65a3fc8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "GENTILES"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOIIM",
+        "target": "#isbe-ba880c0e0eeeb7828b6f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "GOIIM"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HEATHEN",
+        "target": "#isbe-ccd6410d04d0606d6da4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "HEATHEN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABLE OF NATIONS",
+        "target": "#isbe-5a5840b2f1ce8b71ea7e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7c33da71fd6a1c032c7d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TABLE OF NATIONS"
+    }
+  ],
+  "source_article_sha256": "8e0ba6d4dca6fa4914c215c61845af152cdc866dc3f22f4915880cab335b59b2",
+  "source_key": "NATIONS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

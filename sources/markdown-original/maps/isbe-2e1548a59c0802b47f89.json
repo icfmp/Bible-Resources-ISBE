@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-2e1548a59c0802b47f89",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHARME",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e1548a59c0802b47f89"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e1548a59c0802b47f89-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHARME"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e1548a59c0802b47f89-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kar'-me (so the Revised Version (British and American); the King James Version Carme; Charme): A Greek transliteration of Hebrew charim. The name of a priestly family in the list of those who returned from the Exile (1 Esdras 5:25 = Harim in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e1548a59c0802b47f89-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = ",
+      "text": "Ezr 2:39"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2e1548a59c0802b47f89-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 7:42"
+    }
+  ],
+  "source_article_sha256": "3683559ad68f814c21151f86eea308440598253957f28fded02af792dec19c5e",
+  "source_key": "CHARME",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

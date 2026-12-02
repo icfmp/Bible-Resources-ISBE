@@ -1,0 +1,85 @@
+{
+  "article_id": "isbe-baa532f56408fc147d71",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HEZIR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HEZIR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "he'-zer:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) (chezir; the Septuagint's Codex Vaticanus, Chezein; Codex Alexandrinus, Iezeir): A Levite in the time of David ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.24.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 24:15"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Septuagint Hezeir): A chief of the people in the time of Nehemiah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.10.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-baa532f56408fc147d71-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 10:20"
+    }
+  ],
+  "source_article_sha256": "fbab4e6738bccd47528fcd2989541503842a30e1b97edf15f65fa494b810106d",
+  "source_key": "HEZIR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

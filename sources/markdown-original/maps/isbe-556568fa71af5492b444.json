@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-556568fa71af5492b444",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AGRIPPA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-556568fa71af5492b444"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-556568fa71af5492b444-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AGRIPPA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-556568fa71af5492b444-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-grip'-a. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HEROD",
+        "target": "#isbe-6ed5a24d26db0331f839",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-556568fa71af5492b444-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HEROD"
+    }
+  ],
+  "source_article_sha256": "ba5d07dc8c6a7ace3d49d0ec7dabeeec77ce288f26dc6cc2d369bb25774e6f1d",
+  "source_key": "AGRIPPA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-910abb2c10dce8e182ee",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "REMPHAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-910abb2c10dce8e182ee"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-910abb2c10dce8e182ee-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "REMPHAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-910abb2c10dce8e182ee-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "rem'-fan."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-910abb2c10dce8e182ee-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REPHAN",
+        "target": "#isbe-3f84056ee995a526f041",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-910abb2c10dce8e182ee-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "REPHAN"
+    }
+  ],
+  "source_article_sha256": "716e15c5dbf2e46d9db1b19683c647cd0f24ebed5841ea1952c2f51e429588a7",
+  "source_key": "REMPHAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-90aecad30bad5b8a95b4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASOCHIS, PLAIN OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90aecad30bad5b8a95b4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90aecad30bad5b8a95b4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASOCHIS, PLAIN OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90aecad30bad5b8a95b4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-so'-kis. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CANA, OF GALILEE",
+        "target": "#isbe-5f34de1c45eb43949a24",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90aecad30bad5b8a95b4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CANA, OF GALILEE"
+    }
+  ],
+  "source_article_sha256": "b747a5c65dbf836ae42f8e2a419bb9176fb3ac9cbaef8b4d69f4dd5a44e37c27",
+  "source_key": "ASOCHIS, PLAIN OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

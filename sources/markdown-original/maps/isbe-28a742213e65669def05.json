@@ -1,0 +1,160 @@
+{
+  "article_id": "isbe-28a742213e65669def05",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEPUTY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEPUTY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "dep'-u-ti: This is the correct rendering of nitsabh ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.22.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In ",
+      "text": "1Ki 22:47"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.8.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", ",
+      "text": "Es 8:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.9.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the term improperly represents caghan, in the King James Version, and is corrected to \"governor\" in the Revised Version (British and American). In the New Testament \"deputy\" represents anthupatos (",
+      "text": "9:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.13.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ac 13:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.13.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.13.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.18.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "18:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.19.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000011"
+      },
+      "ordinal": 10,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), which the Revised Version (British and American) correctly renders \"proconsul\" (which see). The Roman proconsuls were officers invested with consular power over a district outside the city, usually for one year. Originally they were retiring consuls, but after Augustus the title was given to governors of senatorial provinces, whether they had held the office of consul or not. The proconsul exercised judicial as well as military power in his province, and his authority was absolute, except as he might be held accountable at the expiration of his office. See ",
+      "text": "19:38"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOVERNMENT",
+        "target": "#isbe-123dfbe6045363410677",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000012"
+      },
+      "ordinal": 11,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOVERNMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28a742213e65669def05-n000013"
+      },
+      "ordinal": 12,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "William Arthur Heidel"
+    }
+  ],
+  "source_article_sha256": "12787ddf37ccf26271c523879b30b0a0d9d9064fd3e9151c03e3fe9e2cbec20d",
+  "source_key": "DEPUTY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

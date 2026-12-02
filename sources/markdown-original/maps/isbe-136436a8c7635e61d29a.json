@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-136436a8c7635e61d29a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MACHMAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-136436a8c7635e61d29a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-136436a8c7635e61d29a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MACHMAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-136436a8c7635e61d29a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mak'-mas."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-136436a8c7635e61d29a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MICHMASH",
+        "target": "#isbe-27a68a1366b4581ec42e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-136436a8c7635e61d29a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MICHMASH"
+    }
+  ],
+  "source_article_sha256": "2cc613032ca2fa62477bf13d0be6a07a9b67169b23b3db388a0f8e6094aff28a",
+  "source_key": "MACHMAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

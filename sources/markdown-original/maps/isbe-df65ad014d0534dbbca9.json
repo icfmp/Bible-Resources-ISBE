@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-df65ad014d0534dbbca9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAMUL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df65ad014d0534dbbca9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df65ad014d0534dbbca9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAMUL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df65ad014d0534dbbca9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ha'-mul (chamul, \"pitied,\" \"spared\"): A son of Perez, and head of one of the clans of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df65ad014d0534dbbca9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 46:12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df65ad014d0534dbbca9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 2:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-df65ad014d0534dbbca9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). His descendants were called Hamulites.",
+      "text": "Nu 26:21"
+    }
+  ],
+  "source_article_sha256": "b6fc14a4ef8e6c4186fec60d60fde1a6d57ca4709653f05f553c8633407b8bc3",
+  "source_key": "HAMUL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

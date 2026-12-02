@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-68d6a22f47295dff2976",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZEEB",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68d6a22f47295dff2976"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68d6a22f47295dff2976-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZEEB"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68d6a22f47295dff2976-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ze'-eb, zeb."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68d6a22f47295dff2976-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OREB",
+        "target": "#isbe-2d4a77f31289bdc63779",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-68d6a22f47295dff2976-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "OREB"
+    }
+  ],
+  "source_article_sha256": "05eecfa790148983e4515026d29c37fe4291e8e5dab6b41b546c27a75d9385b0",
+  "source_key": "ZEEB",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

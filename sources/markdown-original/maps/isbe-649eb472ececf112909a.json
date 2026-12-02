@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-649eb472ececf112909a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MELEA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-649eb472ececf112909a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-649eb472ececf112909a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MELEA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-649eb472ececf112909a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "me'-le-a, mel'-e-a (Melea): An ancestor of Jesus in Luke's genealogy ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-649eb472ececf112909a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:31"
+    }
+  ],
+  "source_article_sha256": "c459df1169b23c7622dd9962e6b37e287aa937b3e2b448bd5a510e0da23a814e",
+  "source_key": "MELEA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

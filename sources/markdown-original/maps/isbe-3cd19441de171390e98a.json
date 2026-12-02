@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-3cd19441de171390e98a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CONIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CONIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ko-ni'-a (konyahu, \"Jah is creating\"): A form of the name Jehoiachin, found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.22.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Jer 22:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.22.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "28"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.37.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "37:1"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JEHOIACHIN",
+        "target": "#isbe-918f1b057326fea3160a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cd19441de171390e98a-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JEHOIACHIN"
+    }
+  ],
+  "source_article_sha256": "4d00cdd4b6923c9fb12c5c850960ce93962c1733f4d9fc01ddd1582c70cd6fc4",
+  "source_key": "CONIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

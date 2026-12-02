@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-7bbd107956b3481ec44e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LAHMAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7bbd107956b3481ec44e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7bbd107956b3481ec44e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LAHMAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7bbd107956b3481ec44e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "la'-mam (lachmam): A town in the Judean Shephelah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7bbd107956b3481ec44e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version margin \"Lahmas\") possibly the modern el-Lachm, 2 1/2 miles South of Beit Jibrin.",
+      "text": "Jos 15:40"
+    }
+  ],
+  "source_article_sha256": "39647ad82180b02216ade9e5b65c5f7579a4c872b48c1640d2ba3ec242ca72cb",
+  "source_key": "LAHMAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

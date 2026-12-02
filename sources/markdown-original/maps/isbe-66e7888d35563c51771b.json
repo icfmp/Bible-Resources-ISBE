@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-66e7888d35563c51771b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOHAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e7888d35563c51771b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e7888d35563c51771b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOHAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e7888d35563c51771b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "no'-ha (nochah, \"rest\"): The fourth son of Benjamin ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e7888d35563c51771b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). It is probable that in ",
+      "text": "1Ch 8:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.20.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e7888d35563c51771b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", instead of \"a resting-place\" we should read \"Nohah,\" which may have been the settlement of the family.",
+      "text": "Jud 20:43"
+    }
+  ],
+  "source_article_sha256": "f44a29fbfc7e2176edf499f67ff77b548b67574fc1d53673c913cd4465c7dcf0",
+  "source_key": "NOHAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

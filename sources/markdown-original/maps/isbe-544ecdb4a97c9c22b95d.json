@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-544ecdb4a97c9c22b95d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEEROTH BENE-JAAKAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEEROTH BENE-JAAKAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ben'-e-ja'-a-kan (be'eroth bene ya`aqan; the Revised Version, margin \"the wells of the children of Jaakan\"): A desert camp of the Israelites mentioned before Moserah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.10.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In ",
+      "text": "De 10:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 33:31"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.32",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the name is given simply \"Bene-jaakan,\" and the situation after Moseroth.",
+      "text": "32"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WANDERINGS OF ISRAEL",
+        "target": "#isbe-d4d840c0ffe6aad1cb87",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-544ecdb4a97c9c22b95d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WANDERINGS OF ISRAEL"
+    }
+  ],
+  "source_article_sha256": "4e92781eb2a7ac7bb527aabda1b9a4ffe469f73fa14c56eaed9c75d694086dc1",
+  "source_key": "BEEROTH BENE-JAAKAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

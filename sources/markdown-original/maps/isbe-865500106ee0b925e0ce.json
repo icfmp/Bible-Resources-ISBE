@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-865500106ee0b925e0ce",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GAD (4)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-865500106ee0b925e0ce"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-865500106ee0b925e0ce-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GAD (4)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-865500106ee0b925e0ce-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "('azal, \"to go about\"): Used once in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.2.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-865500106ee0b925e0ce-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Why gaddest thou about so much to change thy way?\" of going after Egypt and Assyria.",
+      "text": "Jer 2:36"
+    }
+  ],
+  "source_article_sha256": "0df59e11058279b13280876c1c852d7a71aa63c2c2be0f05c0128e8e92e79310",
+  "source_key": "GAD (4)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

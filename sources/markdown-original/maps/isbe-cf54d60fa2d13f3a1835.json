@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-cf54d60fa2d13f3a1835",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MARMOTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf54d60fa2d13f3a1835"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf54d60fa2d13f3a1835-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MARMOTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf54d60fa2d13f3a1835-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mar'-moth, mar'-moth (Codex Vaticanus, Marmothi; Codex Alexandrinus, Marmathi): \"The priest the son of Urias\" to whom were committed the silver and gold for the temple by the returning exiles (1 Esdras 8:62) = \"Meremoth\" in parallel "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cf54d60fa2d13f3a1835-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 8:33"
+    }
+  ],
+  "source_article_sha256": "f0b87b568680be3bcfb4eff907d777d3eee2ebb6062e0f6bbe5d0d060c10258f",
+  "source_key": "MARMOTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

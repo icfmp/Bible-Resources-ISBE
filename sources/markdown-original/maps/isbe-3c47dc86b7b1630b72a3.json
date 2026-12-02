@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-3c47dc86b7b1630b72a3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHINOE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c47dc86b7b1630b72a3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c47dc86b7b1630b72a3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHINOE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c47dc86b7b1630b72a3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fin'-o-e (Phinoe; the King James Version Phinees): Name of one of the families of temple-servants who went up from Babylon with Zerubbabel (1 Esdras 5:31) equals \"Paseah\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.49",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c47dc86b7b1630b72a3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:49"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3c47dc86b7b1630b72a3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 7:51"
+    }
+  ],
+  "source_article_sha256": "e4f8a9879e1f368244d92924cd601a51400eeb4e4b2e20fc02a8a2c936607369",
+  "source_key": "PHINOE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-61d369bc4fc3c667d57d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PHAISUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61d369bc4fc3c667d57d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61d369bc4fc3c667d57d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PHAISUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61d369bc4fc3c667d57d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "fa'-sur, fa-i'-sur (Codex Vaticanus Phaisour; Codex Alexandrinus Phaisou): Head of one of the families of priests some of whom had taken \"strange wives\" (1 Esdras 9:22) equals \"Pashhur\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61d369bc4fc3c667d57d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; styled \"Phassurus\" in 1 Esdras 5:25.",
+      "text": "Ezr 10:22"
+    }
+  ],
+  "source_article_sha256": "20540c5383826762499a03c42da214327254a2a97d0170b0340efafc05d5eefc",
+  "source_key": "PHAISUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

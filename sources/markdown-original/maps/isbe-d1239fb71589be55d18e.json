@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-d1239fb71589be55d18e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAMMELECH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1239fb71589be55d18e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1239fb71589be55d18e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAMMELECH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1239fb71589be55d18e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ham'-e-lek (ha-melekh, \"the king\"): Wrongly translated as a proper name in the King James Version. It should be rendered \"the king,\" as in the American Standard Revised Version ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.36.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1239fb71589be55d18e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jer 36:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.38.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d1239fb71589be55d18e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "38:6"
+    }
+  ],
+  "source_article_sha256": "fe631d29b75ec34d56b8191ecb25c3d16e4c1947d4cdd02a436d6d7aa4a20968",
+  "source_key": "HAMMELECH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

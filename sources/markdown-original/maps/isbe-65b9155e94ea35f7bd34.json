@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-65b9155e94ea35f7bd34",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TIMES, OBSERVER OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-65b9155e94ea35f7bd34"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-65b9155e94ea35f7bd34-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TIMES, OBSERVER OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-65b9155e94ea35f7bd34-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIVINATION",
+        "target": "#isbe-79777c12a8f3ad3639c5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-65b9155e94ea35f7bd34-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DIVINATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAGIC",
+        "target": "#isbe-7900385287920e981436",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-65b9155e94ea35f7bd34-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MAGIC"
+    }
+  ],
+  "source_article_sha256": "045e76fabb6e5c30a126c1135753992cbc74359d75394cfc4639aa940063fda2",
+  "source_key": "TIMES, OBSERVER OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

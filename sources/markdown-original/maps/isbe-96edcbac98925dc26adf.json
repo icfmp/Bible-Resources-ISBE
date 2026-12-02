@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-96edcbac98925dc26adf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JARAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96edcbac98925dc26adf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96edcbac98925dc26adf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JARAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96edcbac98925dc26adf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ja'-ra (ya`rah, \"honey-comb\" (?)): A descendant of King Saul ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.9.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96edcbac98925dc26adf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); but the Septuagint's Codices Vaticanus and Alexandrinus, have Iada = ya`dah, a name found in Septuagint of ",
+      "text": "1Ch 9:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-96edcbac98925dc26adf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where Massoretic Text has yeho`addah, Jehoaddah. Some Hebrew manuscripts have ya`dah in 9:42, and it should probably be accepted as the correct reading there, for ya`dah = Jehoaddah yeho`addah, linguistically; compare Jonathan and Jehonathan, etc.",
+      "text": "1Ch 8:36"
+    }
+  ],
+  "source_article_sha256": "d1340939cf6a861799ffdc5897e09e3d0844975f4e76b304436eca206d0ba085",
+  "source_key": "JARAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f2fc5d2373188710d737",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SIN, MAN OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2fc5d2373188710d737"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2fc5d2373188710d737-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SIN, MAN OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2fc5d2373188710d737-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAN OF SIN",
+        "target": "#isbe-75f588c53d8abc451a8d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f2fc5d2373188710d737-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MAN OF SIN"
+    }
+  ],
+  "source_article_sha256": "9c891b10047c78217d12a5bdaca5e4f4a45cbb16d958be899abe1529428c0e79",
+  "source_key": "SIN, MAN OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

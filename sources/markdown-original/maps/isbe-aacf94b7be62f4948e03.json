@@ -1,0 +1,150 @@
+{
+  "article_id": "isbe-aacf94b7be62f4948e03",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HOLD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HOLD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hold: In the American Standard Revised Version frequently \"stronghold\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.9.49",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jud 9:49"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.22.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Sa 22:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.24.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "24:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.5.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Sa 5:17"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.23.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "23:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ch 11:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.12.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). See ",
+      "text": "12:16"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FORTIFICATION",
+        "target": "#isbe-7cea1a4550651b1f552f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000011"
+      },
+      "ordinal": 10,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In ",
+      "text": "FORTIFICATION"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.18.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aacf94b7be62f4948e03-n000012"
+      },
+      "ordinal": 11,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for the King James Version \"cage\" (phulake) the Revised Version (British and American) substitutes, as in first clause, \"hold,\" and in the margin \"prison.\"",
+      "text": "Re 18:2"
+    }
+  ],
+  "source_article_sha256": "0fd9f9a4743c9471d0930a1e3a5bf76c11949850ba49b501b5843b15e104d3b4",
+  "source_key": "HOLD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

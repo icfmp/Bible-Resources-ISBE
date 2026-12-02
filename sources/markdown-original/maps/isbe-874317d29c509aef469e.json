@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-874317d29c509aef469e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEWRY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-874317d29c509aef469e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-874317d29c509aef469e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEWRY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-874317d29c509aef469e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ju'-ri, joo'-ri: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Dan.5.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-874317d29c509aef469e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, where the Revised Version (British and American) has \"Judah\"; in the New Testament, in two places in the King James Version, ",
+      "text": "Da 5:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.23.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-874317d29c509aef469e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 23:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.7.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-874317d29c509aef469e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the Revised Version (British and American) has correctly \"Judaea\" (Ioudaia) (which see).",
+      "text": "Joh 7:1"
+    }
+  ],
+  "source_article_sha256": "77465ba46b093fbbfd6eb55c8d4efcebe722852cbbe90ed3449010643b8d83a9",
+  "source_key": "JEWRY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

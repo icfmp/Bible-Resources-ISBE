@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-ff5f1e3e9459c61662c4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GE-HARASHIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff5f1e3e9459c61662c4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff5f1e3e9459c61662c4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GE-HARASHIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff5f1e3e9459c61662c4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ge-ha-ra'-shim (ge'charashim): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff5f1e3e9459c61662c4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version renders \"valley of Charashim.\" In ",
+      "text": "1Ch 4:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.11.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ff5f1e3e9459c61662c4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", English Versions of the Bible renders \"valley of craftsmen\"; here it is named with Lod and Ono. Something of the name perhaps survives in Khirbet Hirsa, East of Lydda.",
+      "text": "Ne 11:35"
+    }
+  ],
+  "source_article_sha256": "fbb1c8afc8320d1f796a523abcc39a7a161dfd9fbee25aebda0cab90fd9dcfa1",
+  "source_key": "GE-HARASHIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

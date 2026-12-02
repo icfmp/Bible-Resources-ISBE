@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-78e671dfecef2c2085a9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TABERNACLE OF TESTIMONY (WITNESS)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TABERNACLE OF TESTIMONY (WITNESS)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.9.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Nu 9:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.24.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) \"the tent of the testimony\").",
+      "text": "2Ch 24:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TABERNACLE",
+        "target": "#isbe-83fb3e6453435e8b7d2e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78e671dfecef2c2085a9-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TABERNACLE"
+    }
+  ],
+  "source_article_sha256": "5534c71d853c8f963f1ea5d45073e4fe3e6cc8174e83cc8ba9261caaed446044",
+  "source_key": "TABERNACLE OF TESTIMONY (WITNESS)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

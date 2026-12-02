@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-aaa0583e2ec4dca58f40",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BROW",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aaa0583e2ec4dca58f40"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aaa0583e2ec4dca58f40-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BROW"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aaa0583e2ec4dca58f40-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "brou: Is found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.48.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aaa0583e2ec4dca58f40-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"thy brow brass\" as the translation of metsch, meaning \"to be clear,\" i.e. conspicuous. In ",
+      "text": "Isa 48:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.4.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-aaa0583e2ec4dca58f40-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"led him unto the brow of the hill\" is the rendering of ophras, literally \"the eyebrow,\" but used throughout Greek literature as any prominent point or projection of land (compare use of supercilium in Verg. Georg. i.108).",
+      "text": "Lu 4:29"
+    }
+  ],
+  "source_article_sha256": "a3c9680ba9bde14043ff4078b521be26d64222b56ca61e39c28ca9498d78ec63",
+  "source_key": "BROW",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

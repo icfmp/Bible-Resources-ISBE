@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-1bb7f8297e98f672fcec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LADANUM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1bb7f8297e98f672fcec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1bb7f8297e98f672fcec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LADANUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1bb7f8297e98f672fcec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "lad'-a-num (loT): "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.37.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1bb7f8297e98f672fcec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version margin; elsewhere ",
+      "text": "Ge 37:25"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MYRRH",
+        "target": "#isbe-851dc84236f0da6ba0d1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1bb7f8297e98f672fcec-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "MYRRH"
+    }
+  ],
+  "source_article_sha256": "f55d3c8a254721e9e724372d14cd919f50b42809e618c977e9f6f3866bfab360",
+  "source_key": "LADANUM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

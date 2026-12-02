@@ -1,0 +1,115 @@
+{
+  "article_id": "isbe-91fc99c2283ff868c5b6",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SAND FLIES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SAND FLIES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sand'-fliz (kinnim ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.8.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " margin;  /RAPC Wis 19:10 margin)): English Versions of the Bible \"lice.\"",
+      "text": "Ex 8:16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FLEA",
+        "target": "#isbe-bee7847d7cab66c93c73",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "FLEA"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GNAT",
+        "target": "#isbe-08009c12e0a240943144",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "GNAT"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:INSECTS",
+        "target": "#isbe-b24eee78ab09ec9084dd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "INSECTS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LICE",
+        "target": "#isbe-5774cc1a7e7e916bb9e0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-91fc99c2283ff868c5b6-n000009"
+      },
+      "ordinal": 8,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LICE"
+    }
+  ],
+  "source_article_sha256": "cae3be10cb7b1c6825ad35a92064d175b70c6e2f5d0771b712439a9330ec6303",
+  "source_key": "SAND FLIES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

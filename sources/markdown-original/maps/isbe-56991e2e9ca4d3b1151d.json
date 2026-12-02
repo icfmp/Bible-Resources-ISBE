@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-56991e2e9ca4d3b1151d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHI; AH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56991e2e9ca4d3b1151d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56991e2e9ca4d3b1151d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHI; AH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56991e2e9ca4d3b1151d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In proper names ('achi or 'ach \"brother\"): The usage is practically the same with that of 'abh, 'abhi. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ABI",
+        "target": "#isbe-7cddf258ed91e1a7c3a4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56991e2e9ca4d3b1151d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ABI"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NAMES, PROPER",
+        "target": "#isbe-caec7dbb4b85b103a39c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-56991e2e9ca4d3b1151d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NAMES, PROPER"
+    }
+  ],
+  "source_article_sha256": "ce922834118ad04d9e3b207d5c05e21a59c757ceca9ecabfcb5c064cc610f716",
+  "source_key": "AHI; AH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

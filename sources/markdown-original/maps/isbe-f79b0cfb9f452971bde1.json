@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f79b0cfb9f452971bde1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BIRSHA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f79b0cfb9f452971bde1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f79b0cfb9f452971bde1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BIRSHA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f79b0cfb9f452971bde1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bur'-sha (birsha`): King of Gomorrah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.14.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f79b0cfb9f452971bde1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), who joined the league against Chedorlaomer. The name is probably corrupt; some have tried to explain it as beresha`, \"with wickedness,\" a name purposely used by the writer in referring to this king.",
+      "text": "Ge 14:2"
+    }
+  ],
+  "source_article_sha256": "f368d29a47584288972e5a76c4c886eb4ff98c1f643fccf3e78b88192cdab8a2",
+  "source_key": "BIRSHA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

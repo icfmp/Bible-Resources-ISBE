@@ -1,0 +1,127 @@
+{
+  "article_id": "isbe-27f4ea9b7096bd576a9e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COUNTRYMAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COUNTRYMAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kun'-tri-man (sumphuletes): \"Of the same tribe\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Thess.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); also in idiomatic rendering (genos) for those of one's own race or kin (",
+      "text": "1Th 2:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.11.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "2Co 11:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.1.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, \"one's own nation\"). Compare ",
+      "text": "Ga 1:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.6.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mr 6:4"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.9.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; and see ",
+      "text": "Ro 9:3"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:COUSIN",
+        "target": "#isbe-f583d9bc80eebb4dd13f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "COUSIN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KINSMAN",
+        "target": "#isbe-aa242bb6e55e6ee059ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27f4ea9b7096bd576a9e-n000010"
+      },
+      "ordinal": 9,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.",
+      "text": "KINSMAN"
+    }
+  ],
+  "source_article_sha256": "fbc0a781e4f3e828a0d6e87869415c9662f1a27ceae30d657cece7827e337306",
+  "source_key": "COUNTRYMAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

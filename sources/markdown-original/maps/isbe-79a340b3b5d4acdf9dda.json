@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-79a340b3b5d4acdf9dda",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KENIZZITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a340b3b5d4acdf9dda"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a340b3b5d4acdf9dda-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KENIZZITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a340b3b5d4acdf9dda-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ken'-i-zit."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a340b3b5d4acdf9dda-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KENEZITE",
+        "target": "#isbe-8e6ddd27a019284bc79e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-79a340b3b5d4acdf9dda-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "KENEZITE"
+    }
+  ],
+  "source_article_sha256": "ce34f1e950e96bfff9133b92bbdda2865e8bb4dde4909eaddaf9b4dc429d87b7",
+  "source_key": "KENIZZITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

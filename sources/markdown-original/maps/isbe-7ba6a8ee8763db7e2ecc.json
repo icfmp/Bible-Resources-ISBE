@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-7ba6a8ee8763db7e2ecc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BETH-EDEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ba6a8ee8763db7e2ecc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ba6a8ee8763db7e2ecc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BETH-EDEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ba6a8ee8763db7e2ecc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "beth-e'-den ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.1.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ba6a8ee8763db7e2ecc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " King James Version, margin; English Versions of the Bible \"house of Eden\").",
+      "text": "Am 1:5"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ba6a8ee8763db7e2ecc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHILDREN OF EDEN",
+        "target": "#isbe-2defa0ea780d4c06e95b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ba6a8ee8763db7e2ecc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHILDREN OF EDEN"
+    }
+  ],
+  "source_article_sha256": "9dc2e8e2b82b3e00cd8d5c1706fb323534842b97f54115279eb69fd470be89ef",
+  "source_key": "BETH-EDEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,87 @@
+{
+  "article_id": "isbe-b3c5c91627ba8885b5f8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EVENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EVENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-vent':"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ec 2:14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.9.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "9:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Eccl.9.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c5c91627ba8885b5f8-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the translation of miqreh, \"what happens,\" \"lot,\" \"fate.\" The English word bore this sense at the time of the King James Version. The meaning of \"result,\" \"outcome\" ekbaseis, attaches to it in The Wisdom of Solomon 8:8, \"events of seasons,\" the Revised Version (British and American) \"issues.\"",
+      "text": "3"
+    }
+  ],
+  "source_article_sha256": "d894e4ef251469931f6bce4d25a204c0fdb7ad32b26ce49d2dba2f9d4dc331d8",
+  "source_key": "EVENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

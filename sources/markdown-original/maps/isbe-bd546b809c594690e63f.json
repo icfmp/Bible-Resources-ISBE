@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-bd546b809c594690e63f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BREACH OF TRUST",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd546b809c594690e63f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd546b809c594690e63f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BREACH OF TRUST"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd546b809c594690e63f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CRIMES",
+        "target": "#isbe-d1f2dafbed81f130940e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bd546b809c594690e63f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CRIMES"
+    }
+  ],
+  "source_article_sha256": "c6167dc08bc27e07fd6b46ce53d3b683a292921f986954c2b96fc9e3349a4543",
+  "source_key": "BREACH OF TRUST",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4d9bf6b13449f3912f3a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHOPHACH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d9bf6b13449f3912f3a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d9bf6b13449f3912f3a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHOPHACH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d9bf6b13449f3912f3a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sho'-fak."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d9bf6b13449f3912f3a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHOBACH",
+        "target": "#isbe-790316a14c0b90079cc7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d9bf6b13449f3912f3a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHOBACH"
+    }
+  ],
+  "source_article_sha256": "e204ed207b4f3c05638f9a0fd585c320ffd52d26a3ebeed2876bb98d32873aad",
+  "source_key": "SHOPHACH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

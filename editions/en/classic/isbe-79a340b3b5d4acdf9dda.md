@@ -1,0 +1,14 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-79a340b3b5d4acdf9dda", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ce34f1e950e96bfff9133b92bbdda2865e8bb4dde4909eaddaf9b4dc429d87b7", "source_key": "KENIZZITE", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# KENIZZITE
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+ken'-i-zit.
+<!-- ISBE-END:2 -->
+
+<!-- ISBE-BLOCK:3 -->
+See ⟦ISBE:OPEN:4⟧KENEZITE⟦ISBE:CLOSE:4⟧⟦ISBE:FIX:4:tail⟧
+<!-- ISBE-END:3 -->
+

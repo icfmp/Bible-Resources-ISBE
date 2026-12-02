@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-97edcdda48ce6233af8c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BACHRITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97edcdda48ce6233af8c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97edcdda48ce6233af8c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BACHRITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97edcdda48ce6233af8c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bak'-rit. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BECHER",
+        "target": "#isbe-6bbca4d87f54f02e9759",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97edcdda48ce6233af8c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BECHER"
+    }
+  ],
+  "source_article_sha256": "23d90df2dc79157278f2d0364308a40ca162875d391dffc05aac0fa718eba756",
+  "source_key": "BACHRITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

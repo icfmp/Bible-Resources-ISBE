@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-3cfe6857611c8cc26256",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOD, SODDEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cfe6857611c8cc26256"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cfe6857611c8cc26256-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOD, SODDEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cfe6857611c8cc26256-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sod'-'-n."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cfe6857611c8cc26256-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEETHE",
+        "target": "#isbe-1e269b9c56f2a9968ca2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3cfe6857611c8cc26256-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEETHE"
+    }
+  ],
+  "source_article_sha256": "c5c4d5a5d88853f3c2ae239f16c4185a73521bd4a453b75f59a74b01a6f1f291",
+  "source_key": "SOD, SODDEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

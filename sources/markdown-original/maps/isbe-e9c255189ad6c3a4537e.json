@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e9c255189ad6c3a4537e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PRISCA; PRISCILLA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9c255189ad6c3a4537e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9c255189ad6c3a4537e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PRISCA; PRISCILLA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9c255189ad6c3a4537e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pris'-ka, pri-sil'-a."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9c255189ad6c3a4537e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AQUILA",
+        "target": "#isbe-a336bcc591eeb6cf753d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e9c255189ad6c3a4537e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AQUILA"
+    }
+  ],
+  "source_article_sha256": "5228b84dd1147aaf8645d58be55502158fa69c3158760475dc71c9d9c903e296",
+  "source_key": "PRISCA; PRISCILLA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

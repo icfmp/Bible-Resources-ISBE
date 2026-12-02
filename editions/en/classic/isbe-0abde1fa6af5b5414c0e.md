@@ -1,0 +1,10 @@
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0abde1fa6af5b5414c0e", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "03453402c2a85f9daa65fc672d65108a9c527c6a292dbc79e28f203979bb2581", "source_key": "JUSTLE", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+
+<!-- ISBE-BLOCK:1 -->
+# JUSTLE
+<!-- ISBE-END:1 -->
+
+<!-- ISBE-BLOCK:2 -->
+jus'-l (shaqaq): The word occurs once in ⟦ISBE:KEEP:3:Na 2:4⟧ (in the King James Version and the Revised Version (British and American)), where the American Standard Revised Version has "rush to and fro."
+<!-- ISBE-END:2 -->
+

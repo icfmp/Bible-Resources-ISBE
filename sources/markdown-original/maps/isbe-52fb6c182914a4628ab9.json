@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-52fb6c182914a4628ab9",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALEPH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52fb6c182914a4628ab9"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52fb6c182914a4628ab9-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALEPH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52fb6c182914a4628ab9-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "a'-lef ('): The first letter of the Hebrew alphabet. It is nearly soundless itself and best represented, as in this Encyclopedia, by the smooth breathing ('), but it is the direct ancestor of the Greek, Latin and English \"a\" as in \"father.\" In either case this beginning of the alphabet happens to be near the very basis of all speech--in one case the simple expiration of breath, in the other the simplest possible vocal action--the actual basis from which all other vowels are evolved. It became also the symbol for the number one (1) and, with the dieresis, 1,000. It is the symbol also for one of the most famous of Greek Biblical manuscripts, the Codex Sinaiticus. For name, written form, etc., see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHABET",
+        "target": "#isbe-6f4a155cce32a191369f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52fb6c182914a4628ab9-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALPHABET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-52fb6c182914a4628ab9-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "E. C. Richardson"
+    }
+  ],
+  "source_article_sha256": "e7ebfd923875c01b524f941ddc6a54f86a8d30d86bf803c344d024bcfea2db34",
+  "source_key": "ALEPH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

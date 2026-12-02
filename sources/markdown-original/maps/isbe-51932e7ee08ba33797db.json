@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-51932e7ee08ba33797db",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DOTAEA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51932e7ee08ba33797db"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51932e7ee08ba33797db-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DOTAEA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51932e7ee08ba33797db-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "do-te'-a (the King James Version, incorrectly, Judea; Dotaia): Another form of the name "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DOTHAN",
+        "target": "#isbe-71f5fb42eb51c130ac17",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51932e7ee08ba33797db-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "DOTHAN"
+    }
+  ],
+  "source_article_sha256": "7886db9566a4cf7c8657484507282a758d94f623d639c29c9f080cce83df8749",
+  "source_key": "DOTAEA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-d3cb72a0c1ef30bdc811",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SARABIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3cb72a0c1ef30bdc811"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3cb72a0c1ef30bdc811-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SARABIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3cb72a0c1ef30bdc811-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sar-a-bi'-as (Sarabias) : One of the Levites who taught and expounded the Law for Ezra (1 Esdras 9:48) = \"Sherebiah\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3cb72a0c1ef30bdc811-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", probably identical with the \"Asebebias\" in 1 Esdras 8:47 (",
+      "text": "Ne 8:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d3cb72a0c1ef30bdc811-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ezr 8:18"
+    }
+  ],
+  "source_article_sha256": "c1f41b42a8b6db0adcc7a47bb2c32db4603a74d0ab01a9f31ac1d72d547cb43d",
+  "source_key": "SARABIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-8095ff6d38d9d4cc85d1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CENSUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8095ff6d38d9d4cc85d1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8095ff6d38d9d4cc85d1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CENSUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8095ff6d38d9d4cc85d1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sen'-sus."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8095ff6d38d9d4cc85d1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DAVID",
+        "target": "#isbe-f96b28548cde7a2c7c81",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8095ff6d38d9d4cc85d1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DAVID"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:QUIRINIUS",
+        "target": "#isbe-cb0180926b56894a817b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8095ff6d38d9d4cc85d1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "QUIRINIUS"
+    }
+  ],
+  "source_article_sha256": "b8ce75fb0f73e38260a2e5b5207350953aed7a58f7f6852da8df964fb9a10f04",
+  "source_key": "CENSUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

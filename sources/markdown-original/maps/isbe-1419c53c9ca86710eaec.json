@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1419c53c9ca86710eaec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISTALCURUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1419c53c9ca86710eaec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1419c53c9ca86710eaec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISTALCURUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1419c53c9ca86710eaec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "is-tal-ku'-rus (Istalkouros): 1 Esdras 8:40, corresponding to Zabbud in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1419c53c9ca86710eaec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In Swete's text the name is Istakalkos.",
+      "text": "Ezr 8:14"
+    }
+  ],
+  "source_article_sha256": "28ac63033c1e05f38c360dfc4da347f1a25c9d4fc43f6c411d4b8c693a5474ea",
+  "source_key": "ISTALCURUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

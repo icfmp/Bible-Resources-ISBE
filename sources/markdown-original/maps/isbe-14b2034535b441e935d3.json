@@ -1,0 +1,114 @@
+{
+  "article_id": "isbe-14b2034535b441e935d3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "no'-e (Noe): the King James Version of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.24.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Mt 24:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.24.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "38"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 3:36"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.17.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "17:26"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.17.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Tobit 4:12. Greek form of ",
+      "text": "27"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NOAH",
+        "target": "#isbe-fd49580e138ef504aeb0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-14b2034535b441e935d3-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (thus the Revised Version (British and American)).",
+      "text": "NOAH"
+    }
+  ],
+  "source_article_sha256": "07eb07328d114cdd34c5de64b18a1d77f10bec38e356eed6f584514b3b8af87b",
+  "source_key": "NOE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

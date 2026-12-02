@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-8fc7ad9417754447a96d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GERGESENES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fc7ad9417754447a96d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fc7ad9417754447a96d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GERGESENES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fc7ad9417754447a96d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "gur'-ge-senz, gur-ge-senz': A false reading of \"Gadarenes\" retained in the King James Version of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.8.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fc7ad9417754447a96d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Mt 8:28"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fc7ad9417754447a96d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GADARA",
+        "target": "#isbe-f6168787cff19bf63297",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8fc7ad9417754447a96d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GADARA"
+    }
+  ],
+  "source_article_sha256": "3205b47d12d68e1fb233b435c41394b23c3c84c9a143943eabd723893de92785",
+  "source_key": "GERGESENES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

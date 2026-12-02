@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-294763754a8efd4c739d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-294763754a8efd4c739d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-294763754a8efd4c739d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-294763754a8efd4c739d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "pa \"p\": The 17th letter of the Hebrew alphabet; transliterated in this Encyclopedia as \"p\" with daghesh and \"ph\" (equals f) without. It came also to be used for the number 80. For name, etc., see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALPHABET",
+        "target": "#isbe-6f4a155cce32a191369f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-294763754a8efd4c739d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ALPHABET"
+    }
+  ],
+  "source_article_sha256": "93c0da3c0851befdc28119185ab7ccf017ec9aecd3b3d2d9a06586208e8f6f0e",
+  "source_key": "PE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

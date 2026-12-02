@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-1c5b91c8ee20bdf0b6dc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MOTION",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MOTION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mo'-shun: In 2 Esdras 6:14, the King James Version \"motion\" represents the Latin commotio, \"commotion,\" \"disturbance\" (the Revised Version (British and American) has revised entirely here). In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rom.7.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"the motions of sins, which were by the law,\" \"motion\" is used in the sense of \"impulse,\" and \"impulses\" would probably give the best translation. But the Greek noun (pathemata) is hard to translate exactly, and the Revised Version (British and American) has preferred \"passions,\" as in ",
+      "text": "Ro 7:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.5.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Sanday (ICC) paraphrases \"the impressions of sense, suggestive of sin, stimulated into perverse activity by their legal prohibition.\" See ",
+      "text": "Ga 5:24"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PASSION",
+        "target": "#isbe-1d9cd3f5054dd99242c2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". \"Motion\" is found also in The Wisdom of Solomon 5:11 (the King James Version and the Revised Version margin) and The Wisdom of Solomon 7:24 (the King James Version and the Revised Version (British and American)) in a modern sense.",
+      "text": "PASSION"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1c5b91c8ee20bdf0b6dc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Burton Scott Easton"
+    }
+  ],
+  "source_article_sha256": "48c5b89e10000f48c1c0382a67eaab6a9aa22d2e034f4fc223430c62432bd142",
+  "source_key": "MOTION",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

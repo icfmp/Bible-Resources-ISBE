@@ -1,0 +1,75 @@
+{
+  "article_id": "isbe-7ce359618828e93e6975",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENENEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ce359618828e93e6975"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ce359618828e93e6975-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENENEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ce359618828e93e6975-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "e-ne'-ne-us, en-e-ne-us (Enenios; the King James Version Enenius, the Revised Version, margin \"Enenis\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ce359618828e93e6975-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Occurring only in Apocrypha. According to  /APC 1Esdras 5:8, Eneneus was one of the 12 leaders over the returning exiles from Babylon under Zerubbabel. "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.1-Ezra.2.70",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ce359618828e93e6975-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " contains the parallel list of the returning leaders but omits Eneneus, giving only 11; but Eneneus corresponds to Nahamani (",
+      "text": "Ezr 2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7ce359618828e93e6975-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ne 7:7"
+    }
+  ],
+  "source_article_sha256": "9a1f697e243367b541225a0bdc01ee6d39c5f16575b0bc1d770741ca86ec511a",
+  "source_key": "ENENEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

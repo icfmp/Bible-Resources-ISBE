@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-5157b1609d3e03f6e861",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NEGINAH; NEGINOTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NEGINAH; NEGINOTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ne-ge'-na ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.61.1-Ps.61.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, title), ne-ge'-noth, neg'-i-noth (",
+      "text": "Ps 61"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.4.1-Ps.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, title).",
+      "text": "Ps 4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MUSIC",
+        "target": "#isbe-08d5f92ca9e9cecc2807",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MUSIC"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:PSALMS",
+        "target": "#isbe-37b2a9b3098791cd8edd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5157b1609d3e03f6e861-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "PSALMS"
+    }
+  ],
+  "source_article_sha256": "ce3cf628aa2cb52ef934879d9caff849b74cb21b0cf83ffce3adb6694569d0e5",
+  "source_key": "NEGINAH; NEGINOTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-783bd86788ce7e1aee1d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ASSIGN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-783bd86788ce7e1aee1d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-783bd86788ce7e1aee1d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ASSIGN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-783bd86788ce7e1aee1d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-sin (nathan, \"to give,\" or \"grant,\" i.e. apportion): Used ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.20.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-783bd86788ce7e1aee1d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") of Moses setting apart Bezer as one of the three cities of refuge on the East of the Jordan (compare ",
+      "text": "Jos 20:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.4.41-Deut.4.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-783bd86788ce7e1aee1d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); also of Joab's stationing Uriah in a place of mortal peril in battle (",
+      "text": "De 4:41-43"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.11.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-783bd86788ce7e1aee1d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "2Sa 11:16"
+    }
+  ],
+  "source_article_sha256": "9695bf91494e81c7a8eb794d7eeda486600fc663045e7644b11f4bc223f657d2",
+  "source_key": "ASSIGN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

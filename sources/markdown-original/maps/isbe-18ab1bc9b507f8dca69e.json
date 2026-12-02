@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-18ab1bc9b507f8dca69e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ATHARIAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ab1bc9b507f8dca69e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ab1bc9b507f8dca69e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ATHARIAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ab1bc9b507f8dca69e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ath-a-ri'-as. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ATTHARIAS",
+        "target": "#isbe-df2af6c04def70695533",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-18ab1bc9b507f8dca69e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ATTHARIAS"
+    }
+  ],
+  "source_article_sha256": "af266c54e6f695c90a6c4f8d5e3e69382996e009acdad91a82460bf3f38d54f4",
+  "source_key": "ATHARIAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e66a16ba792ad555b083",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JANIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e66a16ba792ad555b083"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e66a16ba792ad555b083-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JANIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e66a16ba792ad555b083-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ja'-nim (yanim; the King James Version Janum): A place in the Hebron uplands named with Eshan and Beth-tappuah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.15.53",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e66a16ba792ad555b083-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); unidentified.",
+      "text": "Jos 15:53"
+    }
+  ],
+  "source_article_sha256": "a01c2a3ed755c2c6426c2be3f5288e8341e0e23a15f2a6096f125ba4af16a019",
+  "source_key": "JANIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

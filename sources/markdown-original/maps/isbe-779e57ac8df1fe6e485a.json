@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-779e57ac8df1fe6e485a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RIPHATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-779e57ac8df1fe6e485a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-779e57ac8df1fe6e485a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RIPHATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-779e57ac8df1fe6e485a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ri'-fath (riphath): A son of Gomer, the eldest son of Japhet ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.10.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-779e57ac8df1fe6e485a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 10:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-779e57ac8df1fe6e485a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where Massoretic Text and the Revised Version (British and American) read ",
+      "text": "1Ch 1:6"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIPHATH",
+        "target": "#isbe-c9a4551969b02e8691e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-779e57ac8df1fe6e485a-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see)). Josephus (Ant., I, vi, 1) identifies the Ripheans with the Paphlagonians, through whose country on the Black Sea ran the river \"Rhebas\" (Pliny, NH, vi.4).",
+      "text": "DIPHATH"
+    }
+  ],
+  "source_article_sha256": "e9742c12555f61f93f32a953d71d211c2c5c0f8d00845445e898cbe52be95275",
+  "source_key": "RIPHATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-54472b8256489c7114ff",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DISTIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54472b8256489c7114ff"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54472b8256489c7114ff-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DISTIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54472b8256489c7114ff-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "dis-til': Only found twice in the English Bible ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.32.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54472b8256489c7114ff-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "De 32:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.36.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-54472b8256489c7114ff-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), in both cases in its original meaning of \"to fall in drops,\" as dew or rain (derived through French from Latin de, \"down,\" stillo, \"to drop\"). It does not occur in its later technical sense, for the process we call distilllation was not known in ancient times.",
+      "text": "Job 36:27"
+    }
+  ],
+  "source_article_sha256": "afb5998f26d246781517c6c6378586cb940748d901cb5381f38023e8f0eff878",
+  "source_key": "DISTIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

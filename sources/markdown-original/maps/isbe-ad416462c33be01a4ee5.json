@@ -1,0 +1,136 @@
+{
+  "article_id": "isbe-ad416462c33be01a4ee5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOLSTER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOLSTER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bol'-ster: Found in the King James Version only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.19.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Sa 19:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.19.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Behold, the teraphim was in the bed, with the pillow of goat's hair at the head thereof\" (the King James Version \"for his bolster\"), and ",
+      "text": "16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.26.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Sa 26:7"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.26.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.26.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "12"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.26.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Saul lay sleeping .... with his spear stuck in the ground at his head.\" \"Bolster\" in these passages in the King James Version was used to translate a Hebrew word whose true significance is \"the place of the head,\" or \"the head-place.\" It will be noted that it has disappeared from the Revised Version (British and American), which rightly has throughout \"head,\" instead of \"bolster.\"",
+      "text": "16"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUSHION",
+        "target": "#isbe-0ae53f64d7de4c5b53d1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad416462c33be01a4ee5-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CUSHION"
+    }
+  ],
+  "source_article_sha256": "a4cc784d2dfcb58e7b74d34ecd4af12757e4767e2db215fab1028f97cfd1ceaa",
+  "source_key": "BOLSTER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

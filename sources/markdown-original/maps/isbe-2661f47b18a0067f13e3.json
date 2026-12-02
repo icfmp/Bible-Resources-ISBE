@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-2661f47b18a0067f13e3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHAMA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2661f47b18a0067f13e3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2661f47b18a0067f13e3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHAMA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2661f47b18a0067f13e3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sha'-ma (shama`): One of David's heroes ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.11.44",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2661f47b18a0067f13e3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 11:44"
+    }
+  ],
+  "source_article_sha256": "3543bde81ff7485d11e8baa6c58a281edbf60ac9d4d34c83cd1f88e92e8d7d03",
+  "source_key": "SHAMA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

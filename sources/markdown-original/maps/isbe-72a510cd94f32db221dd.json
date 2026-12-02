@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-72a510cd94f32db221dd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "VEIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72a510cd94f32db221dd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72a510cd94f32db221dd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "VEIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72a510cd94f32db221dd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "van: Only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.28.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-72a510cd94f32db221dd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"a vein for the silver,\" or motsa', \"going forth,\" \"source.\" Both the King James Version \"vein\" and the Revised Version (British and American) \"mine\" are more specialized than motsa', but the Revised Version (British and American) doubtless conveys the original meaning.",
+      "text": "Job 28:1"
+    }
+  ],
+  "source_article_sha256": "15cda0bdaef099a3de7bdb0aee3fa67a9271c0a411cf6c938f25fe000a6c5906",
+  "source_key": "VEIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

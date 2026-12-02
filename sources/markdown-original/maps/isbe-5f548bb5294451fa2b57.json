@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-5f548bb5294451fa2b57",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ISHOD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f548bb5294451fa2b57"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f548bb5294451fa2b57-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ISHOD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f548bb5294451fa2b57-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "i'-shod, ish'-od (`ishehodh): the King James Version "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f548bb5294451fa2b57-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for ",
+      "text": "1Ch 7:18"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ISHHOD",
+        "target": "#isbe-14d6d27031d358c3cf9e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f548bb5294451fa2b57-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "ISHHOD"
+    }
+  ],
+  "source_article_sha256": "f3df3552f1edd74c77ade7709aeedf1560986f31b228f113d6c640c6302f1c17",
+  "source_key": "ISHOD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

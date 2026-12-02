@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-81e00cfb3353ee577944",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BARACHIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81e00cfb3353ee577944"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81e00cfb3353ee577944-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BARACHIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81e00cfb3353ee577944-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "bar-a-ki'-a (Barachias; the King James Version Barachias; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.23.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81e00cfb3353ee577944-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): Father of Zachariah who was murdered between the sanctuary and the altar. It is possible that reference is made to Zechariah, the son of Jehoiada (",
+      "text": "Mt 23:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.24.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81e00cfb3353ee577944-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff), whom Matthew by mistake calls \"Z., the son of Barachiah.\" ",
+      "text": "2Ch 24:20"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.11.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-81e00cfb3353ee577944-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " omits the name of the father of Z. (compare Zahn's Kommentar, 649, note).",
+      "text": "Lu 11:51"
+    }
+  ],
+  "source_article_sha256": "3c9883916f72315c9ccae7d2e62d00837a31aec67244d0178fd9f4d790d65337",
+  "source_key": "BARACHIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

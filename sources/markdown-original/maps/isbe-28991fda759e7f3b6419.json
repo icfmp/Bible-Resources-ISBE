@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-28991fda759e7f3b6419",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THEATRE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THEATRE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "the'-a-ter ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.19.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ac 19:29"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.19.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "31"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GAMES",
+        "target": "#isbe-819936ea935ea89ac320",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-28991fda759e7f3b6419-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GAMES"
+    }
+  ],
+  "source_article_sha256": "304a3a19de6586a94a0678bed84fd8f0a263cc891a323686f83132f3b3ea67ae",
+  "source_key": "THEATRE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,112 @@
+{
+  "article_id": "isbe-07de6f20dafdb410d910",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PILE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PILE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pil (medhurah, from dur, \"heap up\"): "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.30.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"The pile thereof is fire and much wood\"; ",
+      "text": "Isa 30:33"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.24.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Eze 24:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.24.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"I also will make the pile great. Heap on the wood, make the fire hot.\" ",
+      "text": "10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.30.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " may be paraphrased, `the pyre thereof is of much wood, burning fiercely.'",
+      "text": "Isa 30:33"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TOPHETH",
+        "target": "#isbe-a51c48b1f032d514c55c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-07de6f20dafdb410d910-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TOPHETH"
+    }
+  ],
+  "source_article_sha256": "6dc39942086ecef14f5a14e1a7c6e38db3c6563fd2385d0e6f9f12529ab6a7ab",
+  "source_key": "PILE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

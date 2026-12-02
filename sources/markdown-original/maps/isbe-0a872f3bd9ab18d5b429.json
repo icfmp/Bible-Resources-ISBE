@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-0a872f3bd9ab18d5b429",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SCUM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a872f3bd9ab18d5b429"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a872f3bd9ab18d5b429-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SCUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a872f3bd9ab18d5b429-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "skum (chel'ah; Septuagint ios, \"poison\" or \"verdigris\"; compare Plato Rep. 609a): The word is only found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.24.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a872f3bd9ab18d5b429-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Eze 24:6"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.24.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a872f3bd9ab18d5b429-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.24.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0a872f3bd9ab18d5b429-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the Revised Version (British and American) translates it \"rust.\" The fact, however, that the caldron is of brass and therefore not liable to rust, and the astonishment expressed that the fire did not remove it (24:12), would seem to point to the preferability of the translation \"scum,\" the residue of dirt adhering to the caldron from previous use.",
+      "text": "12"
+    }
+  ],
+  "source_article_sha256": "130043b7ae24ff8b2053788bc47bf369dc8c9b824308667e04d009ec13dd1f1f",
+  "source_key": "SCUM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-703295b7a5f5c28cc08d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAIANNAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-703295b7a5f5c28cc08d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-703295b7a5f5c28cc08d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAIANNAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-703295b7a5f5c28cc08d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mi-an'-as (Maiannas; the King James Version Maianeas): One of the Levites who taught the law for Esdras (1 Esdras 9:48) = "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAASEIAH",
+        "target": "#isbe-c594227d6f0d337a7515",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-703295b7a5f5c28cc08d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) in ",
+      "text": "MAASEIAH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-703295b7a5f5c28cc08d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 8:7"
+    }
+  ],
+  "source_article_sha256": "d67cf965010e020087d0dc2dbcc8dcc6d4b31ae5d33a686f7335fe177355ca67",
+  "source_key": "MAIANNAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

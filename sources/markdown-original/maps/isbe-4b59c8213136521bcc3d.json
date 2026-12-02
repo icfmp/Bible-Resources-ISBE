@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-4b59c8213136521bcc3d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHAMEFASTNESS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b59c8213136521bcc3d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b59c8213136521bcc3d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHAMEFASTNESS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b59c8213136521bcc3d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sham'-fast-nes: The original the King James Version translation of aidos, in Sirach 41:16 and "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Tim.2.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b59c8213136521bcc3d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Perhaps half a century later the spelling \"shamefacedness\" supplanted the better form, and continues in the ordinary editions of the King James Version. The Revised Version (British and American), however, rightly restores \"shamefastness.\"",
+      "text": "1Ti 2:9"
+    }
+  ],
+  "source_article_sha256": "cc0c8f5ac98bd3fcf2c68171c77af8d986b8d22f58759136da0abd611f1461ab",
+  "source_key": "SHAMEFASTNESS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-82afc8a9ca49d197d4aa",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AVEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82afc8a9ca49d197d4aa"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82afc8a9ca49d197d4aa-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AVEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82afc8a9ca49d197d4aa-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-ven 'awen \"emptiness,\" \"vanity\": Used in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.30.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82afc8a9ca49d197d4aa-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " for On or Heliopolis, in Egypt. See ",
+      "text": "Eze 30:17"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ON",
+        "target": "#isbe-ebc7a84c589717a7e6d9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82afc8a9ca49d197d4aa-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". As a term of contempt Hosea calls Beth-el \"Beth-aven\" (4:15; 10:5). So Amos speaks of some valley near Damascus as \"the valley of Aven\" (that is, of the idol, 1:5), in which Baalbek (Heliopolis) was situated. The word is rendered \"idol\" in ",
+      "text": "ON"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.66.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-82afc8a9ca49d197d4aa-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Isa 66:3"
+    }
+  ],
+  "source_article_sha256": "d07a365ea8ab540a73c936511cc6595a589cf5fba33b0549bfd28e9a88e5c231",
+  "source_key": "AVEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

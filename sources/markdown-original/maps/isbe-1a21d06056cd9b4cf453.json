@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-1a21d06056cd9b4cf453",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SAMELLIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a21d06056cd9b4cf453"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a21d06056cd9b4cf453-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SAMELLIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a21d06056cd9b4cf453-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "sa-mel'-i-us (Codex Vaticanus Samellios; Codex Alexandrinus Sebellios, al Semellios; the King James Version Semellius): \"Samellius the scribe,\" one of those who wrote a letter of protest to Artaxerxes against the building of Jerusalem by the returned exiles (1 Esdras 2:16,17,25,30) = \"Shimshai\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1a21d06056cd9b4cf453-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 4:8"
+    }
+  ],
+  "source_article_sha256": "668475cf59c21dea217a12a6e111fa70cbc10339111b644349834b479ed39680",
+  "source_key": "SAMELLIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

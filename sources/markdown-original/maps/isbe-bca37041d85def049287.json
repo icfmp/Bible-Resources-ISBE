@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-bca37041d85def049287",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AUTHORITY; AUTHORITY IN GENERAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bca37041d85def049287"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bca37041d85def049287-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AUTHORITY; AUTHORITY IN GENERAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bca37041d85def049287-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o-thor'-i-ti. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AUTHORITY IN RELIGION",
+        "target": "#isbe-218611eaabbe093858c2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bca37041d85def049287-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", sec. I.",
+      "text": "AUTHORITY IN RELIGION"
+    }
+  ],
+  "source_article_sha256": "48918f48e250a4a3a703d83a5eea7c339cb7c10370ab35c2168a13b877a5956b",
+  "source_key": "AUTHORITY; AUTHORITY IN GENERAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

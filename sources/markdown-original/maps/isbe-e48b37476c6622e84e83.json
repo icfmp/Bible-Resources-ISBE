@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e48b37476c6622e84e83",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EZNITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e48b37476c6622e84e83"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e48b37476c6622e84e83-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EZNITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e48b37476c6622e84e83-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ez-'nit (`etsni or `etsno)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e48b37476c6622e84e83-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ADINO",
+        "target": "#isbe-9eeed22c5aa5c041be0d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e48b37476c6622e84e83-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ADINO"
+    }
+  ],
+  "source_article_sha256": "3d79e93ff97c6510881430e780ed7bb73320b89caf8a881be49d0a82774db078",
+  "source_key": "EZNITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

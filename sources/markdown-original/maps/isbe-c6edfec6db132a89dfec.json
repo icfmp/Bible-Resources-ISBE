@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c6edfec6db132a89dfec",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JAHZAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6edfec6db132a89dfec"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6edfec6db132a89dfec-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JAHZAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6edfec6db132a89dfec-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ja'-za."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6edfec6db132a89dfec-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JAHAZ",
+        "target": "#isbe-125508339ecd5c50ac97",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c6edfec6db132a89dfec-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JAHAZ"
+    }
+  ],
+  "source_article_sha256": "cd1997e0416a490bb1e958b3f511211bd721fc72759ef1c59c13edeebb965324",
+  "source_key": "JAHZAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

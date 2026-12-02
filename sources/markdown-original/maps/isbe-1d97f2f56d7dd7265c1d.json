@@ -1,0 +1,179 @@
+{
+  "article_id": "isbe-1d97f2f56d7dd7265c1d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOSES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOSES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jo'-sez, jo'-zez (Ioses):  (1) One of the brethren of Jesus ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.6.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; in ",
+      "text": "Mr 6:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.13.55",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Greek is \"Joseph,\" and the Revised Version (British and American) so renders).",
+      "text": "Mt 13:55"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) A son of Mary, perhaps identical with (1) ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.27.56",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 27:56"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.15.40",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Mr 15:40"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.15.47",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000009"
+      },
+      "ordinal": 8,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "47"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRETHREN OF THE LORD",
+        "target": "#isbe-8d2d140bb8900a48da0e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BRETHREN OF THE LORD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000012"
+      },
+      "ordinal": 11,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(3) A name of Barnabas ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.4.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000013"
+      },
+      "ordinal": 12,
+      "parent": 11,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, where again Greek and the Revised Version (British and American) have \"Joseph\").",
+      "text": "Ac 4:36"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000014"
+      },
+      "ordinal": 13,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BARNABAS",
+        "target": "#isbe-6137788584099988f1ba",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d97f2f56d7dd7265c1d-n000015"
+      },
+      "ordinal": 14,
+      "parent": 13,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BARNABAS"
+    }
+  ],
+  "source_article_sha256": "413990c0f24e4a0ef495875c1a5859e5146076888db09572cb655abbcf27d98d",
+  "source_key": "JOSES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-9be93b7bb92d900ed237",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "APE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "APE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ap (qoph): The word occurs only in the two parallel passages ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.10.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ki 10:22"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.9.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") in which the magnificence of Solomon is illustrated by the things which are brought to him from foreign countries. Apes are mentioned with gold, silver, ivory and peacocks. Peacocks are natives of India and Ceylon. Apes and ivory may have been brought from India or Africa. Gold and silver may have come from these or other quarters. An Indian origin may be inferred from the fact that the Hebrew qoph, the Greek kebos and the English \"ape\" are akin to the Sanskrit \"kapi\", which is referred to the root kap, kamp, \"to tremble\"; but the question of the source of these imports depends upon what is understood by ",
+      "text": "2Ch 9:21"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TARSHISH",
+        "target": "#isbe-cd52746c2de3f7dbb6b1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "TARSHISH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:OPHIR",
+        "target": "#isbe-d9e38d41ebd7cb21f038",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). Canon Cheyne in Encyclopedia Biblica (s.v. \"Peacock\") proposes a reading which would give \"gold, silver, ivory and precious stones\" instead of \"gold, silver, ivory, apes and peacocks.\" Assuming, however, that animals are here referred to, the word ape should be understood to mean some kind of monkey. The word \"ape\" is sometimes used for the tail-less apes or anthropoids such as the gorilla, the chimpanzee and the orangutang, as opposed to the tailed kinds, but this distinction is not strictly held to, and the usage seems formerly to have been freer than now.",
+      "text": "OPHIR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9be93b7bb92d900ed237-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Alfred Ely Day"
+    }
+  ],
+  "source_article_sha256": "24372e237b5610bdfd0e2e1457032e359791b630d3e97888b790b604635f56cc",
+  "source_key": "APE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

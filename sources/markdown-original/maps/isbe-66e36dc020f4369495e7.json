@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-66e36dc020f4369495e7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SODI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e36dc020f4369495e7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e36dc020f4369495e7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SODI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e36dc020f4369495e7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "so'-di (codhi): One of the spies, representing the tribe of Zebulun ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-66e36dc020f4369495e7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Nu 13:10"
+    }
+  ],
+  "source_article_sha256": "f2bdb0f935aff07ba06c24e0f24fb83765a04200c61ddea1b8c6c4651b061aa1",
+  "source_key": "SODI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

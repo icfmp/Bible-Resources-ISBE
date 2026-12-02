@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-2d9175b41d6118cc9d04",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "KIRIATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d9175b41d6118cc9d04"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d9175b41d6118cc9d04-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "KIRIATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d9175b41d6118cc9d04-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kir'-i-ath (qiryath, \"city\"; the King James Version Kirjath): Mentioned ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.18.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d9175b41d6118cc9d04-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") as a city of Benjamin; has been identified with Kuriet el `Enab, \"town of grapes,\" a prosperous town on the highroad between Jerusalem and Jaffa; it is sometimes spoken of by the inhabitants as Qurieh. It is, however, generally thought that Kiriath here stands for KIRIATH-",
+      "text": "Jos 18:28"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JEARIM",
+        "target": "#isbe-a3bc3e689e71ade6ec18",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-2d9175b41d6118cc9d04-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see). See P E F, III, 132, Sh XVII.",
+      "text": "JEARIM"
+    }
+  ],
+  "source_article_sha256": "64f75eb3eeaad71c626e1105b6771154ea5928bc427bd5c039f25add64d16ae6",
+  "source_key": "KIRIATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

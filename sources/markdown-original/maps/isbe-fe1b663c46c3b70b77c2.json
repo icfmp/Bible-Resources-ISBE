@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-fe1b663c46c3b70b77c2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAKEMEATS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAKEMEATS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bak'-mets: Only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.40.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version and the English Revised Version. \"All manner of baked food for Pharaoh\" the American Standard Revised Version. Any kind of meat baked or cooked.",
+      "text": "Ge 40:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BREAD",
+        "target": "#isbe-681ccc13c47cd114e93d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BREAD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FOOD",
+        "target": "#isbe-c296849c776bc901618f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fe1b663c46c3b70b77c2-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FOOD"
+    }
+  ],
+  "source_article_sha256": "98f13d983a441f9983de71f97223ea61954cbdd70fbc9ca8ae15e25a7147f6e5",
+  "source_key": "BAKEMEATS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-5a725219970fedd70bf7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ZATHOES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ZATHOES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "zath'-o-ez, za-tho'-ez (Zathoes; the King James Version, Zathoe): Name of a family, part of which returned with Ezra (1 Esdras 8:32), not found in the Hebrew of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; probably identical with \"Zattu\" of ",
+      "text": "Ezr 8:5"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", many of which family went up with Zerubbabel, and so called also \"Zathui\" (1 Esdras 5:12).",
+      "text": "Ne 7:13"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ZATTU",
+        "target": "#isbe-68421689bf90bae4f754",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5a725219970fedd70bf7-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ZATTU"
+    }
+  ],
+  "source_article_sha256": "f2b33514dc15ef97c1a81157997d6698c233891fd8b4f225cbe54195bcf3227b",
+  "source_key": "ZATHOES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

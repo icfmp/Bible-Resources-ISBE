@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-8de25c4f92f22438c0af",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BAZLITH; BAZLUTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8de25c4f92f22438c0af"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8de25c4f92f22438c0af-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BAZLITH; BAZLUTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8de25c4f92f22438c0af-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "baz'-lith, baz'-luth (batslith, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.54",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8de25c4f92f22438c0af-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; batsluth, ",
+      "text": "Ne 7:54"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.52",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8de25c4f92f22438c0af-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Basaloth, 1 Esdras 5:31, \"asking\"): The descendants of Bazlith (temple-servants) returned with Zerubbabel to Jerusalem.",
+      "text": "Ezr 2:52"
+    }
+  ],
+  "source_article_sha256": "ad939231853c5c8771a2e4dca87dd3b1b0242ed11d33eb50fb2baee12a127238",
+  "source_key": "BAZLITH; BAZLUTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

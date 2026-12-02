@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-e93955959fece6360fb0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BARSABAS; BARSABBAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93955959fece6360fb0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93955959fece6360fb0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BARSABAS; BARSABBAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93955959fece6360fb0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bar'-sa-bas, bar-sab'-as."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93955959fece6360fb0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOSEPH BARSABBAS",
+        "target": "#isbe-6ff089f5a7ba6c943e15",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93955959fece6360fb0-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JOSEPH BARSABBAS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JUDAS BARSABBAS",
+        "target": "#isbe-8d40b1ce9e108803202e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e93955959fece6360fb0-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JUDAS BARSABBAS"
+    }
+  ],
+  "source_article_sha256": "92f14207fc38cdedd50611f0ce5a44054cea510dcb199f4126c0b4945f00ca98",
+  "source_key": "BARSABAS; BARSABBAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

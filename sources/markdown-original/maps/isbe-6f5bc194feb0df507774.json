@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-6f5bc194feb0df507774",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DEFENCED",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f5bc194feb0df507774"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f5bc194feb0df507774-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DEFENCED"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f5bc194feb0df507774-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FORTIFICATION",
+        "target": "#isbe-7cea1a4550651b1f552f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6f5bc194feb0df507774-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FORTIFICATION"
+    }
+  ],
+  "source_article_sha256": "9e0d7cf780e73e1e44cb02d81b8bf20206f50df19c3b01285e3cf3894b666692",
+  "source_key": "DEFENCED",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

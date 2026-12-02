@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-547895cefb078032d2dc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MISPERETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-547895cefb078032d2dc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-547895cefb078032d2dc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MISPERETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-547895cefb078032d2dc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mis'-pe-reth (micpereth)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-547895cefb078032d2dc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MISPAR",
+        "target": "#isbe-b2c231dbd78087c1f646",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-547895cefb078032d2dc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MISPAR"
+    }
+  ],
+  "source_article_sha256": "ce50175b850d43111522dcd8162783fc0c9b11383fe5f3c34d5796110d4874ac",
+  "source_key": "MISPERETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

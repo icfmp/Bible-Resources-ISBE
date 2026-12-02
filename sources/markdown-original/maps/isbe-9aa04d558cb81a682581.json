@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-9aa04d558cb81a682581",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OHAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aa04d558cb81a682581"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aa04d558cb81a682581-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OHAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aa04d558cb81a682581-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "o'-had ('ohadh, meaning unknown): A son of Simeon, mentioned as third in order ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.46.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aa04d558cb81a682581-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ge 46:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.6.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aa04d558cb81a682581-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The name is not found in the list of ",
+      "text": "Ex 6:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.26.12-Num.26.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9aa04d558cb81a682581-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Nu 26:12-14"
+    }
+  ],
+  "source_article_sha256": "96413d8c420e23fad1b1112726a1ebb060e49898b70f12ea41952c2082425498",
+  "source_key": "OHAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-ef86c164efd887c1e48f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUSTODY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef86c164efd887c1e48f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef86c164efd887c1e48f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUSTODY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef86c164efd887c1e48f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kus'-to-di (yadh, pequddah): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.2.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef86c164efd887c1e48f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Es 2:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Esth.2.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef86c164efd887c1e48f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " bis. 14, yadh, \"the hand,\" is translated \"Custody\": pequddah, \"numbering,\" \"chanrge\"; occurs in ",
+      "text": "8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.3.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ef86c164efd887c1e48f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American) \"the appointed charge,\" margin, Hebrew \"the office of the charge.\"",
+      "text": "Nu 3:36"
+    }
+  ],
+  "source_article_sha256": "0cd8ba48c7cdf2277691dfc526728685b19ed413c0b800c6d0020b631ef96d22",
+  "source_key": "CUSTODY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

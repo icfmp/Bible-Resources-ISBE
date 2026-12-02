@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-acb1b3bd20a2f89f3b61",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NIGHT-WATCH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-acb1b3bd20a2f89f3b61"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-acb1b3bd20a2f89f3b61-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NIGHT-WATCH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-acb1b3bd20a2f89f3b61-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "nit'-woch 'ashmurah ba-laylah, \"watch in the night\"): One of the three or four divisions of the night."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-acb1b3bd20a2f89f3b61-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WATCH",
+        "target": "#isbe-7b18fb03292e1dc6fa8d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-acb1b3bd20a2f89f3b61-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "WATCH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIME",
+        "target": "#isbe-5888675d99b95617ba8c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-acb1b3bd20a2f89f3b61-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIME"
+    }
+  ],
+  "source_article_sha256": "b6e8cf643636a8d5e2e8b4e9aa2bb4e150c4c6080ef179b37a884dd95bdba5ec",
+  "source_key": "NIGHT-WATCH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

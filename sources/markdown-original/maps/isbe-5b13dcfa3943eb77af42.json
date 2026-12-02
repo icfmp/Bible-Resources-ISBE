@@ -1,0 +1,110 @@
+{
+  "article_id": "isbe-5b13dcfa3943eb77af42",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GAZERA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GAZERA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ga-ze'-ra (Gazera):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A fortress of Judea ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.8.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "); in the Revised Version (British and American) always ",
+      "text": "/APC 1Macc 4:15; 7:45"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GAZARA",
+        "target": "#isbe-83e419256ad4aace528b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "GAZARA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Head of a family of temple-servants who returned with Zerubbabel ( /APC 1Esdras 5:31) = \"Gazzam\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "Ezr 2:48"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.51",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5b13dcfa3943eb77af42-n000009"
+      },
+      "ordinal": 8,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 7:51"
+    }
+  ],
+  "source_article_sha256": "56be55a7ba71c5c20262d1bc321e58cdb9173b09e0340392fc139ce4fdddff0c",
+  "source_key": "GAZERA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

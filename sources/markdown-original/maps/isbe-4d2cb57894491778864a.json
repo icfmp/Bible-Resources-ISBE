@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4d2cb57894491778864a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d2cb57894491778864a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d2cb57894491778864a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d2cb57894491778864a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "jar."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d2cb57894491778864a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BARREL",
+        "target": "#isbe-4e917fc984b9772d805f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d2cb57894491778864a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BARREL"
+    }
+  ],
+  "source_article_sha256": "ac33fcf9728f7034b85f57119ee6216a6847cede4e2776f65242c9626eae8c9d",
+  "source_key": "JAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-4da8fa8f1a1ba52c5164",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHOAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4da8fa8f1a1ba52c5164"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4da8fa8f1a1ba52c5164-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHOAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4da8fa8f1a1ba52c5164-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-ho'-a ('achoah, \"brotherly\"(?)): A son of Bela of the tribe of Benjamin ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4da8fa8f1a1ba52c5164-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 8:4"
+    }
+  ],
+  "source_article_sha256": "76975efa954c018828ec39f0d655efc14df47b11d1031a2059b43df61328f2be",
+  "source_key": "AHOAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

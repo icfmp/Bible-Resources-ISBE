@@ -1,0 +1,114 @@
+{
+  "article_id": "isbe-1186b0753702dc8f33ca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "THIRD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "THIRD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "thurd (shelishi; tritos): "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.19.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"In that day shall Israel be the third with Egypt and with Assyria,\" etc., brings out very distinctly the universal and missionary character of Isaiah's prophecies and of Israel's destiny (compare ",
+      "text": "Isa 19:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.16.63",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; and see G. A. Smith, Isaiah, II, 275, 278; Watkinson, Th. Blind Spot 21 ff).",
+      "text": "Eze 16:63"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "For \"third hour,\" \"third month,\" \"third year,\" see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CALENDAR",
+        "target": "#isbe-0ad70264978173874fa5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CALENDAR"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DAY",
+        "target": "#isbe-c45bc4a7dc2c7ac5b8ec",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000008"
+      },
+      "ordinal": 7,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DAY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIME",
+        "target": "#isbe-5888675d99b95617ba8c",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1186b0753702dc8f33ca-n000009"
+      },
+      "ordinal": 8,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIME"
+    }
+  ],
+  "source_article_sha256": "9a825b73b178be502109798494430e5a38954bf2790295014602a6bf7bb50a4f",
+  "source_key": "THIRD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

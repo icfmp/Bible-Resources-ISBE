@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-8ea929244fcf43f53baf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "WORSHIPPER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ea929244fcf43f53baf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ea929244fcf43f53baf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "WORSHIPPER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ea929244fcf43f53baf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "wur'-ship-er."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ea929244fcf43f53baf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TEMPLE KEEPERS",
+        "target": "#isbe-0932de9824acc7968438",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ea929244fcf43f53baf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "TEMPLE KEEPERS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WORSHIP",
+        "target": "#isbe-02fc587218b4b1b402d1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ea929244fcf43f53baf-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WORSHIP"
+    }
+  ],
+  "source_article_sha256": "1c6c42e886aaaf346a213dbf02f905cf4cbee60103ad11da47b9566215904278",
+  "source_key": "WORSHIPPER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

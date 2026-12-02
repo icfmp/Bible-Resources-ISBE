@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-017e8d5c44fcbf52c604",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELEAD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-017e8d5c44fcbf52c604"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-017e8d5c44fcbf52c604-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELEAD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-017e8d5c44fcbf52c604-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el'-e-ad ('el`adh, \"God has testified\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-017e8d5c44fcbf52c604-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "An Ephraimite, slain while making a raid, by the men of Gath ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-017e8d5c44fcbf52c604-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 7:21"
+    }
+  ],
+  "source_article_sha256": "46d5d1cdffce19b7594d91b927755bab84762c0f0721131202b38e38d13ee70b",
+  "source_key": "ELEAD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

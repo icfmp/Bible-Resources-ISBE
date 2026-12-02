@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-f0651198b7a8fc109969",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EMMERUTH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0651198b7a8fc109969"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0651198b7a8fc109969-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EMMERUTH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0651198b7a8fc109969-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "em'-er-uth (Emmerouth; the King James Version Meruth;  /APC 1Esdras 5:24):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0651198b7a8fc109969-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "Corresponding to \"Immer\" in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f0651198b7a8fc109969-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 2:37"
+    }
+  ],
+  "source_article_sha256": "fbdbdaf1d21db30392ab71d669969333963c29f808ffde573da3aede8adc0b4f",
+  "source_key": "EMMERUTH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

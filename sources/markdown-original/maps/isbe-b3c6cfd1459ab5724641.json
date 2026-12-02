@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-b3c6cfd1459ab5724641",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BROOCH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BROOCH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "broch (chach): Used in plural by the Revised Version (British and American) (the King James Version \"bracelets\") for a class of \"jewels of gold\" brought as offerings by both men and women of Israel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Exod.35.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). \"Brooches,\" as Mackie says, is unoriental. The Hebrew word means most likely nose-rings.",
+      "text": "Ex 35:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BRACELET",
+        "target": "#isbe-87f4785064ef46286405",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BRACELET"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:RING",
+        "target": "#isbe-a5aca917d2d8497d0d53",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b3c6cfd1459ab5724641-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "RING"
+    }
+  ],
+  "source_article_sha256": "28db8f771405f09d3faad36a89f37dc9bfeb1260343ca2049c947df96bb29019",
+  "source_key": "BROOCH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-d8355ba02fda172ee121",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHUN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8355ba02fda172ee121"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8355ba02fda172ee121-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHUN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8355ba02fda172ee121-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "chun (kun, \"founding\")."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8355ba02fda172ee121-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUN",
+        "target": "#isbe-95c9b3f87e336d3c9873",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d8355ba02fda172ee121-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CUN"
+    }
+  ],
+  "source_article_sha256": "489f105ddb17309b14176d688c4bd2d6dae593f439ebfdb28b0ddbbe83748232",
+  "source_key": "CHUN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

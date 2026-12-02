@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-d03de79feba9dab6e8a1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MICHMAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d03de79feba9dab6e8a1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d03de79feba9dab6e8a1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MICHMAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d03de79feba9dab6e8a1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mik'-mas (mikhmac; Codex Vaticanus Machmas; Codex Alexandrinus Chammas): The form of the name \"Michmash\" found in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d03de79feba9dab6e8a1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d03de79feba9dab6e8a1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In 1 Esdras 5:21 it appears as ",
+      "text": "Ne 7:31"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MACALON",
+        "target": "#isbe-a2e2b7682e9df18b11a4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d03de79feba9dab6e8a1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "MACALON"
+    }
+  ],
+  "source_article_sha256": "30bca92f995319d46d0f7b0bf27420f2c93937b1c985fc4482c7e08cf019ecc7",
+  "source_key": "MICHMAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

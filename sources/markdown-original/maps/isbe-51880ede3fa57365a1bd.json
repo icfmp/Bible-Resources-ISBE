@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-51880ede3fa57365a1bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HELVE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51880ede3fa57365a1bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51880ede3fa57365a1bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HELVE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51880ede3fa57365a1bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "helv (`ets \"wood,\" \"tree\"): The handle or wooden part of an ax. \"The head (margin \"iron\") slippeth from the helve\" (margin \"tree,\" "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.19.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-51880ede3fa57365a1bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The marginal reading suggests that \"the ax is supposed to glance off the tree it is working on.\"",
+      "text": "De 19:5"
+    }
+  ],
+  "source_article_sha256": "9fc6af30bcb1cf743d89d7a2f9eceab4688baf5fab644dff34b3c0f174c4f04b",
+  "source_key": "HELVE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

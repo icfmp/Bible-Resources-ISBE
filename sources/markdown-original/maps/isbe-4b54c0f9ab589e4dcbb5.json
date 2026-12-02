@@ -1,0 +1,116 @@
+{
+  "article_id": "isbe-4b54c0f9ab589e4dcbb5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "COSMOGONY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "COSMOGONY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "koz-mog'-o-ni."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANTHROPOLOGY",
+        "target": "#isbe-c114548744bd979db284",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "ANTHROPOLOGY"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CREATION",
+        "target": "#isbe-49c5a044190accfb9219",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CREATION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EARTH",
+        "target": "#isbe-bcfee25a8baf6808fce5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "EARTH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:EVOLUTION",
+        "target": "#isbe-e3d188a076d632315ae0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000008"
+      },
+      "ordinal": 7,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "EVOLUTION"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WORLD",
+        "target": "#isbe-6a858871333e0c0c8a54",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4b54c0f9ab589e4dcbb5-n000009"
+      },
+      "ordinal": 8,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WORLD"
+    }
+  ],
+  "source_article_sha256": "fbbdeaa2dd8a41f36c782960aa9114f1efb019aaacc898176e01aa8993b509d9",
+  "source_key": "COSMOGONY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

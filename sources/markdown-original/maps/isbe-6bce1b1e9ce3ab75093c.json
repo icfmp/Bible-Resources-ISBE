@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-6bce1b1e9ce3ab75093c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NAUM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bce1b1e9ce3ab75093c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bce1b1e9ce3ab75093c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NAUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bce1b1e9ce3ab75093c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "na'-um: the King James Version form, "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NAHUM",
+        "target": "#isbe-fa2077ec9484d42bf7fe",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bce1b1e9ce3ab75093c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), the name of an ancestor of Jesus (",
+      "text": "NAHUM"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6bce1b1e9ce3ab75093c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:25"
+    }
+  ],
+  "source_article_sha256": "c7845d42125df3cddcafb5490416ee8f5f5a13e97995440041b9d91fb8093adc",
+  "source_key": "NAUM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

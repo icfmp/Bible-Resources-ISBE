@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-4380bc62c7871d12f90a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SOLDERING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4380bc62c7871d12f90a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4380bc62c7871d12f90a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SOLDERING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4380bc62c7871d12f90a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sod'-er-ing."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4380bc62c7871d12f90a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SODERING",
+        "target": "#isbe-f9afca46d1e7d5dcd95d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4380bc62c7871d12f90a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SODERING"
+    }
+  ],
+  "source_article_sha256": "95e6f7edd07eeddc8b4c0793617f2c0cc70b398a1f8c0272e8324da4518861e3",
+  "source_key": "SOLDERING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-5197ec4edbea839b6d12",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HASSOPHERETH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5197ec4edbea839b6d12"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5197ec4edbea839b6d12-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HASSOPHERETH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5197ec4edbea839b6d12-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "has-o-fe'-reth."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5197ec4edbea839b6d12-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SOPHERETH",
+        "target": "#isbe-7ab9ba684339e3c95021",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5197ec4edbea839b6d12-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SOPHERETH"
+    }
+  ],
+  "source_article_sha256": "de6685d4378550e37a237cd60f12b366e59d72c2bc3edbb3f382f11ccb6d882d",
+  "source_key": "HASSOPHERETH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

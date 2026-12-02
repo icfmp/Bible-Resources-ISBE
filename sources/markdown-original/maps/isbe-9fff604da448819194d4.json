@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-9fff604da448819194d4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BUD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9fff604da448819194d4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9fff604da448819194d4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BUD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9fff604da448819194d4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:FLOWERS",
+        "target": "#isbe-1a89584a7ab6d121e565",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9fff604da448819194d4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "FLOWERS"
+    }
+  ],
+  "source_article_sha256": "03694b23dceb601baeb7926ce339918f3ea877271961c087192f4ea17fb9ba8e",
+  "source_key": "BUD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

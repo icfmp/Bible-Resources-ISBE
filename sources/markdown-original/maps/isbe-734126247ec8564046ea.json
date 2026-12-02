@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-734126247ec8564046ea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ARCH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-734126247ec8564046ea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-734126247ec8564046ea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ARCH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-734126247ec8564046ea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "arch ('ayil; Septuagint ta ailam, in sense of \"posts\" or \"colonnade\"): Referred to repeatedly in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezek.40.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-734126247ec8564046ea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ff, but translation is an error for \"porch\" or \"portico.\" the Revised Version (British and American) gives in marg, \"or, colonnade. The meaning of the Hebrew word is uncertain.\" The principle of arch construction was known to the Jews and examples of early Jewish rude arches have been found in Palestine. An arched form need not necessarily be constructed with radiating joints; it can be corbelled as at Mycenae (Treasury of Atreus). This type of construction has been found also in Palestine.",
+      "text": "Eze 40:16"
+    }
+  ],
+  "source_article_sha256": "452e0e2965b8add8a2fc51d6a02ae14935ba8a78c6f4149e3373c13c07ee57c6",
+  "source_key": "ARCH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

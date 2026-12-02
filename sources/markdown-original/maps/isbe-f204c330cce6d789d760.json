@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f204c330cce6d789d760",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BANID",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f204c330cce6d789d760"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f204c330cce6d789d760-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BANID"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f204c330cce6d789d760-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ba'-nid (1 Esdras 8:36): In the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BANIAS",
+        "target": "#isbe-a958ff90ede67d1f1185",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f204c330cce6d789d760-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see.",
+      "text": "BANIAS"
+    }
+  ],
+  "source_article_sha256": "2756414da436fa316d5d68a46ad352eb5a44b396127c3a58b929d7b9fa2e63cf",
+  "source_key": "BANID",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

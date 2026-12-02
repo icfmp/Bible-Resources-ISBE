@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-9a0e167d86fcffe2cf7b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HANDWRITING",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a0e167d86fcffe2cf7b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a0e167d86fcffe2cf7b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HANDWRITING"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a0e167d86fcffe2cf7b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "hand'-rit-ing."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a0e167d86fcffe2cf7b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WRITING",
+        "target": "#isbe-caa5b26a9dd778df168b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a0e167d86fcffe2cf7b-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "WRITING"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MANUSCRIPTS",
+        "target": "#isbe-67c2dcc9786877e8d7f9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9a0e167d86fcffe2cf7b-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MANUSCRIPTS"
+    }
+  ],
+  "source_article_sha256": "c6f2593a34b75054c4d793c6d677d96a513d24bcb18b9bee52be878f047f4071",
+  "source_key": "HANDWRITING",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

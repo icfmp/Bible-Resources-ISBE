@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-04e2045b2f12d94dd169",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CLEOPHAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04e2045b2f12d94dd169"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04e2045b2f12d94dd169-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CLEOPHAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04e2045b2f12d94dd169-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kle'-o-fas."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04e2045b2f12d94dd169-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CLOPAS",
+        "target": "#isbe-e4985a6f52bb0f2ff3e3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04e2045b2f12d94dd169-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CLOPAS"
+    }
+  ],
+  "source_article_sha256": "38ac76fb8302ce2f46471c4bd16701f051e09bae42c8e9dc9d1582cd8b79fa6a",
+  "source_key": "CLEOPHAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

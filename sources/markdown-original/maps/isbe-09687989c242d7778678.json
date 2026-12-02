@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-09687989c242d7778678",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LANE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-09687989c242d7778678"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-09687989c242d7778678-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LANE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-09687989c242d7778678-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "lan (rhume): An alley or bypath of a city. Occurs once in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.14.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-09687989c242d7778678-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"Go out quickly into the streets and lanes of the city\"; elsewhere translated \"street,\" e.g. ",
+      "text": "Lu 14:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.6.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-09687989c242d7778678-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 6:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.9.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-09687989c242d7778678-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Ecclesiasticus 9:7; Tobit 13:18.",
+      "text": "Ac 9:11"
+    }
+  ],
+  "source_article_sha256": "0722407be6cbdd53ed1a1f74abb0cf8a58637fdab83229a49a21b409afdc5bbf",
+  "source_key": "LANE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e39e8584d463e85141e0",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALLEGIANCE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e39e8584d463e85141e0"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e39e8584d463e85141e0-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALLEGIANCE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e39e8584d463e85141e0-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-le'-jans (mishmereth, \"a charge,\" from shamar, \"to keep,\" "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.12.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e39e8584d463e85141e0-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): the Revised Version, margin gives as literal meaning, \"kept the charge of the house of Saul,\" which revisers consider figurative for \"maintaining their loyalty and fidelity,\" i.e. \"allegiance.\"",
+      "text": "1Ch 12:29"
+    }
+  ],
+  "source_article_sha256": "6f75ed06a39e5b8f2fcb62cf7f59b2b40a0bbf5dca913f0ada461b71844a298f",
+  "source_key": "ALLEGIANCE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

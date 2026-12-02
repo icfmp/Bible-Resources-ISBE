@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-b96f5a5aad5c6613e29c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JEHOSHUA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JEHOSHUA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "je-hosh'-u-a (yehoshua`, \"Yahweh is deliverance,\" or \"is opulence\"): The usual Hebrew form of the name \"Joshua\"; it occurs in the King James Version of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.13.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (the American Standard Revised Version \"Hoshea\"); and in some editions of the King James Version in ",
+      "text": "Nu 13:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.7.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where others have the form \"Jehoshuah\" (h being wrongly added at the end).",
+      "text": "1Ch 7:27"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JOSHUA",
+        "target": "#isbe-1ee1f37205abfac77ea9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b96f5a5aad5c6613e29c-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JOSHUA"
+    }
+  ],
+  "source_article_sha256": "1d82605a81f747862ea2f07d5abf584bbbca8183e39ec59fd6110e45f9c9a0dd",
+  "source_key": "JEHOSHUA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

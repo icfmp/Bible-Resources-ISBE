@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-c0ab73cc0e9e3fd097da",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZZAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ab73cc0e9e3fd097da"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ab73cc0e9e3fd097da-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZZAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ab73cc0e9e3fd097da-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "az'-a (`azzah, \"strong\"): the King James Version form ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.2.23",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ab73cc0e9e3fd097da-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "De 2:23"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ab73cc0e9e3fd097da-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Ki 4:24"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.25.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c0ab73cc0e9e3fd097da-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") for the Revised Version (British and American) \"Gaza.\"",
+      "text": "Jer 25:20"
+    }
+  ],
+  "source_article_sha256": "7c0839aa654b687959fa31b0d42c9c851fa27f07cdce9e36f25973faa9b7f84d",
+  "source_key": "AZZAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

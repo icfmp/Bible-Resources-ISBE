@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-3e3068347a87d81e7035",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHAPEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e3068347a87d81e7035"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e3068347a87d81e7035-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHAPEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e3068347a87d81e7035-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "chap'-el (miqdash, \"a holy place\"; the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SANCTUARY",
+        "target": "#isbe-4d59c8ff2db705d6b5ee",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e3068347a87d81e7035-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", which see): \"It is the king's chapel\" (",
+      "text": "SANCTUARY"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Amos.7.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3e3068347a87d81e7035-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version), an expression indicative of the dependence of this sanctuary on the court.",
+      "text": "Am 7:13"
+    }
+  ],
+  "source_article_sha256": "10dd80651aadb16a5d899947d6292579b1b558d27f30e731f4e07455760e087f",
+  "source_key": "CHAPEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

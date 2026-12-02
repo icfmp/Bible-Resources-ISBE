@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-a814f454132e518dc1da",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "APAME",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a814f454132e518dc1da"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a814f454132e518dc1da-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "APAME"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a814f454132e518dc1da-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "a-pa'-me, ap'-a-me (Apame): A concubine of Darius and a daughter of Bartacus the Illustrious, whose behavior to the king is referred to in a speech of Zerubbabel before the king to prove to him the great power of women (1 Esdras 4:29)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a814f454132e518dc1da-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BARTACUS",
+        "target": "#isbe-e5d35ac84195f7b2a4e9",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a814f454132e518dc1da-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BARTACUS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ILLUSTRIOUS",
+        "target": "#isbe-4deb4b7ce908a6326ef8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a814f454132e518dc1da-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ILLUSTRIOUS"
+    }
+  ],
+  "source_article_sha256": "c95c18faac12d866dea1478fecb5f7df9bd09aca9b46c3644d2d96f92c525572",
+  "source_key": "APAME",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

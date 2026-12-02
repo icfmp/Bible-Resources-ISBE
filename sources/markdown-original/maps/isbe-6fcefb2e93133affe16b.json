@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-6fcefb2e93133affe16b",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SUN, HORSES OF THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6fcefb2e93133affe16b"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6fcefb2e93133affe16b-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SUN, HORSES OF THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6fcefb2e93133affe16b-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HORSES OF THE SUN",
+        "target": "#isbe-62e8b626ac26c39d72c3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6fcefb2e93133affe16b-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HORSES OF THE SUN"
+    }
+  ],
+  "source_article_sha256": "0e1c58f4f7349cfc6e499ad8c7dbd5b75259bb3565ebc343eb2d2fff93cdd064",
+  "source_key": "SUN, HORSES OF THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

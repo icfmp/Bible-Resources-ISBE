@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-55719d864667188eddb1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHEEP MARKET",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHEEP MARKET"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.5.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the Revised Version (British and American) \"sheep gate\"): The Greek (he probatike) means simply something that pertains to sheep.",
+      "text": "Joh 5:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BETHESDA",
+        "target": "#isbe-8a2b9e5a3861c70db56e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BETHESDA"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHEEP GATE",
+        "target": "#isbe-4b7caa795b683192cebc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-55719d864667188eddb1-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHEEP GATE"
+    }
+  ],
+  "source_article_sha256": "b244366a9240876366c1679feab43fdc6f75c4c47f0d415d5a408e1e6403440b",
+  "source_key": "SHEEP MARKET",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

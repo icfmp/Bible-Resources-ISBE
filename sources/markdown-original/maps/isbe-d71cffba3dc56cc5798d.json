@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-d71cffba3dc56cc5798d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GREEKS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d71cffba3dc56cc5798d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d71cffba3dc56cc5798d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GREEKS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d71cffba3dc56cc5798d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GRECIANS",
+        "target": "#isbe-362fe317fdfe8476ded2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d71cffba3dc56cc5798d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GRECIANS"
+    }
+  ],
+  "source_article_sha256": "0f0c6d9183d9ffb2dd184038eca849c31d43796d5d78677b3931acf61c2b5fce",
+  "source_key": "GREEKS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

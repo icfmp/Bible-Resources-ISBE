@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-0551ed3c73828d9b80e4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AMOS (2)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0551ed3c73828d9b80e4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0551ed3c73828d9b80e4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AMOS (2)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0551ed3c73828d9b80e4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-mos (Amos): An ancestor of Jesus in Luke's genealogy, the eighth before Joseph, the husband of Mary ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.3.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-0551ed3c73828d9b80e4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Lu 3:25"
+    }
+  ],
+  "source_article_sha256": "7ebd9d75c3c357b0f1cd66a51b941e409ef003fa9841601725efe3bd347ac05c",
+  "source_key": "AMOS (2)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-931b7af14d5bad830bf2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SPOON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-931b7af14d5bad830bf2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-931b7af14d5bad830bf2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SPOON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-931b7af14d5bad830bf2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "spoon (kaph; Septuagint thuiske, except in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.52.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-931b7af14d5bad830bf2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it is kreagra, literally, \"fork\"): A hollow vessel, a censer; a small vessel in which incense was to be burnt, as is seen from the account given in ",
+      "text": "Jer 52:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.7.1-Num.7.89",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-931b7af14d5bad830bf2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " of the oblations of the princes of the tribes after the setting-up of the tabernacle. Beginning with 7:14, we meet at every succeeding 6th verse the statement, \"one golden spoon of ten shekels, full of incense,\" till at 7:86 the summary statement is made, \"the twelve golden spoons, full of incense.\"",
+      "text": "Nu 7"
+    }
+  ],
+  "source_article_sha256": "c32c8d26997100f02213795b412e317f112913384f659967d5cd0e9588b1ad92",
+  "source_key": "SPOON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,125 @@
+{
+  "article_id": "isbe-746818c776f865597bf3",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEWAIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEWAIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be-wal' (kopto): In the middle voice, this word has the thought of striking on the breast and of loud lamentation, so common among oriental people in time of great sorrow. It is used to express the most intense grief, a sorrow that compels outward demonstration ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.8.52",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Lu 8:52"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.23.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). A striking instance of this grief is that of the daughter of Jephthah (",
+      "text": "23:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.11.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Jud 11:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.10.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Le 10:6"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BURIAL, IV",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000009"
+      },
+      "ordinal": 8,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ", 4, 5, 6; ",
+      "text": "BURIAL, IV"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GRIEF",
+        "target": "#isbe-c0e03ecf3f75d9502c31",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-746818c776f865597bf3-n000010"
+      },
+      "ordinal": 9,
+      "parent": 7,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GRIEF"
+    }
+  ],
+  "source_article_sha256": "82c0004a77a05a4db2e111330aaafa2cde3962afe28e08dc337ea3bd7978cf65",
+  "source_key": "BEWAIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

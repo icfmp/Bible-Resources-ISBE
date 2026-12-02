@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-b1371568f345f1a020c2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DENARIUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DENARIUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "de-na'-ri-us (denarion): A Roman silver coin, 25 of which went to the aureus, the standard gold coin of the empire in the time of Augustus, which was equal in value to about one guinea or $5,25; more exactly œ1.0,6 = $5.00, the œ = $4,866. Hence, the value of the denarius would be about 20 cents and this was the ordinary wage of a soldier and a day laborer. The word is uniformly rendered \"penny\" in the King James Version and \"shilling\" in the American Standard Revised Version, except in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.22.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Mt 22:19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Mark.12.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "Mr 12:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Luke.20.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the Latin word is used, since in these passsages it refers to the coin in which tribute was paid to the Roman government. See ",
+      "text": "Lu 20:24"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MONEY",
+        "target": "#isbe-ed2fd4e0b79801387d76",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MONEY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b1371568f345f1a020c2-n000008"
+      },
+      "ordinal": 7,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "H. Porter"
+    }
+  ],
+  "source_article_sha256": "5873e1b7460d77f4a720aa2ada5c3b551941231116015269ac9b5ee247580b42",
+  "source_key": "DENARIUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

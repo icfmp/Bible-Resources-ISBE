@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-8ec2a53d01db4429225c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BEN-HUR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ec2a53d01db4429225c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ec2a53d01db4429225c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BEN-HUR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ec2a53d01db4429225c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ben-hur' (ben-chur, \"son of Hur\"; the King James Version son of Hur; from a Hebrew root meaning \"to be white.\" Compare HPN, 69, note 3): One of the twelve commissariat officers in the service of Solomon ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.4.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8ec2a53d01db4429225c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ki 4:8"
+    }
+  ],
+  "source_article_sha256": "46915aaaeb8c7e74139d841cda93cc769f89c0ab938be7103085718c81f74bbb",
+  "source_key": "BEN-HUR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-69efa9c42bc967297ec8",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HILLEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69efa9c42bc967297ec8"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69efa9c42bc967297ec8-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HILLEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69efa9c42bc967297ec8-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hil'-el (hillel, \"he greatly praised\"; Septuagint Ellel): An inhabitant of Pirathon in the hill country of Ephraim, and father of Abdon, one of the judges of Israel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.12.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69efa9c42bc967297ec8-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Jud 12:13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Rev.11.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-69efa9c42bc967297ec8-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "15"
+    }
+  ],
+  "source_article_sha256": "f2ee49c1fdf97ec57da09c6b754cf041e4356f1594d3823e36e5d8750a377f21",
+  "source_key": "HILLEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

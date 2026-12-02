@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-8a81fab6e6253442d194",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAGPIASH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a81fab6e6253442d194"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a81fab6e6253442d194-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAGPIASH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a81fab6e6253442d194-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mag'-pi-ash."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a81fab6e6253442d194-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MAGBISH",
+        "target": "#isbe-df4d6f49f1da6d729e54",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8a81fab6e6253442d194-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MAGBISH"
+    }
+  ],
+  "source_article_sha256": "b142a23a3aecb4264f35bd2982dadb551cda2530dc7a5c410f7da07d8ebd223d",
+  "source_key": "MAGPIASH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

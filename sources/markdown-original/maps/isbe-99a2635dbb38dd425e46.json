@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-99a2635dbb38dd425e46",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHIPHI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99a2635dbb38dd425e46"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99a2635dbb38dd425e46-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHIPHI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99a2635dbb38dd425e46-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "shi'fi (shiph`i; Codex Vaticanus Saphal, Codex Alexandrinus Sephein, Lucian, Sophei): A Simeonite prince ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99a2635dbb38dd425e46-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "1Ch 4:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.4.36",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-99a2635dbb38dd425e46-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).",
+      "text": "36"
+    }
+  ],
+  "source_article_sha256": "6f72f5b3db7b47af7dc47d110c83b7cbc7abe893ea55797a091da74f0000154d",
+  "source_key": "SHIPHI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

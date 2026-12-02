@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-77f8e39e2cf444c65ab1",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AENEAS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77f8e39e2cf444c65ab1"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77f8e39e2cf444c65ab1-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AENEAS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77f8e39e2cf444c65ab1-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "e-ne'-as ('Aineas): A paralytic at Lydda, who, after he \"had kept his bed eight years,\" was miraculously healed by Peter ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.9.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77f8e39e2cf444c65ab1-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ac 9:33"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.9.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-77f8e39e2cf444c65ab1-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "34"
+    }
+  ],
+  "source_article_sha256": "b9295c1878a60e03ee050b074bc17adbcdeb84e197e34dc9d2f00e05b2ade14a",
+  "source_key": "AENEAS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

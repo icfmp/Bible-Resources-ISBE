@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-859d645d0b2b48f3d668",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SILVANUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-859d645d0b2b48f3d668"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-859d645d0b2b48f3d668-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SILVANUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-859d645d0b2b48f3d668-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sil-va'-nus (Silouanos ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Cor.1.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-859d645d0b2b48f3d668-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ")).",
+      "text": "2Co 1:19"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-859d645d0b2b48f3d668-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SILAS",
+        "target": "#isbe-0b7d35da7654f1f792c0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-859d645d0b2b48f3d668-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SILAS"
+    }
+  ],
+  "source_article_sha256": "176cce8e0830e98888ddb65cefb3eeb232765a021f0cd9300770421c367165b6",
+  "source_key": "SILVANUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

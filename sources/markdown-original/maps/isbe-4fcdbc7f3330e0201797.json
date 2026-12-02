@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-4fcdbc7f3330e0201797",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JABESH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fcdbc7f3330e0201797"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fcdbc7f3330e0201797-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JABESH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fcdbc7f3330e0201797-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ja'-besh (yabhesh): A short form of JABESH-"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GILEAD",
+        "target": "#isbe-b7060ea45128695a1aef",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4fcdbc7f3330e0201797-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "GILEAD"
+    }
+  ],
+  "source_article_sha256": "d1386b9af8fde414e7e53ee2e0f3577600ea806958731f5ae9f20d562583247f",
+  "source_key": "JABESH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

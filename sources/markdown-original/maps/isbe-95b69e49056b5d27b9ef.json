@@ -1,0 +1,90 @@
+{
+  "article_id": "isbe-95b69e49056b5d27b9ef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HORONITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HORONITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hor'-o-nit, ho'-ro-nit (ha-choroni): an appellation of Sanballat ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.2.10",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ne 2:10"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.2.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.13.28",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), as an inhabitant of BETH-",
+      "text": "13:28"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HORON",
+        "target": "#isbe-ee04008c1e66371d25b3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-95b69e49056b5d27b9ef-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see).",
+      "text": "HORON"
+    }
+  ],
+  "source_article_sha256": "da93533c778ab87c0ee569c644a3aae6b789f61b5eb2c08abb24bc9a3e228655",
+  "source_key": "HORONITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

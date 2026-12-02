@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-daef309c9650890fa73f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "LEBBAEUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-daef309c9650890fa73f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-daef309c9650890fa73f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "LEBBAEUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-daef309c9650890fa73f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:THADDAEUS",
+        "target": "#isbe-0b44ce2151f10d5f4d32",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-daef309c9650890fa73f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "THADDAEUS"
+    }
+  ],
+  "source_article_sha256": "dce491cf2c707ac8e8474f89f35c64aa37bbad01a3ff9d531d7fc5df5c2011d8",
+  "source_key": "LEBBAEUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

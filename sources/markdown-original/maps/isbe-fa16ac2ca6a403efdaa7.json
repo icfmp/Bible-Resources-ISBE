@@ -1,0 +1,124 @@
+{
+  "article_id": "isbe-fa16ac2ca6a403efdaa7",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BONDSERVANT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BONDSERVANT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bond'-sur-vant: Appears only once in the King James Version ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.25.39",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") where it translates `ebhedh, \"a slave\": \"Thou shalt not cause him to render the service of a bondservant\" or slave. the Revised Version (British and American) frequently uses bondservant (doulos) instead of the word \"servant\" of the King James Version (",
+      "text": "Le 25:39"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.8.34",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Joh 8:34"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:John.8.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Cor.7.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "1Co 7:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gal.4.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ga 4:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SLAVERY",
+        "target": "#isbe-c11d3ba22e851af2636f",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fa16ac2ca6a403efdaa7-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SLAVERY"
+    }
+  ],
+  "source_article_sha256": "6d56f8b1daf7e47207fb676a9f0da8c3c74799b0b9d6001b4a160712fa73a7d7",
+  "source_key": "BONDSERVANT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

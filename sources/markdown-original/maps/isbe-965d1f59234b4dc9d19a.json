@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-965d1f59234b4dc9d19a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AHBAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965d1f59234b4dc9d19a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965d1f59234b4dc9d19a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AHBAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965d1f59234b4dc9d19a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a'-ban ('achban, \"brother of an intelligent one\"(?) Achbar): The son of Abishur of the tribe of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.2.29",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-965d1f59234b4dc9d19a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ch 2:29"
+    }
+  ],
+  "source_article_sha256": "47e81d82a1aff05baba53d5f684e9bd4f32c1ac2fbf063f8f4c3028011a9fe95",
+  "source_key": "AHBAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

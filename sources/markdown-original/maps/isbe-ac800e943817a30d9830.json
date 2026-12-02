@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-ac800e943817a30d9830",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHESNUT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac800e943817a30d9830"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac800e943817a30d9830-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHESNUT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac800e943817a30d9830-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ches'-nut."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac800e943817a30d9830-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHESTNUT",
+        "target": "#isbe-977fc3bef1535ca310cc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ac800e943817a30d9830-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHESTNUT"
+    }
+  ],
+  "source_article_sha256": "03f857816ba4a96fb4e4cf3016efcf374dd8e2cb6750d0ef62a51707ad397b11",
+  "source_key": "CHESNUT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

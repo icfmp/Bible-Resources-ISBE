@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-a10a1d61a22df64e2f57",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GRAVE (1)",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a10a1d61a22df64e2f57"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a10a1d61a22df64e2f57-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GRAVE (1)"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a10a1d61a22df64e2f57-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "grav."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a10a1d61a22df64e2f57-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BURIAL",
+        "target": "#isbe-e04fdea9c2198a73a7dd",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-a10a1d61a22df64e2f57-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BURIAL"
+    }
+  ],
+  "source_article_sha256": "41b9cdd177ef123f152a0ca7e641dae5f0966cec72e53e3ed2945bb288fdd04e",
+  "source_key": "GRAVE (1)",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

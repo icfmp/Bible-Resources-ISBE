@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c2743e4b8b9185d8527c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAGDIEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2743e4b8b9185d8527c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2743e4b8b9185d8527c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAGDIEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2743e4b8b9185d8527c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "mag'-di-el (maghdi'el; "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.36.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2743e4b8b9185d8527c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", Septuagint: Codex Alexandrinus Metoduel; ",
+      "text": "Ge 36:43"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.1.54",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c2743e4b8b9185d8527c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; Codex Alexandrinus Mageduel; Codex Vaticanus Meduel): One of the \"dukes\" of Edom.",
+      "text": "1Ch 1:54"
+    }
+  ],
+  "source_article_sha256": "517002ebe3b1a9568a165b494604e1bebfd3f2b4f50a350d80eef67d8158d597",
+  "source_key": "MAGDIEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

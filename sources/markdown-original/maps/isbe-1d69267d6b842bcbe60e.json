@@ -1,0 +1,97 @@
+{
+  "article_id": "isbe-1d69267d6b842bcbe60e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AZEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AZEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "a'-zel ('atsel, \"noble\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) A descendant of King Saul, through Jonathan ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.8.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ",
+      "text": "1Ch 8:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.9.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "f; 9:43f"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "(2) Azel, a'-zel, the King James Version Azal 'atsel; Asael; ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.14.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-1d69267d6b842bcbe60e-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "): A place not far from Jerusalem. There may be an echo of the name in that of Wady Yasal, to the right of `Ain el-Loz, in Wady en-Nar.",
+      "text": "Zec 14:5"
+    }
+  ],
+  "source_article_sha256": "6be49a284c713f2dab3722938b8568ec7c5b668c6aa5b2f4b1c66017e058923d",
+  "source_key": "AZEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

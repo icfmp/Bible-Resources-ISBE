@@ -1,0 +1,88 @@
+{
+  "article_id": "isbe-f30b6f810829baa6ea53",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PUNON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PUNON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "pu'-non (punon): A desert camp of the Israelites, the second after leaving Mt. Hor ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.42",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Nu 33:42"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.33.43",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Eusebius (Onom 299 85; 123 9) mentions an Idumean village, North of Petra, in the desert, where convicts were mining copper, called Phinon or Phainon. These are doubtless identical.",
+      "text": "43"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53-n000006"
+      },
+      "ordinal": 5,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WANDERINGS OF ISRAEL",
+        "target": "#isbe-d4d840c0ffe6aad1cb87",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f30b6f810829baa6ea53-n000007"
+      },
+      "ordinal": 6,
+      "parent": 5,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WANDERINGS OF ISRAEL"
+    }
+  ],
+  "source_article_sha256": "bb769181749af91b38f4bb1d3c04a972a868ed59d33e9d50053d4818603fa4f5",
+  "source_key": "PUNON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

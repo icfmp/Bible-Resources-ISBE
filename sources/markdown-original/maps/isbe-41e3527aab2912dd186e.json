@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-41e3527aab2912dd186e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CAPHIRA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41e3527aab2912dd186e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41e3527aab2912dd186e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CAPHIRA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41e3527aab2912dd186e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ka-fi'-ra (Codex Alexandrinus, Kaphira, Codex Vaticanus, Peira): A town whose inhabitants returned from Babylon with Zerubbabel (1 Esdras 5:19). It corresponds to "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHEPHIRAH",
+        "target": "#isbe-7afc95fd158e64cf101b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41e3527aab2912dd186e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (",
+      "text": "CHEPHIRAH"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.25",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-41e3527aab2912dd186e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), which see.",
+      "text": "Ezr 2:25"
+    }
+  ],
+  "source_article_sha256": "6341cae9dc5890ca16a846590a4124536f87dc181c80a3e555b9304b3c873963",
+  "source_key": "CAPHIRA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

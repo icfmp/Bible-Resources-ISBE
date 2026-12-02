@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-4d259ce4b7f8b65c5cc5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ATTHARATES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d259ce4b7f8b65c5cc5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d259ce4b7f8b65c5cc5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ATTHARATES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d259ce4b7f8b65c5cc5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-thar'-a-tez: A title assigned to Nehemiah, probably by a later editor ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d259ce4b7f8b65c5cc5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The Septuagint omits the title; the Vulgate (Jerome's Latin Bible, 390-405 A. D.) gives \"Athersatha\"; the King James Version reads \"Nehemiah, which is the Tirshatha.\" Tirshatha is the Persian title for a local or provincial governor (",
+      "text": "Ne 8:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.8.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d259ce4b7f8b65c5cc5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " = 1 Esdras 9:49). See ",
+      "text": "Ne 8:9"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TIRSHATHA",
+        "target": "#isbe-2c094245363e913287f6",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d259ce4b7f8b65c5cc5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TIRSHATHA"
+    }
+  ],
+  "source_article_sha256": "8096483e7f6ea83330291fd8eeb45dbc589503f37a0691fe0f0e021dbacfd5a3",
+  "source_key": "ATTHARATES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

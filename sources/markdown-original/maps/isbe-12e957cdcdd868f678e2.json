@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-12e957cdcdd868f678e2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHEMITES",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e957cdcdd868f678e2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e957cdcdd868f678e2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHEMITES"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e957cdcdd868f678e2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shem'-its."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e957cdcdd868f678e2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEMITES",
+        "target": "#isbe-806a36185cac81554764",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12e957cdcdd868f678e2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEMITES"
+    }
+  ],
+  "source_article_sha256": "17b534034bf4101603eee0073a041214a4cd578e17d34c366945d28edb1f158a",
+  "source_key": "SHEMITES",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

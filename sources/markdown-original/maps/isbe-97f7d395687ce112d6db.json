@@ -1,0 +1,149 @@
+{
+  "article_id": "isbe-97f7d395687ce112d6db",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MANTLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MANTLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "man'-t'-l: Used 5 times of Elijah's mantle ('addereth, "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.19.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "1Ki 19:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.19.19",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "19"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.2.8",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "2Ki 2:8"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.2.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "13"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.2.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), which was probably of hair. Found in plural once (",
+      "text": "14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.3.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000009"
+      },
+      "ordinal": 8,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), where it (ma`ataphoth) is an upper wide tunic with sleeves (kethoneth).",
+      "text": "Isa 3:22"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000010"
+      },
+      "ordinal": 9,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRESS",
+        "target": "#isbe-13936ff20d15dc0305d8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000011"
+      },
+      "ordinal": 10,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "DRESS"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:KERCHIEF",
+        "target": "#isbe-1317121fbf413c6401ff",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-97f7d395687ce112d6db-n000012"
+      },
+      "ordinal": 11,
+      "parent": 9,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "KERCHIEF"
+    }
+  ],
+  "source_article_sha256": "8fdee8f67f104cca2f2df53237c5e678e924071c406ec533f279575e43f6a9c5",
+  "source_key": "MANTLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

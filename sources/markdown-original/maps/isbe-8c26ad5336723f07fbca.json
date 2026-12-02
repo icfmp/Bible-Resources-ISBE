@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-8c26ad5336723f07fbca",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AREOPAGITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c26ad5336723f07fbca"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c26ad5336723f07fbca-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AREOPAGITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c26ad5336723f07fbca-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ar-e-op'-a-jit. See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DIONYSIUS",
+        "target": "#isbe-a7e23ea2ab9c32c57d64",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c26ad5336723f07fbca-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DIONYSIUS"
+    }
+  ],
+  "source_article_sha256": "b4db55f2f9a9de7060f5ff27da4d396b90608ebee8983e042afa1e2fb8bd14d7",
+  "source_key": "AREOPAGITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

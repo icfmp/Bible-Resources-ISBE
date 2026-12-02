@@ -1,0 +1,103 @@
+{
+  "article_id": "isbe-560e225643ca84be7f10",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CLAW",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CLAW"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "klo (parcah, literally, \"hoof\"): One of the marks of a \"clean\" animal is stated thus: \"Every beast that parteth the hoof, and cleaveth the cleft into two claws, ye shall eat\" ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.14.6",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version; the Revised Version (British and American) \"hath the hoof cloven in two\"). See ",
+      "text": "De 14:6"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHEW",
+        "target": "#isbe-5a5b70d10bc641a78afa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHEW"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUD",
+        "target": "#isbe-f5f8f07ce5c52a8d6ddc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". the King James Version uses the word \"claws\" where the Revised Version (British and American) supplies \"hoofs\" in ",
+      "text": "CUD"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Zech.11.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"and will tear their hoofs in pieces,\" as the sheep are being overdriven. In the only other passage containing the word (",
+      "text": "Zec 11:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Dan.4.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-560e225643ca84be7f10-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") there is no Hebrew equivalent in the original--\"his nails like birds' (claws).\"",
+      "text": "Da 4:33"
+    }
+  ],
+  "source_article_sha256": "ce3fd811286814a8d5365e5ef4c560541608278b53c880917de823cc567ad55e",
+  "source_key": "CLAW",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

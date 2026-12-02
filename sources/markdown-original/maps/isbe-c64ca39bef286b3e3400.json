@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-c64ca39bef286b3e3400",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHARAIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c64ca39bef286b3e3400"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c64ca39bef286b3e3400-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHARAIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c64ca39bef286b3e3400-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "sha-ra'-im."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c64ca39bef286b3e3400-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHAARAIM",
+        "target": "#isbe-03298cf34f0f5c6d8d5d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c64ca39bef286b3e3400-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHAARAIM"
+    }
+  ],
+  "source_article_sha256": "6954b2e833c05bcd8c9b9803d2a8a7bd9ead4fb319cfa6d54c9f28f4173f4d3a",
+  "source_key": "SHARAIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-c3b38e62653585e361ef",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MANUSCRIPTS OF THE OLD TESTAMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3b38e62653585e361ef"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3b38e62653585e361ef-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MANUSCRIPTS OF THE OLD TESTAMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3b38e62653585e361ef-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LANGUAGES OF THE OLD TESTAMENT",
+        "target": "#isbe-a42b369413939b21f3b1",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c3b38e62653585e361ef-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LANGUAGES OF THE OLD TESTAMENT"
+    }
+  ],
+  "source_article_sha256": "9618eeaf813e971eb5760dcefe17b7a37f7d1ab3a808341b6cc5c093596393f6",
+  "source_key": "MANUSCRIPTS OF THE OLD TESTAMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

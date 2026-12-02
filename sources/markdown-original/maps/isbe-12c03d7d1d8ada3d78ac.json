@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-12c03d7d1d8ada3d78ac",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MIAMIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12c03d7d1d8ada3d78ac"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12c03d7d1d8ada3d78ac-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MIAMIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12c03d7d1d8ada3d78ac-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "mi'-a-min."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12c03d7d1d8ada3d78ac-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MIJAMIN",
+        "target": "#isbe-39ca918d80c3a87f436a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12c03d7d1d8ada3d78ac-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "MIJAMIN"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:MINIAMIN",
+        "target": "#isbe-9b07ab288fe3ec9affb3",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-12c03d7d1d8ada3d78ac-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "MINIAMIN"
+    }
+  ],
+  "source_article_sha256": "47e74113d932f25b951a05df8f1813fc1f6491af35a6883fdf81b60f263abfc7",
+  "source_key": "MIAMIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

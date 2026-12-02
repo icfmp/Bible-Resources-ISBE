@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-61e0ac0508485e8b6f03",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HAGIA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61e0ac0508485e8b6f03"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61e0ac0508485e8b6f03-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HAGIA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61e0ac0508485e8b6f03-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ha'-gi-a."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61e0ac0508485e8b6f03-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AGIA",
+        "target": "#isbe-4da93a58dfd5eb57c6e4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-61e0ac0508485e8b6f03-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AGIA"
+    }
+  ],
+  "source_article_sha256": "86e15e070461340d9a4f66bca36d93f649c8cf2bc89879916a64cef96ac541ec",
+  "source_key": "HAGIA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

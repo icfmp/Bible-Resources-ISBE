@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-b078a84a598ef8a92304",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CHARRAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b078a84a598ef8a92304"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b078a84a598ef8a92304-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CHARRAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b078a84a598ef8a92304-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kar'-an (Charrhan): Greek form of "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HARAN",
+        "target": "#isbe-a56c730b1d7d58c52141",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b078a84a598ef8a92304-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see) (",
+      "text": "HARAN"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.7.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b078a84a598ef8a92304-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Ac 7:2"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.7.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b078a84a598ef8a92304-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "4"
+    }
+  ],
+  "source_article_sha256": "eea0bf98b36077b997a49af1bae2097c6be86831b265293db95cecea903bbcea",
+  "source_key": "CHARRAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,135 @@
+{
+  "article_id": "isbe-fcc299b988611901a712",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FOUNDER",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FOUNDER"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "foun'-der (from tsaraph): A worker in molten metal ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Judg.17.4",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.).",
+      "text": "Jud 17:4"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "The word in the King James Version in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.10.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ",",
+      "text": "Jer 10:9"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.10.14",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "14"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.51.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000008"
+      },
+      "ordinal": 7,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " is rendered in the Revised Version (British and American) \"goldsmith,\" and in 6:29 by a paraphrase, \"They go on refining.\"",
+      "text": "51:17"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:REFINER",
+        "target": "#isbe-715efb521075bb2c83a8",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "REFINER"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GOLDSMITH",
+        "target": "#isbe-cb6041572397c1a4bb49",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fcc299b988611901a712-n000011"
+      },
+      "ordinal": 10,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GOLDSMITH"
+    }
+  ],
+  "source_article_sha256": "03faf4b3fa3e4b929d4087accde91edd58c8b888ee5989ff9f1ff040eb0875b9",
+  "source_key": "FOUNDER",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

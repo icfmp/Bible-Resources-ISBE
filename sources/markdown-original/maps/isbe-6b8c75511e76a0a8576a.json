@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-6b8c75511e76a0a8576a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NAIDUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8c75511e76a0a8576a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8c75511e76a0a8576a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NAIDUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8c75511e76a0a8576a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "na'-i-dus (Codex Alexandrinus Naeidos; Codex Vaticanus Naaidos): One of those who had taken \"strange wives\" (1 Esdras 9:31), apparently equals \"Benaiah\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.10.30",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6b8c75511e76a0a8576a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", of which it is probably a corruption or the latter part.",
+      "text": "Ezr 10:30"
+    }
+  ],
+  "source_article_sha256": "be504eca7207a7b6506f6afac5bc5abd36b099c508151531359b7127923ab110",
+  "source_key": "NAIDUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

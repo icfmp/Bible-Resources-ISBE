@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-40960147cc3ee4755477",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "OBSCURITY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-40960147cc3ee4755477"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-40960147cc3ee4755477-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "OBSCURITY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-40960147cc3ee4755477-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ob-sku'-ri-ti: In modern English generally denotes a state of very faint but still perceptible illumination, and only when preceded by some such adjective as \"total\" does it imply the absence of all light. In Biblical English, however, only the latter meaning is found. So in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.29.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-40960147cc3ee4755477-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " ('ophel, \"darkness\"); 58:10; 59:9 (choshekh, \"darkness\"); Additions to Esther 11:8 (gnophos, \"darkness\"). Compare ",
+      "text": "Isa 29:18"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Prov.20.20",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-40960147cc3ee4755477-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"in obscure darkness,\" the English Revised Version \"in the blackest darkness,\" the American Standard Revised Version \"in blackness of darkness.\"",
+      "text": "Pr 20:20"
+    }
+  ],
+  "source_article_sha256": "5ced4ad1f78451fb46ba30d9882fc456c9a435f50ac708c1d0a3410e8293a867",
+  "source_key": "OBSCURITY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

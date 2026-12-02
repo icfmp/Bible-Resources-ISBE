@@ -1,0 +1,100 @@
+{
+  "article_id": "isbe-8b7c7f5629bd7108e571",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HASSENAAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HASSENAAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "has-e-na'-a (haccena'ah): In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.3.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the \"sons of Hassenaah\" are mentioned among the builders of the wall. Probably the same as Senaah (",
+      "text": "Ne 3:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.35",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:35"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.38",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ") with the definite article, i.e. has-Senaah. The latter, from the connection, would appear to be a place-name.",
+      "text": "Ne 7:38"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See also "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HASSENUAH",
+        "target": "#isbe-ec03a7e2fd2601a7df8b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8b7c7f5629bd7108e571-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "HASSENUAH"
+    }
+  ],
+  "source_article_sha256": "8ae6a76d03a721600bb11cb689653cf5bfec19469eeea3301cb0753eb37414b9",
+  "source_key": "HASSENAAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

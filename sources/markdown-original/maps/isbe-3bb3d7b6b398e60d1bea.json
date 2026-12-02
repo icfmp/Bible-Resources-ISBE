@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-3bb3d7b6b398e60d1bea",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAHLON",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3bb3d7b6b398e60d1bea"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3bb3d7b6b398e60d1bea-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAHLON"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3bb3d7b6b398e60d1bea-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "ma'-lon (machlon, \"invalid\"): Ruth's first husband (Ru 12,5; 4:9,10). In the latter passage is further evidence of the unwillingness to allow a family connection or inheritance to drop (see MAHLAH; MAHLI). Note that David's descent and that of his \"Greater Son\" come through Ru and Boaz ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ruth.4.22",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3bb3d7b6b398e60d1bea-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "Ru 4:22"
+    }
+  ],
+  "source_article_sha256": "23f2bfd9c48d667614039e3d32867288322b1d642b77db7303664f8b6ff5628f",
+  "source_key": "MAHLON",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

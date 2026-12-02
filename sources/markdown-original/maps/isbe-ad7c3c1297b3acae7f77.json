@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-ad7c3c1297b3acae7f77",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "AGONE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad7c3c1297b3acae7f77"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad7c3c1297b3acae7f77-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "AGONE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad7c3c1297b3acae7f77-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "a-gon': In the King James Version of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Sam.30.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ad7c3c1297b3acae7f77-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Old past participle of \"to go.\" the Revised Version (British and American) has \"ago,\" namely, \"three days ago,\" literally, \"the third day.\"",
+      "text": "1Sa 30:13"
+    }
+  ],
+  "source_article_sha256": "6f5f740785be963faf8d54d98fe9a00cb244c2a6e5df724835164d8018497b68",
+  "source_key": "AGONE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

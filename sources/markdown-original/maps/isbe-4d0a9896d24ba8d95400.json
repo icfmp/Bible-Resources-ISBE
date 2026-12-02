@@ -1,0 +1,93 @@
+{
+  "article_id": "isbe-4d0a9896d24ba8d95400",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ENOCH, BOOK OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ENOCH, BOOK OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ENOCH",
+        "target": "#isbe-bcbdc8aeb354202dcf9b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", ",
+      "text": "ENOCH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ETHIOPIC",
+        "target": "#isbe-1385e0b34e05d278ddf7",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", BOOK OF; ",
+      "text": "ETHIOPIC"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ENOCH",
+        "target": "#isbe-bcbdc8aeb354202dcf9b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", ",
+      "text": "ENOCH"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SLAVONIC",
+        "target": "#isbe-0823c6667db8dd01797a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-4d0a9896d24ba8d95400-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", BOOK OF",
+      "text": "SLAVONIC"
+    }
+  ],
+  "source_article_sha256": "8ba5a8205ebca19d26060f667bf4f00ee071d9c37fd73218245ed8bf88a9717b",
+  "source_key": "ENOCH, BOOK OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

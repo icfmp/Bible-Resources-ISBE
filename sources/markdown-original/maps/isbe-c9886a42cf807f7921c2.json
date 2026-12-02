@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-c9886a42cf807f7921c2",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "JOZACAR",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9886a42cf807f7921c2"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9886a42cf807f7921c2-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "JOZACAR"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9886a42cf807f7921c2-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "joz'-a-kar, jo-za'-kar (yozakhar, \"Yahweh has remembered\"; the King James Version Jozachar): Servant and murderer (with Jehozabad)of Joash, king of Judah ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Kgs.12.21",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9886a42cf807f7921c2-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Hebrew 22)); called \"Zabad\" in ",
+      "text": "2Ki 12:21"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Chr.24.26",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-c9886a42cf807f7921c2-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Many manuscripts have \"Jozabad\" in 2 Kings.",
+      "text": "2Ch 24:26"
+    }
+  ],
+  "source_article_sha256": "7b4f86d018c22e9d0a9d0306caeccd3818da1d62f4ca9b5776a908940b86907e",
+  "source_key": "JOZACAR",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

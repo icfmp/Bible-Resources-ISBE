@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-bdf95a1c7b0e4335ff2a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BABYLON IN THE OLD TESTAMENT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdf95a1c7b0e4335ff2a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdf95a1c7b0e4335ff2a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BABYLON IN THE OLD TESTAMENT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdf95a1c7b0e4335ff2a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BABEL",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdf95a1c7b0e4335ff2a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ", ",
+      "text": "BABEL"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BABYLON",
+        "subtype": "target_not_found_in_index",
+        "type": "unlinked-source-reference",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bdf95a1c7b0e4335ff2a-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}seg",
+      "tail": ".",
+      "text": "BABYLON"
+    }
+  ],
+  "source_article_sha256": "c6ace87cb3a15d10a3e3987b44b81bfedec3467ff2f146881e54988c0b89377b",
+  "source_key": "BABYLON IN THE OLD TESTAMENT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

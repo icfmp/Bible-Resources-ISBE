@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-f8aee73d42cd497db8da",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ITTAH-KAZIN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8aee73d42cd497db8da"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8aee73d42cd497db8da-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ITTAH-KAZIN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8aee73d42cd497db8da-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "it-a-ka'-zin (`ittah qatsin): "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Josh.19.13",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f8aee73d42cd497db8da-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version for Eth-kazin. Ittah is correctly Eth with He locale, meaning \"toward Eth.\"",
+      "text": "Jos 19:13"
+    }
+  ],
+  "source_article_sha256": "1b9a3e3d21dd75c153a190f538ce2e5a9457894b9eb1023150fff7a421c425ac",
+  "source_key": "ITTAH-KAZIN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

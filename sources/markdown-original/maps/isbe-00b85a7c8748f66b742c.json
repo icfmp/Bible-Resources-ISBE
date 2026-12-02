@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-00b85a7c8748f66b742c",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DACUBI; DACOBI",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00b85a7c8748f66b742c"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00b85a7c8748f66b742c-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DACUBI; DACOBI"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00b85a7c8748f66b742c-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "da-ku'-bi, da-ko'-bi, King James Version: Head of a family of gate-keepers (1 Esdras 5:28)."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00b85a7c8748f66b742c-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AKKUB",
+        "target": "#isbe-f80496fd2a4b3a9362af",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00b85a7c8748f66b742c-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "AKKUB"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DAKUBI",
+        "target": "#isbe-6d24c887aa6ddd928a38",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-00b85a7c8748f66b742c-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DAKUBI"
+    }
+  ],
+  "source_article_sha256": "5e8fcad3c5ba4647f06a6ad0430f39f526ef6c24319d3a8df014babfdac2e8f8",
+  "source_key": "DACUBI; DACOBI",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-cb587e4fb09392db6b5d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "MAN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb587e4fb09392db6b5d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb587e4fb09392db6b5d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "MAN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb587e4fb09392db6b5d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ANTHROPOLOGY",
+        "target": "#isbe-c114548744bd979db284",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-cb587e4fb09392db6b5d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ANTHROPOLOGY"
+    }
+  ],
+  "source_article_sha256": "d161083a8520807c17fa9328480dc3affbe5b785324d4182d9667c208f1c2c60",
+  "source_key": "MAN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

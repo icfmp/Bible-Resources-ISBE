@@ -1,0 +1,137 @@
+{
+  "article_id": "isbe-dc7e4a54a56ffcb6401f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHUHITE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHUHITE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shoo'-hit (shuchi): Cognomen of Bildad, one of Job's friends ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.2.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Job 2:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.8.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "8:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.18.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "18:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.25.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "25:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.42.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). The place referred to cannot be definitely located.",
+      "text": "42:9"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BILDAD",
+        "target": "#isbe-d41d04eb8ee315f1bf1d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "BILDAD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SHUAH",
+        "target": "#isbe-4a81f3e8c7dda5d52a02",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-dc7e4a54a56ffcb6401f-n000011"
+      },
+      "ordinal": 10,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SHUAH"
+    }
+  ],
+  "source_article_sha256": "01acba9eb0bf557b89ca2ac89b10fb7d0b88a7719ce8328666d1d891753328d7",
+  "source_key": "SHUHITE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

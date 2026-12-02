@@ -1,0 +1,119 @@
+{
+  "article_id": "isbe-3b96de514d3361b1ebd4",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GROVE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GROVE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "grov:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) 'asherah."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ASHERAH",
+        "target": "#isbe-b462d86e4881cfae05d5",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "ASHERAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) 'eshel ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.21.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, the Revised Version (British and American) \"a tamarisk tree\").",
+      "text": "Ge 21:33"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TAMARISK",
+        "target": "#isbe-459be53c0b8e0541ae7d",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-3b96de514d3361b1ebd4-n000010"
+      },
+      "ordinal": 9,
+      "parent": 8,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TAMARISK"
+    }
+  ],
+  "source_article_sha256": "821952ff69ef32612516df27da0c1705dba1f9d3bdb9f363f616fe55ad6d3598",
+  "source_key": "GROVE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

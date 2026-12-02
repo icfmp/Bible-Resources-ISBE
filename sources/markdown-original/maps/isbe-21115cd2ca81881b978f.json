@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-21115cd2ca81881b978f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TOHU",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21115cd2ca81881b978f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21115cd2ca81881b978f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TOHU"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21115cd2ca81881b978f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "to'-hu."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21115cd2ca81881b978f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:NAHATH",
+        "target": "#isbe-d7a286f132c3c99b7989",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21115cd2ca81881b978f-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "NAHATH"
+    }
+  ],
+  "source_article_sha256": "26fe039541809aff70c165b7a3b279b4c7e7c1e667e9a93ce65716f75c90a81c",
+  "source_key": "TOHU",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

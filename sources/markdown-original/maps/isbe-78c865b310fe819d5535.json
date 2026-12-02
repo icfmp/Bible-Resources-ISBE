@@ -1,0 +1,78 @@
+{
+  "article_id": "isbe-78c865b310fe819d5535",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ALLOM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78c865b310fe819d5535"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78c865b310fe819d5535-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ALLOM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78c865b310fe819d5535-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "al'-om (Allon): the Revised Version (British and American) "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ALLON",
+        "target": "#isbe-fa490013b70a1577ec1a",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78c865b310fe819d5535-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see): One of the families of the \"servants of Solomon,\" whose descendants returned with Zerubbabel from Babylon in the First Return, 537 BC (/APC 1Esdras 5:34). The name is not found in the parallel lists of Ezra and Nehemiah, although some have tried to identify with the last name of each list, Ami of ",
+      "text": "ALLON"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.57",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78c865b310fe819d5535-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", and Amon of ",
+      "text": "Ezr 2:57"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-78c865b310fe819d5535-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". This is not probable.",
+      "text": "Ne 7:59"
+    }
+  ],
+  "source_article_sha256": "67d044a9e54157f79725d7532355cf8170a9e5f3647540a9f3cda79f16dc146f",
+  "source_key": "ALLOM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

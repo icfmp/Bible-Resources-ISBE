@@ -1,0 +1,67 @@
+{
+  "article_id": "isbe-5f80942fd43d3c769a8e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FREE; FREEDOM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f80942fd43d3c769a8e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f80942fd43d3c769a8e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FREE; FREEDOM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f80942fd43d3c769a8e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHOICE",
+        "target": "#isbe-021c067db64ec18a36f2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f80942fd43d3c769a8e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CHOICE"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:WILL",
+        "target": "#isbe-3c380600b2899cf8a412",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-5f80942fd43d3c769a8e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "WILL"
+    }
+  ],
+  "source_article_sha256": "a76d84fde650833028463c2b879cfac1f56a2bd5c608a225918f4ee7d549d44f",
+  "source_key": "FREE; FREEDOM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

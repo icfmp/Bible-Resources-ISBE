@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-052a2a927cd27bb1bb62",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TESTAMENT, NEW, TEXT AND MANUSCRIPTS OF THE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-052a2a927cd27bb1bb62"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-052a2a927cd27bb1bb62-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TESTAMENT, NEW, TEXT AND MANUSCRIPTS OF THE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-052a2a927cd27bb1bb62-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:TEXT AND MANUSCRIPTS OF THE NEW TESTAMENT",
+        "target": "#isbe-d4ee9bd243ea040cae5e",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-052a2a927cd27bb1bb62-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "TEXT AND MANUSCRIPTS OF THE NEW TESTAMENT"
+    }
+  ],
+  "source_article_sha256": "c7311a73763fe44c0c9f6d3ef32265789e04196ecfc213a1ae940989c9cbe48c",
+  "source_key": "TESTAMENT, NEW, TEXT AND MANUSCRIPTS OF THE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

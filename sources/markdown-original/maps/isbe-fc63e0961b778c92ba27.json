@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-fc63e0961b778c92ba27",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GIAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc63e0961b778c92ba27"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc63e0961b778c92ba27-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GIAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc63e0961b778c92ba27-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "gi'-a (giach): An unidentified place on the route followed by Abner in his flight, pursued by Joab ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:2Sam.2.24",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fc63e0961b778c92ba27-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Septuagint renders Gai, corresponding to the Hebrew ge, \"valley.\" The form giach may be due to corruption of the text.",
+      "text": "2Sa 2:24"
+    }
+  ],
+  "source_article_sha256": "852fa61de1e1ba7c355fc8640074da314a1aca94b1fe8f62e4d050a36c8c772b",
+  "source_key": "GIAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

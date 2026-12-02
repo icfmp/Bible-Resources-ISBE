@@ -1,0 +1,89 @@
+{
+  "article_id": "isbe-e1cfb576cba5502fccc5",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HARSITH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HARSITH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "har'-sith (charcith): One of the gates of Jerusalem ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.19.2",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the Revised Version (British and American)); margin suggests \"gate of the potsherds\"; the King James Version has \"east gate\" and the King James Version margin \"sun gate,\" both deriving the name from cherec, \"sun.\" The gate opened into the valley of Hinnom.",
+      "text": "Jer 19:2"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "JERUSALEM"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:POTSHERD",
+        "target": "#isbe-08bb6ec6acc929e197df",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e1cfb576cba5502fccc5-n000007"
+      },
+      "ordinal": 6,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "POTSHERD"
+    }
+  ],
+  "source_article_sha256": "0f2c6b9e1baa4d12d4220dbc704b5b804fa9cf50c391533e2c051ae3d3e93abb",
+  "source_key": "HARSITH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

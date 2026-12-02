@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-d639e5f54007a09a664d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "TRIM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d639e5f54007a09a664d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d639e5f54007a09a664d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "TRIM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d639e5f54007a09a664d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "The only non-modern use is in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Jer.2.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-d639e5f54007a09a664d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", \"How trimmest thou thy way to seek love!\" used for yatabh, \"to make good,\" here \"to study out,\" and the whole phrase means \"to walk in an artificial manner,\" \"like a courtesan.\"",
+      "text": "Jer 2:33"
+    }
+  ],
+  "source_article_sha256": "6b8a77bca183a2851d7ef7e154bc56607adab279b47a3aa3ee7d8d63f37ca743",
+  "source_key": "TRIM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

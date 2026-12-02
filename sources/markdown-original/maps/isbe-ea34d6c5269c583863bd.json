@@ -1,0 +1,65 @@
+{
+  "article_id": "isbe-ea34d6c5269c583863bd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HATTIL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea34d6c5269c583863bd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea34d6c5269c583863bd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HATTIL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea34d6c5269c583863bd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hat'-il (chaTTil): A company of servants of Solomon appearing in the post-exilic literature ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.57",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea34d6c5269c583863bd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Ezr 2:57"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.7.59",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-ea34d6c5269c583863bd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Same called \"Agia\" in 1 Esdras 5:34.",
+      "text": "Ne 7:59"
+    }
+  ],
+  "source_article_sha256": "f4209b62291ff3281cb739b755a022a56204559ae05bafa6815e1d01f25c2de6",
+  "source_key": "HATTIL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

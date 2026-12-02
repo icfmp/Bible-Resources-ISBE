@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-f5f8f07ce5c52a8d6ddc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CUD",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5f8f07ce5c52a8d6ddc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5f8f07ce5c52a8d6ddc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CUD"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5f8f07ce5c52a8d6ddc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CHEW",
+        "target": "#isbe-5a5b70d10bc641a78afa",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-f5f8f07ce5c52a8d6ddc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "CHEW"
+    }
+  ],
+  "source_article_sha256": "34baa8e5f94178f25b101613e3f51f99438df4b9c17bf7dd401c3225cdc86c84",
+  "source_key": "CUD",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

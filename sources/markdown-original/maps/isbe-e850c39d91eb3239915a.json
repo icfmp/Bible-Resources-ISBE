@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-e850c39d91eb3239915a",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "NOEBA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e850c39d91eb3239915a"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e850c39d91eb3239915a-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "NOEBA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e850c39d91eb3239915a-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "no'-e-ba (Noeba): Head of one of the families of temple-servants (1 Esdras 5:31) equals \"Nekoda\" of "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.2.48",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e850c39d91eb3239915a-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ezr 2:48"
+    }
+  ],
+  "source_article_sha256": "f02414568d4c3b4c882cd01b3fcad8350c37347ff9e761d8fdbfe3e7748380c7",
+  "source_key": "NOEBA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

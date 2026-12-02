@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e5a64b4103accdcd0f44",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ELYMAIS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5a64b4103accdcd0f44"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5a64b4103accdcd0f44-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ELYMAIS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5a64b4103accdcd0f44-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "el-i-ma'-is (Elumais):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5a64b4103accdcd0f44-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "This name, representing the Old Testament Elam (see "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ELAM",
+        "target": "#isbe-f237dc76a773d2fa4f21",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e5a64b4103accdcd0f44-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "), was given to a district of Persia lying South of Media and North of Susiana. In  /APC 1Macc 6:1 the common reading, which is adopted by the King James Version, refers to Elymais as a rich city in Persia. No other reference, however, to such a city is found except in Josephus (Ant., XII, ix, 1) who simply follows 1 Macc. The text should therefore be corrected to read as in the Revised Version (British and American), \"in Elymais in Persia there was a city.\"",
+      "text": "ELAM"
+    }
+  ],
+  "source_article_sha256": "926e62595aafa31ef8b7f367733fe15e92ba8a06638e73a856e3fdbeeecb1751",
+  "source_key": "ELYMAIS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

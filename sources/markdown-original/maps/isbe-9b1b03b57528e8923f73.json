@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-9b1b03b57528e8923f73",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BOOT",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b1b03b57528e8923f73"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b1b03b57528e8923f73-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BOOT"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b1b03b57528e8923f73-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "boot (ce'on; the King James Version battle; the American Standard Revised Version \"armor\"; the American Revised Version, margin \"boot\"): The word ce'on, found only in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Isa.9.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-9b1b03b57528e8923f73-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (Hebrew 9:4), is probably a loanword from the Assyrian senu, meaning \"shoe,\" \"sandal.\" The root has the same meaning in Aramaic and Ethiopic. The passage should be translated \"every boot of the booted warrior.\"",
+      "text": "Isa 9:5"
+    }
+  ],
+  "source_article_sha256": "dfe235834b45227539a26eb90fbdc2e66e4f31fffcd9906e44d00d9d6cf535c4",
+  "source_key": "BOOT",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

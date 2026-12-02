@@ -1,0 +1,101 @@
+{
+  "article_id": "isbe-04dd02e02ce309b16c68",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "PLAIN; PLAINLY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "PLAIN; PLAINLY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "plan, plan'-li: In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.25.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the King James Version \"plain\" represents tam. If a contrast between the vocations of Jacob and Esau is meant, the Revised Version (British and American) (\"quiet,\" margin \"harmless\") may be right. But elsewhere (",
+      "text": "Ge 25:27"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Job.1.1",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Job 1:1"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ps.37.37",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", etc.) the word means \"perfect,\" and so probably here; the failings of the great patriarch did not detract from the general estimate of him (",
+      "text": "Ps 37:37"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Matt.8.11",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). In ",
+      "text": "Mt 8:11"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.4.18",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-04dd02e02ce309b16c68-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " \"translated\" (Revised Version margin) is better than \"plainly read.\"",
+      "text": "Ezr 4:18"
+    }
+  ],
+  "source_article_sha256": "6390ee520984516f025a1bb345df77963c7b2dfc7acc02e98ff880b79e814359",
+  "source_key": "PLAIN; PLAINLY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

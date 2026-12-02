@@ -1,0 +1,108 @@
+{
+  "article_id": "isbe-7b3c3cdb4cb9a60be5dc",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BDELLIUM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BDELLIUM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "del'-i-um (bedholach): The word occurs twice in the Pentateuch:"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(1) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.2.12",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", in conjunction with gold and onyx, as a product of the land of ",
+      "text": "Ge 2:12"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HAVILAH",
+        "target": "#isbe-303d52bc9f7af1899303",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " (which see), and",
+      "text": "HAVILAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000007"
+      },
+      "ordinal": 6,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "(2) in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Num.11.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000008"
+      },
+      "ordinal": 7,
+      "parent": 6,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where the manna is likened to this substance in appearance: \"The appearance thereof as the appearance of bdellium.\" The latter comparison excludes the idea of bedholach being a precious stone, and points to the identification of it with the fragrant resinous gum known to the Greeks as bdellion, several kinds being mentioned by Dioscorides and Pliny. It was a product of Arabia, India, Afghanistan, etc.",
+      "text": "Nu 11:7"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-7b3c3cdb4cb9a60be5dc-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "James Orr"
+    }
+  ],
+  "source_article_sha256": "6de467983a41bf0c82b07b0db61a2251634e95e63b8be3c98e2f494224dab440",
+  "source_key": "BDELLIUM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

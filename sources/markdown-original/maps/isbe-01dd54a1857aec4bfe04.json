@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-01dd54a1857aec4bfe04",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "RABBLE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01dd54a1857aec4bfe04"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01dd54a1857aec4bfe04-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "RABBLE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01dd54a1857aec4bfe04-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "rab'-l: This word is not found in the King James Version. the Revised Version (British and American) has it once as the translation of agoraios (literally, \"lounger in the market place\"), in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.17.5",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-01dd54a1857aec4bfe04-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", where it replaces \"baser sort\" of the King James Version. It has the common meaning of an unruly, lawless set who are ready to join a mob.",
+      "text": "Ac 17:5"
+    }
+  ],
+  "source_article_sha256": "2d80520887883c09ba0531dede8e60a646527c9824eaaf178c13a07bbea49d77",
+  "source_key": "RABBLE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

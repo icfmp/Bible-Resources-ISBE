@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-27bc1ed046e961de1571",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BECHORATH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27bc1ed046e961de1571"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27bc1ed046e961de1571-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BECHORATH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27bc1ed046e961de1571-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "be-kor'-ath."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27bc1ed046e961de1571-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BECORATH",
+        "target": "#isbe-51b8ec40e7d44dd91cc2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-27bc1ed046e961de1571-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BECORATH"
+    }
+  ],
+  "source_article_sha256": "e91d6643d1562c70a276892f3f6013a3fd52bc1ab1308e6bd11ad0a203c33010",
+  "source_key": "BECHORATH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

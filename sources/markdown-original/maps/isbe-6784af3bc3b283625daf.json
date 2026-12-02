@@ -1,0 +1,63 @@
+{
+  "article_id": "isbe-6784af3bc3b283625daf",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "ETHBAAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6784af3bc3b283625daf"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6784af3bc3b283625daf-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "ETHBAAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6784af3bc3b283625daf-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "eth-ba'-al, eth'-ba-al ('ethba`al, \"with Baal\"):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6784af3bc3b283625daf-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "\"King of the Sidonians,\" and father of Jezebel whom Ahab king of Israel took to wife ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Kgs.16.31",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-6784af3bc3b283625daf-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ").",
+      "text": "1Ki 16:31"
+    }
+  ],
+  "source_article_sha256": "8a946843ae8711e2e74ea1121628d9771abe3e8d3037fc6d0f119e55463232d8",
+  "source_key": "ETHBAAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

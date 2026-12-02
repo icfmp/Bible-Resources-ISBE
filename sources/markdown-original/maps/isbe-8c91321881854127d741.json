@@ -1,0 +1,77 @@
+{
+  "article_id": "isbe-8c91321881854127d741",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "DIDRACHMA",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c91321881854127d741"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c91321881854127d741-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "DIDRACHMA"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c91321881854127d741-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "di-drak'-ma: Two drachmas."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c91321881854127d741-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRACHMA",
+        "target": "#isbe-c57c4bc0ea3f3fec8b06",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c91321881854127d741-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", ",
+      "text": "DRACHMA"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:DRAM",
+        "target": "#isbe-3cb6b46238477e4a72a4",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-8c91321881854127d741-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "DRAM"
+    }
+  ],
+  "source_article_sha256": "5435574851035970cde480a04e2e49e5dc7180cc830974debcc5f0ffcdda1956",
+  "source_key": "DIDRACHMA",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

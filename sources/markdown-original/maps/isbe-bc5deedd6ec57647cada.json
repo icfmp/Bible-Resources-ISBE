@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-bc5deedd6ec57647cada",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CARAVANSARY",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bc5deedd6ec57647cada"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bc5deedd6ec57647cada-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CARAVANSARY"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bc5deedd6ec57647cada-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "kar-a-van'-sa-ri."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bc5deedd6ec57647cada-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:INN",
+        "target": "#isbe-29126c14d4776ad9ea95",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-bc5deedd6ec57647cada-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "INN"
+    }
+  ],
+  "source_article_sha256": "2a6a9950990faace895c8bed4f1e87413087f31e54600d2c54fe7892d2bb0685",
+  "source_key": "CARAVANSARY",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

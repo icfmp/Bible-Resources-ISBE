@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-e4c1ec1dc7b4021fcbde",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "UNWRITTEN, SAYINGS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4c1ec1dc7b4021fcbde"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4c1ec1dc7b4021fcbde-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "UNWRITTEN, SAYINGS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4c1ec1dc7b4021fcbde-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "un-rit'-'-n."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4c1ec1dc7b4021fcbde-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:AGRAPHA",
+        "target": "#isbe-70d67f13a8866b37a8ae",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e4c1ec1dc7b4021fcbde-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "AGRAPHA"
+    }
+  ],
+  "source_article_sha256": "76532400bf7d3199102192d5ff11d88baaf4661a3b2fad8df97c20fb2b091b78",
+  "source_key": "UNWRITTEN, SAYINGS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

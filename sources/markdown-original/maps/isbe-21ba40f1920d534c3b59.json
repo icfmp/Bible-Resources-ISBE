@@ -1,0 +1,66 @@
+{
+  "article_id": "isbe-21ba40f1920d534c3b59",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CANDACE",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21ba40f1920d534c3b59"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21ba40f1920d534c3b59-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CANDACE"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21ba40f1920d534c3b59-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "kan'-da-se (Kandake): Queen of the Ethiopians ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.8.27",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21ba40f1920d534c3b59-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Pliny states that the name Candace had already been borne for many years by the queens of Ethiopia (vi,29). See ",
+      "text": "Ac 8:27"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:ETHIOPIA",
+        "target": "#isbe-42547ac891c973cf8276",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-21ba40f1920d534c3b59-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". Her treasurer, \"a eunuch of great authority,\" was baptized by Philip the Evangelist on his return from worshipping in Jerusalem.",
+      "text": "ETHIOPIA"
+    }
+  ],
+  "source_article_sha256": "60d701b05988ee6b2d2e90e67acd9bc5942b61b6e4bb3da81a2873750f968811",
+  "source_key": "CANDACE",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

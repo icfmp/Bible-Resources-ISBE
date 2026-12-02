@@ -1,0 +1,113 @@
+{
+  "article_id": "isbe-90a2f47f80b80fb752bb",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "CLOVEN",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "CLOVEN"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "klo'-v'-n: In the Old Testament, represented by a participle from shaca, \"to split,\" and applied to beasts that divide the hoof ("
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Lev.11.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "Le 11:3"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Deut.14.7",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000005"
+      },
+      "ordinal": 4,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "). Beasts with hoofs completely divided into two parts, that were also ruminant, were allowed the Israelites as food; see ",
+      "text": "De 14:7"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:CUD",
+        "target": "#isbe-f5f8f07ce5c52a8d6ddc",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000006"
+      },
+      "ordinal": 5,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": "; ",
+      "text": "CUD"
+    },
+    {
+      "attributes": {
+        "n": "ISBE:HOOF",
+        "target": "#isbe-361c424499f18eb8fb26",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000007"
+      },
+      "ordinal": 6,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ". In the New Testament, for diamerizomenai, in ",
+      "text": "HOOF"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Acts.2.3",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000008"
+      },
+      "ordinal": 7,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the King James Version, the Revised Version (British and American) \"tongues parting asunder,\" i.e. \"bifurcated flames.\" Another explanation found in the Revised Version, margin applies the word, not to tongues, but to the multitude, \"parting among them,\" or \"distributing themselves among them,\" settling upon the head of each disciple.",
+      "text": "Ac 2:3"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-90a2f47f80b80fb752bb-n000009"
+      },
+      "ordinal": 8,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "H. E. Jacobs"
+    }
+  ],
+  "source_article_sha256": "f570818abeab4c094ac1b334f64199e4063ad097e99beb9c250049006378a15a",
+  "source_key": "CLOVEN",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

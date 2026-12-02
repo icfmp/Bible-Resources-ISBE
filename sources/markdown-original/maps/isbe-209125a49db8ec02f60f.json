@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-209125a49db8ec02f60f",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "FIRE, LAKE OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-209125a49db8ec02f60f"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-209125a49db8ec02f60f-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "FIRE, LAKE OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-209125a49db8ec02f60f-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:LAKE OF FIRE",
+        "target": "#isbe-c2d49c69ba7e3f7b7850",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-209125a49db8ec02f60f-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "LAKE OF FIRE"
+    }
+  ],
+  "source_article_sha256": "0e13e19370e6debc51df7e2cb9b607526de89f69f132ad79287e196693063b28",
+  "source_key": "FIRE, LAKE OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

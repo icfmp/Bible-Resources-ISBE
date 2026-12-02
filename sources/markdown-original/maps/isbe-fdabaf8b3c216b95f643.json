@@ -1,0 +1,53 @@
+{
+  "article_id": "isbe-fdabaf8b3c216b95f643",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "HIEREEL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fdabaf8b3c216b95f643"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fdabaf8b3c216b95f643-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "HIEREEL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fdabaf8b3c216b95f643-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "hi-er'-e-el (Hiereel): 1 Esdras 9:21. In "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Ezra.8.9",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-fdabaf8b3c216b95f643-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " the name is Jehiel.",
+      "text": "Ezr 8:9"
+    }
+  ],
+  "source_article_sha256": "1e8779e89e625a126babe9fa05acd56b0a19efb95965c364f1d3e2e19a27cd97",
+  "source_key": "HIEREEL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

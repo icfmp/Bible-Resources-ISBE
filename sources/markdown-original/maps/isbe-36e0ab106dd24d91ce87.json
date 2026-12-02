@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-36e0ab106dd24d91ce87",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "BYBLUS",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36e0ab106dd24d91ce87"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36e0ab106dd24d91ce87-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "BYBLUS"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36e0ab106dd24d91ce87-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "bib'-lus."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36e0ab106dd24d91ce87-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:GEBAL",
+        "target": "#isbe-9a6ca3d2904c6117343b",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-36e0ab106dd24d91ce87-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "GEBAL"
+    }
+  ],
+  "source_article_sha256": "dcfff15e004b32d604a72b85af5115a59ddac4e054890c56025a6e171ca1fe19",
+  "source_key": "BYBLUS",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

@@ -1,0 +1,76 @@
+{
+  "article_id": "isbe-34667701604a8d9cd17e",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHIBAH",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34667701604a8d9cd17e"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34667701604a8d9cd17e-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHIBAH"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34667701604a8d9cd17e-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "shi'-ba (shibh`ah, \"seven\"; horkos; Swete reads Phrear horkou, literally, \"well of oath\"; the King James Version Shebah): The name of the original well of Beer-sheba according to "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Gen.26.33",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34667701604a8d9cd17e-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ge 26:33"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34667701604a8d9cd17e-n000005"
+      },
+      "ordinal": 4,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:BEERSHEBA",
+        "target": "#isbe-736e909017ad1cca4b95",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-34667701604a8d9cd17e-n000006"
+      },
+      "ordinal": 5,
+      "parent": 4,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "BEERSHEBA"
+    }
+  ],
+  "source_article_sha256": "ea496948862aa521920c33842f897fcccc9868a0e4e90160d9c521ff84257af5",
+  "source_key": "SHIBAH",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

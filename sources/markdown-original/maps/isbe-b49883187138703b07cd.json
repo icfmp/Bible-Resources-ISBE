@@ -1,0 +1,87 @@
+{
+  "article_id": "isbe-b49883187138703b07cd",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "GALAL",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "GALAL"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "ga'-lal (galal):"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "The name of two Levites, one mentioned in "
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.9.15",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ", the other in ",
+      "text": "1Ch 9:15"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:1Chr.9.16",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd-n000006"
+      },
+      "ordinal": 5,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": " and ",
+      "text": "1Ch 9:16"
+    },
+    {
+      "attributes": {
+        "cRef": "Bible:Neh.11.17",
+        "type": "scripture",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-b49883187138703b07cd-n000007"
+      },
+      "ordinal": 6,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "Ne 11:17"
+    }
+  ],
+  "source_article_sha256": "effc3474f1f0b428c947c824d2fc696a0d32c5950a414a56c466d1723e18f852",
+  "source_key": "GALAL",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

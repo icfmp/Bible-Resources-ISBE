@@ -1,0 +1,54 @@
+{
+  "article_id": "isbe-e8eee45e0739e3013226",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "EPHRAIM, GATE OF",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8eee45e0739e3013226"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8eee45e0739e3013226-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "EPHRAIM, GATE OF"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8eee45e0739e3013226-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:JERUSALEM",
+        "target": "#isbe-ee3b669c99fe2e08d2e2",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-e8eee45e0739e3013226-n000004"
+      },
+      "ordinal": 3,
+      "parent": 2,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "JERUSALEM"
+    }
+  ],
+  "source_article_sha256": "7db5a030f174acb64f3c236c6f7fb9a31d6cbeecab2c9209c67c6971939a55d7",
+  "source_key": "EPHRAIM, GATE OF",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}

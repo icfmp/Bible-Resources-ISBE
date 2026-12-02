@@ -1,0 +1,64 @@
+{
+  "article_id": "isbe-76d0b428dca4a6be842d",
+  "nodes": [
+    {
+      "attributes": {
+        "n": "SHEBAM",
+        "type": "entry",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0b428dca4a6be842d"
+      },
+      "ordinal": 0,
+      "parent": null,
+      "tag": "{http://www.tei-c.org/ns/1.0}div",
+      "tail": null,
+      "text": null
+    },
+    {
+      "attributes": {
+        "type": "index",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0b428dca4a6be842d-head"
+      },
+      "ordinal": 1,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}head",
+      "tail": " ",
+      "text": "SHEBAM"
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0b428dca4a6be842d-n000003"
+      },
+      "ordinal": 2,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": null,
+      "text": "she'-bam."
+    },
+    {
+      "attributes": {
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0b428dca4a6be842d-n000004"
+      },
+      "ordinal": 3,
+      "parent": 0,
+      "tag": "{http://www.tei-c.org/ns/1.0}p",
+      "tail": " ",
+      "text": "See "
+    },
+    {
+      "attributes": {
+        "n": "ISBE:SEBAM",
+        "target": "#isbe-ce06ceb65485cd21d6f0",
+        "type": "article",
+        "{http://www.w3.org/XML/1998/namespace}id": "isbe-76d0b428dca4a6be842d-n000005"
+      },
+      "ordinal": 4,
+      "parent": 3,
+      "tag": "{http://www.tei-c.org/ns/1.0}ref",
+      "tail": ".",
+      "text": "SEBAM"
+    }
+  ],
+  "source_article_sha256": "297a0f414b73dfe51aed94a776a658373b41dcc98204ddc23a804518df69dc46",
+  "source_key": "SHEBAM",
+  "source_sha256": "a54c060420518db1c15bbf54264ed3652ec45e62f93c9af106c44d101add5e25"
+}
