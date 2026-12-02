@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "scope": "Fresh AI-assisted visual comparison of current clean Markdown against actual retained original-derived images. Receipt digests verified by successful rendering workflow Git readback, not independently recomputed here. Script presence/absence confirmed; proposed spellings not certified or applied.",
+  "source_commit": "ce9cc9f92770da2e90c5f3465347b89a87509473",
+  "image_commit": "f5cadf3119a0aa9b9abc77e6ab11d9818b60602e",
+  "source_clean_tei_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "review_date": "2026-12-02",
+  "counts": {
+    "target_articles": 22,
+    "whole_articles_read": 3,
+    "original_script_omission_confirmed": 3,
+    "omitted_hebrew_occurrences": 9,
+    "omitted_greek_occurrences": 6,
+    "cumulative_whole_articles_read": 6,
+    "cumulative_remaining_unread": 16,
+    "new_documentary_clean_approvals": 0,
+    "manuscript_changes": 0
+  },
+  "articles": [
+    {
+      "article_id": "isbe-30478949b60c5881beb3",
+      "source_key": "CONFUSION",
+      "clean_markdown_sha256": "f2eea7e4f0b61d01f1cab77c75654f3ff76915775545a986cb5455bbe9345a85",
+      "clean_markdown_path": "editions/en/classic/isbe-30478949b60c5881beb3.md",
+      "pdf_volume": "2",
+      "pdf_page": 42,
+      "printed_folio": 700,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v2-p0042-full.jpg",
+          "sha256": "58c9843d49421368cea46f39a4c2c5d9e7682a9c3b97ef86ae0143cf5a679933",
+          "bytes": 1035103,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v2-p0042-c2r2.jpg",
+          "sha256": "e9eee3269e80a3fd1936d86bf0c05744561f612d141864bab01aa00289e563e3",
+          "bytes": 554050,
+          "dpi": 300,
+          "kind": "c2r2"
+        }
+      ],
+      "boundary": "Right column, after CONFOUND signature W. L. Walker, ends W. L. Walker before CONFUSION OF TONGUES.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 3,
+        "greek": 2
+      },
+      "findings": [
+        {
+          "block": 2,
+          "clean": "bosheth",
+          "print_candidate": "בֹּשֶׁת",
+          "kind": "Hebrew script omitted at opening headword; exact points pending"
+        },
+        {
+          "block": 2,
+          "clean": "kelimmah",
+          "print_candidate": "כְּלִמָּה",
+          "kind": "Hebrew script omitted at opening headword; exact points pending"
+        },
+        {
+          "block": 2,
+          "clean": "tohu",
+          "print_candidate": "תֹּהוּ",
+          "kind": "Hebrew script omitted at opening headword; exact points pending"
+        },
+        {
+          "block": 2,
+          "clean": "akatastasia",
+          "print_candidate": "ἀκαταστασία",
+          "kind": "Greek script omitted at opening headword; accent candidate"
+        },
+        {
+          "block": 2,
+          "clean": "sugchusis",
+          "print_candidate": "σύγχυσις",
+          "kind": "Greek script omitted at opening headword; accent candidate"
+        }
+      ],
+      "limitations": "The five printed script tokens occur in the initial parenthesis, not at every repeated Latin transliteration. The subsequent printed text uses Latin transliterations alone. The previously repaired Gr akatastasia matches in substance. OT, AV, ARV, RV, cf, Wis(d) and tr superscript d are printed abbreviations, not identical to expanded digital labels. Prose and signature read; reference labels inspected, hidden FIX tails and actual target values not independently audited.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-b892edd68cfa282dd67e",
+      "source_key": "GAINSAY",
+      "clean_markdown_sha256": "0f70e13f11692ad6ce1d81589613fc749850aef445d5ce99d6acc10968d0a601",
+      "clean_markdown_path": "editions/en/classic/isbe-b892edd68cfa282dd67e.md",
+      "pdf_volume": "2",
+      "pdf_page": 505,
+      "printed_folio": 1153,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v2-p0505-full.jpg",
+          "sha256": "a7831c8b7101c496b45dda90e72390597143256566491017a5644f9891ffe30f",
+          "bytes": 1039669,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v2-p0505-c2r2.jpg",
+          "sha256": "d44256b73e72c7f58eaa434d0914d24a3e80111c3872ce5f39de75be4a7ca4ca",
+          "bytes": 619713,
+          "dpi": 300,
+          "kind": "c2r2"
+        }
+      ],
+      "boundary": "Right column after GAIN signature Charles B. Williams; all four paragraphs and W. L. Walker signature at foot of page. Next article heading not visible on this page; signed end visible.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 0,
+        "greek": 2
+      },
+      "findings": [
+        {
+          "block": 2,
+          "clean": "anteipon, antilego",
+          "print_candidate": "ἀντεῖπον, anteîpon, ἀντιλέγω, antilégō",
+          "kind": "Two Greek forms omitted at opening; exact accents/transliteration marks pending"
+        },
+        {
+          "block": 6,
+          "clean": "convince (the Revised Version (British and American) \"convict\")",
+          "print_candidate": "convince [RV “convict”]",
+          "kind": "Printed square brackets versus digital parentheses and expanded abbreviation"
+        },
+        {
+          "block": 2,
+          "clean": "Ad ⟦ISBE:KEEP:5:Est 13 9⟧",
+          "print_candidate": "Ad Est 13 9",
+          "kind": "Printed reference label agrees with previously repaired displayed value; target not independently checked"
+        }
+      ],
+      "limitations": "Other Greek-derived terms in body, including antilogia and anantirrhetos, are printed as Latin transliterations, as is Hebrew meribhah; no script addition inferred there. Latin contradicebant is present. Previously repaired Apocrypha labels agree visually. RV, LXX, Jude ver 11 and transliteration accents differ in representation; exact typographic collation pending.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-74d89030a45b096ede61",
+      "source_key": "HERB",
+      "clean_markdown_sha256": "5dd767a6bf9b30e4e738a677592cc724c59af442d731a1c7fe2250be435bc39c",
+      "clean_markdown_path": "editions/en/classic/isbe-74d89030a45b096ede61.md",
+      "pdf_volume": "2",
+      "pdf_page": 732,
+      "printed_folio": 1375,
+      "original_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v2-p0732-full.jpg",
+          "sha256": "53c48377cd444a1cdb4646aca262cb66f47ddf1ce8a2383a013a0dc628f00cb8",
+          "bytes": 963185,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v2-p0732-c1r2.jpg",
+          "sha256": "4073dd9b2138f27ed79094d4442560a83f2208833fd1bdb64057280623c5017a",
+          "bytes": 514258,
+          "dpi": 300,
+          "kind": "c1r2"
+        }
+      ],
+      "boundary": "Left column after HERALD, complete seven numbered senses, referral to BITTER HERBS and E. W. G. Masterman signature, before HERCULES.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 6,
+        "greek": 2
+      },
+      "findings": [
+        {
+          "block": 3,
+          "clean": "yaraq",
+          "print_candidate": "יָרָק",
+          "kind": "Hebrew script omitted; exact points pending"
+        },
+        {
+          "block": 9,
+          "clean": "`esebh",
+          "print_candidate": "עֵשֶׂב",
+          "kind": "Hebrew script omitted; exact points pending"
+        },
+        {
+          "block": 16,
+          "clean": "deshe'",
+          "print_candidate": "דֶּשֶׁא",
+          "kind": "Hebrew script omitted; exact points pending"
+        },
+        {
+          "block": 22,
+          "clean": "chatsir",
+          "print_candidate": "חָצִיר",
+          "kind": "Hebrew script omitted; exact points pending"
+        },
+        {
+          "block": 24,
+          "clean": "'oroth, 'owroth",
+          "print_candidate": "אֹרֹת, אוֹרֹת",
+          "kind": "Two Hebrew forms omitted; exact points pending; print supplies a single shared Latin transliteration"
+        },
+        {
+          "block": 28,
+          "clean": "botane",
+          "print_candidate": "βοτάνη, botánē",
+          "kind": "Greek script omitted; accents candidate"
+        },
+        {
+          "block": 30,
+          "clean": "lachana",
+          "print_candidate": "λάχανα, láchana",
+          "kind": "Greek script omitted; accents candidate"
+        },
+        {
+          "block": 3,
+          "clean": "\"(a dinner, the margin portion of) herbs\"",
+          "print_candidate": "“[a dinner, m portion of] herbs”",
+          "kind": "Digital parentheses/expanded margin label differ from printed square brackets and abbreviation"
+        }
+      ],
+      "limitations": "Arabic ‘ushb is printed in Latin script only; no omitted Arabic glyph established by this reading. Seven senses, links/referral and signature visibly present. Earlier garden-of-herbs quotation repair matches. Printed q.v. represented as which see; abbreviations cf, Arab., Talm, tr, m, AV, RV are expanded digitally. Exact accent and protected reference-tail collation still required.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    }
+  ],
+  "publication_permitted": false
+}
