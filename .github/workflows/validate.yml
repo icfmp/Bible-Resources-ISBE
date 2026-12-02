@@ -16,6 +16,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install pinned PDF witness test dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/isbe-validation-venv"
+          "$RUNNER_TEMP/isbe-validation-venv/bin/python" -m pip install 'PyMuPDF==1.26.5'
+          echo "$RUNNER_TEMP/isbe-validation-venv/bin" >> "$GITHUB_PATH"
       - name: Run all reconstruction, schema-control and source-fidelity tests
         run: python3 -m unittest discover -s tests -v
       - name: Require canonical project profile and complete corpus coverage
