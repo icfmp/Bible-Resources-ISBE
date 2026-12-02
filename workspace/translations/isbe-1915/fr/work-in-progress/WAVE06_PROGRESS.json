@@ -6,20 +6,20 @@
   "branch": "work/fr-isbe-full-translation",
   "wave06_issue": 162,
   "previous_wave_issue": 161,
-  "status": "194_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
+  "status": "208_new_complete_source_locked_first_drafts_pending_independent_editorial_review",
   "publication_permitted": false,
   "editorially_accepted": 0,
   "translation_pr_permitted": false,
   "source_5001_6000": {
     "total": 1000,
     "previous_pilot_drafts": 6,
-    "new_complete_drafts_on_branch": 194,
-    "complete_first_drafts": 200,
-    "remaining_undrafted": 800
+    "new_complete_drafts_on_branch": 208,
+    "complete_first_drafts": 214,
+    "remaining_undrafted": 786
   },
   "corpus": {
     "total_original_entries": 9380,
-    "complete_first_drafts_across_main_and_current_branch": 5219
+    "complete_first_drafts_across_main_and_current_branch": 5233
   },
   "source_queue": {
     "rounds_completed": [],
@@ -30,10 +30,10 @@
     ],
     "current_round": "round-001",
     "requested_templates": 1000,
-    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 181–194: canonical Markdown compilation and TEI reconstruction passed before commit.",
-    "current_round_processed_templates": 194
+    "checks": "Pinned canonical roster, complete pending queue, unique IDs and existing draft inventory verified. Lines 1–54: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 55–61: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 62–78: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 79–104: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 105–121: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 122–124: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 125–149: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 150–153: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 154–166: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 167–169: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 170–180: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 181–194: canonical Markdown compilation and TEI reconstruction passed before commit. Lines 195–208: canonical Markdown compilation and TEI reconstruction passed before commit.",
+    "current_round_processed_templates": 208
   },
-  "previous_translation_commit": "fa9b4315189f02e830f599422f4ef5ed20f0da63",
+  "previous_translation_commit": "6b37f1d49b64a2f11f2e32c275feca474933aed4",
   "cohort_policy": {
     "source_word_limit": 60000,
     "word_count": "Whitespace-delimited tokens in editable English source slots, including headings and signatures, excluding immutable anchors",
@@ -53,7 +53,8 @@
     "0609-wave06-round001-154-166.json",
     "0610-wave06-round001-167-169.json",
     "0611-wave06-round001-170-180.json",
-    "0612-wave06-round001-181-194.json"
+    "0612-wave06-round001-181-194.json",
+    "0613-wave06-round001-195-208.json"
   ],
   "source_witness_and_display_flags": [
     {
@@ -440,9 +441,34 @@
       "key": "JUSTICE",
       "kind": "source_witness_review",
       "detail": "English lexical distinctions justice/righteousness are explicitly retained where discussed; the assertion that 'justice' does not occur in the NT refers to the source English versions. Source split references 1 Joh 3:7 and 1 Joh 1:9 retained as marked. Historical theological positions preserved."
+    },
+    {
+      "key": "JUSTIFICATION",
+      "kind": "source_witness_review",
+      "detail": "Historical confessional and theological arguments retained. Source reference Ro 8:33,14 and bibliographical spelling Rechfertigungslehre retained. 'Snyoptic' interpreted as 'Synoptic'."
+    },
+    {
+      "key": "JUSTIFICATION",
+      "kind": "source_witness_review",
+      "detail": "Authorial Protestant assessments of James, patristic theology, Augustine and Trent retained rather than confessional modernization. Source references Eph in patristic quotations are preserved; their attribution needs printed witness verification. Block 227 heading IV remains embedded as in source. Apparent OCR 'on a paragraph' rendered as 'on a par', 'unit' as 'unity' and 'in his man' as 'in this man'."
+    },
+    {
+      "key": "JUSTIFICATION",
+      "kind": "source_witness_review",
+      "detail": "Historical confessional assessments and polemics retained as the author's voice. Source bibliographical mark 'Kerwick,t' and missing star designations retained; verify printed witness rather than supplying them."
+    },
+    {
+      "key": "KADESH ON THE ORONTES",
+      "kind": "source_witness_review",
+      "detail": "Historical chronological estimates and the malformed transliteration 'eis ten genitive Chettieim Kades' retained; verify against printed witness."
+    },
+    {
+      "key": "KADESH-BARNEA",
+      "kind": "source_witness_review",
+      "detail": "Reference 'Judith 19' preserved, although the book has 16 chapters."
     }
   ],
-  "next_action": "Resume round-001 line 195 (JUSTIFICATION).",
+  "next_action": "Resume round-001 line 209 (KALLAI).",
   "first_cohort_plan": {
     "articles": 61,
     "source_words_whitespace_count": 56221,
@@ -487,19 +513,19 @@
         "round": "round-001",
         "range": [
           154,
-          194
+          208
         ]
       }
     ],
-    "new_articles": 41,
-    "source_words_whitespace_count": 22278,
+    "new_articles": 55,
+    "source_words_whitespace_count": 31991,
     "word_limit": 60000,
-    "source_mutable_units": 731,
-    "translated_units": 689,
-    "preserved_units": 42,
-    "source_blocks": 444,
-    "protected_keep_markers": 469,
-    "protected_structure_markers_total": 743,
+    "source_mutable_units": 1026,
+    "translated_units": 969,
+    "preserved_units": 57,
+    "source_blocks": 582,
+    "protected_keep_markers": 697,
+    "protected_structure_markers_total": 1050,
     "editorial_approvals": 0,
     "planned_articles": 153,
     "planned_source_words": 59624,
