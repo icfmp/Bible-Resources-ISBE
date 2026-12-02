@@ -16,6 +16,7 @@ from scripts.isbe_markdown_editorial import article_stats
 from scripts.migrate_isbe_manuscripts import english_markdown, record
 from scripts.prepare_isbe_clean_correction import digest, plan_correction, require
 from scripts.select_translation_pilot import SOURCE_SHA256
+from scripts.prepare_isbe_structural_correction import plan_structural_correction
 from scripts.validate_isbe_documentary_pages import summarize
 
 
@@ -37,7 +38,11 @@ def bind_evidence(proposal, nav, observations, *, active_only):
     summarize(nav, observations)
     by_id = {r["observation_id"]: r for r in observations}
     active = {(r["volume"], r["page"]): r["observation_id"] for r in observations}
-    changes = {(c["node"], c["part"]): c for c in proposal["changes"]}
+    kind = proposal.get("kind", "text")
+    require(kind in ("text","structural"), "Unknown correction kind")
+    structural = kind == "structural"
+    changes = ({c["change_id"]: c for c in proposal["structural_changes"]} if structural else
+               {(c["node"], c["part"]): c for c in proposal["changes"]})
     covered = set()
     for e in proposal["evidence"]:
         row = by_id.get(e["observation_id"])
@@ -56,10 +61,24 @@ def bind_evidence(proposal, nav, observations, *, active_only):
         region = row["regions"][pos]
         require(region["kind"] == "article" and region["unit_id"] == proposal["article_id"],
                 "Evidence region not bound to corrected article")
-        key = (e["node"], e["part"])
+        key = e["change_id"] if structural else (e["node"], e["part"])
         reading = e["reading"]
-        require(key in changes and isinstance(reading, str) and reading.strip() and
-                reading in changes[key]["after"], "Evidence reading not linked to changed slot")
+        require(key in changes and isinstance(reading,str) and reading.strip(),
+                "Evidence reading not linked to declared change")
+        if structural:
+            # Deletions and markup-only corrections need an explicit printed
+            # context/absence or structure attestation, not a guessed string.
+            require(isinstance(e.get("comparison_notes"),str) and e["comparison_notes"].strip(),
+                    "Structural evidence needs explicit comparison notes")
+            record_after = changes[key]["after"]
+            if e.get("reading_kind") == "literal":
+                require(record_after is not None and any(reading in value for value in
+                        [record_after["text"] or "",record_after["tail"] or "",
+                         *record_after["attributes"].values()]), "Literal evidence not present in revised node")
+            else:
+                require(e.get("reading_kind") == "context", "Unknown structural evidence kind")
+        else:
+            require(reading in changes[key]["after"], "Evidence reading not linked to changed slot")
         covered.add(key)
     require(covered == set(changes), "Every changed source slot needs bound evidence")
 
@@ -81,7 +100,8 @@ def baseline_state(article, inventory, baseline_french):
 def make_revision(state, proposal, nav, observations, *, active_only):
     require(proposal["previous_correction_id"] == state["previous"], "Broken article revision chain")
     bind_evidence(proposal, nav, observations, active_only=active_only)
-    bundle = plan_correction(state["article"], state["clean"], state["french"], proposal)
+    builder = plan_structural_correction if proposal.get("kind") == "structural" else plan_correction
+    bundle = builder(state["article"], state["clean"], state["french"], proposal)
     revised = reassemble_nodes(bundle["source_map"])
     receipt = bundle["receipt"]
     receipt["documentary_locator_binding_verified"] = True
