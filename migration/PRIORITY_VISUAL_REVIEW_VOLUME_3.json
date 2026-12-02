@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "scope": "Fresh AI-assisted visual comparison of current clean Markdown against retained original-derived full-page images; additional crops for IMAGINATION and MEADOW only. Receipt hashes from workflow Git readback, not independently recomputed. Script omissions confirmed; proposed spellings not certified or applied. Full punctuation and reference-target audit remains pending.",
+  "source_commit": "e4745f5cbb9d13c08935a6471f7b6181ecda868f",
+  "image_commit": "f5cadf3119a0aa9b9abc77e6ab11d9818b60602e",
+  "source_clean_tei_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+  "review_date": "2026-12-02",
+  "counts": {
+    "target_articles": 22,
+    "whole_articles_read": 5,
+    "original_script_omission_confirmed": 5,
+    "omitted_hebrew_occurrences": 14,
+    "omitted_greek_occurrences": 2,
+    "omitted_arabic_occurrences": 5,
+    "cumulative_whole_articles_read": 11,
+    "cumulative_remaining_unread": 11,
+    "cumulative_omitted_hebrew_occurrences": 32,
+    "cumulative_omitted_greek_occurrences": 11,
+    "cumulative_omitted_arabic_occurrences": 5,
+    "new_documentary_clean_approvals": 0,
+    "manuscript_changes": 0
+  },
+  "articles": [
+    {
+      "article_id": "isbe-874980b16e0f5ea10490",
+      "source_key": "IMAGINATION",
+      "clean_markdown_sha256": "461405c9ab41fed0c6d9fe9940a89cf36e6388153665f188c0d79ff186f2d28f",
+      "clean_markdown_path": "editions/en/classic/isbe-874980b16e0f5ea10490.md",
+      "pdf_volume": "3",
+      "pdf_page": 88,
+      "printed_folio": 1456,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v3-p0088-full.jpg",
+          "sha256": "80641b888f7420ff9a2adcc702f2cea255d312efdfa3f68ff737928bb8b4f958",
+          "bytes": 1090269,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v3-p0088-c1r1.jpg",
+          "sha256": "9cc57faac96c1e6d183476fa0b544e205ce594f37bbebdda002cc3e0e292d409",
+          "bytes": 676366,
+          "dpi": 300,
+          "kind": "c1r1"
+        },
+        {
+          "file": "witnesses/print/priority-review/v3-p0088-c1r2.jpg",
+          "sha256": "bba5944c9585272e9e81aff40cff4e3e3352dc63a74933b8217ae8f4b12f8336",
+          "bytes": 595166,
+          "dpi": 300,
+          "kind": "c1r2"
+        }
+      ],
+      "boundary": "Left column after Camden M. Cobern signature, through W. L. Walker signature before IMAGINE.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 2,
+        "greek": 1,
+        "arabic": 0
+      },
+      "findings": [
+        {
+          "block": 2,
+          "clean": "yetser",
+          "print_candidate": "יֵצֶר",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 2,
+          "clean": "sheriruth",
+          "print_candidate": "שְׁרִירוּת",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 2,
+          "clean": "dianoia",
+          "print_candidate": "διάνοια",
+          "kind": "greek script omitted; exact glyphs and diacritics provisional"
+        }
+      ],
+      "limitations": "Three printed script forms at opening only. Subsequent lexical terms are transliterated only. Print has no comma after 'hence' (clean has one). AVm, RVm, AV, RV, ARV, ERV, Apoc and Ecclus expanded digitally. Printed Lam 3 62 closes the parenthesis and sentence; corresponding protected tail requires separate verification.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-1ac75cd37db7b473de8a",
+      "source_key": "JERUBBESHETH",
+      "clean_markdown_sha256": "28c4ca78fb4adecb2857a3b292f9efe80045236e099d26ed58cef4486afa2bee",
+      "clean_markdown_path": "editions/en/classic/isbe-1ac75cd37db7b473de8a.md",
+      "pdf_volume": "3",
+      "pdf_page": 231,
+      "printed_folio": 1595,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v3-p0231-full.jpg",
+          "sha256": "d08625afb8b23afb2f4ebac96370dcbbac27eceeb4d1eb4a03cb9cfa78b49baa",
+          "bytes": 898073,
+          "dpi": 200,
+          "kind": "full"
+        }
+      ],
+      "boundary": "Begins at foot of left column after JERUBBAAL, continues at head of right column through David Francis Roberts signature before JERUEL.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 3,
+        "greek": 0,
+        "arabic": 0
+      },
+      "findings": [
+        {
+          "block": 2,
+          "clean": "yerubbesheth",
+          "print_candidate": "יְרֻבֶּשֶׁת",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 4,
+          "clean": "bosheth",
+          "print_candidate": "בֹּשֶׁת",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 4,
+          "clean": "ba`al",
+          "print_candidate": "בַּעַל",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        }
+      ],
+      "limitations": "Later Ba'al is Latin transliteration only; Jeroboal and Jeroboam printed in Latin letters. Printed G B, Intro, 400 ff is represented by expanded Ginsburg title in clean; bibliographic expansion and Septuagint/Luc/B expansions need provenance verification, not silent reversal. See JERUBBAAL is present in print; protected target/tail not independently checked.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-d28a8c1d46819539b64b",
+      "source_key": "JEUSH",
+      "clean_markdown_sha256": "a3a45497e888cc589017d4a01454e3efc6d0215e0dfd70198ee6ff7a8b83b4e2",
+      "clean_markdown_path": "editions/en/classic/isbe-d28a8c1d46819539b64b.md",
+      "pdf_volume": "3",
+      "pdf_page": 313,
+      "printed_folio": 1675,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v3-p0313-full.jpg",
+          "sha256": "7aee0d9bd43cb1f0b61c870677114892e9d2a4878522081c3d88fa890902f1ca",
+          "bytes": 1047510,
+          "dpi": 200,
+          "kind": "full"
+        }
+      ],
+      "boundary": "Left column after JEUEl, all five numbered senses through David Francis Roberts signature before JEUZ.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 2,
+        "greek": 0,
+        "arabic": 0
+      },
+      "findings": [
+        {
+          "block": 2,
+          "clean": "ye`ush",
+          "print_candidate": "יְעוּשׁ",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 2,
+          "clean": "ye`ish",
+          "print_candidate": "יְעִישׁ",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        }
+      ],
+      "limitations": "Printed Arabian divine name Yagūt (exact Latin diacritics pending) is transliterated only, no Arabic script omission. Print cites Curtis, Ch, 145 ff, digitally expanded to Chronicles; AV expanded. Printed closing punctuation after opening Kethibh citation and senses 3–5 is visible; actual FIX tails not independently checked.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-81a0d84c989551158408",
+      "source_key": "LINE",
+      "clean_markdown_sha256": "67e2347b46b3ad639e46a5108a68e1fe1268aa38319320ae2a8eec01b094dbb0",
+      "clean_markdown_path": "editions/en/classic/isbe-81a0d84c989551158408.md",
+      "pdf_volume": "3",
+      "pdf_page": 536,
+      "printed_folio": 1894,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v3-p0536-full.jpg",
+          "sha256": "bf8e775e922197176ee5ee652de6de2e648490b762edff91065195bded0cb284",
+          "bytes": 1036339,
+          "dpi": 200,
+          "kind": "full"
+        }
+      ],
+      "boundary": "Left column after LIMIT through James Orr signature before LINEAGE.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 2,
+        "greek": 1,
+        "arabic": 0
+      },
+      "findings": [
+        {
+          "block": 2,
+          "clean": "qaw",
+          "print_candidate": "קַו",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 2,
+          "clean": "chebhel",
+          "print_candidate": "חֶבֶל",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 2,
+          "clean": "phthoggos",
+          "print_candidate": "φθόγγος",
+          "kind": "greek script omitted; exact glyphs and diacritics provisional"
+        }
+      ],
+      "limitations": "Repeated qaw and chebhel and later seredh/kanon are Latin transliterations only. Print reads musical cord, matching clean; do not silently modernize to chord. LXX, RV, m expanded digitally. Both final cross-references present; targets and protected tails not independently verified.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    },
+    {
+      "article_id": "isbe-185f20346f14005e6f24",
+      "source_key": "MEADOW",
+      "clean_markdown_sha256": "7392e0a6e8befed1942fea38bb4f882fbcb7a36564bcd00063b09673b1260af1",
+      "clean_markdown_path": "editions/en/classic/isbe-185f20346f14005e6f24.md",
+      "pdf_volume": "3",
+      "pdf_page": 657,
+      "printed_folio": 2013,
+      "original_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "images_inspected": [
+        {
+          "file": "witnesses/print/priority-review/v3-p0657-full.jpg",
+          "sha256": "898785677e8467524adb9dfb786446f7b310d53506a377ef92f157eaecd07251",
+          "bytes": 909985,
+          "dpi": 200,
+          "kind": "full"
+        },
+        {
+          "file": "witnesses/print/priority-review/v3-p0657-c1r2.jpg",
+          "sha256": "561558489f1a9d438add5f774b719ed3b99766653d92bc3d91fd6f0b169d0d31",
+          "bytes": 446379,
+          "dpi": 300,
+          "kind": "c1r2"
+        }
+      ],
+      "boundary": "Left column after MAZZEBAH, all three numbered senses through Alfred Ely Day signature before MEAH.",
+      "whole_article_read": true,
+      "original_script_omission_confirmed": true,
+      "omitted_script_occurrences": {
+        "hebrew": 5,
+        "greek": 0,
+        "arabic": 5
+      },
+      "findings": [
+        {
+          "block": 3,
+          "clean": "`aroth",
+          "print_candidate": "עָרוֹת",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 3,
+          "clean": "ma`areh-gabha`",
+          "print_candidate": "מַעֲרֵה־גָבַע",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 3,
+          "clean": "`arah",
+          "print_candidate": "עָרָה",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 3,
+          "clean": "ariya",
+          "print_candidate": "عري",
+          "kind": "arabic script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 3,
+          "clean": "`ara'a'",
+          "print_candidate": "عراء",
+          "kind": "arabic script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 6,
+          "clean": "'achu",
+          "print_candidate": "אָחוּ",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 10,
+          "clean": "'abhel keramim",
+          "print_candidate": "אָבֵל כְּרָמִים",
+          "kind": "hebrew script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 10,
+          "clean": "'abal",
+          "print_candidate": "أبل",
+          "kind": "arabic script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 10,
+          "clean": "'abalat",
+          "print_candidate": "أبلة",
+          "kind": "arabic script omitted; exact glyphs and diacritics provisional"
+        },
+        {
+          "block": 10,
+          "clean": "wabal",
+          "print_candidate": "وبل",
+          "kind": "arabic script omitted; exact glyphs and diacritics provisional"
+        }
+      ],
+      "limitations": "Five Arabic script occurrences are visible; unlike HERB, script is genuinely printed. Arabic candidates intentionally unvocalized; all exact marks and hamza placement need second glyph review. Hebrew compounds counted as one lexical occurrence each, not individual whitespace-delimited tokens. Print has square brackets in the AV margin Abel quotation, represented by parentheses in clean block 10. First repaired quotation with paper reeds matches print in substance. All numbered senses and signature present; expanded abbreviations and reference targets require separate checks.",
+      "clean_documentary_verified": false,
+      "change_authorized": false,
+      "independent_review": false
+    }
+  ],
+  "publication_permitted": false
+}
