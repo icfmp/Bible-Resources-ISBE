@@ -1,0 +1,29 @@
+name: Inventory Markdown-first migration baseline
+
+on:
+  push:
+    branches:
+      - work/isbe-markdown-first-migration
+    paths:
+      - 'scripts/inventory_markdown_migration.py'
+      - '.github/workflows/markdown-first-migration-inventory.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the historical source and all French draft patches
+        run: |
+          python3 -m scripts.inventory_markdown_migration --output /tmp/isbe-migration/INVENTORY.json
+      - name: Retain the read-only migration inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: isbe-markdown-migration-inventory
+          path: /tmp/isbe-migration/INVENTORY.json
+          retention-days: 90
