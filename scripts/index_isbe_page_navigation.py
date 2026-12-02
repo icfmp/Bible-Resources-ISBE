@@ -76,13 +76,17 @@ def build_index(index, receipt):
                 "Unexpected validated source row: separate review migration required")
         extract = row["extract"]
         page_refs = []
+        whole_candidate = False
+        gap_guard = bool(row.get("known_scan_gap_near_extract", False))
         if status == "unlocated":
             require(extract is None, "Unlocated article has an extract")
         else:
             require(extract is not None, "Located candidate lacks extract")
             first, last = extract["first_page"], extract["last_page"]
             whole = status == "provisional_consecutive_heading_interval"
-            require(extract["whole_article_candidate"] is whole and
+            whole_candidate = extract["whole_article_candidate"]
+            require(isinstance(whole_candidate, bool) and
+                    whole_candidate == (whole and not gap_guard) and
                     (whole or first == last) and row["heading_candidate"]["page"] == first and
                     extract["file"] == f"v{volume}/p{first:04d}-{last:04d}.pdf" and
                     1 <= first <= last <= len(volumes[volume]["pages"]),
@@ -91,6 +95,8 @@ def build_index(index, receipt):
         articles[ident] = {
             "source_key": row["source_key"], "volume": volume,
             "status": status, "candidate_pages": page_refs,
+            "whole_article_candidate": whole_candidate,
+            "known_scan_gap_near_extract": gap_guard,
             "visual_boundary_verified": False, "documentary_clean_verified": False,
         }
         for page in page_refs:
@@ -124,6 +130,9 @@ def build_index(index, receipt):
         "summary": {
             "physical_pages": physical, "articles": len(articles),
             "article_status_counts": dict(counts), "candidate_page_links": links,
+            "whole_article_candidates": sum(a["whole_article_candidate"] for a in articles.values()),
+            "gap_guarded_intervals": sum(a["status"] == "provisional_consecutive_heading_interval"
+                                         and a["known_scan_gap_near_extract"] for a in articles.values()),
             "pages_without_article_candidates": unassigned,
             "printed_folios_verified": 0, "non_article_pages_assessed": 0,
             "documentary_pages_reviewed": 0, "documentary_clean_approvals": 0,

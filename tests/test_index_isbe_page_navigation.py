@@ -73,6 +73,14 @@ class PageNavigationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build_index(index, receipt)
 
+    def test_gap_guard_overrides_provisional_interval_status(self):
+        index, receipt = fixture()
+        index["articles"][0]["known_scan_gap_near_extract"] = True
+        index["articles"][0]["extract"]["whole_article_candidate"] = False
+        result = build_index(index, receipt)
+        self.assertFalse(result["articles"]["id-a"]["whole_article_candidate"])
+        self.assertEqual(result["summary"]["gap_guarded_intervals"], 1)
+
     @unittest.skipUnless(Path("witnesses/print/page-supplement/RECEIPT.json").is_file(),
                          "Retained witnesses are available only on research branch")
     def test_real_corpus(self):
@@ -82,6 +90,10 @@ class PageNavigationTests(unittest.TestCase):
         self.assertEqual(result["summary"]["article_status_counts"],
                          {"unlocated": 2164, "provisional_consecutive_heading_interval": 5743,
                           "heading_page_only_unresolved_extent": 1473})
+        self.assertEqual(result["summary"]["candidate_page_links"], 8789)
+        self.assertEqual(result["summary"]["pages_without_article_candidates"], 1513)
+        self.assertEqual(result["summary"]["whole_article_candidates"], 5740)
+        self.assertEqual(result["summary"]["gap_guarded_intervals"], 3)
         self.assertEqual(result["summary"]["documentary_clean_approvals"], 0)
         self.assertEqual(result["summary"]["non_article_pages_assessed"], 0)
 
