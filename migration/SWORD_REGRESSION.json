@@ -1,0 +1,59 @@
+{
+  "tei": {
+    "edition": "en/classic",
+    "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+    "canonical_sha256": "4a0428e09cad3bdfee05e1b242edd3763946204eae37ba820b0158ddacd8f1be",
+    "reconstructed_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+    "entries": 9380,
+    "publication_permitted": false
+  },
+  "native": {
+    "schema_version": 1,
+    "expected_tei_sha256": "bdac245cad329fdff8039d0374815ff7086b8a5f8055118f1250461b9d5f17ec",
+    "native_imp_sha256": "5d39f597757745875cba20cc603488dc115f173e7f75d416a81a3e8cad4546d0",
+    "expected_keys": 9380,
+    "native_keys": 9380,
+    "missing_keys": [],
+    "missing_key_count": 0,
+    "unexpected_keys": [],
+    "unexpected_key_count": 0,
+    "malformed_readback": [],
+    "malformed_count": 0,
+    "unicode_text_mismatches": [],
+    "unicode_text_mismatch_count": 0,
+    "xml_structure_mismatches": [],
+    "xml_structure_mismatch_count": 0,
+    "native_roundtrip_verified": true,
+    "reader_ui_verified": false,
+    "rights_cleared": false,
+    "publication_permitted": false
+  },
+  "published_zip_sha256": "9d41edc06c3ebd916f3aaa5b3b12f2a495b069b36f2cb26b8e0dab4bdac15df7",
+  "adapter_sha256": "bdac245cad329fdff8039d0374815ff7086b8a5f8055118f1250461b9d5f17ec",
+  "published_native_imp_sha256": "5d39f597757745875cba20cc603488dc115f173e7f75d416a81a3e8cad4546d0",
+  "rebuilt_native_imp_sha256": "5d39f597757745875cba20cc603488dc115f173e7f75d416a81a3e8cad4546d0",
+  "members": [
+    {
+      "path": "modules/lexdict/zld/brisbe1915/dict.dat",
+      "published_sha256": "25fb739067c21447299bb6be94b49d5c181bef2dca52c3d9a22d99eaba5b09a2",
+      "rebuilt_sha256": "25fb739067c21447299bb6be94b49d5c181bef2dca52c3d9a22d99eaba5b09a2"
+    },
+    {
+      "path": "modules/lexdict/zld/brisbe1915/dict.idx",
+      "published_sha256": "5806b07781998578972df1fa6b8870798abdae2ac11d763b83b91fe794f92ddf",
+      "rebuilt_sha256": "5806b07781998578972df1fa6b8870798abdae2ac11d763b83b91fe794f92ddf"
+    },
+    {
+      "path": "modules/lexdict/zld/brisbe1915/dict.zdt",
+      "published_sha256": "d93324666352f80c9a389db88a0053b8b4118a0562d4025d2a366b0dcc99a80d",
+      "rebuilt_sha256": "d93324666352f80c9a389db88a0053b8b4118a0562d4025d2a366b0dcc99a80d"
+    },
+    {
+      "path": "modules/lexdict/zld/brisbe1915/dict.zdx",
+      "published_sha256": "55cf0941615a4f73f79ed582b35f5d7db05d595b372708f41622b3eb8bf70ccf",
+      "rebuilt_sha256": "55cf0941615a4f73f79ed582b35f5d7db05d595b372708f41622b3eb8bf70ccf"
+    }
+  ],
+  "all_binary_members_identical": true,
+  "publication_permitted": false
+}
