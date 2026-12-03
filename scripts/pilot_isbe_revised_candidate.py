@@ -12,7 +12,12 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from scripts.export_tei_markdown_corpus import original_nodes
-from scripts.integrate_isbe_candidate import prepare_complete_delta,verify_complete_repository
+from scripts.integrate_isbe_candidate import verify_complete_repository
+from scripts.stage_isbe_documentary_cohort import prepare_cohort
+from scripts.record_isbe_documentary_comparisons import CHECKS, evidence_snapshot
+from scripts.prepare_isbe_documentary_cohorts import build_queue
+from scripts.stage_isbe_correction_revisions import LEDGER as CORRECTIONS,parse_ledger
+from scripts.prepare_isbe_clean_correction import plan_correction
 from scripts.isbe_translation_jsonl import slots
 from scripts.markdown_translation_bridge import compile_loaded_draft
 from scripts.migrate_isbe_manuscripts import record
@@ -60,7 +65,6 @@ def pilot(root,out):
                  "regions":[region("article",ident,[0,0,0.5,1]),
                             region("printed_only",missing,[0.5,0,1,0.5]),
                             region("non_article",non,[0.5,0.5,1,1])]}
-    context["observations"]=[observation]
     marker=" SYNTHETIC PILOT ONLY "
     proposal={"article_id":ident,"correction_id":"synthetic-pilot-correction",
               "previous_correction_id":None,
@@ -76,7 +80,7 @@ def pilot(root,out):
                            "witness_sha256":witness["original_sha256"],
                            "page_label":f"PDF {v}:{page}","reading":marker,
                            "region_index":0,"node":n,"part":part}]}
-    _,regions=active_regions(nav,context["observations"])
+    _,regions=active_regions(nav,[observation])
     restored=restored_id(missing)
     restored_key="ZZZ SYNTHETIC PILOT ONLY"
     last=entries(context["body"])[-1][0]
@@ -93,10 +97,26 @@ def pilot(root,out):
                 "evidence":evidence_refs(regions[unit]),
                 "article_id":restored if is_entry else None,"source_map":original_nodes(node),
                 "insertion":{"previous":last,"next":None} if is_entry else None}
-    delta,xml=prepare_complete_delta(context,[proposal],
-        [event(missing,"restore_article"),event(non,"retain_non_article")])
-    obs_raw=read_text(root,str(OBSERVATIONS))
-    delta[str(OBSERVATIONS)]=obs_raw+json_line(observation)+"\n"
+    bundle=plan_correction(article,clean,fr,proposal)
+    receipt=bundle["receipt"]
+    _,refs=evidence_snapshot(nav,[observation])
+    comparison={"article_id":ident,"event_id":"synthetic-comparison","supersedes":None,
+                "reviewer":"Synthetic test fixture","notes":"No historical reading asserted",
+                "correction_id":proposal["correction_id"],"outcome":"compared",
+                "version":{"source_article_sha256":receipt["source_article_sha256_after"],
+                           "source_markdown_sha256":receipt["source_markdown_sha256_after"],
+                           "french_markdown_sha256":receipt["french_markdown_sha256_after"]},
+                "observation_count":1,"observation_prefix_sha256":digest(json_line(observation)+"\n"),
+                "evidence":refs[ident],"checks":{k:{"status":"matches","notes":"Synthetic only"} for k in CHECKS},
+                "unresolved":[]}
+    cohort=next(c["cohort_id"] for c in build_queue(nav,[])["cohorts"]
+                if c["volume"]==v and c["first_page"]<=page<=c["last_page"])
+    batch={"cohort_id":cohort,"observations":[observation],"article_proposals":[proposal],
+           "independent_proposals":[event(missing,"restore_article"),event(non,"retain_non_article")],
+           "reassessment_proposals":[],"comparison_proposals":[comparison]}
+    delta,xml,cohort_report=prepare_cohort(context,batch)
+    require(cohort_report["comparison_counts"].get("compared")==1,
+            "Synthetic comparison record missing")
     body=xml.find("./"+TEI+"text/"+TEI+"body")
     rebuilt={a.get(XML_ID):a for a in body}
     require(len(rebuilt)==len(context["articles"])+1 and restored in rebuilt,
@@ -123,7 +143,7 @@ def pilot(root,out):
             "unchanged_baseline_articles":len(context["articles"])-1,
             "synthetic_restored_article":restored,"synthetic_restored_key":restored_key,
             "non_article_units_retained":1,"candidate_sha256":sha256(target),
-            "git_candidate":commit,"editorial_approval":False,"publication_permitted":False}
+            "git_candidate":commit,"cohort":cohort_report,"editorial_approval":False,"publication_permitted":False}
     (out/"pilot.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,indent=2))
     return report
