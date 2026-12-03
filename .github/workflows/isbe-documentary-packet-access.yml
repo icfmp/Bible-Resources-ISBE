@@ -92,7 +92,7 @@ jobs:
                   print(f"ISBE_PACKET_DATA {kind} {unit} {index} {i} {encoded[start:start+3072]}")
               print(f"ISBE_PACKET_END {kind} {unit} {index}")
           with tempfile.TemporaryDirectory(prefix="isbe-packets-") as cache:
-              packets = materialize_packets(root, nav, observations, units, cache, dpi=300)
+              packets = materialize_packets(root, nav, observations, units, cache, dpi=300, context_padding=(0.02, 0.06))
               for packet in packets:
                   unit = packet["unit_id"]
                   receipt = Path(packet["receipt"]).read_bytes()
