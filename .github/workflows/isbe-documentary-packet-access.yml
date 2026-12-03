@@ -1,0 +1,107 @@
+name: ISBE documentary comparison packet access
+on:
+  push:
+    branches: [work/isbe-markdown-first-migration]
+    paths:
+      - '.github/workflows/isbe-documentary-packet-access.yml'
+      - 'workspace/witnesses/print/packet-request.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            workspace/witnesses/print/packet-request.json
+            editorial/documentary/pages.jsonl
+          sparse-checkout-cone-mode: false
+      - id: plan
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from collections import defaultdict
+          from pathlib import Path
+          request = json.loads(Path("workspace/witnesses/print/packet-request.json").read_text())
+          units = request["unit_ids"]
+          if set(request) != {"unit_ids"} or not isinstance(units, list) or not 1 <= len(units) <= 100:
+              raise ValueError("Request 1–100 documentary article IDs")
+          if any(not isinstance(u, str) or not re.fullmatch(r"isbe-[a-f0-9]{20}", u) for u in units) or len(set(units)) != len(units):
+              raise ValueError("Invalid or duplicate article IDs")
+          _, *observations = [json.loads(s) for s in Path("editorial/documentary/pages.jsonl").read_text().splitlines()]
+          active = {(r["volume"], r["page"]): r for r in observations}
+          volumes = defaultdict(set)
+          for row in active.values():
+              for region in row["regions"]:
+                  if region["kind"] == "article":
+                      volumes[region["unit_id"]].add(row["volume"])
+          grouped = defaultdict(list)
+          for unit in units:
+              if len(volumes[unit]) != 1:
+                  raise ValueError("Article has no single observed witness volume: " + unit)
+              grouped[next(iter(volumes[unit]))].append(unit)
+          matrix = [{"volume": volume, "unit_ids": ids[i:i+5]}
+                    for volume, ids in sorted(grouped.items()) for i in range(0, len(ids), 5)]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("matrix=" + json.dumps({"include": matrix}, separators=(",", ":")), file=out)
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            editorial/documentary/pages.jsonl
+            witnesses/print/index.json
+            witnesses/print/page-supplement/RECEIPT.json
+            witnesses/print/original/volume-${{ matrix.volume }}.pdf
+            editions/en/classic
+          sparse-checkout-cone-mode: false
+      - run: python3 -m pip install PyMuPDF==1.26.5
+      - name: Render pinned article regions and pair with English manuscripts
+        env:
+          UNIT_IDS: ${{ toJSON(matrix.unit_ids) }}
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, tempfile
+          from pathlib import Path
+          from scripts.extract_isbe_visual_packets import materialize_packets
+          from scripts.index_isbe_page_navigation import build
+          from scripts.validate_isbe_documentary_pages import LEDGER, load_ledger
+          root = Path.cwd()
+          nav = build(root)
+          load_ledger(root)
+          _, *observations = [json.loads(s) for s in (root / LEDGER).read_text().splitlines()]
+          units = json.loads(os.environ["UNIT_IDS"])
+          def emit(kind, unit, index, raw):
+              encoded = base64.b64encode(raw).decode("ascii")
+              print(f"ISBE_PACKET_BEGIN {kind} {unit} {index} {hashlib.sha256(raw).hexdigest()} {len(encoded)}")
+              for i, start in enumerate(range(0, len(encoded), 3072)):
+                  print(f"ISBE_PACKET_DATA {kind} {unit} {index} {i} {encoded[start:start+3072]}")
+              print(f"ISBE_PACKET_END {kind} {unit} {index}")
+          with tempfile.TemporaryDirectory(prefix="isbe-packets-") as cache:
+              packets = materialize_packets(root, nav, observations, units, cache, dpi=300)
+              for packet in packets:
+                  unit = packet["unit_id"]
+                  receipt = Path(packet["receipt"]).read_bytes()
+                  emit("receipt", unit, 0, receipt)
+                  emit("markdown", unit, 0, (root / "editions/en/classic" / (unit + ".md")).read_bytes())
+                  for i, path in enumerate(packet["images"], 1):
+                      emit("png", unit, i, Path(path).read_bytes())
+                  print("ISBE_PACKET_PIXELS " + json.dumps({
+                      "unit_id": unit, "cropped_pixels": packet["cropped_pixels"],
+                      "full_page_pixels_estimate": packet["full_page_pixels_estimate"]
+                  }, separators=(",", ":")))
+          PY
