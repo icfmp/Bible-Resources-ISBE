@@ -13,6 +13,10 @@ from scripts.prepare_isbe_independent_units import (
     encode, plan_unit, reconcile,
 )
 from scripts.stage_isbe_correction_revisions import parse_ledger
+from scripts.reassess_isbe_correction_evidence import (
+    LEDGER as REASSESSMENTS, decode as decode_reassessments, encode as encode_reassessments,
+    effective_evidence, stale_ids,
+)
 from scripts.verify_isbe_correction_repository import (
     read_text, revised_xml, verify_repository, prepare_repository_delta,
 )
@@ -73,10 +77,11 @@ def verify_complete_repository(root):
     result = reconcile(nav,obs,events,articles)
     files = archived_files(nav,obs,events,articles)
     verify_files(context["root"],files)
+    reassessments = decode_reassessments(read_text(context["root"],REASSESSMENTS))
+    evidence = effective_evidence(parse_ledger(context["ledger"]),reassessments,nav,obs)
     context.update(independent_events=events,independent=result,
-                   independent_archive=files,
-                   stale_article_corrections=stale_article_corrections(
-                       parse_ledger(context["ledger"]),obs))
+                   independent_archive=files,reassessments=reassessments,
+                   stale_article_corrections=stale_ids(evidence,obs))
     return context
 
 
@@ -116,14 +121,14 @@ def prepare_independent_delta(context, proposals):
     return delta
 
 
-def prepare_complete_delta(context, article_proposals, independent_proposals):
+def prepare_complete_delta(context, article_proposals, independent_proposals, reassessment_proposals=()):
     """Prepare a single candidate delta; cross-reference check on combined state.
 
     Article preparation is replayed in memory before independent assembly so
     a corrected article can reference a newly restored entry in the same cohort.
     """
     from scripts.stage_isbe_correction_revisions import LEDGER as CORRECTIONS, replay
-    require(bool(article_proposals or independent_proposals),"Empty candidate cohort")
+    require(bool(article_proposals or independent_proposals or reassessment_proposals),"Empty candidate cohort")
     candidate = dict(context)
     delta = {}
     if article_proposals:
@@ -133,8 +138,15 @@ def prepare_complete_delta(context, article_proposals, independent_proposals):
         states,_ = replay(context["articles"],context["inventory"],events,
                           context["nav"],context["observations"])
         candidate["states"] = states
-        candidate["stale_article_corrections"] = stale_article_corrections(
-            events,context["observations"])
+    if article_proposals or reassessment_proposals:
+        events = parse_ledger(delta[CORRECTIONS] if article_proposals else context["ledger"])
+        reassessments = list(context.get("reassessments",[]))+list(reassessment_proposals)
+        require(all(e["observation_count"]==len(context["observations"]) for e in reassessment_proposals),
+                "New reassessment must bind current observation snapshot")
+        evidence = effective_evidence(events,reassessments,context["nav"],context["observations"])
+        candidate["stale_article_corrections"] = stale_ids(evidence,context["observations"])
+        if reassessment_proposals:
+            delta[REASSESSMENTS] = encode_reassessments(reassessments)
     if independent_proposals:
         delta.update(prepare_independent_delta(candidate,independent_proposals))
         candidate["independent"] = reconcile(context["nav"],context["observations"],
