@@ -96,6 +96,26 @@ class IndependentUnitTests(unittest.TestCase):
             with self.subTest(case=case),self.assertRaises(ValueError):
                 assemble_dictionary(self.root,self.run_reconciliation([p]))
 
+    def test_multiple_restorations_require_explicit_order(self):
+        first=copy.deepcopy(self.event)
+        second_unit="printed_only:another-example"
+        self.obs["regions"].append(region("printed_only",second_unit))
+        self.report,self.regions=active_regions(self.nav,self.observations)
+        first["evidence"]=evidence_refs(self.regions[self.unit])
+        second=self.event_for(second_unit,"restore_article")
+        second["source_map"][0]["attributes"]["n"]="AB"
+        second["source_map"][1]["text"]="AB"
+        with self.assertRaisesRegex(ValueError,"explicit positions"):
+            assemble_dictionary(self.root,self.run_reconciliation([first,second]))
+        first["insertion"]["position"]=2
+        second["insertion"]["position"]=1
+        xml=assemble_dictionary(self.root,self.run_reconciliation([first,second]))
+        self.assertEqual([k for _,k in entries(xml.find("./"+TEI+"text/"+TEI+"body"))],
+                         ["A","AB","AA","B"])
+        second["insertion"]["position"]=2
+        with self.assertRaisesRegex(ValueError,"explicit positions"):
+            assemble_dictionary(self.root,self.run_reconciliation([first,second]))
+
     def test_existing_article_reconciliation_does_not_create_entry(self):
         p=copy.deepcopy(self.event)
         p.update(disposition="existing_article",article_id="isbe-test-a",source_map=None,insertion=None)

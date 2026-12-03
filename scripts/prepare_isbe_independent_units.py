@@ -98,8 +98,11 @@ def plan_unit(event, report, regions, articles):
                 "Restored entry identity, key or profile invalid")
         require(ident not in articles,"Restored ID conflicts with existing article")
         insertion=event["insertion"]
-        require(isinstance(insertion,dict) and set(insertion)=={"previous","next"},
+        require(isinstance(insertion,dict) and set(insertion) in ({"previous","next"},{"previous","next","position"}),
                 "Explicit adjacent baseline insertion anchors required")
+        if "position" in insertion:
+            require(type(insertion["position"]) is int and insertion["position"]>=1,
+                    "Explicit insertion position must be a positive integer")
         row=record(node)
         md=english_markdown(node,row)
         reconstruct_english(node,row,md)
@@ -174,12 +177,20 @@ def assemble_dictionary(root, reconciliation):
             if uid:
                 require(uid not in all_ids,"Restored entry XML identity collision")
                 all_ids.add(uid)
-        added[gaps[gap]].append(node)
-    # Multiple entries in one gap need an explicit ordering decision, rather
-    # than accidental ID sorting. Reject until that decision is modeled.
-    require(all(len(group)==1 for group in added.values()),"Multiple restored entries need explicit order")
+        added[gaps[gap]].append((anchors.get("position"),node))
+    # Each gap is ordered by explicit editorial positions, never by ID or
+    # alphabetic guesswork. A lone entry may omit position for compatibility.
     for pos in sorted(added,reverse=True):
-        body.insert(pos,added[pos][0])
+        group=added[pos]
+        if len(group)==1 and group[0][0] is None:
+            ordered=group
+        else:
+            require(all(type(position) is int for position,_ in group) and
+                    sorted(position for position,_ in group)==list(range(1,len(group)+1)),
+                    "Restored entries need unique consecutive explicit positions")
+            ordered=sorted(group,key=lambda item:item[0])
+        for _,node in reversed(ordered):
+            body.insert(pos,node)
     restored={s["article_id"] for s in reconciliation["states"].values()
               if s["disposition"]=="restore_article"}
     require([pair for pair in entries(body) if pair[0] not in restored]==baseline,
