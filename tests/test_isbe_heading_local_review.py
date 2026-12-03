@@ -1,5 +1,5 @@
 import unittest
-from scripts.isbe_heading_local_review import align,evaluate,context_range,position_map
+from scripts.isbe_heading_local_review import align,evaluate,context_range,position_map,verify_navigation
 
 class LocalReviewTests(unittest.TestCase):
     def test_exact_short(self):
@@ -31,3 +31,11 @@ class LocalReviewTests(unittest.TestCase):
     def test_ambiguous_coordinate(self):
         x={"page":1,"column":"left","y":20}
         self.assertIsNone(position_map([x,x])[(1,"left",20)])
+
+    def test_retained_json_observation_tuples(self):
+        nav={"observed_non_article_units":{"unit":{"pages":[("1",4)]}}}
+        retained={"observed_non_article_units":{"unit":{"pages":[["1",4]]}}}
+        verify_navigation(nav,retained)
+        retained["observed_non_article_units"]["unit"]["pages"][0][1]=5
+        with self.assertRaises(ValueError):
+            verify_navigation(nav,retained)

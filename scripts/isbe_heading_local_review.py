@@ -27,9 +27,15 @@ from scripts.validate_translation_identity import sha256
 OUTPUT = Path("witnesses/print/heading-local-review.json")
 
 
+def verify_navigation(nav, retained):
+    # JSON serialization converts observation page tuples to arrays.
+    # Compare the exact JSON value, not Python-only container types.
+    require(json.loads(json.dumps(nav))==retained,"Consolidated navigation drift")
+
+
 def load(root):
     nav=consolidate(root)
-    require(nav==json.loads((root/NAV).read_text()),"Consolidated navigation drift")
+    verify_navigation(nav,json.loads((root/NAV).read_text()))
     _,manifest=pinned(root)
     old={r["article_id"]:r for r in json.loads((root/INDEX).read_text())["articles"]}
     wanted={r["article_id"]:r for r in nav["unresolved_worklist"] if r["heading_hint_pages"]}
