@@ -2,40 +2,48 @@ name: ISBE research visual access probe
 on:
   push:
     branches: [work/isbe-markdown-first-migration]
-    paths: ['.github/workflows/isbe-visual-access-probe.yml']
+    paths:
+      - '.github/workflows/isbe-visual-access-probe.yml'
+      - 'workspace/witnesses/print/visual-request.json'
+      - 'scripts/render_isbe_visual_access.py'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  render:
+  plan:
     if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            witnesses/print/original/volume-1.pdf
+            workspace/witnesses/print/visual-request.json
+            scripts/render_isbe_visual_access.py
           sparse-checkout-cone-mode: false
-      - name: Verify and render first four physical pages
+      - run: python3 -m pip install PyMuPDF==1.26.5
+      - id: plan
         run: |
           set -euo pipefail
-          python3 -m pip install PyMuPDF==1.26.5
-          python3 - <<'PY'
-          import base64, hashlib, pathlib, textwrap
-          import pymupdf
-          p = pathlib.Path("witnesses/print/original/volume-1.pdf")
-          pin = hashlib.sha256(p.read_bytes()).hexdigest()
-          assert pin == "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5"
-          print("ISBE_WITNESS_SHA256=" + pin)
-          with pymupdf.open(p) as doc:
-              assert len(doc) == 714
-              for n in range(1,5):
-                  pix = doc[n-1].get_pixmap(dpi=144, colorspace=pymupdf.csRGB, alpha=False)
-                  raw = pix.tobytes("jpg", jpg_quality=90)
-                  encoded = base64.b64encode(raw).decode("ascii")
-                  print(f"ISBE_PAGE_BEGIN {n} {hashlib.sha256(raw).hexdigest()} {pix.width} {pix.height} {len(encoded)}")
-                  for i,chunk in enumerate(textwrap.wrap(encoded,3072)):
-                      print(f"ISBE_PAGE_DATA {n} {i} {chunk}")
-                  print(f"ISBE_PAGE_END {n}")
-          PY
+          echo "matrix=$(python3 scripts/render_isbe_visual_access.py --plan workspace/witnesses/print/visual-request.json)" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            witnesses/print/original/volume-${{ matrix.volume }}.pdf
+            scripts/render_isbe_visual_access.py
+          sparse-checkout-cone-mode: false
+      - run: python3 -m pip install PyMuPDF==1.26.5
+      - name: Verify and render requested physical pages
+        env:
+          GROUP: ${{ toJSON(matrix) }}
+        run: python3 scripts/render_isbe_visual_access.py --group "$GROUP"
