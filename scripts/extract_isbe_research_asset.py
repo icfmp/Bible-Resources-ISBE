@@ -23,25 +23,30 @@ ORIGINAL = Path("witnesses/print/original")
 KINDS = {"illustration","map","plate","table","diagram"}
 
 
-def render_crop(pdf, expected_sha, page, bbox, dpi=300):
+def render_page_crop(source, bbox, dpi=300):
+    """Render a normalized displayed-page region from an already opened witness."""
     require(type(dpi) is int and 72<=dpi<=600,"Research render DPI outside supported bounds")
+    require(isinstance(bbox,list) and len(bbox)==4 and
+            all(type(n) in (int,float) and 0<=n<=1 for n in bbox) and
+            bbox[0]<bbox[2] and bbox[1]<bbox[3],"Invalid normalized crop")
+    rect=source.rect
+    clip=pymupdf.Rect(rect.x0+bbox[0]*rect.width,rect.y0+bbox[1]*rect.height,
+                      rect.x0+bbox[2]*rect.width,rect.y0+bbox[3]*rect.height)
+    pix=source.get_pixmap(dpi=dpi,clip=clip,colorspace=pymupdf.csRGB,alpha=False)
+    require(pix.width>0 and pix.height>0,"Empty rendered research crop")
+    raw=pix.tobytes("png")
+    return raw,{"width":pix.width,"height":pix.height,"dpi":dpi,
+                "page_rotation":source.rotation,"page_rect":list(rect),
+                "clip_rect":list(clip),
+                "pixel_sha256":hashlib.sha256(pix.samples).hexdigest(),
+                "png_sha256":hashlib.sha256(raw).hexdigest()}
+
+
+def render_crop(pdf, expected_sha, page, bbox, dpi=300):
     require(sha256(pdf)==expected_sha,"Original witness SHA-256 mismatch")
     with pymupdf.open(pdf) as doc:
         require(type(page) is int and 1<=page<=len(doc),"Physical page outside witness")
-        source=doc[page-1]
-        rect=source.rect
-        # The documentary ledger uses normalized displayed-page coordinates.
-        # PyMuPDF rendering uses the displayed page rectangle, including rotation.
-        clip=pymupdf.Rect(rect.x0+bbox[0]*rect.width,rect.y0+bbox[1]*rect.height,
-                          rect.x0+bbox[2]*rect.width,rect.y0+bbox[3]*rect.height)
-        pix=source.get_pixmap(dpi=dpi,clip=clip,colorspace=pymupdf.csRGB,alpha=False)
-        require(pix.width>0 and pix.height>0,"Empty rendered research crop")
-        raw=pix.tobytes("png")
-        return raw,{"width":pix.width,"height":pix.height,"dpi":dpi,
-                    "page_rotation":source.rotation,"page_rect":list(rect),
-                    "clip_rect":list(clip),
-                    "pixel_sha256":hashlib.sha256(pix.samples).hexdigest(),
-                    "png_sha256":hashlib.sha256(raw).hexdigest()}
+        return render_page_crop(doc[page-1],bbox,dpi)
 
 
 def prepare_asset(root,nav,observations,request,dpi=300):
