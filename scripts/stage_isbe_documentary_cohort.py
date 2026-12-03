@@ -23,12 +23,13 @@ from scripts.record_isbe_documentary_comparisons import (
     LEDGER as COMPARISONS, decode as decode_comparisons, evaluate, prepare_comparison_delta,
 )
 from scripts.stage_isbe_correction_revisions import LEDGER as CORRECTIONS, json_line, parse_ledger
+from scripts.record_isbe_unit_comparisons import LEDGER as UNIT_COMPARISONS, decode as decode_unit_comparisons, encode as encode_unit_comparisons, evaluate as evaluate_units
 from scripts.validate_isbe_documentary_pages import LEDGER as OBSERVATIONS, summarize
 from scripts.validate_translation_identity import TEI, entries, sha256
 from scripts.verify_isbe_correction_repository import candidate_commit, git, read_text
 
 FIELDS = {"cohort_id","observations","article_proposals","independent_proposals",
-          "reassessment_proposals","comparison_proposals"}
+          "reassessment_proposals","comparison_proposals","unit_comparison_proposals"}
 
 
 def prepare_cohort(context, batch):
@@ -49,7 +50,7 @@ def prepare_cohort(context, batch):
     # Corrections can span cohort boundaries, but must have at least one
     # actual evidence region in the selected cohort, not just an OCR guess.
     by_obs={r["observation_id"]:r for r in observations}
-    for key in ("article_proposals","independent_proposals","reassessment_proposals","comparison_proposals"):
+    for key in ("article_proposals","independent_proposals","reassessment_proposals","comparison_proposals","unit_comparison_proposals"):
         for event in batch[key]:
             refs=event["evidence"]
             require(any(e["observation_id"] in by_obs and
@@ -82,6 +83,14 @@ def prepare_cohort(context, batch):
         comparison=evaluate(candidate,decode_comparisons(read_text(context["root"],COMPARISONS)),corrections)
     current_units=decode_units(delta[UNITS]) if UNITS in delta else context["independent_events"]
     units=reconcile(nav,observations,current_units,context["articles"])
+    unit_reviews=decode_unit_comparisons(read_text(context["root"],UNIT_COMPARISONS))
+    new_reviews=batch["unit_comparison_proposals"]
+    unit_review=evaluate_units(candidate,current_units,corrections,unit_reviews+new_reviews)
+    if new_reviews:
+        status={r["unit_id"]:r["status"] for r in unit_review["units"]}
+        require(all(e["observation_count"]==len(observations) and status[e["unit_id"]]!="stale"
+                    for e in new_reviews),"New unit comparison uses stale evidence or version")
+        delta[UNIT_COMPARISONS]=encode_unit_comparisons(unit_reviews+new_reviews)
     body=xml.find("./"+TEI+"text/"+TEI+"body")
     report={"cohort_id":cohort["cohort_id"],"new_observations":len(batch["observations"]),
             "article_corrections":len(batch["article_proposals"]),
@@ -89,7 +98,7 @@ def prepare_cohort(context, batch):
             "evidence_reassessments":len(batch["reassessment_proposals"]),
             "comparison_records":len(batch["comparison_proposals"]),
             "candidate_articles":len(entries(body)),
-            "comparison_counts":comparison["counts"],
+            "comparison_counts":comparison["counts"],"unit_comparison_counts":unit_review["counts"],
             "pending_independent_units":units["pending_units"],
             "new_french_drafts":0,"publication_permitted":False,
             "historical_fidelity_machine_certified":False}

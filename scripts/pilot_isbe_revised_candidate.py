@@ -15,6 +15,7 @@ from scripts.export_tei_markdown_corpus import original_nodes
 from scripts.integrate_isbe_candidate import verify_complete_repository
 from scripts.stage_isbe_documentary_cohort import prepare_cohort
 from scripts.record_isbe_documentary_comparisons import CHECKS, evidence_snapshot
+from scripts.record_isbe_unit_comparisons import version as unit_version
 from scripts.prepare_isbe_documentary_cohorts import build_queue
 from scripts.stage_isbe_correction_revisions import LEDGER as CORRECTIONS,parse_ledger
 from scripts.prepare_isbe_clean_correction import plan_correction
@@ -111,12 +112,21 @@ def pilot(root,out):
                 "unresolved":[]}
     cohort=next(c["cohort_id"] for c in build_queue(nav,[])["cohorts"]
                 if c["volume"]==v and c["first_page"]<=page<=c["last_page"])
+    independent=[event(missing,"restore_article"),event(non,"retain_non_article")]
+    unit_reviews=[{"unit_id":e["unit_id"],"unit_event_id":e["event_id"],
+                   "event_id":"review-"+e["event_id"],"supersedes":None,
+                   "reviewer":"Synthetic test fixture","notes":"No historical reading asserted",
+                   "correction_id":None,"outcome":"compared","version":unit_version(e,{}),
+                   "observation_count":1,"observation_prefix_sha256":digest(json_line(observation)+"\n"),
+                   "evidence":e["evidence"],"checks":{k:{"status":"matches","notes":"Synthetic only"} for k in CHECKS},
+                   "unresolved":[]} for e in independent]
     batch={"cohort_id":cohort,"observations":[observation],"article_proposals":[proposal],
-           "independent_proposals":[event(missing,"restore_article"),event(non,"retain_non_article")],
-           "reassessment_proposals":[],"comparison_proposals":[comparison]}
+           "independent_proposals":independent,"reassessment_proposals":[],
+           "comparison_proposals":[comparison],"unit_comparison_proposals":unit_reviews}
     delta,xml,cohort_report=prepare_cohort(context,batch)
     require(cohort_report["comparison_counts"].get("compared")==1,
             "Synthetic comparison record missing")
+    require(cohort_report["unit_comparison_counts"].get("compared")==2,"Synthetic unit comparison missing")
     body=xml.find("./"+TEI+"text/"+TEI+"body")
     rebuilt={a.get(XML_ID):a for a in body}
     require(len(rebuilt)==len(context["articles"])+1 and restored in rebuilt,

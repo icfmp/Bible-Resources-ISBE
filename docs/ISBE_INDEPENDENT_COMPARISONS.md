@@ -1,0 +1,5 @@
+# Independent-unit comparison ledger
+
+The append-only unit-comparisons.jsonl records two-pass reviews for restored articles, independent non-article units and printed-only units reconciled to existing articles. Exact independent disposition event digest, active observed regions and observation prefix are required. A matched existing article also binds its exact source/target revision. Complete boundaries and all nine comparison checks are required for completed passes; a different recorded reviewer must perform independent validation. Non-textual material may explicitly mark prose not present; restored or matched article prose must be compared. Stale observation, unit disposition or matched article revision invalidates the current status. No actual historical fidelity is inferred.
+
+The cohort command now also requires unit_comparison_proposals (possibly empty). The revised full-corpus synthetic pilot exercises one restored-entry and one non-article comparison together with the existing article comparison, all in the same isolated candidate. No real review records or translations are added.
