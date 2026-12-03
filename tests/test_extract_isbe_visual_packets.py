@@ -53,6 +53,24 @@ class VisualPacketTests(unittest.TestCase):
         plan=plan_packets(self.nav,self.obs,["id-a"],72)[0]
         self.assertEqual([x["physical_page"] for x in plan["regions"]],[1,2])
 
+    def test_context_padding_preserves_observation_and_changes_cache_key(self):
+        exact=self.materialize()
+        plan=plan_packets(self.nav,self.obs,["id-a"],72,(0.2,0.3))[0]
+        self.assertEqual(plan["regions"][0]["bbox"],[0.1,0.2,0.5,0.8])
+        self.assertEqual(plan["regions"][0]["render_bbox"],[0,0,0.7,1])
+        self.assertEqual(plan["regions"][1]["render_bbox"],[0.3,0,1,1])
+        base=plan_packets(self.nav,self.obs,["id-a"],72)[0]
+        self.assertEqual(plan["regions"][0]["observation_sha256"],
+                         base["regions"][0]["observation_sha256"])
+        padded=materialize_packets(self.root,self.nav,self.obs,["id-a"],
+                                   self.cache,72,(0.2,0.3))[0]
+        self.assertNotEqual(exact["receipt"],padded["receipt"])
+        self.assertGreater(padded["cropped_pixels"],exact["cropped_pixels"])
+        self.assertTrue(materialize_packets(self.root,self.nav,self.obs,["id-a"],
+                        self.cache,72,(0.2,0.3))[0]["cache_hit"])
+        with self.assertRaises(ValueError):
+            plan_packets(self.nav,self.obs,["id-a"],72,(-0.1,0.1))
+
     def test_incomplete_or_known_gap_never_materializes(self):
         with self.assertRaises(ValueError):
             self.materialize([self.first])
