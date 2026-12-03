@@ -38,7 +38,7 @@ def summarize_svrl(path):
 
 
 def check(*, manifest_path, candidate_path, rng_path, schematron_path,
-          svrl_path, negative_svrl_path, source_report_path, output_path):
+          svrl_path, negative_svrl_path, source_report_path, output_path, revised_candidate=False):
     manifest = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
     specs = manifest["official_tei_p5"]
     if specs["version"] != "4.12.0":
@@ -54,7 +54,13 @@ def check(*, manifest_path, candidate_path, rng_path, schematron_path,
     fidelity = json.loads(Path(source_report_path).read_text(encoding="utf-8"))
     if fidelity.get("candidate_sha256") != candidate_sha:
         raise ValueError("Official validation input differs from fidelity candidate")
-    if fidelity.get("article_parity") != "PASS" or \
+    if revised_candidate:
+        if (fidelity.get("kind") != "revised_candidate_technical_profile" or
+                fidelity.get("serialized_profile_check") != "PASS" or
+                fidelity.get("editorial_approval") is not False or
+                fidelity.get("publication_permitted") is not False):
+            raise ValueError("Revised candidate technical profile not verified")
+    elif fidelity.get("article_parity") != "PASS" or \
             fidelity.get("serialized_profile_check") != "PASS":
         raise ValueError("Source fidelity gates did not pass")
     schema = ET.parse(schematron_path).getroot()
@@ -72,7 +78,7 @@ def check(*, manifest_path, candidate_path, rng_path, schematron_path,
     if negative["failed_assertions"] + negative["successful_reports"] < 1:
         raise ValueError("Official Schematron did not reject invalid control")
     report = {
-        "source_fidelity": "PASS",
+        "source_fidelity": "NOT_CERTIFIED_FOR_REVISED_CANDIDATE" if revised_candidate else "PASS",
         "candidate_sha256": candidate_sha,
         "official_tei_p5_version": specs["version"],
         "official_rng_url": specs["relax_ng"]["url"],

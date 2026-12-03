@@ -62,7 +62,7 @@ def saxon(source, sheet, output):
             "-xsl:" + str(sheet), "-o:" + str(output))
 
 
-def validate(candidate, fidelity_report, manifest_file, output):
+def validate(candidate, fidelity_report, manifest_file, output, *, revised_candidate=False):
     candidate, fidelity_report, manifest_file, output = map(
         Path, (candidate, fidelity_report, manifest_file, output))
     manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
@@ -119,6 +119,7 @@ def validate(candidate, fidelity_report, manifest_file, output):
             rng_path=rng, schematron_path=sch,
             svrl_path=result, negative_svrl_path=bad_result,
             source_report_path=fidelity_report, output_path=output,
+            revised_candidate=revised_candidate,
         )
         summary["relax_ng_negative_control"] = "PASS"
         output.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n",
@@ -133,8 +134,11 @@ def main():
     p.add_argument("--source-report", type=Path, required=True)
     p.add_argument("--manifest", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--revised-candidate", action="store_true",
+                   help="Validate a separately pinned technical candidate without asserting historical fidelity")
     a = p.parse_args()
-    validate(a.candidate, a.source_report, a.manifest, a.output)
+    validate(a.candidate, a.source_report, a.manifest, a.output,
+             revised_candidate=a.revised_candidate)
 
 
 if __name__ == "__main__":

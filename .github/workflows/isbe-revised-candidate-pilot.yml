@@ -4,6 +4,9 @@ on:
     branches: [work/isbe-markdown-first-migration]
     paths:
       - 'scripts/pilot_isbe_revised_candidate.py'
+      - 'scripts/prepare_isbe_revised_schema.py'
+      - 'scripts/validate_official_tei_p5.py'
+      - 'scripts/check_tei_p5_svrl.py'
       - 'scripts/integrate_isbe_candidate.py'
       - 'scripts/prepare_isbe_independent_units.py'
       - '.github/workflows/isbe-revised-candidate-pilot.yml'
@@ -20,7 +23,7 @@ jobs:
       - name: Install native tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq libsword-utils diatheke
+          sudo apt-get install -y -qq libsword-utils diatheke jing
       - name: Prepare isolated synthetic candidate from actual manuscript corpus
         run: |
           set -euo pipefail
@@ -34,6 +37,12 @@ jobs:
           count=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["candidate_articles"])' "$d/pilot.json")
           python3 scripts/audit_tei_structure.py "$d/candidate.xml" --report "$d/profile.json" --expected-entries "$count" --strict-profile --reject-active-broken-links --reject-non-tei-namespace
           python3 scripts/export_tei_dictionary_for_sword.py --source "$d/candidate.xml" --expected-sha256 "$(sha256sum "$d/candidate.xml" | cut -d' ' -f1)" --expected-count "$count" --module-id BRISBETEST --output "$d/import.xml" --report "$d/import.json"
+      - name: Independently validate the exact revised candidate against official TEI P5
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/isbe-revised-pilot"
+          python3 -m scripts.prepare_isbe_revised_schema --directory "$d"
+          python3 scripts/validate_official_tei_p5.py --revised-candidate --candidate "$d/candidate.xml" --manifest "$d/schema-manifest.json" --source-report "$d/schema-profile.json" --output "$d/official-schema.json"
       - name: Compile and read back every candidate article
         run: |
           set -euo pipefail
@@ -67,6 +76,7 @@ jobs:
             ${{ runner.temp }}/isbe-revised-pilot/pilot.json
             ${{ runner.temp }}/isbe-revised-pilot/profile.json
             ${{ runner.temp }}/isbe-revised-pilot/native.json
+            ${{ runner.temp }}/isbe-revised-pilot/official-schema.json
           if-no-files-found: warn
           retention-days: 14
       # Never upload candidate XML, native files, or synthetic manuscripts.
