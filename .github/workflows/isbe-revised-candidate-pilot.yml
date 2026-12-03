@@ -1,0 +1,72 @@
+name: ISBE synthetic revised-corpus native pilot
+on:
+  push:
+    branches: [work/isbe-markdown-first-migration]
+    paths:
+      - 'scripts/pilot_isbe_revised_candidate.py'
+      - 'scripts/integrate_isbe_candidate.py'
+      - 'scripts/prepare_isbe_independent_units.py'
+      - '.github/workflows/isbe-revised-candidate-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-native:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install native tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libsword-utils diatheke
+      - name: Prepare isolated synthetic candidate from actual manuscript corpus
+        run: |
+          set -euo pipefail
+          git config user.name "Synthetic CI pilot"
+          git config user.email "fixture@example.invalid"
+          python3 -m scripts.pilot_isbe_revised_candidate --output "$RUNNER_TEMP/isbe-revised-pilot"
+      - name: Check revised TEI profile and prepare native adapter
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/isbe-revised-pilot"
+          count=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["candidate_articles"])' "$d/pilot.json")
+          python3 scripts/audit_tei_structure.py "$d/candidate.xml" --report "$d/profile.json" --expected-entries "$count" --strict-profile --reject-active-broken-links --reject-non-tei-namespace
+          python3 scripts/export_tei_dictionary_for_sword.py --source "$d/candidate.xml" --expected-sha256 "$(sha256sum "$d/candidate.xml" | cut -d' ' -f1)" --expected-count "$count" --module-id BRISBETEST --output "$d/import.xml" --report "$d/import.json"
+      - name: Compile and read back every candidate article
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/isbe-revised-pilot"
+          mkdir -p "$d/native/modules/lexdict/zld/brisbetest" "$d/native/mods.d"
+          cat > "$d/native/mods.d/brisbetest.conf" <<'CONF'
+          [BRISBETEST]
+          DataPath=./modules/lexdict/zld/brisbetest/dict
+          ModDrv=zLD
+          CompressType=ZIP
+          SourceType=TEI
+          Encoding=UTF-8
+          Lang=en
+          Version=0.0.0
+          Description=SYNTHETIC TEST ONLY - NOT FOR PUBLICATION
+          CONF
+          tei2mod "$d/native/modules/lexdict/zld/brisbetest" "$d/import.xml" -z z -N > "$d/tei2mod.log" 2>&1
+          export SWORD_PATH="$d/native"
+          mod2imp BRISBETEST > "$d/native.imp"
+          python3 scripts/validate_sword_dictionary_roundtrip.py --input-tei "$d/import.xml" --native-imp "$d/native.imp" --report "$d/native.json"
+          diatheke -b BRISBETEST -f plain -k "ZZZ SYNTHETIC PILOT ONLY" > "$d/readback.txt"
+          grep -q 'Synthetic test content' "$d/readback.txt"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain --untracked-files=normal)"
+      - name: Retain technical diagnostics only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: isbe-synthetic-native-pilot-reports
+          path: |
+            ${{ runner.temp }}/isbe-revised-pilot/pilot.json
+            ${{ runner.temp }}/isbe-revised-pilot/profile.json
+            ${{ runner.temp }}/isbe-revised-pilot/native.json
+          if-no-files-found: warn
+          retention-days: 14
+      # Never upload candidate XML, native files, or synthetic manuscripts.
