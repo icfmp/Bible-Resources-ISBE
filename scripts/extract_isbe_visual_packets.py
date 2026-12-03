@@ -30,9 +30,13 @@ def cache_key(spec):
     return hashlib.sha256(json_line(spec).encode("utf-8")).hexdigest()
 
 
-def plan_packets(nav, observations, unit_ids, dpi=300):
+def plan_packets(nav, observations, unit_ids, dpi=300, context_padding=(0,0)):
     require(type(dpi) is int and 72<=dpi<=600,"Invalid render DPI")
     require(bool(unit_ids) and len(unit_ids)==len(set(unit_ids)),"Unique unit IDs required")
+    require(isinstance(context_padding,(tuple,list)) and len(context_padding)==2 and
+            all(type(p) in (int,float) and 0<=p<=1 for p in context_padding),
+            "Invalid normalized context padding")
+    pad_x,pad_y=context_padding
     report=summarize(nav,observations)
     latest={(r["volume"],r["page"]):r for r in observations}
     fragments=defaultdict(list)
@@ -50,6 +54,10 @@ def plan_packets(nav, observations, unit_ids, dpi=300):
                 "observation_sha256":observation_digest(row),
                 "region_index":index,"bbox":region["bbox"],
                 "starts":region["starts"],"ends":region["ends"]})
+            if pad_x or pad_y:
+                left,top,right,bottom=region["bbox"]
+                fragments[uid][-1]["render_bbox"]=[max(0,left-pad_x),max(0,top-pad_y),
+                                                   min(1,right+pad_x),min(1,bottom+pad_y)]
     plans=[]
     for uid in unit_ids:
         unit=report["units"].get(uid)
@@ -81,10 +89,10 @@ def read_cached(folder,spec):
     return manifest
 
 
-def materialize_packets(root,nav,observations,unit_ids,cache,dpi=300):
+def materialize_packets(root,nav,observations,unit_ids,cache,dpi=300,context_padding=(0,0)):
     root,cache=Path(root).resolve(),Path(cache).resolve()
     require(not cache.is_relative_to(root),"Research cache must be outside repository")
-    specs=plan_packets(nav,observations,unit_ids,dpi)
+    specs=plan_packets(nav,observations,unit_ids,dpi,context_padding)
     cache.mkdir(parents=True,exist_ok=True)
     results=[]
     # Verify and open each required original once per invocation, even for
@@ -112,7 +120,7 @@ def materialize_packets(root,nav,observations,unit_ids,cache,dpi=300):
                     page_pixels={}
                     for i,region in enumerate(spec["regions"],1):
                         page=docs[region["volume"]][region["physical_page"]-1]
-                        raw,render=render_page_crop(page,region["bbox"],dpi)
+                        raw,render=render_page_crop(page,region.get("render_bbox",region["bbox"]),dpi)
                         name=f"{i:04d}.png"
                         (folder/name).write_bytes(raw)
                         fragments.append({"file":name,"render":render})
@@ -150,12 +158,14 @@ def main():
     parser.add_argument("--unit",action="append",required=True)
     parser.add_argument("--cache",type=Path,required=True)
     parser.add_argument("--dpi",type=int,default=300)
+    parser.add_argument("--context-padding",type=float,nargs=2,default=(0,0),
+                        metavar=("X","Y"),help="Normalized context margin, not a boundary revision")
     args=parser.parse_args()
     root=args.root.resolve()
     nav=build(root)
     load_ledger(root)
     _,*observations=[json.loads(line) for line in (root/LEDGER).read_text(encoding="utf-8").splitlines()]
-    result=materialize_packets(root,nav,observations,args.unit,args.cache,args.dpi)
+    result=materialize_packets(root,nav,observations,args.unit,args.cache,args.dpi,args.context_padding)
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
 
