@@ -1,0 +1,1952 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "base_commit": "250728a1850bd5f3fdb0e1ff07a6a63a850a45ce",
+  "workflow_run": 47315692851,
+  "scope": "Visual comparison research findings; not canonical comparison ledger, not editorial approval, not a correction request",
+  "method": "Read all 22 emitted Markdown packets and image crops directly. 19 own crops contained the requested complete article; three did not. One of those three (ABUBUS) was visible in a neighboring crop and compared there; two remain blocked. Redirect labels only, not active destinations, were compared. Exact missing-script transcription, source edits and French synchronization remain pending.",
+  "records": [
+    {
+      "article_id": "isbe-72b70ae3032dfe31f357",
+      "source_key": "ABOUT",
+      "source_article_sha256": "53650461311d259ea9d9be4a0696b92e21678cb0e1200c08799ed5f4721d10cf",
+      "markdown_sha256": "34ea862054320b30b0319b560eae9cbd2850d2f8cd1ab60952238da12bcc7d06",
+      "job_id": 144982093406,
+      "receipt_sha256": "58e6eb85858ca0c2b240d7ea971ed36e69dddda5f69ee6dae1bf21e12f227401",
+      "receipt": {
+        "cache_key": "72baf7991cb3e121d128fb13166a6f8e0cc0fc0e457c980921c6c6a3c819393d",
+        "cropped_pixels": 589985,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                34.896,
+                248.04000000000002,
+                186.112
+              ],
+              "dpi": 300,
+              "height": 631,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "e2e9898f16b42a2be4978f829c163c32fc5e77a645c93a730126c57129df2399",
+              "png_sha256": "5ad253e3f28625bed2cfbd49c9b419d84e77a3112c87134c594de801488ed37e",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.108,
+                0.5,
+                0.196
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0042-0042.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0042-visual-001",
+              "observation_sha256": "ae3a49f8316788e2340ec9c3d7f9ecb3611b3e3688d24f7d5afcf6eaff07b6cf",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 42,
+              "printed_folio": {
+                "label": "18",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 1,
+              "render_bbox": [
+                0.05,
+                0.048,
+                0.52,
+                0.256
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-72b70ae3032dfe31f357",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Greek ὡς omitted before hos; retain the transliteration and the separate hosei. Printed Acts 5:35; 27:2; Rev 12:4 match displayed references."
+      ]
+    },
+    {
+      "article_id": "isbe-b5b8bdb74c091364606c",
+      "source_key": "ABRAHAM, BOOK OF",
+      "source_article_sha256": "a9517f639c0efe510710eb806427c3aa93cb65c550b257f494eb1df5563cfaf7",
+      "markdown_sha256": "30956cbfbeea1b160b3a96b3a6280456bd56236ef1a4aa76f1d5e0b40a1d38e3",
+      "job_id": 144982093406,
+      "receipt_sha256": "52f429eac32c5bc26f990b7ae010df0de2b178940bc7006fb938c70891203673",
+      "receipt": {
+        "cache_key": "6dea94317b4d7bc441a426725184c0e8606cb4c5708482b427990dede6f9a944",
+        "cropped_pixels": 436932,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                183.204,
+                457.91999999999996,
+                292.981
+              ],
+              "dpi": 300,
+              "height": 458,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "b1dfcc27f0c5f60f86b921bcd1e4c583a63fca6f9c31165fd8817e44607d159d",
+              "png_sha256": "54638f825cf60cfe66e455914eb8967b03282eb562e891699181f6a12e9bcef1",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.312,
+                0.94,
+                0.343
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0048-0048.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0048-visual-001",
+              "observation_sha256": "2725d1e448e96b8de5c9d9a1fc3dc546811e37d4bd07f1306c982a344172dcbc",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 48,
+              "printed_folio": {
+                "label": "22",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 2,
+              "render_bbox": [
+                0.48,
+                0.252,
+                0.96,
+                0.403
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-b5b8bdb74c091364606c",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect label APOCALYPTIC LITERATURE matches displayed Markdown; actual stable destination and protected punctuation still require verification."
+      ]
+    },
+    {
+      "article_id": "isbe-e9cdbaa7dd5ead059fd8",
+      "source_key": "ABRAHAM'S BOSOM",
+      "source_article_sha256": "18eee34fa5930b462d530e8c44e9460bf3be0d122c8d44ca57038da99c939532",
+      "markdown_sha256": "f28d06cb4365f4e0418c81fb4b803ffcc10ac8c083b6d7873a9354b9bf147132",
+      "job_id": 144982093406,
+      "receipt_sha256": "0d5754e8872b197acbdfd2240137ca98c1fe78c22692b52ddbda0444d820f20e",
+      "receipt": {
+        "cache_key": "c990e7ffeee926718a9a96cede205041fe7374024b29844f2d5382f15476ad5f",
+        "cropped_pixels": 977850,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                205.741,
+                457.91999999999996,
+                451.467
+              ],
+              "dpi": 300,
+              "height": 1025,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "1010e8779ae2fdec01d650b787853b487639223dc94771d64a3ee0633395ae4f",
+              "png_sha256": "adb2e551778e652214602ebe237b811af8b47ac3814fa67afc732ebb7b95e6af",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.343,
+                0.94,
+                0.561
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0048-0048.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0048-visual-001",
+              "observation_sha256": "2725d1e448e96b8de5c9d9a1fc3dc546811e37d4bd07f1306c982a344172dcbc",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 48,
+              "printed_folio": {
+                "label": "22",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 3,
+              "render_bbox": [
+                0.48,
+                0.28300000000000003,
+                0.96,
+                0.621
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-e9cdbaa7dd5ead059fd8",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Two Greek expressions omitted before/after kolpos Abraam (printed second expression abbreviates Abraham); exact transcription needed. Printed quotation marks, biblical and article reference labels otherwise match in substance; verify bindings separately."
+      ]
+    },
+    {
+      "article_id": "isbe-7b785f035889b84fbbed",
+      "source_key": "ABRAM",
+      "source_article_sha256": "7498dd7e091459612e2cdd33b0578f1100d255063a68f530e1eb5665aa5464b2",
+      "markdown_sha256": "5e506f192c3d7edc75b4846d88f73ddd1ce6ecbf051ecd5e100a4218e341ff4a",
+      "job_id": 144982093406,
+      "receipt_sha256": "1599548ba6f013a1859615c09aea2110b9dbae84906b1e1f399f68b6a038bdfc",
+      "receipt": {
+        "cache_key": "849b31972b9f765079bef07b9f0700a997de1fe6fa014b1768de7afb05e1e8f7",
+        "cropped_pixels": 411174,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                367.13499999999993,
+                457.91999999999996,
+                470.369
+              ],
+              "dpi": 300,
+              "height": 431,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "897614b16f4f8fb5b1be137827315a257bbef5c47082e04bd39cbea41f67c70c",
+              "png_sha256": "71d45bb4c7e49b21da7a1b4bfb77f2cffabcecfce6dacf2d5748a5d06f7708cd",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.565,
+                0.94,
+                0.587
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0048-0048.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0048-visual-001",
+              "observation_sha256": "2725d1e448e96b8de5c9d9a1fc3dc546811e37d4bd07f1306c982a344172dcbc",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 48,
+              "printed_folio": {
+                "label": "22",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 4,
+              "render_bbox": [
+                0.48,
+                0.5049999999999999,
+                0.96,
+                0.647
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-7b785f035889b84fbbed",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect label ABRAHAM matches displayed Markdown; verify exact active destination."
+      ]
+    },
+    {
+      "article_id": "isbe-fc6c36f27911b7091626",
+      "source_key": "ABRECH",
+      "source_article_sha256": "6510f9c07c52aa0d022c0eb5abdd913e7115f280527b6e1e26d32964cfb8eaf8",
+      "markdown_sha256": "e4184274f127a6dcbd5fe09a275902bd7a1767d1297f0f04a6b91dfc51a6968e",
+      "job_id": 144982093406,
+      "receipt_sha256": "2f8799c5a0260691a1aca92fe918e7001742fc2f40336838b9f296e60b630443",
+      "receipt": {
+        "cache_key": "e7fbca26bb00d2990aeacdf0ce7a93381f1dbc6d5434e6b70893fd2488517157",
+        "cropped_pixels": 1180098,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                383.12899999999996,
+                457.91999999999996,
+                679.745
+              ],
+              "dpi": 300,
+              "height": 1237,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "587147ce311622e4914ecc3eb6b28e281e32d06b2b9359e65f566ad03dcde95c",
+              "png_sha256": "c9775f6b141685e465ad5a85939329983df9722d66fff91b704ace5b50713262",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.587,
+                0.94,
+                0.875
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0048-0048.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0048-visual-001",
+              "observation_sha256": "2725d1e448e96b8de5c9d9a1fc3dc546811e37d4bd07f1306c982a344172dcbc",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 48,
+              "printed_folio": {
+                "label": "22",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 5,
+              "render_bbox": [
+                0.48,
+                0.5269999999999999,
+                0.96,
+                0.935
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-fc6c36f27911b7091626",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Three Hebrew script occurrences omitted: before 'abhrekh, barakh, and habhrekh. Printed author Edward Mack is a separate signature but digital block 6 ends with the name inline; examine structural separation."
+      ]
+    },
+    {
+      "article_id": "isbe-e5fa0531e707d3eed02d",
+      "source_key": "ABROAD, SCATTERED",
+      "source_article_sha256": "f347ccb9787f7fefab8112b0421faaa612f99d9bbc79f2f85b1c6afd4a62c025",
+      "markdown_sha256": "1196e538253c3fdf5d41b5cf73c70c82e87d2d2a6c3e7427255eb5cb2dc526f0",
+      "job_id": 144982093348,
+      "receipt_sha256": "9cad5f26390e6e5d7d2fc70e3b65a5581fcc5398f1bc3b23d713ae17009bea42",
+      "receipt": {
+        "cache_key": "2ffd6002cbad6f400bf5397b19ef1e741629cf824662046856b109e3555104c7",
+        "cropped_pixels": 388960,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                94.51,
+                248.04000000000002,
+                194.109
+              ],
+              "dpi": 300,
+              "height": 416,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "62204031d03c6fa7b0a62bb1da6800a0c8286ef57c668155d5b8aaec45408a84",
+              "png_sha256": "51f5b9b10c17b403c4f34d66f3596eccd9c2ff658fe34af9e313064777e635b8",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.19,
+                0.5,
+                0.207
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0049-0049.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0049-visual-001",
+              "observation_sha256": "ed17d71076635bb04a04e3ed4650e3c1d8c88f0d98f04d29fe615c1fac63aee3",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 49,
+              "printed_folio": {
+                "label": "23",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 1,
+              "render_bbox": [
+                0.05,
+                0.13,
+                0.52,
+                0.267
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-e5fa0531e707d3eed02d",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect label DISPERSION matches displayed Markdown; verify actual destination."
+      ]
+    },
+    {
+      "article_id": "isbe-ec42cf10e612b3e5f228",
+      "source_key": "ABRONAH",
+      "source_article_sha256": "e83c9e965e7f705fde66b8302879e6a62a32e77355a6aad74c48d2e6a1a810ce",
+      "markdown_sha256": "0f18bdb83260b297a762aa82b0b3db474b20598e4d79e4da0dcddefa8308b75c",
+      "job_id": 144982093348,
+      "receipt_sha256": "26fd84b5a1e4d380ddae665377a5bd61918d47d67c13e515fa72d0cc59d3f62a",
+      "receipt": {
+        "cache_key": "83ecd91b3d36452c3c26b052409a690be31e921cd42338956089de16a3f4df3d",
+        "cropped_pixels": 510510,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                108.323,
+                248.04000000000002,
+                239.18300000000002
+              ],
+              "dpi": 300,
+              "height": 546,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "e02d60cbf0735a4cc78c976d26a4e8f9c82922f2859bfaa40887d50211cf172b",
+              "png_sha256": "dfef43f7d7fc56a62cf528890aa546478d349b4d4b9797ddc3649a74d0eb7eb1",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.209,
+                0.5,
+                0.269
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0049-0049.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0049-visual-001",
+              "observation_sha256": "ed17d71076635bb04a04e3ed4650e3c1d8c88f0d98f04d29fe615c1fac63aee3",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 49,
+              "printed_folio": {
+                "label": "23",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 2,
+              "render_bbox": [
+                0.05,
+                0.149,
+                0.52,
+                0.329
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-ec42cf10e612b3e5f228",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Hebrew headword omitted before `abhronah. Printed Numbers 33:34,35 matches displayed references."
+      ]
+    },
+    {
+      "article_id": "isbe-9c853a9cd15126694f53",
+      "source_key": "ABSALOM (2)",
+      "source_article_sha256": "b32d5e7938b9c16230d9764ab7caa03311e90b099a8f58bbb45055bd45e87033",
+      "markdown_sha256": "ed89ee5c05b2441766643b3ad0766e5abe1508eb4e69ff503cf2a349f1f9d3ae",
+      "job_id": 144982093348,
+      "receipt_sha256": "25d20efe63aae914abad6f96059f038e2eb1e0d8b10c6fa59ad0b152a088890c",
+      "receipt": {
+        "cache_key": "ae8c87843700d88173645b006624217e5aec5b2b652ebe04336aecd6a6a8cb65",
+        "cropped_pixels": 717145,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                412.93600000000004,
+                248.04000000000002,
+                596.867
+              ],
+              "dpi": 300,
+              "height": 767,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "7f0ecf99241dc5f38109fec59fb6fa78346cdbec9f17dbcec02f3e6fd065a19a",
+              "png_sha256": "1d102e72e759ae6a94a43741faecb787336be800c0a9f1caf8e6aa93ad4deb49",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.628,
+                0.5,
+                0.761
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0050-0050.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0050-visual-001",
+              "observation_sha256": "d953bf486df5eb76a7d9d379c7d03ffd483cac9104155134df95b3e2b598e2f6",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 50,
+              "printed_folio": {
+                "label": "24",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 1,
+              "render_bbox": [
+                0.05,
+                0.5680000000000001,
+                0.52,
+                0.821
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-9c853a9cd15126694f53",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Greek form omitted before Abessalomos. Printed 'perhaps identical with A (1)' is the first person in this Apocrypha entry, not King David's son; check ambiguity of expanded digital 'Absalom (1)' and preserve distinct article identity."
+      ]
+    },
+    {
+      "article_id": "isbe-3e7291583b4cfd8d7e6d",
+      "source_key": "ABSALON",
+      "source_article_sha256": "4bedee0b43042ffd7dfa2969f8bdaac69c16f8ae557820e300ab70aa613ed84b",
+      "markdown_sha256": "aafdff9b08e3977a480fec33df427f281ccd52f0b42d151c25e50cdcd0d4b7b8",
+      "job_id": 144982093348,
+      "receipt_sha256": "2e95134758b66bb5468b0cf6e00a1bc84f8f236c314cc6ac2234c78b239af41e",
+      "receipt": {
+        "cache_key": "8ac56763c2f4957481050967b33515c13db9e4d64d49f66cc5bd621f9f987e2a",
+        "cropped_pixels": 400180,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                512.5350000000001,
+                248.04000000000002,
+                615.042
+              ],
+              "dpi": 300,
+              "height": 428,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "deab79bbafade39dea397b71152b58111b0acd0d6981463caf37e30f22443bc4",
+              "png_sha256": "d1e30c5d287374b886e53bdc7e3027f04842c856417b14f2ad89d901045221c7",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.765,
+                0.5,
+                0.786
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0050-0050.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0050-visual-001",
+              "observation_sha256": "d953bf486df5eb76a7d9d379c7d03ffd483cac9104155134df95b3e2b598e2f6",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 50,
+              "printed_folio": {
+                "label": "24",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 2,
+              "render_bbox": [
+                0.05,
+                0.7050000000000001,
+                0.52,
+                0.8460000000000001
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-3e7291583b4cfd8d7e6d",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect explicitly reads ABSALOM (Apoc). Visible digital label ABSALOM with qualifier outside link; verify exact target ABSALOM (2), not David's son ABSALOM (1)."
+      ]
+    },
+    {
+      "article_id": "isbe-176c5550382963d1c62b",
+      "source_key": "ABUBUS",
+      "source_article_sha256": "bd7ed2e4827f01bd0f53e24f72ae93907a617bb9104607cbb4012e166be52551",
+      "markdown_sha256": "9a02287f7c49d7c0871740693c738671483355c15299d65e954768ce1e9ffdce",
+      "job_id": 144982093348,
+      "receipt_sha256": "78d45f36f4b347c250616ec26a1995f46e5db8bdde62bf64d14e1e600bb4f1ab",
+      "receipt": {
+        "cache_key": "46a1113130bda95a63756f17b3890bb279f675eb02ef631053b3649bf1382530",
+        "cropped_pixels": 483678,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                247.18,
+                457.91999999999996,
+                368.589
+              ],
+              "dpi": 300,
+              "height": 507,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "c57b4ce3613e7e843f9280d97fd2f4387c57e91cef3fd6b850c06f0792696401",
+              "png_sha256": "b7be1fb13c5626da600ff787c6fb421c6cd98096fca938f8bbddf8642b7759ed",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.4,
+                0.94,
+                0.447
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0052-0052.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0052-visual-001",
+              "observation_sha256": "4e3b482a89663d30542af15d12c531592c2a7abdc40c38756a43dc14a4c07210",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 52,
+              "printed_folio": {
+                "label": "26",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 2,
+              "render_bbox": [
+                0.48,
+                0.34,
+                0.96,
+                0.507
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-176c5550382963d1c62b",
+          "unit_kind": "article"
+        }
+      },
+      "status": "compared_using_adjacent_crop_locator_repair_required",
+      "findings": [
+        "Own rendered crop contains preceding article only, despite successful render. Entire ABUBUS visible in context padding of ABUSE packet (PNG 7a5ff334e880e67a6216140c8a317d0fa3270859801c247a63a900d7f2ea2e22). Compared using that secondary crop: Greek name omitted; remaining text and 1 Macc 16:11,15 agree in substance. Correct canonical locator before accepting evidence."
+      ]
+    },
+    {
+      "article_id": "isbe-588e06a282a685047299",
+      "source_key": "ABUNDANCE; ABUNDANT",
+      "source_article_sha256": "9a28286423847c12bba4cd4ff5a2c83d4a83023019d65441e9961d5fa97296ea",
+      "markdown_sha256": "01ed1cb10cb1bf00161a6525c6864182139a071b28bc3787d98a639cd872b07f",
+      "job_id": 144982093439,
+      "receipt_sha256": "0942aac5ac40f0d8ecc888784c9c2e981e7f1e45d4b79a03e5c67d1c3ee244e3",
+      "receipt": {
+        "cache_key": "0cc9b61e83af87aceb22f850cbf42fe6a884cbd911aed5c6ac2cefec12f8edc3",
+        "cropped_pixels": 416898,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                284.98400000000004,
+                457.91999999999996,
+                389.672
+              ],
+              "dpi": 300,
+              "height": 437,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "ddf25a66ee3bf71e78145784c1d1badb2d90fb20f295edd22d540f9a7e11488b",
+              "png_sha256": "e14ee129c4d581d1ec5720ec6d2112d793d1ac020da7be2ef11d974b5cba33bc",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.452,
+                0.94,
+                0.476
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0052-0052.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0052-visual-001",
+              "observation_sha256": "4e3b482a89663d30542af15d12c531592c2a7abdc40c38756a43dc14a4c07210",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 52,
+              "printed_folio": {
+                "label": "26",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 3,
+              "render_bbox": [
+                0.48,
+                0.392,
+                0.96,
+                0.536
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-588e06a282a685047299",
+          "unit_kind": "article"
+        }
+      },
+      "status": "blocked_wrong_crop",
+      "findings": [
+        "Own crop contains preceding article only; next packet shows heading and partial redirect at bottom, insufficient full evidence. Fix locator and re-render."
+      ]
+    },
+    {
+      "article_id": "isbe-d712272623a9a063e917",
+      "source_key": "ABUSE",
+      "source_article_sha256": "b3dcda0a263ca66406352091efa3e155d4473a3a7a72a4edf7acecf865920cc8",
+      "markdown_sha256": "bba94fe26250307c3fdb4a3e4eed657b3cdfe2a439aa3d4d29d41908e8664320",
+      "job_id": 144982093439,
+      "receipt_sha256": "bac6a72183496a89ca4e04415eaf69e6cacf34f788221a01d3fe83161c59b6bd",
+      "receipt": {
+        "cache_key": "da5716587b5a15d109e198838a775891f8221fe1f12eeffdeb2445c7122b02ff",
+        "cropped_pixels": 659214,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                306.067,
+                457.91999999999996,
+                471.82300000000004
+              ],
+              "dpi": 300,
+              "height": 691,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "ed09a971fe041a79674743f01e36deaf7e19092ad8a698f956d9e741d2f44f95",
+              "png_sha256": "7a5ff334e880e67a6216140c8a317d0fa3270859801c247a63a900d7f2ea2e22",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.481,
+                0.94,
+                0.589
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0052-0052.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0052-visual-001",
+              "observation_sha256": "4e3b482a89663d30542af15d12c531592c2a7abdc40c38756a43dc14a4c07210",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 52,
+              "printed_folio": {
+                "label": "26",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 4,
+              "render_bbox": [
+                0.48,
+                0.421,
+                0.96,
+                0.649
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-d712272623a9a063e917",
+          "unit_kind": "article"
+        }
+      },
+      "status": "blocked_wrong_crop",
+      "findings": [
+        "Own crop contains preceding article and ABUBUS; ABUSE is not visible. Fix locator and re-render."
+      ]
+    },
+    {
+      "article_id": "isbe-644bed9c60d6a16a5c1a",
+      "source_key": "ABYSSINIA",
+      "source_article_sha256": "5e6c40de912de08d6cbb5712c8d45a1d9ab798ccc43efec3d53355f3932436f7",
+      "markdown_sha256": "cb94c274fc1c64efd27cbce8f6e5fb922af23dbd74c5915d98becdba632906fb",
+      "job_id": 144982093439,
+      "receipt_sha256": "63c4e3ea5def0c468da0a5ae658884a3e0e9a91e36a093c202058de39c5ad1af",
+      "receipt": {
+        "cache_key": "0ae12c8d9d9f25ee64790df78fbb769b6576506038873bfef98ca35d8da77a12",
+        "cropped_pixels": 391765,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                252.26899999999998,
+                248.04000000000002,
+                352.59499999999997
+              ],
+              "dpi": 300,
+              "height": 419,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "042057b06d26f95615da332172548334e6059155ca4bd110c6d8e5d67161e6d2",
+              "png_sha256": "1277670e2ed714a7fc9b99a81accaf29612cd542bbc9194d9d0858225ff50577",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.407,
+                0.5,
+                0.425
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0053-0053.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0053-visual-001",
+              "observation_sha256": "727e9ba2e76304f5b3bd1df207654981d33f6380c60f6939e37a861cea6e52de",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 53,
+              "printed_folio": {
+                "label": "27",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 1,
+              "render_bbox": [
+                0.05,
+                0.347,
+                0.52,
+                0.485
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-644bed9c60d6a16a5c1a",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect ETHIOPIA matches digital visible label; verify active destination and period placement."
+      ]
+    },
+    {
+      "article_id": "isbe-4546b63c90657a1e8862",
+      "source_key": "ACATAN",
+      "source_article_sha256": "d4009a75ffb4c88bb9a20ae8431df5b9f86502de5b62a7fa8cebb50cb28eac73",
+      "markdown_sha256": "093710eab91ca0c6c0ef92f5e41f5dc1de7a26b9a5a958953f11e1bd847f61b6",
+      "job_id": 144982093439,
+      "receipt_sha256": "4eec496089dd0f94868a3d730453bf6df2f1c66cecb95680b67657a0e47f8729",
+      "receipt": {
+        "cache_key": "08b09e2ad4276de01614457cf62393681e7dabd4dce0076f09e5584d872bc0fe",
+        "cropped_pixels": 402985,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                23.85,
+                607.045,
+                248.04000000000002,
+                710.2790000000001
+              ],
+              "dpi": 300,
+              "height": 431,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "055bb5f36454dcadbca99307cdbfd136a8e6700b253502386c321175f54fb909",
+              "png_sha256": "5b5ae38897778078e89eb5a63152da9389188f0e75b1a5e9eacbd28a04d201ce",
+              "width": 935
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.07,
+                0.895,
+                0.5,
+                0.917
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0053-0053.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0053-visual-001",
+              "observation_sha256": "727e9ba2e76304f5b3bd1df207654981d33f6380c60f6939e37a861cea6e52de",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 53,
+              "printed_folio": {
+                "label": "27",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 3,
+              "render_bbox": [
+                0.05,
+                0.835,
+                0.52,
+                0.9770000000000001
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-4546b63c90657a1e8862",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect AKATAN (Apoc) matches displayed wording; verify active destination."
+      ]
+    },
+    {
+      "article_id": "isbe-59701fa202e10c79ba88",
+      "source_key": "ACCABA",
+      "source_article_sha256": "bb09a96d299f08b6a1c93a324f18f658d0aad21eb6120c5089d9496bc2f91814",
+      "markdown_sha256": "75c17452f3b10b58030d0eb967a31f41a1f9f73c2ad0f1a816f0bf62070e90fa",
+      "job_id": 144982093439,
+      "receipt_sha256": "d3f9958821e9c5113005a3fb9892155593b7afd2cfb3784015ca1f43c5ea2c4b",
+      "receipt": {
+        "cache_key": "2e0bbc211b7f898207febce9bf84f7244b65463ecf42521d9af031d68e2b8cf0",
+        "cropped_pixels": 518022,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                7.270000000000007,
+                457.91999999999996,
+                137.403
+              ],
+              "dpi": 300,
+              "height": 543,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "112323db4a227ed5b5f298cb6a5653a578c48902f49ec7451783ae5218fc3dfa",
+              "png_sha256": "b952a71f3b1801ca8ad526d620f3b0234b4bc1e0fa7b4d769dccd85cb3ea73fb",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.07,
+                0.94,
+                0.129
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0053-0053.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0053-visual-001",
+              "observation_sha256": "727e9ba2e76304f5b3bd1df207654981d33f6380c60f6939e37a861cea6e52de",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 53,
+              "printed_folio": {
+                "label": "27",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 4,
+              "render_bbox": [
+                0.48,
+                0.010000000000000009,
+                0.96,
+                0.189
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-59701fa202e10c79ba88",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Two Greek forms omitted before Akkaba and Gaba. Printed references Ezra 2:46 and Neh 7:48, 1 Esd 5:30 match visible labels; verify HAGABA destination."
+      ]
+    },
+    {
+      "article_id": "isbe-91b0827f296c31bc8d0a",
+      "source_key": "ACCAD; ACCADIANS",
+      "source_article_sha256": "457d0d5d5e7eefb40ebf90af311507968c2d25d6f1a5deede9ebef160c67ea5a",
+      "markdown_sha256": "ea322d831d1d57f638f55a4fd94542630161cb51e5d002647d24e13b1ca4dc6e",
+      "job_id": 144982093397,
+      "receipt_sha256": "f3bcbdb605728628c6b67b49fa604297f0fe31920ddcd8aa404815d6aa3375d2",
+      "receipt": {
+        "cache_key": "003d2261a5247102972214ef5d956550ea97301b9c7166c352e68ffe88595149",
+        "cropped_pixels": 419760,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                53.79800000000001,
+                457.91999999999996,
+                159.213
+              ],
+              "dpi": 300,
+              "height": 440,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "c0c7c259f709f2e9ec8207cc473631d74a73ccf029bf37b6cb067fd4fe841d63",
+              "png_sha256": "1e92310db3214da98b4e806304b526a1ec498d2d23b58ee09db07f305e479ab2",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.134,
+                0.94,
+                0.159
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0053-0053.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0053-visual-001",
+              "observation_sha256": "727e9ba2e76304f5b3bd1df207654981d33f6380c60f6939e37a861cea6e52de",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 53,
+              "printed_folio": {
+                "label": "27",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 5,
+              "render_bbox": [
+                0.48,
+                0.07400000000000001,
+                0.96,
+                0.219
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-91b0827f296c31bc8d0a",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect BABYLONIA matches visible label; verify active destination and period placement."
+      ]
+    },
+    {
+      "article_id": "isbe-0de438be76533c6bfcbc",
+      "source_key": "ACCARON",
+      "source_article_sha256": "a6b0981d41f15a9b6e2955e7bce070e4df66aed19a653ea193cddc57dcd60e3d",
+      "markdown_sha256": "6ebb7914172e71b2131704b7b9e267c87428760e9a669c3cc2037caadf0872a6",
+      "job_id": 144982093397,
+      "receipt_sha256": "bc0ddaa5e99bf3c47ea4ea155a0b5b6ee67c1909f5766a3c159c40b11167a0cc",
+      "receipt": {
+        "cache_key": "1f7fb1fe43c9419e405ee2856b78f59effc002f8450a5015a9f0a784428797fa",
+        "cropped_pixels": 583848,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                76.33500000000001,
+                457.91999999999996,
+                223.189
+              ],
+              "dpi": 300,
+              "height": 612,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "f0976a78b505b6e04ee8c0157567e3175350e8bc814cb20c8fc49efd28485e2f",
+              "png_sha256": "32c4b10efe82252188dff2802f3b7f0efcefeb43768a2cfa5714bbf6135e4440",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.165,
+                0.94,
+                0.247
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0053-0053.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0053-visual-001",
+              "observation_sha256": "727e9ba2e76304f5b3bd1df207654981d33f6380c60f6939e37a861cea6e52de",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 53,
+              "printed_folio": {
+                "label": "27",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 6,
+              "render_bbox": [
+                0.48,
+                0.10500000000000001,
+                0.96,
+                0.307
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-0de438be76533c6bfcbc",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Greek and Hebrew forms omitted before Akkaron and `eqron. Printed redirect EKRON matches label; verify actual destination."
+      ]
+    },
+    {
+      "article_id": "isbe-80047ff28f34611918cc",
+      "source_key": "ACCEPTANCE",
+      "source_article_sha256": "fda8d8ef079956c3d2a682d24a3491f4d122372bec56e9180ae489949f1a724a",
+      "markdown_sha256": "097c2337be82d74988c33dce778513072229070bd4c589c2b86161d952d88f5c",
+      "job_id": 144982093397,
+      "receipt_sha256": "aaecf7e8d3b7a92262a403c0eec52d35a3a29306d6cf8b89582f7d207711b44b",
+      "receipt": {
+        "cache_key": "4a7935361ca6ec54ecb66c8ff32a99add154a1d7b028d54ad19d375cb116776e",
+        "cropped_pixels": 683064,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                467.461,
+                457.91999999999996,
+                639.033
+              ],
+              "dpi": 300,
+              "height": 716,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "ffa8fdb70364b3b607954e774a335c1698b1b656a36f0571e1661d17de99d5d0",
+              "png_sha256": "f0734e193b64140a80a9e9a0112bd696ab4975d28ba081c7ef1c92c91961cb48",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.703,
+                0.94,
+                0.819
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0053-0053.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0053-visual-001",
+              "observation_sha256": "727e9ba2e76304f5b3bd1df207654981d33f6380c60f6939e37a861cea6e52de",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 53,
+              "printed_folio": {
+                "label": "27",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 8,
+              "render_bbox": [
+                0.48,
+                0.643,
+                0.96,
+                0.879
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-80047ff28f34611918cc",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Hebrew form omitted before retson. Printed Isaiah 60:7; Romans 12:1; Titus 3:4–6 agree with visible reference labels."
+      ]
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "source_key": "ACCORD; ACCORDING; ACCORDINGLY",
+      "source_article_sha256": "f33f870d7a4f56e564a73e9069383c9b88e78acdc59f7f2e4cd685c55ca91539",
+      "markdown_sha256": "cf1c8b64dab99156feb2eb340eaa0741733a8df4bdfbac962e78575ab1e62181",
+      "job_id": 144982093397,
+      "receipt_sha256": "98ef8e927e601986de976d3440fd9358fda5dfec671c26dffbc079448dcae72b",
+      "receipt": {
+        "cache_key": "729ca7d04e4aa7bcc795db5c4309217a403a2ba956df9a7955c5947af2a76e58",
+        "cropped_pixels": 1036044,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                96.691,
+                457.91999999999996,
+                356.957
+              ],
+              "dpi": 300,
+              "height": 1086,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "6df1c74ae39432059e59e6dcb01374a03b2775609d8d6fd6fb906e7eba8d1ab5",
+              "png_sha256": "c843c899d22d88e7fe91c479b345fa70f8b30eb346190f5eb9bc006418816a3d",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.193,
+                0.94,
+                0.431
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0059-0059.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0059-visual-001",
+              "observation_sha256": "330483ed3d426bc4b921d3a2a07662733b642e7cd1000fe10fc0abd5f9e41120",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 59,
+              "printed_folio": {
+                "label": "33",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 3,
+              "render_bbox": [
+                0.48,
+                0.133,
+                0.96,
+                0.491
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-c77e5cf4f8e1c5b8be25",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Three Hebrew and four Greek forms omitted before peh, lephi, ke`al, homothumadon, kata, automatos, authairetos. Printed quotation around 'of the same mind .... acc. to Christ Jesus' absent in displayed Markdown; inspect protected adjacent text. Verify separate Acts book-only and verse bindings against printed Acts 1:14; 2:46; 7:57; 18:12."
+      ]
+    },
+    {
+      "article_id": "isbe-07ce306d6268b957e312",
+      "source_key": "ACCOS",
+      "source_article_sha256": "9b4d7f9314daceb9fa51743b4fcdfdb08642b0fc7eafc0782699973be2d2ea94",
+      "markdown_sha256": "ffda710b87410c67d0a7e10559bf156ba9d5ae7fb9dc537d43f109bbcf0388be",
+      "job_id": 144982093397,
+      "receipt_sha256": "c5e189b0d36dde5fbc4db836ea0a866e75246f27fe0ccc9a5e105f1e3e501294",
+      "receipt": {
+        "cache_key": "4565c0fb405f4db8971577d04fb7ef732751f9a33292eb0a521f82be09e1cd6d",
+        "cropped_pixels": 586710,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                275.533,
+                457.91999999999996,
+                423.11400000000003
+              ],
+              "dpi": 300,
+              "height": 615,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "c8dcdc671a220b5ba3d89d2f05804015f34e57cf04105b8cdb25d118ee05f0fd",
+              "png_sha256": "912c41059b28fa8ca4eff8cbd8b74e854dd875cf9ea80692d66cc35592fe2815",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.439,
+                0.94,
+                0.522
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0059-0059.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0059-visual-001",
+              "observation_sha256": "330483ed3d426bc4b921d3a2a07662733b642e7cd1000fe10fc0abd5f9e41120",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 59,
+              "printed_folio": {
+                "label": "33",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 4,
+              "render_bbox": [
+                0.48,
+                0.379,
+                0.96,
+                0.5820000000000001
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-07ce306d6268b957e312",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Greek and Hebrew forms omitted before Hakchos and haqqots. Printed lowercase 'in' in 'occurs in the OT' versus digital uppercase 'In'."
+      ]
+    },
+    {
+      "article_id": "isbe-2d75b76b2dcf4656014a",
+      "source_key": "ACCOUNT",
+      "source_article_sha256": "a353ad4f9f01b7a94264958e01021555a925faf8778c7ded6362515f73f465e5",
+      "markdown_sha256": "c650b0e192fd4b040660c2ea30d1a74fb76c97b586bf4c25ddc388f56b28fcba",
+      "job_id": 144982093430,
+      "receipt_sha256": "a3b472dc90f63c17da69d20b671fc8e7b5d9ab274081b3cc582269d8b5cd46cc",
+      "receipt": {
+        "cache_key": "6f3d8b8b8703636c8b129c6f2cc3dbc6956c92f18b7a5004ad36cba85c20f93b",
+        "cropped_pixels": 396864,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228.95999999999998,
+                339.509,
+                457.91999999999996,
+                439.10800000000006
+              ],
+              "dpi": 300,
+              "height": 416,
+              "page_rect": [
+                0,
+                0,
+                477,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "52d2318efe7e9b48b179c7b8b472cf55e7fb76670f3d9c7a73ea14dd5ea1c3e9",
+              "png_sha256": "dae66d44c3f620233f1903943a6189e89cc5fd8ca523ea2a6b303ce87be689b5",
+              "width": 954
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 6023640,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.527,
+                0.94,
+                0.544
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0059-0059.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0059-visual-001",
+              "observation_sha256": "330483ed3d426bc4b921d3a2a07662733b642e7cd1000fe10fc0abd5f9e41120",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 59,
+              "printed_folio": {
+                "label": "33",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 5,
+              "render_bbox": [
+                0.48,
+                0.467,
+                0.96,
+                0.6040000000000001
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-2d75b76b2dcf4656014a",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed redirect ACCOUNTABILITY matches visible label; verify active destination and protected tail."
+      ]
+    },
+    {
+      "article_id": "isbe-e8f0b53de7e72f9f8b8c",
+      "source_key": "ACCOZ",
+      "source_article_sha256": "49aa6dcf1c8b1a5b7d5f42df9f3802cc57e983357d4db807e0cb4624f22a2a81",
+      "markdown_sha256": "6a692fa8c085ac44c67880beb368984241b8369131a988f1430c96401989c1f8",
+      "job_id": 144982093430,
+      "receipt_sha256": "51fe87c90c7d33b5ec852c566c5de0bb1224464e3b38c7dd2520739c39e15c15",
+      "receipt": {
+        "cache_key": "6e884682ce4fbb6079b222dd1eea92881d92636bcec7aedb6046701a61e78e63",
+        "cropped_pixels": 513000,
+        "enhancement_applied": false,
+        "fragments": [
+          {
+            "file": "0001.png",
+            "render": {
+              "clip_rect": [
+                228,
+                439.10800000000006,
+                456,
+                568.514
+              ],
+              "dpi": 300,
+              "height": 540,
+              "page_rect": [
+                0,
+                0,
+                475,
+                727
+              ],
+              "page_rotation": 0,
+              "pixel_sha256": "90cf8964886b124f4f64c854be21d0415657cd6bd72f88ade6cf0a7f7352fc01",
+              "png_sha256": "1c534d7782f21a27d3c6e35fb6e2df40da9e33bdb079d30d74bdc9f6de66e917",
+              "width": 950
+            }
+          }
+        ],
+        "full_page_pixels_estimate": 5999400,
+        "historical_fidelity_machine_certified": false,
+        "publication_permitted": false,
+        "spec": {
+          "baseline_source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c",
+          "dpi": 300,
+          "kind": "documentary_visual_packet",
+          "regions": [
+            {
+              "bbox": [
+                0.5,
+                0.664,
+                0.94,
+                0.722
+              ],
+              "ends": true,
+              "locator": {
+                "file": "witnesses/print/extracts/v1/p0060-0060.pdf",
+                "local_page": 1,
+                "origin": "existing"
+              },
+              "observation_id": "v1-p0060-visual-001",
+              "observation_sha256": "226cf8a7ff0ab6d64ec14725adf919e762e752c086ab916e04ea272f5f74f801",
+              "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+              "physical_page": 60,
+              "printed_folio": {
+                "label": "34",
+                "notes": "Directly visible.",
+                "status": "observed"
+              },
+              "region_index": 2,
+              "render_bbox": [
+                0.48,
+                0.6040000000000001,
+                0.96,
+                0.782
+              ],
+              "starts": true,
+              "volume": "1"
+            }
+          ],
+          "renderer": "PyMuPDF 1.26.5",
+          "schema": 1,
+          "unit_id": "isbe-e8f0b53de7e72f9f8b8c",
+          "unit_kind": "article"
+        }
+      },
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Greek form omitted before Akbos. Printed redirect AKKOS matches visible label; verify active destination. Printed Ezra 2:61 matches visible reference."
+      ]
+    }
+  ],
+  "remaining": [
+    "Correct erroneous ABUBUS, ABUNDANCE; ABUNDANT, and ABUSE locators in the canonical observations using visual evidence and existing validation gates; re-render.",
+    "Prepare exact source restorations and check structural reference/redirect binding; synchronize existing French drafts atomically; run tests and replay.",
+    "Integrate reviewed evidence into canonical comparison ledger after existing gates."
+  ],
+  "publication_permitted": false
+}
