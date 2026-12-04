@@ -12,6 +12,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import xml.etree.ElementTree as ET
+import zipfile
 
 from check_tei_p5_svrl import check as record_official_check
 
@@ -49,12 +50,66 @@ def command(*args):
     subprocess.run([str(x) for x in args], check=True)
 
 
-def get(url, dest, expected=None):
+# The official release archive is an independent distribution route for the
+# same version. Never accept a schema from any route without its original pin.
+TEI_RELEASE_ARCHIVE = (
+    "https://github.com/TEIC/TEI/releases/download/"
+    "P5_Release_4.12.0/tei-4.12.0.zip"
+)
+TEI_SCHEMA_URLS = {
+    "https://www.tei-c.org/Vault/P5/4.12.0/xml/tei/custom/schema/relaxng/tei_all.rng":
+        "tei_all.rng",
+    "https://www.tei-c.org/Vault/P5/4.12.0/xml/tei/Exemplars/tei_all.isosch":
+        "tei_all.isosch",
+}
+
+
+def download(url, dest, *, max_time=90):
     command("curl", "--fail", "--location", "--silent", "--show-error",
-            "--retry", "2", url, "-o", dest)
+            "--connect-timeout", "10", "--max-time", str(max_time),
+            "--retry", "1", url, "-o", dest)
+
+
+def from_release_archive(dest, name, expected):
+    archive = dest.parent / "tei-4.12.0-release.zip"
+    if not archive.exists():
+        temporary = archive.with_suffix(".partial")
+        try:
+            download(TEI_RELEASE_ARCHIVE, temporary, max_time=240)
+            temporary.replace(archive)
+        finally:
+            temporary.unlink(missing_ok=True)
+    # No archive extraction or trust in member paths: only read a matching
+    # basename and accept exact original bytes, regardless of ZIP layout.
+    with zipfile.ZipFile(archive) as package:
+        for member in package.infolist():
+            if Path(member.filename).name != name or member.is_dir():
+                continue
+            if member.file_size > 32 * 1024 * 1024:
+                continue
+            data = package.read(member)
+            if hashlib.sha256(data).hexdigest() == expected:
+                dest.write_bytes(data)
+                print("Verified pinned schema from official TEI release archive:", name,
+                      flush=True)
+                return
+    raise ValueError(f"No SHA-256-matching schema in official TEI release: {name}")
+
+
+def get(url, dest, expected=None):
+    dest = Path(dest)
+    name = TEI_SCHEMA_URLS.get(url) if expected else None
+    try:
+        download(url, dest)
+    except subprocess.CalledProcessError:
+        dest.unlink(missing_ok=True)
+        if name is None:
+            raise
+        print("TEI Vault unavailable; trying independent official release archive",
+              flush=True)
+        from_release_archive(dest, name, expected)
     if expected and digest(dest) != expected:
         raise ValueError(f"Downloaded schema SHA-256 mismatch: {url}")
-
 
 def saxon(source, sheet, output):
     command("java", "-cp", "/usr/share/java/Saxon-HE.jar",

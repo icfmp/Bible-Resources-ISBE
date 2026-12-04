@@ -5,6 +5,8 @@ on:
     paths:
       - 'editorial/documentary/requests/v1-page-0052-literal-restoration.json'
       - 'scripts/prepare_isbe_literal_review_batch.py'
+      - 'scripts/validate_official_tei_p5.py'
+      - 'tests/test_validate_official_tei_p5.py'
       - '.github/workflows/isbe-literal-restoration-batch.yml'
       - 'tests/test_prepare_isbe_literal_review_batch.py'
 permissions:
@@ -25,7 +27,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -m unittest tests.test_prepare_isbe_literal_review_batch -v
+          python -m unittest tests.test_prepare_isbe_literal_review_batch tests.test_validate_official_tei_p5 -v
           python -m scripts.prepare_isbe_literal_review_batch --request editorial/documentary/requests/v1-page-0052-literal-restoration.json --output "$RUNNER_TEMP/attested-batch.json" --report "$RUNNER_TEMP/literal-preflight.json"
           python -m scripts.stage_isbe_documentary_cohort --batch "$RUNNER_TEMP/attested-batch.json" --expected-head "$GITHUB_SHA" --output "$RUNNER_TEMP/attested-candidate"
       - name: Verify the reconstructed candidate against pinned RELAX NG
