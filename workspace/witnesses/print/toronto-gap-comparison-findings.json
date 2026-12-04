@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "scope": "Supplemental witness visual comparison research evidence only; not canonical comparison ledger, not editorial approval, not a correction request",
+  "date": "2026-12-04",
+  "base_commit": "552034da49cf63d6520aa2a9e26f5853e928b771",
+  "workflow_run": 47315693090,
+  "job_id": 144982024311,
+  "source": "Toronto Robarts 1915 volume V, physical page 77, printed folio 2887",
+  "method": "Read each of the eight 300 dpi image crops directly alongside the pinned English Markdown emitted by the same job. Findings are targeted; normalized abbreviations and transliterations are not silently changed. Exact omitted-script transcription, protected-node inspection and French synchronization are pending. No new manuscript modifications or certifications.",
+  "records": [
+    {
+      "receipt": {
+        "article_id": "isbe-c683f5f7386bb41de7d0",
+        "source_key": "TAANACH",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 0,
+        "bbox": [
+          0.045,
+          0.13,
+          0.485,
+          0.637
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 909,
+          "height": 1656,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            13.92,
+            74.86500000000001,
+            232,
+            472.00600000000003
+          ],
+          "pixel_sha256": "b6515da8aa79cd77cb15936b00c1c61da0da3938387c4a4c15be94538ee869f0",
+          "png_sha256": "2ba423f0a67fef31c869473e18923b00d6bb3c4d655a7b6255ce389f7f19a93a"
+        },
+        "source_markdown_sha256": "7c1e7fd42a6148182adbdb2dfc99f8ac958ff2e2b849c045fe4f163f294c62c6",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "f0c94f7c264100ecadca526b05f1a16660c795f821b5ae0db4a7ef470803c43d",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Two Hebrew headword forms and Greek Τανάχ omitted from digital text; exact diacritics require a separate transcription.",
+        "The printed sentence begins 'It is represented' and the quotation reads 'the excavations show rather gradual development'; digital Markdown has lowercase 'it' and uppercase 'Show' respectively.",
+        "First implicit Joshua citation (12:21) is printed as (12 21); no printed book abbreviation. Preserve the wording; consider link binding separately."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-8cdc0ac86af5e67edbf3",
+        "source_key": "TAANATH-SHILOH",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 1,
+        "bbox": [
+          0.045,
+          0.64,
+          0.485,
+          0.856
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 909,
+          "height": 791,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            13.92,
+            438.495,
+            232,
+            628.153
+          ],
+          "pixel_sha256": "fc4e6836573a9e45c6887d225b1d89923fab95c8c8aa966b8d55f4ee91eb955c",
+          "png_sha256": "55198d20e9af46624364de78a9e7dd9de71b61061e6a657535374e7479999b53"
+        },
+        "source_markdown_sha256": "79d8e166836b91809fbf47974421de03a44aeb89d9e551459c62707f1c3a6472",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "7803b4a40e27b51a76e88ce25272060d7717eae1dcb566fab0cadda537ee75f6",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Printed '(v.16.5)' follows Ptolemy's statement; digital block 2 contains ⟦ISBE:KEEP:4:Jos 16:5⟧. Remove the erroneous biblical binding and retain the geographical citation as plain text in a structural revision; do not change the separate Joshua 16:6 reference.",
+        "Hebrew and two Greek witness forms omitted; A manuscript label absent before the second transliteration. Exact transcription still required."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-d28a6ee3df40be5d4d99",
+        "source_key": "TABAOTH, TABBAOTH",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 2,
+        "bbox": [
+          0.045,
+          0.862,
+          0.485,
+          0.96
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 909,
+          "height": 441,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            13.92,
+            596.781,
+            232,
+            702.305
+          ],
+          "pixel_sha256": "a7ce675d03826b0c2442cacb64b8340034cf5813d83f89f560204f0cd15f9d94",
+          "png_sha256": "69f10d9024380d52e69418cd09e4b8538d6664e14280fafe52cf8c697a3e560c"
+        },
+        "source_markdown_sha256": "4a19c6747da2da48580b9d4bcaa2664254ce3be993ed20b5e95e1ec24fd1ca61",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "bbb075d644e49101b832700905e4ba15972fba463927dd013562f1dd47b3ac14",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Hebrew and Greek forms missing, including Greek witness A label before Taboth; exact transcription still required. Printed final 'cf TABBATH' corresponds to separate digital Compare TABBATH block; check active destination, no assumption of lost link."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-11301c0427c573331842",
+        "source_key": "TABBATH",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 3,
+        "bbox": [
+          0.492,
+          0.13,
+          0.945,
+          0.219
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 934,
+          "height": 414,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            221.328,
+            74.86500000000001,
+            445.44,
+            173.972
+          ],
+          "pixel_sha256": "bce5f6bf035841ff02e7fdf358139e487571e57f0abc2816ac046e338b8ddeb9",
+          "png_sha256": "f94bd1044faa01a5ce2ab053fe2a3679d063b114fbb406b3fe6435581b0df8a8"
+        },
+        "source_markdown_sha256": "62aa6d36a99a51fae75780d46811663c98c445b1fe1a46920a39f0a467fe844b",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "23c6cfc838b77aacc6da180521dda272ca160451ca4a64847776042e162b18d7",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Hebrew and both Greek forms missing; printed B and A labels distinguish the witnesses. Digital expansion of B to Codex Vaticanus is not a new restoration; A label is absent. Exact transcription required."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-5638c01bd5505bb5a455",
+        "source_key": "TABEEL",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 4,
+        "bbox": [
+          0.492,
+          0.224,
+          0.945,
+          0.452
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 934,
+          "height": 827,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            221.328,
+            141.887,
+            445.44,
+            340.101
+          ],
+          "pixel_sha256": "9707b0c147031255c8f2a744db1aa7304eea3e24bb3ae1f902ab8ec67a4138c3",
+          "png_sha256": "8bc88f7430e88ec9af30d2ef118fc2c60d143efc459fa39b9905261eecfec666"
+        },
+        "source_markdown_sha256": "a05c2aa3d294acf4c2e94e7c52e55c47f951b9021bf029bdcdc2850f06e52cf8",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "8167fb4fe2242af875d57e22f516bd21f3a533ef9aa1bcae94f0a1b2f35cfcf5",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Three Hebrew script occurrences omitted in blocks 4 and 6.",
+        "Printed 'The name is vocalized so as to read Tabeal' versus digital 'Tebeal' in block 4. Correct after witness integration, including applicable French text."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-576a38549343dea00bc4",
+        "source_key": "TABELLIUS",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 5,
+        "bbox": [
+          0.492,
+          0.457,
+          0.945,
+          0.522
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 934,
+          "height": 343,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            221.328,
+            308.016,
+            445.44,
+            390.011
+          ],
+          "pixel_sha256": "d9ca078f4ce0a53cd1c85740ebba7ed47ea659da12b4cfc9640dce9b19107103",
+          "png_sha256": "4bc51826e028ad1cf82813b09df75f4efa6b4277d4291066576ba860ea3231c1"
+        },
+        "source_markdown_sha256": "5bfb6121205dc1bd86d5701ed773f7d7c6b85b57287095b33fb12beac0b498a1",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "b9c99ee1471c2ee460dc42c8a99e9986e5eab9f770ac15430f8633785bd66de5",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Greek headword Ταβέλλιος omitted; printed final period follows Ezra 4:7; inspect protected tail before proposing punctuation change."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-2b8608609190f5e11142",
+        "source_key": "TABER",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 6,
+        "bbox": [
+          0.492,
+          0.526,
+          0.945,
+          0.653
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 934,
+          "height": 527,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            221.328,
+            357.213,
+            445.44,
+            483.41400000000004
+          ],
+          "pixel_sha256": "d9df8a06f6b2a56bc1551f3150e7c7173146a27ecbe9a3f6d7b6ae57ad2aac19",
+          "png_sha256": "4a2519cbea15113aadccec6cc76014ff0d9adb7466a40cd8b245f5f0a6c4bbfe"
+        },
+        "source_markdown_sha256": "d8240da3a2d0a2481c5c3e9c089c1a2c2389de98745e7d0bb8e30b5ffaddd289",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "021d305b655ab001718e780faf54d73664fa0836655447a27531639ecfd9d994",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Hebrew headword omitted. Printed '\"to strike a timbrel\" [Ps 68 25]):' whereas Markdown shows doubled opening parentheses around protected reference; inspect exact TEI node/tail and restore brackets structurally if confirmed.",
+        "Printed Luke citation reads 18 3, not 18 13; preserve the printed citation even if an editorial query is warranted."
+      ]
+    },
+    {
+      "receipt": {
+        "article_id": "isbe-e58402c8117b8a3a9813",
+        "source_key": "TABERAH",
+        "physical_page": 77,
+        "printed_folio": 2887,
+        "source_pdf_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+        "page_preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+        "region_index": 7,
+        "bbox": [
+          0.492,
+          0.656,
+          0.945,
+          0.735
+        ],
+        "starts": true,
+        "ends": true,
+        "render": {
+          "width": 934,
+          "height": 384,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            464,
+            713
+          ],
+          "clip_rect": [
+            221.328,
+            449.903,
+            445.44,
+            541.88
+          ],
+          "pixel_sha256": "00c85f084fdf0ba2bf59add5abcfd40c1aaf4d8ac0d4ecb58fb9eb1cf79ee5f4",
+          "png_sha256": "db9cf50267e94bda5ae606e28d74d9cab3049d385833b230bdaf503c6819f333"
+        },
+        "source_markdown_sha256": "031d6cefdb1b44813f2c7ff9a83f1b563d99502f4470595745600446497cfa26",
+        "documentary_clean_verified": false
+      },
+      "receipt_sha256": "b4aa2a15aac3c89f8e29f7a3181eb949e5bb527611d776f46119ebd6c27c2127",
+      "status": "visual_comparison_findings_pending_integration",
+      "findings": [
+        "Hebrew headword omitted; printed Nu 11 3 and Dt 9 22 agree with active displayed references; inspect protected tails before proposing punctuation change."
+      ]
+    }
+  ],
+  "remaining": [
+    "Integrate the distinct supplemental witness into the canonical evidence model without modifying Cornell or bypassing gap guards.",
+    "Inspect partial TABERNACLE across the witness gap, including illustration.",
+    "Perform exact source-script transcriptions, construct structural and literal correction candidates, synchronize any existing French drafts atomically, and run all existing gates.",
+    "Compare the 22 Cornell packets (run 47315692851)."
+  ],
+  "publication_permitted": false
+}
