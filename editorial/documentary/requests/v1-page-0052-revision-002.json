@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0041-0060",
+  "volume": "1",
+  "pages": [
+    {
+      "page": 52,
+      "folio": "26",
+      "notes": "ABSTINENCE concludes with bibliography and author George B. Eager; ABUBUS, ABUNDANCE; ABUNDANT, ABUSE; ABYSS begins. Reinspected complete original page from preview job 144974678676 (954 × 1454). Corrected all six region rectangles against the visible column boundaries and headings; prior right-column y coordinates were displaced upward. ABSTINENCE right column ends at author signature near pixel y=837; ABUBUS begins near y=840, ABUNDANCE near y=917, ABUSE near y=962 and ABYSS near y=1157. Approximate normalized rectangles include all article lines; re-render and visually verify new packets before comparison approval.",
+      "regions": [
+        {
+          "kind": "article",
+          "source_key": "ABSTINENCE",
+          "bbox": [
+            0.105,
+            0.07,
+            0.519,
+            0.912
+          ],
+          "starts": false,
+          "ends": false
+        },
+        {
+          "kind": "article",
+          "source_key": "ABSTINENCE",
+          "bbox": [
+            0.525,
+            0.07,
+            0.94,
+            0.577
+          ],
+          "starts": false,
+          "ends": true
+        },
+        {
+          "kind": "article",
+          "source_key": "ABUBUS",
+          "bbox": [
+            0.525,
+            0.577,
+            0.94,
+            0.622
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "kind": "article",
+          "source_key": "ABUNDANCE; ABUNDANT",
+          "bbox": [
+            0.525,
+            0.628,
+            0.94,
+            0.654
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "kind": "article",
+          "source_key": "ABUSE",
+          "bbox": [
+            0.525,
+            0.66,
+            0.94,
+            0.786
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "kind": "article",
+          "source_key": "ABYSS",
+          "bbox": [
+            0.525,
+            0.793,
+            0.94,
+            0.912
+          ],
+          "starts": true,
+          "ends": false
+        }
+      ],
+      "render_evidence": {
+        "workflow_run": 47313511261,
+        "job": 144974678676,
+        "format": "jpeg",
+        "dpi": 144,
+        "sha256": "98eb7fd80178f789a6820928ab55ce1ae5b78a2827d8103e0c2346e630bc7d82",
+        "width": 954,
+        "height": 1454
+      },
+      "supersedes": "v1-p0052-visual-001",
+      "observation_id": "v1-p0052-visual-002"
+    }
+  ]
+}

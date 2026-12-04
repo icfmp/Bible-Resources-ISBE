@@ -26,7 +26,17 @@ def prepare(root,request):
         require(len(doc)==PINS[v][0],"Witness page count differs")
         for p in request["pages"]:
             n=p["page"]
-            require((v,n) not in latest and all(r["page"]!=n for r in rows),"Page already observed")
+            previous=latest.get((v,n))
+            require(all(r["page"]!=n for r in rows),"Duplicate page in request")
+            if previous is None:
+                require(p.get("supersedes") is None,"New page cannot supersede an observation")
+                observation_id=p.get("observation_id",f"v{v}-p{n:04d}-visual-001")
+            else:
+                require(p.get("supersedes")==previous["observation_id"],"Page already observed; exact latest observation required")
+                observation_id=p.get("observation_id")
+                require(isinstance(observation_id,str) and bool(observation_id.strip()) and
+                        all(r["observation_id"]!=observation_id for r in old+rows),
+                        "Revision requires a new unique observation ID")
             pix=doc[n-1].get_pixmap(dpi=144,colorspace=pymupdf.csRGB,alpha=False)
             raw=pix.tobytes("jpg",jpg_quality=90)
             ev=p["render_evidence"]
@@ -42,7 +52,7 @@ def prepare(root,request):
                     require(len(ids)==1,"Observed key is not unique: "+key)
                     g.update(unit_id=ids[0],label=key,notes="Printed heading or continuation directly observed; canonical identity matched by source key, not textual collation.")
                 regions.append(g)
-            row={"observation_id":f"v{v}-p{n:04d}-visual-001","supersedes":None,"volume":v,"page":n,
+            row={"observation_id":observation_id,"supersedes":p.get("supersedes"),"volume":v,"page":n,
                  "original_sha256":PINS[v][1],"locator":nav["volumes"][v]["pages"][str(n)]["locator"],
                  "observer":"ChatGPT GPT-6.2 visual inspection",
                  "inspection_notes":"Whole-page 144 dpi JPEG directly inspected; exact re-render checked. "+p["notes"],
