@@ -29,7 +29,31 @@ def replace_once(value,before,after):
     require(bool(before) and value.count(before)==1,"Exact single occurrence required: "+repr(before))
     return value.replace(before,after,1)
 
-def group_edits(row,old_units,edits,ref,item):
+def bind_regions(receipt, refs, item):
+    """Pin every observed fragment, preserving order and exact render identity."""
+    declared=item.get("regions")
+    if declared is None:
+        declared=[{k:item[k] for k in ("observation_id","region_index","page_label","image_sha256")}]
+    fragments=receipt["fragments"]
+    regions=receipt["spec"]["regions"]
+    require(isinstance(declared,list) and bool(declared)
+            and len(declared)==len(fragments)==len(regions)==len(refs),
+            "Request must bind every complete observed region")
+    bindings=[]
+    seen=set()
+    for pin,fragment,region,ref in zip(declared,fragments,regions,refs):
+        locator=(pin["observation_id"],pin["region_index"])
+        require(locator not in seen and type(pin["region_index"]) is int
+                and locator==(region["observation_id"],region["region_index"])
+                and locator==(ref["observation_id"],ref["region_index"])
+                and region["printed_folio"]["label"]==pin["page_label"]
+                and fragment["render"]["png_sha256"]==pin["image_sha256"],
+                "Re-rendered image or region pin mismatch")
+        seen.add(locator)
+        bindings.append((ref,{**item,**pin}))
+    return bindings
+
+def group_edits(row,old_units,edits,ref,item,bindings=None):
     originals={(n,p):s for n,p,s in slots(row)}
     changes={}
     targets={}
@@ -46,9 +70,15 @@ def group_edits(row,old_units,edits,ref,item):
         changes[key]=replace_once(changes.get(key,originals[key]),b,a)
         old=old_units[key]
         targets[key]=replace_once(targets.get(key,old["target"]),edit["french_before"],edit["french_after"])
-        evidence.append({**ref,"page_label":item["page_label"],"node":n,"part":p,
-                         "reading":a,"image_sha256":item["image_sha256"],
-                         "packet_run":item["packet_run"],"packet_job":item["packet_job"]})
+        selected_ref,selected_item=ref,item
+        if bindings is not None:
+            pos=edit.get("evidence_region",0 if len(bindings)==1 else None)
+            require(type(pos) is int and 0<=pos<len(bindings),
+                    "Every edit must select an exact pinned evidence region")
+            selected_ref,selected_item=bindings[pos]
+        evidence.append({**selected_ref,"page_label":selected_item["page_label"],"node":n,"part":p,
+                         "reading":a,"image_sha256":selected_item["image_sha256"],
+                         "packet_run":selected_item["packet_run"],"packet_job":selected_item["packet_job"]})
     en=[]
     fr=[]
     for (n,p),value in changes.items():
@@ -73,24 +103,16 @@ def prepare_one(root,ctx,item,packet,refs):
     require(digest(en)==item["source_markdown_sha256"] and fr is not None
             and digest(fr)==ctx["inventory"][i]["target_markdown_sha256"],"Manuscript pin mismatch")
     receipt=json.loads(Path(packet["receipt"]).read_text())
-    require(len(receipt["fragments"])==len(receipt["spec"]["regions"])==len(refs)==1,
-            "This request must bind exactly one complete observed region")
-    region=receipt["spec"]["regions"][0]
-    ref=refs[0]
-    require(region["observation_id"]==ref["observation_id"]==item["observation_id"]
-            and region["region_index"]==ref["region_index"]==item["region_index"]
-            and region["printed_folio"]["label"]==item["page_label"]
-            and receipt["fragments"][0]["render"]["png_sha256"]==item["image_sha256"],
-            "Re-rendered image or region pin mismatch")
+    bindings=bind_regions(receipt,refs,item)
     patch,_=compile_loaded_draft(row,article,fr)
     old_units={(u["node"],u["part"]):u for u in patch["articles"][0]["units"]}
-    changes,sync,evidence=group_edits(row,old_units,item["edits"],ref,item)
+    changes,sync,evidence=group_edits(row,old_units,item["edits"],{},item,bindings)
     proposal={"article_id":i,"correction_id":item["correction_id"],
               "previous_correction_id":None,"kind":"text",
               "source_article_sha256_before":row["source_article_sha256"],
               "source_markdown_sha256_before":digest(en),"french_draft_exists":True,
               "french_markdown_sha256_before":digest(fr),
-              "rationale":"Targeted literal restoration from the directly inspected complete historical crop; remaining checks explicitly open. "+item["remaining"][0],
+              "rationale":"Targeted literal restoration from the directly inspected complete historical crops; remaining checks explicitly open. "+item["remaining"][0],
               "evidence":evidence,"changes":changes,"french_sync":sync}
     # Reuse the production revision planner, including source/target scripts,
     # exact structural slot preservation and evidence binding, before accepting.
@@ -129,14 +151,16 @@ def prepare(root,request):
         i=item["article_id"]
         old=active.get(i)
         checks={k:{"status":"not_checked","notes":"Targeted literal review only; complete check remains open."} for k in CHECKS}
-        checks["boundaries"]={"status":"matches","notes":"Complete recorded article region and surrounding context inspected."}
+        checks["boundaries"]={"status":"matches","notes":"All recorded article regions and surrounding context inspected."}
         checks["prose"]={"status":"unresolved","notes":"Declared literal corrections checked against image. Remaining whole-article collation is open."}
+        pins=item.get("regions",[{"image_sha256":item.get("image_sha256")}])
+        image_hashes=", ".join(p["image_sha256"] for p in pins)
         e={"article_id":i,"event_id":item["correction_id"]+"-comparison",
            "supersedes":old["event_id"] if old else None,"correction_id":item["correction_id"],
            "version":known[i][item["correction_id"]],"outcome":"unresolved",
            "checks":checks,"unresolved":item["remaining"],
            "reviewer":"ChatGPT GPT-6.2 documentary comparison",
-           "notes":f'Directly inspected complete 300 dpi crop, run {item["packet_run"]}, job {item["packet_job"]}, image SHA-256 {item["image_sha256"]}; literal before/after readings retained in correction event. Re-rendered exact bytes verified. Existing French draft synchronized; no complete or independent approval.',
+           "notes":f'Directly inspected complete 300 dpi crops, run {item["packet_run"]}, job {item["packet_job"]}, image SHA-256 {image_hashes}; literal before/after readings retained in correction event. Re-rendered exact bytes verified. Existing French draft synchronized; no complete or independent approval.',
            "evidence":refs[i],"observation_count":len(ctx["observations"]),
            "observation_prefix_sha256":digest("".join(json_line(x)+"\n" for x in ctx["observations"]))}
         comparisons.append(e)

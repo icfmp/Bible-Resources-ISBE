@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-540bfae61415237182e7",
+      "source_key": "ABDON (1)",
+      "source_markdown_sha256": "4c43fa18987db34616e52cc3b744572bc061d3d223b1a937dbfacb78bc90f31c",
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 7,
+          "page_label": "4",
+          "image_sha256": "d703928cf0778606ebf2713637fc4eecc8325e5e86c8a5c733c3d77f04bdc2b3"
+        },
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 8,
+          "page_label": "4",
+          "image_sha256": "a72e5df1801a590767e3e02f54fd6f618a4f4083cdc389fcf923faa8a7882a3b"
+        }
+      ],
+      "packet_run": 47348244772,
+      "packet_job": 145093582553,
+      "correction_id": "v1-540bfae61415237182e7-literal-001",
+      "edits": [
+        {
+          "before": "`abhdon",
+          "after": "עַבְדּוֹן, `abhdon",
+          "french_before": "'abhdon",
+          "french_after": "עַבְדּוֹן, 'abhdon",
+          "evidence_region": 0
+        },
+        {
+          "before": "; Abdon):",
+          "after": "; Ἀβδών, Abdon):",
+          "french_before": "; Abdon) :",
+          "french_after": "; Ἀβδών, Abdon) :",
+          "evidence_region": 0
+        },
+        {
+          "before": "the stories of Ru and",
+          "after": "the stories of Ruth and",
+          "french_before": "les histoires de Ruth et",
+          "french_after": "les histoires de Ruth et",
+          "evidence_region": 1
+        },
+        {
+          "before": "Israelirish",
+          "after": "Israelitish",
+          "french_before": "israélite",
+          "french_after": "israélite",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Both complete 300 dpi regions read against the English manuscript, including all four numbered senses and signature. Restore omitted Hebrew and Greek and two clear transcription errors; French already has Ruth and israélite. Exact transliteration/pronunciation typography, printed reëstablishment spelling, paragraph break before An effort has been made, normalized heading/disambiguator, protected reference separators and active destination checks remain open. Existing French stray parenthesis after 1Sa 12:11 requires a separate structural/translation correction.",
+        "No complete documentary approval."
+      ]
+    }
+  ]
+}
