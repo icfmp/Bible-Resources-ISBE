@@ -8,12 +8,18 @@ a boundary, a printed-reading attestation, or a correction authorization.
 import argparse
 from collections import Counter, defaultdict
 import hashlib
+from difflib import SequenceMatcher
+import re
+import unicodedata
 import json
 from pathlib import Path
 import subprocess
 import tempfile
 
-from scripts.audit_1915_article_ocr_word_counts import bbox_lines, latin_tokens
+from scripts.audit_1915_article_ocr_word_counts import (
+    assess, bbox_lines, latin_tokens, unique_print_headings,
+)
+from scripts.guard_1915_print_headword_interleaving import guard_interleaved_headings
 from scripts.extend_isbe_navigation import OUTPUT as NAV
 from scripts.index_isbe_page_navigation import require
 from scripts.isbe_pdf_witness import GAP, pinned, save, volume_witness
@@ -46,9 +52,96 @@ def measure(source,ocr):
             "source_fourgrams":total,"matching_fourgrams":common,
             "fourgram_recall":round(recall,4),"status":status}
 
+def clean_text(article):
+    return " ".join(" ".join(c.itertext()) for c in article
+                    if not (c.tag==TEI+"head" and c.get("type")=="index"))
+
 def clean_tokens(article):
-    return latin_tokens(" ".join(" ".join(c.itertext()) for c in article
-                     if not (c.tag==TEI+"head" and c.get("type")=="index")))
+    return latin_tokens(clean_text(article))
+
+def script_counts(text):
+    return dict(Counter(
+        script for char in unicodedata.normalize("NFC", text)
+        if char.isalpha()
+        for script in ("GREEK", "HEBREW", "ARABIC")
+        if unicodedata.name(char, "").startswith(script+" ")
+    ))
+
+def bounded_difference(source_text, print_text):
+    """Research-only bidirectional differences; no textual or structural approval."""
+    source, printed = latin_tokens(source_text), latin_tokens(print_text)
+    src_scripts, ocr_scripts = script_counts(source_text), script_counts(print_text)
+    result = {
+        "source_words": len(source), "print_words": len(printed),
+        "source_scripts": src_scripts, "print_scripts": ocr_scripts,
+        "script_count_difference": src_scripts != ocr_scripts,
+        "source_fourgram_recall": None, "print_fourgram_recall": None,
+        "difference_counts": None, "difference_spans": [],
+        "structure_assessed": False, "references_assessed": False,
+        "script_fidelity_assessed": False, "punctuation_assessed": False,
+    }
+    if min(len(source), len(printed)) >= 4:
+        a, b = grams(source, 4), grams(printed, 4)
+        common = sum((a & b).values())
+        result["source_fourgram_recall"] = round(common / sum(a.values()), 4)
+        result["print_fourgram_recall"] = round(common / sum(b.values()), 4)
+    # Exact equality is cheap even for a long article. For nonidentical long
+    # spans, bound the quadratic matcher cost and retain both overlap scores.
+    if source == printed:
+        changes = []
+    elif len(source) * len(printed) > 4_000_000:
+        return {**result, "status": "bounded_long_span_review"}
+    else:
+        changes = [(tag, i, j, k, l) for tag, i, j, k, l in
+                   SequenceMatcher(None, source, printed, autojunk=False).get_opcodes()
+                   if tag != "equal"]
+    counts = Counter()
+    for tag, i, j, k, l in changes:
+        counts["source_different_words"] += j-i
+        counts["print_different_words"] += l-k
+        counts[tag] += 1
+    # Offsets refer to normalized Latin tokens, not raw character offsets.
+    # No OCR prose is retained in the public report.
+    result["difference_counts"] = dict(counts)
+    result["difference_spans"] = [
+        {"operation": tag, "source_token_range": [i,j], "print_token_range": [k,l]}
+        for tag,i,j,k,l in changes
+    ]
+    if min(len(source), len(printed)) < 4:
+        status = "bounded_short_span_review"
+    elif changes or result["script_count_difference"]:
+        status = "bounded_differences_detected"
+    else:
+        status = "bounded_latin_exact_candidate"
+    return {**result, "status": status}
+
+def bounded_rows(lines, entries, volume):
+    accepted, _ = unique_print_headings(lines, entries)
+    reports, _ = assess(lines, entries, accepted)
+    reports, _ = guard_interleaved_headings(lines, entries, accepted, reports)
+    rows = {}
+    for i, (entry, report) in enumerate(zip(entries, reports, strict=True)):
+        start, stop = accepted.get(i), accepted.get(i+1)
+        if report["ocr_latin_tokens"] is None or start is None or stop is None:
+            continue
+        first, last = lines[start]["page"], lines[stop]["page"]
+        if crosses_gap(volume, [first,last], GAP):
+            continue
+        # The heading must match literally at the start; never subtract an
+        # assumed title length when the OCR heading differs.
+        heading = entry["key"]
+        line = lines[start]["text"]
+        prefix = re.match(r"^\\s*"+re.escape(heading)+r"(?=\\s|[:,;(]|$)", line)
+        if not prefix:
+            continue
+        print_text = " ".join([line[prefix.end():].lstrip(" :,;"),
+                               *(l["text"] for l in lines[start+1:stop])])
+        rows[entry["article_xml_id"]] = {
+            "first_line": {k:lines[start][k] for k in ("page","column","y")},
+            "next_heading_line": {k:lines[stop][k] for k in ("page","column","y")},
+            **bounded_difference(entry["source_text"], print_text),
+        }
+    return rows
 
 def clean_context(root):
     ctx=verify_repository(root)
@@ -71,6 +164,17 @@ def build(root,volume,output):
         bbox=Path(tmp)/"pages.xhtml"
         subprocess.run(["pdftotext","-bbox-layout",str(pdf),str(bbox)],check=True,timeout=300)
         lines=bbox_lines(bbox,witness["pages"])
+    # Use the established conservative heading/column/interleaving logic.
+    entries=[]
+    for i,r in nav["articles"].items():
+        if r["volume"]!=volume:
+            continue
+        raw=clean_text(clean[i])
+        tokens=latin_tokens(raw)
+        entries.append({"key":r["source_key"],"article_xml_id":i,
+                        "source_text":raw,"source_latin_tokens":tokens,
+                        "tei_latin_tokens":len(tokens),"opening_latin_tokens":tokens[:16]})
+    bounded=bounded_rows(lines,entries,volume)
     pages=defaultdict(list)
     for line in lines:
         pages[line["page"]].extend(latin_tokens(line["text"]))
@@ -93,11 +197,13 @@ def build(root,volume,output):
         rows.append({"article_id":i,"source_key":r["source_key"],"volume":volume,
                      "source_markdown_sha256":sha256(root/"editions/en/classic"/(i+".md")),
                      "candidate_interval":pair,"candidate_method":r["candidate_method"],
-                     **metrics,"visual_boundary_verified_by_ocr":False,"documentary_clean_verified":False})
+                     **metrics,"bounded_comparison":bounded.get(i,{"status":"bounded_extent_unresolved"}),
+                     "visual_boundary_verified_by_ocr":False,"documentary_clean_verified":False})
     summary={"volume":volume,"source_pdf_sha256":witness["pdf_sha256"],
              "navigation_sha256":sha256(root/NAV),
              "article_count":len(rows),"status_counts":dict(Counter(r["status"] for r in rows)),
              "publication_permitted":False}
+    summary["bounded_status_counts"]=dict(Counter(r["bounded_comparison"]["status"] for r in rows))
     save(output,{**summary,"articles":rows})
     print(json.dumps(summary))
 
@@ -127,8 +233,9 @@ def merge(root,paths,output):
         volumes[v]={k:x for k,x in d.items() if k!="articles"}
     require(set(volumes)==set("12345") and set(rows)==set(nav["articles"]),"Incomplete triage")
     ordered=[rows[i] for i in nav["articles"]]
-    summary={"schema":1,"navigation_sha256":sha256(root/NAV),
+    summary={"schema":2,"navigation_sha256":sha256(root/NAV),
              "article_count":len(ordered),"status_counts":dict(Counter(r["status"] for r in ordered)),
+             "bounded_status_counts":dict(Counter(r["bounded_comparison"]["status"] for r in ordered)),
              "documentary_clean_approvals_claimed":0,"publication_permitted":False}
     save(output,{**summary,"volumes":volumes,"articles":ordered})
     print(json.dumps(summary))

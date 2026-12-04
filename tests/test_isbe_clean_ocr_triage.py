@@ -1,6 +1,6 @@
 import unittest
 from scripts.extend_isbe_navigation import apply_candidate
-from scripts.isbe_clean_ocr_triage import measure
+from scripts.isbe_clean_ocr_triage import measure, bounded_difference
 
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
@@ -22,3 +22,35 @@ class TriageTests(unittest.TestCase):
         self.assertEqual(row["candidate_method"],"heading_local")
         with self.assertRaises(ValueError):
             apply_candidate(row,c,nav,{(1,1):"a"})
+
+    def test_bounded_missing_digital_words(self):
+        r=bounded_difference("one two three four five", "one two missing phrase three four five")
+        self.assertEqual(r["status"],"bounded_differences_detected")
+        self.assertEqual(r["difference_counts"]["print_different_words"],2)
+        self.assertEqual(r["difference_counts"]["source_different_words"],0)
+        self.assertEqual(r["difference_spans"][0]["operation"],"insert")
+
+    def test_bounded_extra_digital_words(self):
+        r=bounded_difference("one two extra three four five","one two three four five")
+        self.assertEqual(r["difference_counts"]["source_different_words"],1)
+        self.assertEqual(r["difference_spans"][0]["operation"],"delete")
+
+    def test_bounded_script_loss_is_not_exact(self):
+        r=bounded_difference("one two three four five","one two three four five λόγος")
+        self.assertTrue(r["script_count_difference"])
+        self.assertEqual(r["status"],"bounded_differences_detected")
+
+    def test_bounded_exact_not_approval(self):
+        r=bounded_difference("one two three four five","One two three four five.")
+        self.assertEqual(r["status"],"bounded_latin_exact_candidate")
+        for field in ("structure_assessed","references_assessed","script_fidelity_assessed","punctuation_assessed"):
+            self.assertFalse(r[field])
+
+    def test_bounded_reordering_and_multiplicity(self):
+        self.assertEqual(bounded_difference("one two three four five","two one three four five")["status"],"bounded_differences_detected")
+        self.assertEqual(bounded_difference("one two three four five five","one two three four five")["status"],"bounded_differences_detected")
+
+    def test_bounded_cost_limit(self):
+        r=bounded_difference("one "*2001,"two "*2001)
+        self.assertEqual(r["status"],"bounded_long_span_review")
+        self.assertIsNone(r["difference_counts"])
