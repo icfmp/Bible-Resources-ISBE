@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c97aed5d52eeee31f31f", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "4a960ea1fc8f2095868911b2b4317a6bf4362be6bc5d7b5ddbf0b78efc2f97e8", "source_key": "ABDA", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c97aed5d52eeee31f31f", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "392c21a2cef7837af15c58d70d961a3dc396bd54a7ae355abad18d6ad2a812cf", "source_key": "ABDA", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ABDA
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ab'-da (`abhda', perhaps, by abbreviation, "servant of Yahweh"):
+ab′da (`abhda', perhaps, by abbreviation, "servant of Jeh"):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->
