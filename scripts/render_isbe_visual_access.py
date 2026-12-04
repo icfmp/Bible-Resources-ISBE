@@ -25,8 +25,8 @@ def plan(request):
     v, pages, mode = request["volume"], request["pages"], request["mode"]
     if v not in PINS or mode not in ("preview", "detail") or not isinstance(pages, list):
         raise ValueError("Invalid volume, pages or render mode")
-    if not pages or len(pages) > 20 or any(type(p) is not int or not 1 <= p <= PINS[v][0] for p in pages):
-        raise ValueError("Request must contain 1–20 valid physical pages")
+    if not pages or len(pages) > 60 or any(type(p) is not int or not 1 <= p <= PINS[v][0] for p in pages):
+        raise ValueError("Request must contain 1–60 valid physical pages")
     if pages != sorted(set(pages)):
         raise ValueError("Pages must be unique and ordered")
     group = 4 if mode == "preview" else 1
