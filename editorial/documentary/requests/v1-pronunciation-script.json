@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-413b804d23ddfae4dfcf",
+      "source_key": "AALAR",
+      "correction_id": "v1-aalar-pronunciation-001",
+      "previous_comparison": "v1-aalar-comparison-001",
+      "source_markdown_sha256": "42b3c61ed6c7841d5311c16a13b96c75f2f5656704533a1dfb25d2b5c6b2f6c1",
+      "french_markdown_sha256": "c9e0dabe08d2d38783b56ac785ad8c24d8cdb939c865758adc7b3268410d259f",
+      "observation_id": "v1-p0025-visual-001",
+      "region_index": 1,
+      "page_label": "1",
+      "image_sha256": "c43b9c1a1bf0f123209825bd3fc5956593f9c6e4c6f4a0d4c0702cdfa46f3fd3",
+      "source_before": "a'-a-lar",
+      "source_after": "ā′a-lär",
+      "french_before": "a'-a-lar",
+      "french_after": "ā′a-lär",
+      "rationale": "Directly reread the printed pronunciation in the complete 300 dpi crop from run 47114582365, job 144282143181. Restore macron, prime and diaeresis as printed; retain the rest of the text and protected references.",
+      "remaining": [
+        "Printed heading separator/comma and typography require explicit editorial disposition.",
+        "Visible ALLAR agrees but the encoded ISBE:ALTAR reference target remains to be verified."
+      ]
+    },
+    {
+      "article_id": "isbe-a2a963217d2cc7ad540d",
+      "source_key": "ABADIAS",
+      "correction_id": "v1-abadias-script-001",
+      "previous_comparison": "v1-abadias-comparison-001",
+      "source_markdown_sha256": "a9575409a5d89d3fadfe49f9ad3d67d4d477a8f6da1ecdb846f039efdd234ee3",
+      "french_markdown_sha256": "1fc0919cf61eb49552c14d9e70bcd86144ebde4e206c294d6b9141fecea78293",
+      "observation_id": "v1-p0027-visual-001",
+      "region_index": 1,
+      "page_label": "3",
+      "image_sha256": "d83bd4a59fc762c627325b8b223b6092b9ead12c66b2e2ab3cb8cbd2bf9b861e",
+      "source_before": "ab-a-di'-as (Greek Abadias)",
+      "source_after": "ab-a-dī′as (Greek Ἀβαδίας)",
+      "french_before": "ab-a-di'-as (grec Abadias)",
+      "french_after": "ab-a-dī′as (grec Ἀβαδίας)",
+      "rationale": "Directly reread the complete 300 dpi crop from run 47114582365, job 144282143181. Restore printed pronunciation and Greek form, including breathing and accent. Retain the existing language-label expansion and biblical reference markup pending separate editorial disposition.",
+      "remaining": [
+        "Printed Gr, 1 Esd 8 35 and Ezr 8 9 differ in abbreviation and typography from the digital edition; assess normalization and reference destinations.",
+        "Printed heading comma and typographic structure require explicit editorial disposition."
+      ],
+      "restored_original_script": "Ἀβαδίας"
+    }
+  ]
+}
