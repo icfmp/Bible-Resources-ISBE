@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-6363ffa3d8cb463c82c9",
+      "source_key": "ABARIM",
+      "source_markdown_sha256": "3d296339f0199072771cd5cd617c72b0a1e71f5319faeda615f4e5558849e57a",
+      "image_sha256": "23a1d87673fcc5bbbba3512e04cca872825311de81ae5101ecfe3db7808f411f",
+      "observation_id": "v1-p0027-visual-001",
+      "region_index": 6,
+      "page_label": "3",
+      "packet_job": 145093582553,
+      "packet_run": 47348244772,
+      "correction_id": "v1-6363ffa3d8cb463c82c9-literal-001",
+      "edits": [
+        {
+          "before": "ab'-a-rim, a-ba'-rim",
+          "after": "ab′a-rim, a-bā′rim",
+          "french_before": "ab'-a-rim, a-ba'-rim",
+          "french_after": "ab′a-rim, a-bā′rim"
+        },
+        {
+          "before": "`abharim",
+          "after": "עֲבָרִים, `abharim",
+          "french_before": "'abharim",
+          "french_after": "עֲבָרִים, 'abharim"
+        }
+      ],
+      "remaining": [
+        "Both prose paragraphs and signature directly compared with complete printed article; missing Hebrew and pronunciation restored. Historical transliteration diacritics, abbreviation expansions and exact reference bindings require separate checks.",
+        "No complete documentary approval."
+      ]
+    },
+    {
+      "article_id": "isbe-5e75953b172e64383bba",
+      "source_key": "ABASE",
+      "source_markdown_sha256": "ffb1d7bcb0c11e63a268d19e425d31913fca5a3144ac2f75cd3e5b08b487b112",
+      "image_sha256": "c3d3e536fb6c305714a517ac76702856bfad25113d802f76dfe82fa60ff1b1c5",
+      "observation_id": "v1-p0027-visual-001",
+      "region_index": 7,
+      "page_label": "3",
+      "packet_job": 145093582553,
+      "packet_run": 47348244772,
+      "correction_id": "v1-5e75953b172e64383bba-literal-001",
+      "edits": [
+        {
+          "before": "a-bas'",
+          "after": "a-bās′",
+          "french_before": "a-bas'",
+          "french_after": "a-bās′"
+        },
+        {
+          "before": "shaphel",
+          "after": "שָׁפֵל, shaphel",
+          "french_before": "shaphel",
+          "french_after": "שָׁפֵל, shaphel"
+        },
+        {
+          "before": "shephal",
+          "after": "שְׁפַל, shephal",
+          "french_before": "shephal",
+          "french_after": "שְׁפַל, shephal"
+        },
+        {
+          "before": "`anah",
+          "after": "עָנָה, `anah",
+          "french_before": "'anah",
+          "french_after": "עָנָה, 'anah"
+        },
+        {
+          "before": "tapeinoo",
+          "after": "ταπεινόω, tapeinoo",
+          "french_before": "tapeinoo",
+          "french_after": "ταπεινόω, tapeinoo"
+        }
+      ],
+      "remaining": [
+        "Entire printed prose and author signature directly compared; four missing original-language expressions and degraded pronunciation identified. Exact vocalization/romanization typography, abbreviation expansions, protected reference separators and destinations remain open.",
+        "No complete documentary approval."
+      ]
+    }
+  ]
+}
