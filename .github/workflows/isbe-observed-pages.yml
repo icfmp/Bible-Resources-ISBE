@@ -3,7 +3,9 @@ on:
   push:
     branches: [work/isbe-markdown-first-migration]
     paths:
-      - 'editorial/documentary/requests/v1-pages-0061-0092.json'
+      - 'editorial/documentary/requests/v1-pages-0061-0080.json'
+      - 'editorial/documentary/requests/v1-pages-0081-0100.json'
+      - 'editorial/documentary/requests/v1-pages-0101-0120.json'
       - 'scripts/prepare_isbe_observed_page_batch.py'
       - '.github/workflows/isbe-observed-pages.yml'
 permissions:
@@ -24,8 +26,15 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -m scripts.prepare_isbe_observed_page_batch --request editorial/documentary/requests/v1-pages-0061-0092.json --output "$RUNNER_TEMP/attested-batch.json"
-          python -m scripts.stage_isbe_documentary_cohort --batch "$RUNNER_TEMP/attested-batch.json" --expected-head "$GITHUB_SHA" --output "$RUNNER_TEMP/attested-candidate"
+          head="$GITHUB_SHA"
+          for request in editorial/documentary/requests/v1-pages-0061-0080.json editorial/documentary/requests/v1-pages-0081-0100.json editorial/documentary/requests/v1-pages-0101-0120.json; do
+            name="$(basename "$request" .json)"
+            python -m scripts.prepare_isbe_observed_page_batch --request "$request" --output "$RUNNER_TEMP/$name.json"
+            python -m scripts.stage_isbe_documentary_cohort --batch "$RUNNER_TEMP/$name.json" --expected-head "$head" --output "$RUNNER_TEMP/$name"
+            head=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["git_candidate"]["candidate_commit"])' "$RUNNER_TEMP/$name/cohort.json")
+            git checkout --detach "$head"
+          done
+          cp -a "$RUNNER_TEMP/v1-pages-0101-0120" "$RUNNER_TEMP/attested-candidate"
       - name: Verify the reconstructed candidate against pinned RELAX NG
         run: |
           set -euo pipefail
@@ -60,7 +69,9 @@ jobs:
         with:
           name: attested-candidate-receipts
           path: |
-            ${{ runner.temp }}/attested-candidate/cohort.json
+            ${{ runner.temp }}/v1-pages-0061-0080/cohort.json
+            ${{ runner.temp }}/v1-pages-0081-0100/cohort.json
+            ${{ runner.temp }}/v1-pages-0101-0120/cohort.json
             ${{ runner.temp }}/replayed-comparisons.json
           if-no-files-found: error
       - name: Retain observed pages atomically after checks
@@ -68,6 +79,7 @@ jobs:
           set -euo pipefail
           branch=refs/heads/work/isbe-markdown-first-migration
           test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
-          test "$(git rev-parse HEAD^)" = "$GITHUB_SHA"
+          git merge-base --is-ancestor "$GITHUB_SHA" HEAD
+          test "$(git rev-list --count "$GITHUB_SHA"..HEAD)" = 3
           git push origin HEAD:"$branch"
           echo "OBSERVATION_COMMIT=$(git rev-parse HEAD)"
