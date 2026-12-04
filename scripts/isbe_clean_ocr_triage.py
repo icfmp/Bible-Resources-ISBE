@@ -131,7 +131,7 @@ def bounded_rows(lines, entries, volume):
         # assumed title length when the OCR heading differs.
         heading = entry["key"]
         line = lines[start]["text"]
-        prefix = re.match(r"^\\s*"+re.escape(heading)+r"(?=\\s|[:,;(]|$)", line)
+        prefix = re.match(r"^\s*"+re.escape(heading)+r"(?=\s|[:,;(]|$)", line)
         if not prefix:
             continue
         print_text = " ".join([line[prefix.end():].lstrip(" :,;"),
