@@ -3,7 +3,7 @@ on:
   push:
     branches: [work/isbe-markdown-first-migration]
     paths:
-      - 'editorial/documentary/requests/v1-reference-review.json'
+      - 'editorial/documentary/requests/v1-page-0052-reference-followup.json'
       - 'scripts/prepare_isbe_reference_review.py'
       - '.github/workflows/isbe-reference-review.yml'
 permissions:
@@ -24,7 +24,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -m scripts.prepare_isbe_reference_review --request editorial/documentary/requests/v1-reference-review.json --output "$RUNNER_TEMP/attested-batch.json" --report "$RUNNER_TEMP/literal-preflight.json"
+          python -m scripts.prepare_isbe_reference_review --request editorial/documentary/requests/v1-page-0052-reference-followup.json --output "$RUNNER_TEMP/attested-batch.json" --report "$RUNNER_TEMP/literal-preflight.json"
           python -m scripts.stage_isbe_documentary_cohort --batch "$RUNNER_TEMP/attested-batch.json" --expected-head "$GITHUB_SHA" --output "$RUNNER_TEMP/attested-candidate"
       - name: Verify the reconstructed candidate against pinned RELAX NG
         run: |

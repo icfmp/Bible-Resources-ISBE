@@ -57,6 +57,53 @@ def prepare(root,request):
         evidence=[{**refs[i][0],"page_label":item["page_label"],"change_id":change["change_id"],"reading_kind":"context","reading":item["printed_reading"],"comparison_notes":item["rationale"],"image_sha256":item["image_sha256"]} for change in changes]
         proposals.append({"article_id":i,"correction_id":item["correction_id"],"previous_correction_id":state["previous"],"kind":"structural","source_article_sha256_before":row["source_article_sha256"],"source_markdown_sha256_before":digest(state["clean"]),"french_draft_exists":True,"french_markdown_sha256_before":digest(state["french"]),"rationale":item["rationale"],"source_map_after":new,"node_mapping":mapping,"structural_changes":changes,"french_slot_groups":groups,"evidence":evidence})
         results.append({"article":item["source_key"],"corrected_references":len(changes)})
+    # A printed cross-reference may point to a missing canonical article.
+    # Preserve the attested wording as prose, never create a guessed target.
+    for item in request.get("unresolved_printed_renvois", []):
+        i=item["article_id"]
+        state=ctx["states"][i]
+        article=state["article"]
+        row=record(article)
+        require(row["source_key"]==item["source_key"],"Identity mismatch")
+        require(not any(a.get("n")==item["missing_destination_key"] for a in ctx["articles"].values()),
+                "Destination exists: use the resolved reference path instead")
+        old=original_nodes(article)
+        new=copy.deepcopy(old)
+        n=item["ordinal"]
+        require(type(n) is int and 0<n<len(old) and
+                old[n]["tag"].endswith("}ref") and
+                old[n]["attributes"].get("type")=="scripture" and
+                old[n]["attributes"].get("cRef")==item["anchor_cref"] and
+                old[n]["tail"]==item["before_tail"],
+                "Stale protected reference tail")
+        require(item["after_tail"].startswith(item["before_tail"]) and
+                item["after_tail"].endswith("See "+item["missing_destination_key"]+"."),
+                "Printed renvoi must extend the exact existing punctuation")
+        new[n]["tail"]=item["after_tail"]
+        mapping=list(range(len(old)))
+        changes=structural_delta(old,new,mapping)
+        require(len(changes)==1,"Unexpected structural delta")
+        units=target_units(article,row,state["french"])
+        require((n,"tail") not in units,"Expected formerly protected punctuation-only tail")
+        groups=[]
+        for (ordinal,part),u in units.items():
+            if ordinal!=n:
+                continue
+            before={"node":ordinal,"part":part,"target":u["target"]}
+            after={**before}
+            if u.get("reason") is not None:
+                after["preserve_reason"]=u["reason"]
+            groups.append({"before":[before],"after":[after],
+                           "comparison_notes":"Unchanged existing translated slot on revised node."})
+        groups.append({"before":[],"after":[{"node":n,"part":"tail","target":item["french_tail"]}],
+                       "comparison_notes":"Translate the newly restored printed renvoi, retaining its unresolved original headword."})
+        with tempfile.TemporaryDirectory() as cache:
+            packet=materialize_packets(root,ctx["nav"],obs,[i],cache,dpi=300,context_padding=(.02,.06))[0]
+            receipt=json.loads(Path(packet["receipt"]).read_text())
+            require(len(refs[i])==len(receipt["fragments"])==1 and receipt["fragments"][0]["render"]["png_sha256"]==item["image_sha256"],"Witness crop mismatch")
+        evidence=[{**refs[i][0],"page_label":item["page_label"],"change_id":change["change_id"],"reading_kind":"literal","reading":item["after_tail"],"comparison_notes":item["rationale"],"image_sha256":item["image_sha256"]} for change in changes]
+        proposals.append({"article_id":i,"correction_id":item["correction_id"],"previous_correction_id":state["previous"],"kind":"structural","source_article_sha256_before":row["source_article_sha256"],"source_markdown_sha256_before":digest(state["clean"]),"french_draft_exists":True,"french_markdown_sha256_before":digest(state["french"]),"rationale":item["rationale"],"source_map_after":new,"node_mapping":mapping,"structural_changes":changes,"french_slot_groups":groups,"evidence":evidence})
+        results.append({"article":item["source_key"],"restored_unresolved_printed_renvoi":item["missing_destination_key"]})
     delta=prepare_repository_delta(ctx,proposals)
     known=versions(ctx,parse_ledger(delta[LEDGER]))
     comparisons=[]
@@ -67,6 +114,10 @@ def prepare(root,request):
         comparisons.append(e)
     for item in request["reference_changes"]:
         follow(item["article_id"],item["correction_id"],item["correction_id"]+"-comparison",item["rationale"],{"status":"matches","notes":"All three printed scripture destinations checked: 2 Samuel 20:14 and 20:18, then 1 Samuel 6:18. Normalized labels retained."},["Complete punctuation and editorial-structure review remains open; targeted reference correction only."])
+    for item in request.get("unresolved_printed_renvois", []):
+        follow(item["article_id"],item["correction_id"],item["correction_id"]+"-comparison",
+               item["rationale"],{"status":"unresolved","notes":item["reference_check_notes"]},
+               item["remaining"])
     for item in request["redirect_checks"]:
         i=item["article_id"]
         state=ctx["states"][i]
