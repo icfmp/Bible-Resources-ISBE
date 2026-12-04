@@ -1,0 +1,109 @@
+{
+  "cohort_id": "v1-p0021-0040",
+  "reference_changes": [
+    {
+      "article_id": "isbe-1507057dfe2f025260ba",
+      "source_key": "ABEL (2)",
+      "correction_id": "v1-1507057dfe2f025260ba-reference-002",
+      "page_label": "5",
+      "image_sha256": "24d5cb92d07c14f9afc7fb8822b05053298ecc8b54ae710f5c6bcd866dc72c06",
+      "printed_reading": "2 S 20 14; cf 18",
+      "rationale": "The printed context unambiguously refers to 2 Samuel 20:18 after 2 Samuel 20:14. The separate subsequent reference to 1 Samuel 6:18 remains unchanged. Restore the correct target and normalized display label in both reconstructions.",
+      "edits": [
+        {
+          "ordinal": 4,
+          "before_text": "1Sa 6:18",
+          "before_cref": "Bible:1Sam.6.18",
+          "after_text": "2Sa 20:18",
+          "after_cref": "Bible:2Sam.20.18"
+        }
+      ]
+    }
+  ],
+  "redirect_checks": [
+    {
+      "article_id": "isbe-8a59b807190e6c3ec799",
+      "source_key": "ABEZ",
+      "printed_label": "EBEZ",
+      "destination_key": "EBEZ",
+      "event_id": "v1-8a59b807190e6c3ec799-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-0ede60cd0bfd17a82a38",
+      "source_key": "ABIA; ABIAH",
+      "printed_label": "ABIJAH",
+      "destination_key": "ABIJAH",
+      "event_id": "v1-0ede60cd0bfd17a82a38-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-9fb737237239dea9ca13",
+      "source_key": "ABIDAH",
+      "printed_label": "ABIDA",
+      "destination_key": "ABIDA",
+      "event_id": "v1-9fb737237239dea9ca13-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-cb2078ac98af04248057",
+      "source_key": "ABIEZRITE",
+      "printed_label": "ABIEZER",
+      "destination_key": "ABIEZER",
+      "event_id": "v1-cb2078ac98af04248057-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-1b5bc930269848a1a689",
+      "source_key": "ABILA",
+      "printed_label": "ABILENE",
+      "destination_key": "ABILENE",
+      "event_id": "v1-1b5bc930269848a1a689-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-6183f0ecd5c5b3a0617a",
+      "source_key": "ABISEI",
+      "printed_label": "ABISSEI",
+      "destination_key": "ABISSEI",
+      "event_id": "v1-6183f0ecd5c5b3a0617a-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-77cdf8fa6b9a84cfa0fc",
+      "source_key": "ABISHALOM",
+      "printed_label": "ABSALOM",
+      "destination_key": "ABSALOM",
+      "event_id": "v1-77cdf8fa6b9a84cfa0fc-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-ad21ae4fe7dea1baff45",
+      "source_key": "ABISUM",
+      "printed_label": "ABISUE",
+      "destination_key": "ABISUE",
+      "event_id": "v1-ad21ae4fe7dea1baff45-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-bef1f984d96207ec04c1",
+      "source_key": "ABODE",
+      "printed_label": "ABIDE",
+      "destination_key": "ABIDE",
+      "event_id": "v1-bef1f984d96207ec04c1-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-dc708e84d0d034f1cdb2",
+      "source_key": "ABEL-MAIM",
+      "printed_label": "ABEL-BETH-MAACAH",
+      "destination_key": "ABEL-BETH-MAACAH",
+      "event_id": "v1-dc708e84d0d034f1cdb2-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-70c9092823bf995f5061",
+      "source_key": "ABAGARUS",
+      "printed_label": "ABGARUS",
+      "destination_key": "ABGAR; ABGARUS; ABAGARUS",
+      "event_id": "v1-70c9092823bf995f5061-redirect-check-001"
+    },
+    {
+      "article_id": "isbe-413b804d23ddfae4dfcf",
+      "source_key": "AALAR",
+      "printed_label": "ALLAR",
+      "destination_key": "ALLAR",
+      "event_id": "v1-413b804d23ddfae4dfcf-redirect-check-001"
+    }
+  ]
+}

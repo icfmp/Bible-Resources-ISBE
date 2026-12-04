@@ -1,0 +1,74 @@
+name: Verify attested ISBE reference correction and redirects
+on:
+  push:
+    branches: [work/isbe-markdown-first-migration]
+    paths:
+      - 'editorial/documentary/requests/v1-reference-review.json'
+      - 'scripts/prepare_isbe_reference_review.py'
+      - '.github/workflows/isbe-reference-review.yml'
+permissions:
+  contents: write
+jobs:
+  verify-and-retain:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq jing
+          python -m pip install 'PyMuPDF==1.26.5'
+      - name: Prepare exact reviewed changes and stage an isolated candidate
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m scripts.prepare_isbe_reference_review --request editorial/documentary/requests/v1-reference-review.json --output "$RUNNER_TEMP/attested-batch.json" --report "$RUNNER_TEMP/literal-preflight.json"
+          python -m scripts.stage_isbe_documentary_cohort --batch "$RUNNER_TEMP/attested-batch.json" --expected-head "$GITHUB_SHA" --output "$RUNNER_TEMP/attested-candidate"
+      - name: Verify the reconstructed candidate against pinned RELAX NG
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          import sys
+          sys.path.insert(0,"scripts")
+          from validate_official_tei_p5 import get, command
+          spec=json.loads(Path("workspace/changes/tei-p5-candidate-v1.json").read_text())["official_tei_p5"]["relax_ng"]
+          tmp=Path(os.environ["RUNNER_TEMP"])
+          get(spec["url"],tmp/"tei_all.rng",spec["sha256"])
+          command("jing",tmp/"tei_all.rng",tmp/"attested-candidate/candidate.xml")
+          PY
+      - name: Verify actual isolated commit and replay all evidence
+        run: |
+          set -euo pipefail
+          candidate=$(python -c 'import json,os; print(json.load(open(os.environ["RUNNER_TEMP"]+"/attested-candidate/cohort.json"))["git_candidate"]["candidate_commit"])')
+          git checkout --detach "$candidate"
+          python -m unittest discover -s tests -v
+          python -m scripts.record_isbe_documentary_comparisons --output "$RUNNER_TEMP/replayed-comparisons.json"
+          python - <<'PY'
+          from pathlib import Path
+          from scripts.integrate_isbe_candidate import verify_complete_repository,assemble_complete
+          from scripts.validate_translation_identity import TEI,entries
+          ctx=verify_complete_repository(Path("."))
+          xml=assemble_complete(ctx)
+          assert len(entries(xml.find("./"+TEI+"text/"+TEI+"body")))==9380
+          print(ctx["summary"])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: attested-candidate-receipts
+          path: |
+            ${{ runner.temp }}/literal-preflight.json
+            ${{ runner.temp }}/attested-candidate/cohort.json
+            ${{ runner.temp }}/replayed-comparisons.json
+          if-no-files-found: error
+      - name: Retain correction and French synchronization atomically after checks
+        run: |
+          set -euo pipefail
+          branch=refs/heads/work/isbe-markdown-first-migration
+          test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = "$GITHUB_SHA"
+          git push origin HEAD:"$branch"
+          echo "CORRECTION_COMMIT=$(git rev-parse HEAD)"
