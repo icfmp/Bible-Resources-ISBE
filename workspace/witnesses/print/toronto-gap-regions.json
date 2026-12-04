@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "source_sha256": "4d02178841f235bc9eb2ed9cc98058ec880a2c1d5f3b24bbfe5d9d856dd83603",
+  "volume": "5",
+  "scope": "Supplemental witness visual locators; not canonical observation ledger or editorial approval",
+  "pages": [
+    {
+      "physical_page": 77,
+      "printed_folio": 2887,
+      "preview_sha256": "fbdf1dc1bc59b510af3754bf753c713998a4ad24b023248dee3413f6a38e698b",
+      "regions": [
+        {
+          "article_id": "isbe-c683f5f7386bb41de7d0",
+          "source_key": "TAANACH",
+          "bbox": [
+            0.045,
+            0.13,
+            0.485,
+            0.637
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-8cdc0ac86af5e67edbf3",
+          "source_key": "TAANATH-SHILOH",
+          "bbox": [
+            0.045,
+            0.64,
+            0.485,
+            0.856
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-d28a6ee3df40be5d4d99",
+          "source_key": "TABAOTH, TABBAOTH",
+          "bbox": [
+            0.045,
+            0.862,
+            0.485,
+            0.96
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-11301c0427c573331842",
+          "source_key": "TABBATH",
+          "bbox": [
+            0.492,
+            0.13,
+            0.945,
+            0.219
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-5638c01bd5505bb5a455",
+          "source_key": "TABEEL",
+          "bbox": [
+            0.492,
+            0.224,
+            0.945,
+            0.452
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-576a38549343dea00bc4",
+          "source_key": "TABELLIUS",
+          "bbox": [
+            0.492,
+            0.457,
+            0.945,
+            0.522
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-2b8608609190f5e11142",
+          "source_key": "TABER",
+          "bbox": [
+            0.492,
+            0.526,
+            0.945,
+            0.653
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-e58402c8117b8a3a9813",
+          "source_key": "TABERAH",
+          "bbox": [
+            0.492,
+            0.656,
+            0.945,
+            0.735
+          ],
+          "starts": true,
+          "ends": true
+        },
+        {
+          "article_id": "isbe-83fb3e6453435e8b7d2e",
+          "source_key": "TABERNACLE",
+          "bbox": [
+            0.492,
+            0.735,
+            0.945,
+            0.96
+          ],
+          "starts": true,
+          "ends": false
+        }
+      ],
+      "non_article": [
+        {
+          "label": "Alphabetic section T",
+          "bbox": [
+            0.45,
+            0.105,
+            0.52,
+            0.127
+          ]
+        }
+      ]
+    },
+    {
+      "physical_page": 78,
+      "printed_folio": 2888,
+      "preview_sha256": "8eb19afbb063060bfb055a4f0c11bf4987e32272c4617966df842ec2108d7531",
+      "regions": [
+        {
+          "article_id": "isbe-83fb3e6453435e8b7d2e",
+          "source_key": "TABERNACLE",
+          "bbox": [
+            0.065,
+            0.082,
+            0.95,
+            0.965
+          ],
+          "starts": false,
+          "ends": false
+        }
+      ],
+      "illustrations": [
+        {
+          "label": "Lateral View of Tabernacle, according to Kennedy",
+          "bbox": [
+            0.085,
+            0.34,
+            0.92,
+            0.59
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "The first eight entries have visible start and end on folio 2887. TABERNACLE continues in the Cornell witness after the missing folios; do not assert complete article bounds from these two pages.",
+    "A preliminary comparison shows TAANATH-SHILOH has a Ptolemy geographical citation (v.16.5), while the digital text encodes Jos 16:5; check the exact printed reading in the high-resolution packet and correct both English and existing French only after evidence integration.",
+    "Printed scripts and typography differ in several entries; exact restoration requires detailed crops."
+  ],
+  "publication_permitted": false
+}
