@@ -9,6 +9,8 @@ import tempfile
 import xml.etree.ElementTree as ET
 
 from scripts.audit_tei_structure import analyze
+from scripts.audit_scripture_ref_display import scan as scripture_scan
+from scripts.audit_link_contexts import normalized, folded_letters
 from scripts.index_isbe_page_navigation import require
 from scripts.isbe_clean_ocr_triage import OUTPUT as TRIAGE, NAV
 from scripts.isbe_pdf_witness import GAP, save
@@ -18,6 +20,7 @@ from scripts.prepare_isbe_documentary_cohorts import build_queue
 from scripts.record_isbe_documentary_comparisons import LEDGER, decode, evaluate
 from scripts.verify_isbe_correction_repository import read_text
 from scripts.validate_translation_identity import sha256, TEI, XML_ID
+from scripts.isbe_clean_ocr_triage import json_digest
 
 OUTPUT=Path("witnesses/print/clean-review-queue.json")
 SAMPLE_PER_VOLUME=5
@@ -61,6 +64,13 @@ def review_rows(triage, navigation, documentary):
         reasons=[]
         if ident in sampled: reasons.append("exact_candidate_visual_sample")
         if b.get("script_count_difference"): reasons.append("script_count_difference")
+        orth=b.get("orthographic_screen",{})
+        if orth.get("script_sequence_differences"):
+            reasons.append("script_sequence_difference")
+        if orth.get("literal_equivalence_status")=="literal_difference_despite_latin_match":
+            reasons.append("literal_difference_despite_latin_match")
+        if r.get("opening_stress_hyphen_candidate"):
+            reasons.append("opening_stress_hyphen_candidate")
         if b["status"]=="bounded_extent_unresolved": reasons.append("unresolved_extent")
         if b["status"]=="bounded_differences_detected": reasons.append("text_difference")
         if b["status"] in ("bounded_short_span_review","bounded_long_span_review"):
@@ -99,11 +109,12 @@ def review_priority(row):
     if "documentary_followup" in reasons or "observed_locator_conflict" in reasons:
         return 1
     if reasons & {"script_count_difference","observed_script_count_difference",
-                  "observed_region_text_incomplete"}:
+                  "observed_region_text_incomplete","script_sequence_difference",
+                  "literal_difference_despite_latin_match"}:
         return 2
     if "unresolved_extent" in reasons:
         return 3
-    if reasons & {"text_difference","length_requires_review"}:
+    if reasons & {"text_difference","length_requires_review","opening_stress_hyphen_candidate"}:
         return 4
     return 5
 
@@ -136,6 +147,78 @@ def review_batches(rows, budget=REVIEW_WORD_BUDGET):
     return batches
 
 
+def reference_inventory(xml,sample_ids=()):
+    """Read-only label/destination diagnostics; not historical semantic parity."""
+    body=xml.find("./"+TEI+"text/"+TEI+"body")
+    owners={}
+    known=defaultdict(list)
+    for article in body:
+        ident,key=article.get(XML_ID),article.get("n")
+        known[normalized(key)].append(ident)
+        for node in article.iter():
+            uid=node.get(XML_ID)
+            if uid:
+                require(uid not in owners,"Duplicate destination node ID")
+                owners[uid]=(ident,key,node.tag)
+    counts=Counter()
+    findings=[]
+    sample=[]
+    for article in body:
+        ident=article.get(XML_ID)
+        for node in article.iter():
+            label="".join(node.itertext()).strip()
+            target=node.get("target","")
+            if node.tag==TEI+"ref" and target.startswith("#"):
+                require(target[1:] in owners,"Active target not in dictionary")
+                dest,key,tag=owners[target[1:]]
+                status=("target_is_section_node" if tag!=TEI+"div" or dest!=target[1:] else
+                        "label_matches_destination_key" if normalized(label)==normalized(key) else
+                        "label_separator_variant" if folded_letters(label)==folded_letters(key) else
+                        "label_or_alias_requires_review")
+                row={"article_id":ident,"ref_xml_id":node.get(XML_ID),"visible":label,
+                     "target":target,"destination_article_id":dest,"destination_key":key,"status":status}
+            elif node.tag==TEI+"seg" and node.get("type")=="unlinked-source-reference":
+                candidates=known.get(normalized(label.rstrip(".")),[])
+                status=("unlinked_unique_visible_key_candidate" if len(candidates)==1 else
+                        "unlinked_ambiguous_visible_key" if candidates else "unlinked_no_exact_visible_key")
+                row={"article_id":ident,"ref_xml_id":node.get(XML_ID),"visible":label,
+                     "original_target":node.get("n"),"candidate_article_ids":candidates,"status":status}
+            elif node.tag==TEI+"ref" and node.get("cRef") and ident in sample_ids:
+                row={"article_id":ident,"ref_xml_id":node.get(XML_ID),"visible":label,
+                     "cRef":node.get("cRef"),"status":"scripture_target_requires_separate_check"}
+                sample.append(row)
+                continue
+            else:
+                continue
+            counts[status]+=1
+            if status!="label_matches_destination_key":
+                findings.append(row)
+            if ident in sample_ids:
+                sample.append(row)
+    return {"scope":"Digital label and destination consistency only; no printed semantic approval",
+            "counts":dict(counts),"findings":findings,"sample_reference_inventory":sample,
+            "publication_permitted":False}
+
+
+def historical_visual_pilot(root,rows):
+    path=root/"workspace/reviews/1915-exact-candidate-visual-pilot-v1.json"
+    if not path.is_file():
+        return None
+    pilot=json.loads(path.read_text(encoding="utf-8"))
+    by_id={r["article_id"]:r for r in rows}
+    articles=pilot["articles"]
+    require(pilot["publication_permitted"] is False
+            and len(articles)==len({r["article_id"] for r in articles})
+            and all(r["documentary_approval"] is False for r in articles),
+            "Visual pilot scope or inventory drift")
+    fresh=[r["article_id"] for r in articles if r["article_id"] in by_id and
+           r["source_markdown_sha256"]==by_id[r["article_id"]]["source_markdown_sha256"]]
+    return {"report_sha256":sha256(path),"original_screening_sha256":pilot["screening_sha256"],
+            "scope":"Historical visual pilot; source-byte freshness only, no new inspection",
+            "summary":pilot["summary"],"unchanged_source_articles":len(fresh),
+            "stale_or_missing_articles":len(articles)-len(fresh)}
+
+
 def build(root,output):
     ctx=verify_complete_repository(root)
     triage=json.loads((root/TRIAGE).read_text(encoding="utf-8"))
@@ -156,6 +239,10 @@ def build(root,output):
         path=Path(tmp)/"candidate.xml"
         ET.ElementTree(xml).write(path,encoding="utf-8",xml_declaration=True)
         structure=analyze(path)
+        scripture=scripture_scan(path)
+    references=reference_inventory(xml,{r["article_id"] for r in rows
+                                  if "exact_candidate_visual_sample" in r["reasons"]})
+    pilot=historical_visual_pilot(root,rows)
     body=xml.find("./"+TEI+"text/"+TEI+"body")
     ids=[n.get(XML_ID) for n in body.iter() if n.get(XML_ID)]
     require(len(ids)==len(set(ids)),"Duplicate candidate XML identifiers")
@@ -174,14 +261,19 @@ def build(root,output):
                        "pending_source_latin_words":sum(b["source_latin_words"] for b in batches),
                        "candidate_entries":structure["entry_count"],
                        "candidate_profile_findings":structure["profile_rule_findings"],
-                       "candidate_link_classes":structure["link_classes"]},
+                       "candidate_link_classes":structure["link_classes"],
+                       "dictionary_reference_diagnostics":references["counts"],
+                       "scripture_reference_diagnostics":scripture["counts"],
+                       "scripture_reference_candidates":scripture["candidate_count"]},
             "exact_candidate_sample":[r for r in rows if "exact_candidate_visual_sample" in r["reasons"]],
             "review_word_budget":REVIEW_WORD_BUDGET,
             "review_batches":batches,
             "physical_page_cohorts":page_queue["cohorts"],
             "independent_units":page_queue["independent_units"],
             "known_missing_printed_folios":GAP,"articles":rows,
-            "structure_inventory":structure,"publication_permitted":False}
+            "structure_inventory":structure,"dictionary_reference_inventory":references,
+            "scripture_reference_inventory":scripture,
+            "historical_visual_pilot":pilot,"publication_permitted":False}
     save(output,report)
     print(json.dumps(report["summary"]))
 
