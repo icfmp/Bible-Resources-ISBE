@@ -247,7 +247,7 @@ def literal_slot_controls(before, after, region_texts):
     return result
 
 
-def literal_control_rows(ctx, volume, pdf):
+def literal_control_rows(ctx, volume, pdf, region_reader=extract_region_text):
     # The repository verifier has already replayed the correction ledger
     # and bound each evidence locator to its historical observation and witness.
     observations={r["observation_id"]:r for r in ctx["observations"]}
@@ -275,7 +275,7 @@ def literal_control_rows(ctx, volume, pdf):
                     observation=observations[oid]
                     require(observation["volume"]==volume,"Literal control witness mismatch")
                     if (oid,index) not in cache:
-                        cache[oid,index]=extract_region_text(
+                        cache[oid,index]=region_reader(
                             doc[observation["page"]-1],observation["regions"][index]["bbox"])
                     texts.append(cache[oid,index])
                 for index,row in enumerate(literal_slot_controls(change["before"],change["after"],texts)):
