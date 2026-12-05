@@ -1,0 +1,1279 @@
+{
+  "schema": 1,
+  "kind": "exact_latin_candidate_visual_pilot",
+  "source_commit": "7dd319ff99c9e6ace62f3a3d32a2de1e7921e125",
+  "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+  "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+  "workflow_run_id": 47546533584,
+  "reviewer": "AI-assisted direct visual comparison",
+  "scope": "Frozen 5-per-volume sample; all entries are short redirects (4–11 Latin tokens). Not a representative estimate for long articles or independent approval. No manuscript changes. Printed pronunciation strings are research candidates, not authorized corrections.",
+  "summary": {
+    "sample_articles": 25,
+    "images_verified_by_sha256": 27,
+    "pronunciation_notation_differs": 24,
+    "apostrophe_glyph_only": 1,
+    "displayed_reference_labels_match": 25,
+    "active_reference_targets_assessed": 0,
+    "plain_unlinked_reference_labels_observed": 2,
+    "documentary_approvals": 0
+  },
+  "articles": [
+    {
+      "article_id": "isbe-ddb09bf20a5a80f47742",
+      "source_key": "ADARSA",
+      "volume": "1",
+      "source_markdown_sha256": "c7b16e7e20c61bb688d1d1729b3ffe43e400d4ac124f036fae2a39a45fd384e9",
+      "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287001,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 80,
+          "bbox": [
+            0.46,
+            0.5163686382393398,
+            1,
+            0.612242090784044
+          ],
+          "width": 1070,
+          "height": 291,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            475,
+            727
+          ],
+          "clip_rect": [
+            218.5,
+            375.40000000000003,
+            475,
+            445.1
+          ],
+          "pixel_sha256": "2860266edd76527ada25a2b267844068cf0885fb3a790ff6f1da4b9b4d1f9703",
+          "png_sha256": "3d43a2ba55c0f259d986ca6062fa892cb25107e5871b411582bf3a51fe948153"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "a-dar'-sa",
+      "printed_pronunciation_candidate": "a-där′sa",
+      "notes": "Diaeresis missing and redundant hyphen after stress sign.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-3cb670f7a0733f613c6f",
+      "source_key": "AMETHYST",
+      "volume": "1",
+      "source_markdown_sha256": "efe591c60bd9bd1330ff57244a5c26e2ee5a8a44ca9ff8dec7d0d31a952a5a28",
+      "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287001,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 146,
+          "bbox": [
+            0.46,
+            0.5210453920220083,
+            1,
+            0.6188445667125172
+          ],
+          "width": 1074,
+          "height": 297,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            477,
+            727
+          ],
+          "clip_rect": [
+            219.42000000000002,
+            378.8,
+            477,
+            449.9
+          ],
+          "pixel_sha256": "b48c5a9827a95f42d5131d777903bffa4e9c587bfc97c45e58f6dd52f02556ed",
+          "png_sha256": "afca175d352f3e8905f50fe8054a86e18160da312ade89af1dac413f4d6faf26"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "am'-e-thist",
+      "printed_pronunciation_candidate": "am′e-thist",
+      "notes": "Redundant hyphen after stress sign.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-a52debcb8c1f8feff413",
+      "source_key": "BRAZEN",
+      "volume": "1",
+      "source_markdown_sha256": "1c40b2b0cd77d1211c73120e6fed2c64d6a541e01b6e450160e0bd64cd818f22",
+      "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287001,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 550,
+          "bbox": [
+            0.46,
+            0.3349381017881706,
+            1,
+            0.4334250343878955
+          ],
+          "width": 1074,
+          "height": 299,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            477,
+            727
+          ],
+          "clip_rect": [
+            219.42000000000002,
+            243.5,
+            477,
+            315.1
+          ],
+          "pixel_sha256": "d10bee307565aabfb0490cdcb2c8c4650fa08c1c05dc1e726de7a97c560a8574",
+          "png_sha256": "e514ac86669cb264a691f5e579ca7232891aa16b49045e3e7057bdc3189c4d61"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "bra'-z'-n",
+      "printed_pronunciation_candidate": "brā′z′n",
+      "notes": "Macron missing and redundant hyphens.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-8bc5bc9247d2b5d7c702",
+      "source_key": "CHOSEN",
+      "volume": "1",
+      "source_markdown_sha256": "1b3a5bd0de9f72d8502bd13b0c0d749444978c7e0f8e7c3d7a1511895b29301a",
+      "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287001,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 654,
+          "bbox": [
+            0.46,
+            0.1188445667125172,
+            1,
+            0.21458046767537828
+          ],
+          "width": 1074,
+          "height": 290,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            477,
+            727
+          ],
+          "clip_rect": [
+            219.42000000000002,
+            86.4,
+            477,
+            156
+          ],
+          "pixel_sha256": "8c1724347b84293a9b4994939b5ab52f5610941b068bcbdaa7baba09ef4c8a1b",
+          "png_sha256": "4b0a77eb5cdcd1761405a9c238f8132940d635e11215bb9f09a302950b1bf201"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "cho'-z'-n",
+      "printed_pronunciation_candidate": "chō′z′n",
+      "notes": "Macron missing and redundant hyphens.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-ab3c35607f93b22f468e",
+      "source_key": "CITRON",
+      "volume": "1",
+      "source_markdown_sha256": "c8199032b7badf9620b56fad0193e5997e8c9005aa0905503dbb448aa7abd7ed",
+      "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287001,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 704,
+          "bbox": [
+            0,
+            0.11182943603851445,
+            0.54,
+            0.7323246217331499
+          ],
+          "width": 1074,
+          "height": 1881,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            477,
+            727
+          ],
+          "clip_rect": [
+            0,
+            81.3,
+            257.58000000000004,
+            532.4
+          ],
+          "pixel_sha256": "e5ab9a6bf32c5939adc1f2a4719a8513577cf189be6540284e45f21d4b1cbb85",
+          "png_sha256": "13da17735773978f48bfbdf1f566435d828376d432d695a3143163eadf86c7ee"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "sit'-run",
+      "printed_pronunciation_candidate": "sit′run",
+      "notes": "Redundant hyphen. Large illustration between this redirect and CITY; its complete printed-unit association remains unassessed.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-43f5052e2c27a5548ba0",
+      "source_key": "COOKING",
+      "volume": "2",
+      "source_markdown_sha256": "16f679608e8b3e79c3aa3e677bd0bbf5d559296f62194c0b7c7923e6fa50a9f4",
+      "source_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287079,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 50,
+          "bbox": [
+            0,
+            0.50633608815427,
+            0.54,
+            0.6052341597796143
+          ],
+          "width": 1094,
+          "height": 300,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "clip_rect": [
+            0,
+            367.6,
+            262.44,
+            439.4
+          ],
+          "pixel_sha256": "985230a719cecf5856361fd4186c9bb5f0af82c92837b7feef9b2fce10e8e7a4",
+          "png_sha256": "fa77c3e11f751148e63b6af8d6e877fc162df2dfef4f07beb08510f9651ed1d7"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "kook'-ing",
+      "printed_pronunciation_candidate": null,
+      "notes": "Visible curved mark over the double o is absent from the digital pronunciation; redundant hyphen. Exact Unicode encoding of the spanning mark remains unresolved.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-110198bc6d1e8a780abb",
+      "source_key": "DIBLATH",
+      "volume": "2",
+      "source_markdown_sha256": "188bb31c1b3eb007c4e96412a07b8e0380fb62521b6dd57e69611a699824b83f",
+      "source_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287079,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 189,
+          "bbox": [
+            0.46,
+            0.39297520661157026,
+            1,
+            0.4920110192837465
+          ],
+          "width": 1094,
+          "height": 301,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "clip_rect": [
+            223.56,
+            285.3,
+            486,
+            357.2
+          ],
+          "pixel_sha256": "39bf0719d6dc9ca2abc3b8f1d37fbfdfc2bb3e15290533372b06b2f41d6dbaf5",
+          "png_sha256": "c4c0d3d5986e4fd0a3ff1fb4bffdca1ac86448837908d2f91edd1de9e83fa452"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "dib'-lath",
+      "printed_pronunciation_candidate": "dib′lath",
+      "notes": "Redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-c50d86a525e392b466e7",
+      "source_key": "DUALISM",
+      "volume": "2",
+      "source_markdown_sha256": "41702a213b2ebe62b0cdf23c5df3a4608bf0a6c3516db0a610471fffe5b2e257",
+      "source_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287079,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 227,
+          "bbox": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "width": 1350,
+          "height": 2017,
+          "dpi": 200,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "clip_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "pixel_sha256": "b2d76849666262bc642cea5369cfdcbc4829ffd6773e2764ecd5b5b82336569e",
+          "png_sha256": "ae66bd7426d1de3b305fba4d5222b8259ab4cf921bab265d4bdd2a0f1b8435e8"
+        },
+        {
+          "index": 2,
+          "physical_page": 228,
+          "bbox": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "width": 1350,
+          "height": 2017,
+          "dpi": 200,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "clip_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "pixel_sha256": "9d616bf391e84b09a4d3baf0449085f417469a4fd9009c2fa832cef553efc682",
+          "png_sha256": "81375dfc466435355567f1a413990602c8581d89d884187c6810633385eb8c36"
+        }
+      ],
+      "classification": "apostrophe_glyph_only",
+      "digital_pronunciation": "dū'al-iz'm",
+      "printed_pronunciation_candidate": "dū′al-iz′m",
+      "notes": "No substantive pronunciation notation difference observed beyond stress-sign glyph; article is entirely visible at the end of physical page 227, next heading on 228.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-9a0e167d86fcffe2cf7b",
+      "source_key": "HANDWRITING",
+      "volume": "2",
+      "source_markdown_sha256": "5b8bda9933c99dba0d234aa1cd0437a7c16e7b7a700f581c3d3ae8ea16e2ecb9",
+      "source_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287079,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 692,
+          "bbox": [
+            0.46,
+            0.12906336088154272,
+            1,
+            0.23898071625344353
+          ],
+          "width": 1094,
+          "height": 333,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "clip_rect": [
+            223.56,
+            93.70000000000002,
+            486,
+            173.5
+          ],
+          "pixel_sha256": "86ff38183789ae670b552c56ad8fa233ef42f48072066af7737b437070c8aad6",
+          "png_sha256": "2d9716da0803965782b83aa82e9915aae952774a72c3728f64fd8622d99e0bc9"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "hand'-rit-ing",
+      "printed_pronunciation_candidate": "hand′rīt-ing",
+      "notes": "Macron missing and redundant hyphen; both displayed reference labels agree.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-bb891047399ea7c732fc",
+      "source_key": "HATACH",
+      "volume": "2",
+      "source_markdown_sha256": "5a18e9441e95913bf8ac79e4f959c7617102740c7dabc99a75def729df79c769",
+      "source_pdf_sha256": "e8ad1d382b79ee40701983ffee89201193585a0e4542fb0c52b99cbff6ad2cb1",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287079,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 700,
+          "bbox": [
+            0.46,
+            0.21225895316804408,
+            1,
+            0.31129476584022037
+          ],
+          "width": 1094,
+          "height": 300,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            486,
+            726
+          ],
+          "clip_rect": [
+            223.56,
+            154.1,
+            486,
+            226
+          ],
+          "pixel_sha256": "5bbb3b472c6653ca62d087d68d83ebde812e98642f8f7520fac64b49260d48f8",
+          "png_sha256": "6008e360c427b4450e9151bd80c27fd3cdbbc8edf872aa14ce37ebf7825cd1ed"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "ha'-tak",
+      "printed_pronunciation_candidate": "hā′tak",
+      "notes": "Macron missing and redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-743dc28ca0d44962c2f7",
+      "source_key": "KIRIATH-ARBA",
+      "volume": "3",
+      "source_markdown_sha256": "b32bffb9819c499f08f2aef8fdfabfcc1be1c7103f5b4b7a41fc455cb4678946",
+      "source_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287009,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 451,
+          "bbox": [
+            0.46,
+            0.5342068965517242,
+            1,
+            0.6344827586206897
+          ],
+          "width": 1105,
+          "height": 304,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            491,
+            725
+          ],
+          "clip_rect": [
+            225.86,
+            387.3,
+            491,
+            460.00000000000006
+          ],
+          "pixel_sha256": "528726434bea5ef8e5aa0c5de79052d192a6e5a8460eac0d0936abc80e936d39",
+          "png_sha256": "fa28942fa9c7bd49166c899b3cfaffcb474310886921e182154a6b9226d412ac"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "kir-i-ath-ar'-ba",
+      "printed_pronunciation_candidate": "kir-i-ath-är′ba",
+      "notes": "Diaeresis missing and redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-5e3fbfaf980609b3d58f",
+      "source_key": "LEAPING",
+      "volume": "3",
+      "source_markdown_sha256": "09bb01bcf829fd51974995e4b22ea464eeaf77e99b1f6b055134462743ec8390",
+      "source_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287009,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 504,
+          "bbox": [
+            0,
+            0.2896551724137931,
+            0.54,
+            0.3871724137931034
+          ],
+          "width": 1105,
+          "height": 295,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            491,
+            725
+          ],
+          "clip_rect": [
+            0,
+            210.00000000000003,
+            265.14000000000004,
+            280.7
+          ],
+          "pixel_sha256": "ec04340e03b42e36b709a37526bb4b597ecc349da24e051d0308185a1c853532",
+          "png_sha256": "6b40ff3e064ac68d6a025f44ace4f60309590fd9d9644215ca3c44fe185c663b"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "lep'-ing",
+      "printed_pronunciation_candidate": "lēp′ing",
+      "notes": "Macron missing and redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-16ef8739e584f6f1d8b1",
+      "source_key": "MALLOWS",
+      "volume": "3",
+      "source_markdown_sha256": "21f297d845b9f534a40055c350e67ce9b750e2a1b579162c41413527a0d341ed",
+      "source_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287009,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 616,
+          "bbox": [
+            0,
+            0.6053793103448275,
+            0.54,
+            0.7044137931034482
+          ],
+          "width": 1105,
+          "height": 300,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            491,
+            725
+          ],
+          "clip_rect": [
+            0,
+            438.8999999999999,
+            265.14000000000004,
+            510.69999999999993
+          ],
+          "pixel_sha256": "e2ae9e6428b373d4b9fb5f682f66bb5a9487802a72eee72f823cffb415f42f7b",
+          "png_sha256": "fb50359e4b049f80555e563dfe078a26efbdf3314480366f535c2e0c4b28b490"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "mal'-oz",
+      "printed_pronunciation_candidate": "mal′ōz",
+      "notes": "Macron missing and redundant hyphen. SALT-WORT is visible in both, but Markdown has no active reference markers for it.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-401e4b5401c8986c5358",
+      "source_key": "METERUS",
+      "volume": "3",
+      "source_markdown_sha256": "2ba4f823000e99423e6129e7082067e6ca5a2c63e782488443f719667602b9c0",
+      "source_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287009,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 691,
+          "bbox": [
+            0,
+            0.08841379310344827,
+            0.54,
+            0.18758620689655173
+          ],
+          "width": 1105,
+          "height": 300,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            491,
+            725
+          ],
+          "clip_rect": [
+            0,
+            64.1,
+            265.14000000000004,
+            136
+          ],
+          "pixel_sha256": "5ada6d275d338a673167cd22cc800522e593f8065dbdaf5ddb68b757de6c227e",
+          "png_sha256": "eec92f069a2bb86cd5f2303c2a4ed6be64eb2e62cf4ff7c2b610e0f648eccab9"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "me-te'-rus",
+      "printed_pronunciation_candidate": null,
+      "notes": "Marks above both e vowels in the printed pronunciation are absent digitally, and a redundant hyphen follows the stress sign. Exact first diacritic encoding requires review.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-eeaa03bc71814d6ef8b1",
+      "source_key": "MISHNA",
+      "volume": "3",
+      "source_markdown_sha256": "a5b1805040cb2608cdade0c2b31b94a2d9a9ce804355d03edde377fb656cab81",
+      "source_pdf_sha256": "aeaf03d5365375ec39c697ae8e79f9717d134ed1e6e4bd6095261e9d98995a2d",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756287009,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 712,
+          "bbox": [
+            0.46,
+            0.7817931034482758,
+            1,
+            0.8809655172413794
+          ],
+          "width": 1105,
+          "height": 301,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            491,
+            725
+          ],
+          "clip_rect": [
+            225.86,
+            566.8,
+            491,
+            638.7
+          ],
+          "pixel_sha256": "9d8be5a3d8487da13deeb40cf692f5ac6530901ed4268e5de14937375bc61f50",
+          "png_sha256": "43b45ea04015969fa1888fd24d78cd292efa5c6e28a9962a8c94c1ea276a0f1b"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "mish'-na",
+      "printed_pronunciation_candidate": "mish′na",
+      "notes": "Redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-d7c2e45b0ccbe14ad6ee",
+      "source_key": "NEHILOTH",
+      "volume": "4",
+      "source_markdown_sha256": "ee8c7e38fbf41910961ea2604bc50c1f4758126fe46f2d09f6d5bf1a47d73377",
+      "source_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286777,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 36,
+          "bbox": [
+            0,
+            0.46033287101248266,
+            0.54,
+            0.5703190013869626
+          ],
+          "width": 1076,
+          "height": 332,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "clip_rect": [
+            0,
+            331.9,
+            258.12,
+            411.2
+          ],
+          "pixel_sha256": "22d24946ccfeca8b33698e8cfc98a7011abd410c4f45882176bb6035ed61b4ec",
+          "png_sha256": "eb00beb1d985a9a8b3a88180b446b6f18e5fbd6d17182c00971bb2f0ae7125a5"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "ne-hil'-oth, ne'-hi-loth",
+      "printed_pronunciation_candidate": "ne-hil′oth, nē′hi-loth",
+      "notes": "Macron missing in second form; redundant hyphens. Printed Ps 5 title and MUSIC display match; active targets not assessed.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-131a19c7bde5ab2654bd",
+      "source_key": "POLLUX",
+      "volume": "4",
+      "source_markdown_sha256": "6086e2ce6e4da85ecaf828c1c34afc684e60dd2397f5f7d3a47f4195f0e873e5",
+      "source_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286777,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 330,
+          "bbox": [
+            0,
+            0.25755894590846046,
+            0.54,
+            0.3553398058252427
+          ],
+          "width": 1076,
+          "height": 295,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "clip_rect": [
+            0,
+            185.7,
+            258.12,
+            256.2
+          ],
+          "pixel_sha256": "965a12267e752575e5d6d5c74fbc0af4a5436914de600bb582734aab4af45696",
+          "png_sha256": "3246a13039e45640d6da54e2351b011ff0e2cf564757defc871c9373c815ddbe"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "pol'-uks",
+      "printed_pronunciation_candidate": "pol′uks",
+      "notes": "Redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-39534cd260c8250dc83f",
+      "source_key": "SCATTERED ABROAD",
+      "volume": "4",
+      "source_markdown_sha256": "769a9b0ce484df4d4cff0f19427fdb16a1564d095a2ee7b6342e410fd92f0418",
+      "source_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286777,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 619,
+          "bbox": [
+            0.46,
+            0.6292649098474341,
+            1,
+            0.7385575589459085
+          ],
+          "width": 1076,
+          "height": 329,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "clip_rect": [
+            219.88,
+            453.7,
+            478,
+            532.5
+          ],
+          "pixel_sha256": "d65ba7a66b2f387db140d9a43f7ae3f2f96005ac284c23ea0f9be42319bbe768",
+          "png_sha256": "c60ef7bf522d359ffcd5a8b82d89cfec6d2cbd5255c5e54d3e2fa991cb77addb"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "skat'-erd a-brod'",
+      "printed_pronunciation_candidate": null,
+      "notes": "Printed pronunciation has visible vowel diacritics over e and o, absent digitally; redundant hyphen after first stress sign. Exact Unicode transcription not asserted.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-562b034cdc5225737388",
+      "source_key": "SHEMINITH",
+      "volume": "4",
+      "source_markdown_sha256": "d35fc8009a508d572c3858c90d88cb58c5ebff84995aa6631a4cad322fbdb8e7",
+      "source_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286777,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 680,
+          "bbox": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "width": 1328,
+          "height": 2003,
+          "dpi": 200,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "clip_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "pixel_sha256": "40a268591657b2b43b91566f1a0091fa8c96923efd6234b23c8da0349d468a3c",
+          "png_sha256": "428deb5f0b6d2116f325770a6a0976b8de6cc6cbaef6602feac8b80c52c416e8"
+        },
+        {
+          "index": 2,
+          "physical_page": 681,
+          "bbox": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "width": 1328,
+          "height": 2003,
+          "dpi": 200,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "clip_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "pixel_sha256": "788b802801e884d3afdf025c2c23078e85d68c9ce81198578079f0b7ec7bfdb1",
+          "png_sha256": "5681a623d23da46d96cf35c91e710e1953146e2308312735a9faa28cbcc484eb"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "shem'-i-nith",
+      "printed_pronunciation_candidate": "shem′i-nith",
+      "notes": "Redundant hyphen; both visible reference labels match. Article complete on physical page 680, next heading on 681.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-83137e77cb1fb9e975e2",
+      "source_key": "SHOWBREAD",
+      "volume": "4",
+      "source_markdown_sha256": "774ecb2fccc55dede8f98f8501250337775087040b6ad2a58ab56adf782ce652",
+      "source_pdf_sha256": "f55a4b76ce0596c36c51428fec422fe1153a589181ea72ebb54577544200e962",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286777,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 701,
+          "bbox": [
+            0,
+            0.05284327323162274,
+            0.54,
+            0.15256588072122051
+          ],
+          "width": 1076,
+          "height": 301,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            478,
+            721
+          ],
+          "clip_rect": [
+            0,
+            38.099999999999994,
+            258.12,
+            109.99999999999999
+          ],
+          "pixel_sha256": "0a575c998b27ae4419215b0c82725b12436f35bddfa3474ce9c127f806c9fc8c",
+          "png_sha256": "df1a701e3bd3650f1cfa724e2a471db56bac0c0e468358d1eda85f63f373f4c8"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "sho'-bred",
+      "printed_pronunciation_candidate": "shō′bred",
+      "notes": "Macron missing and redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-dc3c9a75cd1d4c618da2",
+      "source_key": "SODOMY",
+      "volume": "5",
+      "source_markdown_sha256": "ad7500b0e86f71542bdf9c8bd4d746b9322a43555d665eac9c6cab1ecf255f29",
+      "source_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286976,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 11,
+          "bbox": [
+            0.46,
+            0.7095238095238096,
+            1,
+            0.822829131652661
+          ],
+          "width": 1097,
+          "height": 338,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            487,
+            714
+          ],
+          "clip_rect": [
+            224.02,
+            506.6,
+            487,
+            587.5
+          ],
+          "pixel_sha256": "4e7fc1a84547feaae5baa61a779d337c88aaa7fb989f1677c396781e229e8798",
+          "png_sha256": "36bdb1fb4bedde4e70b684a9b1b22e9756f196039f649563514a030375605648"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "sod'-o-mi",
+      "printed_pronunciation_candidate": "sod′o-mi",
+      "notes": "Redundant hyphen. All four displayed reference labels match.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-c1a6118915fb8d55bf8c",
+      "source_key": "SPINDLE",
+      "volume": "5",
+      "source_markdown_sha256": "6f6c6b1a81bb7144c52df5f51e0dbe6be8ed29e7c8879e82af0f480d2a571c68",
+      "source_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286976,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 31,
+          "bbox": [
+            0,
+            0.20994397759103642,
+            0.54,
+            0.3099439775910364
+          ],
+          "width": 1096,
+          "height": 299,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            487,
+            714
+          ],
+          "clip_rect": [
+            0,
+            149.9,
+            262.98,
+            221.3
+          ],
+          "pixel_sha256": "758baf0cb71ca6d5b0cee32e73c4bb9077f7b48f86053ab0edbeac2a50c02882",
+          "png_sha256": "25455e36f7a953c6e265bcba5d9f701b0266aac1f73a8aef95e97e9ec4e2e200"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "spin'-d'-l",
+      "printed_pronunciation_candidate": "spin′d′l",
+      "notes": "Redundant hyphens.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-a80bc7322161bd09e1d9",
+      "source_key": "THEBES",
+      "volume": "5",
+      "source_markdown_sha256": "9d0c7fd196d9cff39fb1432a9e82e4a5b442d214d339ecddd6a133672a81b379",
+      "source_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286976,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 161,
+          "bbox": [
+            0,
+            0.5245098039215687,
+            0.54,
+            0.6263305322128851
+          ],
+          "width": 1096,
+          "height": 304,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            487,
+            714
+          ],
+          "clip_rect": [
+            0,
+            374.5,
+            262.98,
+            447.2
+          ],
+          "pixel_sha256": "0af425d954589653c19fd2586bfe712ef4766dfe4869aa4a6927aa3b38bb4882",
+          "png_sha256": "12123331eb010fd9f2d0e9e954a2d2da7734d104825fccffca27650d31c39fd7"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "thebz",
+      "printed_pronunciation_candidate": "thēbz",
+      "notes": "Macron missing. NO-AMON visible in both but Markdown has no active reference markers for it.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-7fe7f2796fe878540e25",
+      "source_key": "ZAREATHITES",
+      "volume": "5",
+      "source_markdown_sha256": "4d868b977f4d0b5a26c2607f4b7acb7b1ff5d6bf538302497af0c14140f3e5ac",
+      "source_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286976,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 332,
+          "bbox": [
+            0.46,
+            0.3138655462184874,
+            1,
+            0.4140056022408964
+          ],
+          "width": 1097,
+          "height": 299,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            487,
+            714
+          ],
+          "clip_rect": [
+            224.02,
+            224.1,
+            487,
+            295.6
+          ],
+          "pixel_sha256": "083b1f49c8d514e3998891e6cf1f2d970ab0965a1012f51f9602d85b09bc1824",
+          "png_sha256": "b0d40514d26da6e2c17717f3400a19104525c81dbacb8fb2632eb68d81cf500f"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "za-re'a-thits",
+      "printed_pronunciation_candidate": "za-rē′a-thīts",
+      "notes": "Two vowel macrons missing.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    },
+    {
+      "article_id": "isbe-69b0045d131c8d6c8511",
+      "source_key": "ZENAN",
+      "volume": "5",
+      "source_markdown_sha256": "d095e590a301df1d347714fcff8ba8f7a14179cf4c21b43e673832b29e528e1b",
+      "source_pdf_sha256": "8646ff71f4f36208887465e3263436f73b6e81fb58902ecea21cd021c74e5a0f",
+      "screening_sha256": "7cb4feeb08d7d87bdd83e89fbcfcf47a0ec4ee5f902c0095453bab00c647beff",
+      "queue_sha256": "f9dac6e6d481d2a735dfe4794ef206a6fc79f15d2ccc56dd23299774ce912d3e",
+      "workflow_job_id": 145756286976,
+      "images": [
+        {
+          "index": 1,
+          "physical_page": 343,
+          "bbox": [
+            0.46,
+            0.11708683473389354,
+            1,
+            0.21806722689075628
+          ],
+          "width": 1097,
+          "height": 301,
+          "dpi": 300,
+          "page_rotation": 0,
+          "page_rect": [
+            0,
+            0,
+            487,
+            714
+          ],
+          "clip_rect": [
+            224.02,
+            83.6,
+            487,
+            155.7
+          ],
+          "pixel_sha256": "07fe3aa389d04a1401af35992ca567ff97d4cb73a790d3e0e3a5cc8a79bbd871",
+          "png_sha256": "75bb46c2264be75a3fa5d0e7444d9b841c0a84998ff2e387f8be7a8d1d6e0322"
+        }
+      ],
+      "classification": "pronunciation_notation_differs",
+      "digital_pronunciation": "ze'-nan",
+      "printed_pronunciation_candidate": "zē′nan",
+      "notes": "Macron missing and redundant hyphen.",
+      "displayed_reference_labels_match": true,
+      "active_reference_targets_assessed": false,
+      "visual_context_read": true,
+      "documentary_approval": false
+    }
+  ],
+  "publication_permitted": false
+}
