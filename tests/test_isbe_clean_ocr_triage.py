@@ -1,6 +1,7 @@
 import unittest
+import pymupdf
 from scripts.extend_isbe_navigation import apply_candidate
-from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historical_control
+from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historical_control, extract_region_text, observed_summary
 
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
@@ -76,3 +77,24 @@ class TriageTests(unittest.TestCase):
     def test_historical_control_short(self):
         self.assertEqual(historical_control("one two","one three","one three")["status"],
                          "baseline_short_or_long_review")
+
+    def test_extract_region_excludes_neighbor(self):
+        with pymupdf.open() as doc:
+            p=doc.new_page(width=200,height=200)
+            p.insert_text((20,30),"selected words")
+            p.insert_text((20,130),"neighbor words")
+            self.assertIn("selected words",extract_region_text(p,[0,0,1,.5]))
+            self.assertNotIn("neighbor",extract_region_text(p,[0,0,1,.5]))
+            p.set_rotation(90)
+            self.assertIn("selected words",extract_region_text(p,[.5,0,1,1]))
+            self.assertNotIn("neighbor",extract_region_text(p,[.5,0,1,1]))
+
+    def test_observed_summary_keeps_unscored_controls(self):
+        rows=[{"historical_control":{"status":"baseline_extent_unresolved"},
+               "observed_region_comparison":{"status":"observed_region_text_incomplete",
+                                             "historical_control":None}},
+              {"historical_control":None,"observed_region_comparison":None}]
+        r=observed_summary(rows)
+        self.assertEqual(r["observed_region_articles"],1)
+        self.assertEqual(r["observed_region_revised_articles"],1)
+        self.assertEqual(r["observed_region_historical_control_counts"],{})
