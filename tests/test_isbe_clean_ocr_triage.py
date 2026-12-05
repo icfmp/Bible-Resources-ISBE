@@ -1,7 +1,7 @@
 import unittest
 import pymupdf
 from scripts.extend_isbe_navigation import apply_candidate
-from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historical_control, extract_region_text, observed_summary
+from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historical_control, extract_region_text, observed_summary, literal_slot_controls
 
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
@@ -98,3 +98,31 @@ class TriageTests(unittest.TestCase):
         self.assertEqual(r["observed_region_articles"],1)
         self.assertEqual(r["observed_region_revised_articles"],1)
         self.assertEqual(r["observed_region_historical_control_counts"],{})
+
+    def test_literal_controls_local_contrast(self):
+        old="the word missing here is not correct"
+        new="the word restored here is not correct"
+        for printed,status in [
+            ("title "+new+" end","corrected_pattern_only"),
+            (old,"old_pattern_only"),
+            (old+" "+new,"both_patterns"),
+            ("unrelated OCR error","neither_pattern"),
+            (new+" "+new,"ambiguous_repeat"),
+            ("","empty_region_text")]:
+            self.assertEqual(literal_slot_controls(old,new,[printed])[0]["status"],status)
+
+    def test_literal_controls_preserve_scripts_punctuation(self):
+        self.assertEqual(literal_slot_controls("one word here","one λόγος here",
+                         ["one λόγος here"])[0]["status"],"corrected_pattern_only")
+        self.assertEqual(literal_slot_controls("one word. here","one word here",
+                         ["one word here"])[0]["status"],"corrected_pattern_only")
+        self.assertEqual(literal_slot_controls("one word","one  word",
+                         ["one word"])[0]["status"],"normalized_equal")
+
+    def test_literal_controls_require_shared_context(self):
+        self.assertEqual(literal_slot_controls("old","new",["new"])[0]["status"],
+                         "insufficient_shared_context")
+
+    def test_literal_controls_multiple_regions(self):
+        self.assertEqual(literal_slot_controls("one old word","one new word",
+                         ["one old word","one new word"])[0]["status"],"both_patterns")
