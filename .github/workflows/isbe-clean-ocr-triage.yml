@@ -47,6 +47,18 @@ on:
         description: Repeat independent raster OCR qualification
         type: boolean
         default: false
+  workflow_call:
+    inputs:
+      migration_sha:
+        description: Exact current migration branch commit
+        required: true
+        type: string
+      full:
+        type: boolean
+        default: false
+      reocr:
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -54,7 +66,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   volume:
-    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    if: github.repository == 'icfmp/Bible-Resources-ISBE' && (github.ref == 'refs/heads/work/isbe-markdown-first-migration' || (github.ref == 'refs/heads/main' && inputs.migration_sha != ''))
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
@@ -64,6 +76,8 @@ jobs:
         volume: ["1", "2", "3", "4", "5"]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.migration_sha || github.sha }}
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils
@@ -92,6 +106,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.migration_sha || github.sha }}
       - uses: actions/download-artifact@v4
         with:
           pattern: clean-ocr-v*
@@ -103,14 +119,39 @@ jobs:
           python -m pip install 'PyMuPDF==1.26.5'
       - run: python -m scripts.extend_isbe_navigation
       - run: python -m scripts.isbe_clean_ocr_triage merge --reports reports/volume-*.json
+      - name: Verify that retained volume cache reconstructs every input artifact
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.isbe_clean_ocr_triage import OUTPUT, retained_volume
+          report=json.loads(OUTPUT.read_text())
+          for v in "12345":
+              original=json.loads(Path(f"reports/volume-{v}.json").read_text())
+              replay=retained_volume(report,v,original["input_sha256"])
+              if replay != original:
+                  raise ValueError(f"Retained volume {v} differs from input artifact")
+          print("Retained volume cache replay: 5/5 byte-semantic payloads match")
+          PY
       - name: Install independent OCR engine and language data
-        if: github.event_name == 'workflow_dispatch' && inputs.reocr
+        if: inputs.reocr
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-grc tesseract-ocr-heb tesseract-ocr-ara
       - run: python -m scripts.isbe_clean_review_queue
+      - name: Explicitly distinguish archived from current raster OCR qualification
+        run: |
+          python - <<'PY'
+          import json
+          from scripts.isbe_clean_ocr_triage import OUTPUT
+          from scripts.isbe_reocr_qualification import OUTPUT as OCR
+          from scripts.validate_translation_identity import sha256
+          report=json.loads(OCR.read_text())
+          current=report["embedded_report_sha256"]==sha256(OUTPUT)
+          print("Independent raster qualification:", "current input" if current else "archived input; not a current result")
+          PY
       # Independent OCR is an optional research pilot, not the default gate.
-      - if: github.event_name == 'workflow_dispatch' && inputs.reocr
+      - if: inputs.reocr
         run: python -m scripts.isbe_reocr_qualification
       - uses: actions/upload-artifact@v4
         with:
@@ -125,7 +166,8 @@ jobs:
         run: |
           set -euo pipefail
           branch=refs/heads/work/isbe-markdown-first-migration
-          test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
+          head="$(git rev-parse HEAD)"
+          test "$(git ls-remote origin "$branch" | cut -f1)" = "$head"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add witnesses/print/article-navigation-v2.json witnesses/print/clean-ocr-triage.json witnesses/print/clean-review-queue.json witnesses/print/clean-reocr-qualification.json
