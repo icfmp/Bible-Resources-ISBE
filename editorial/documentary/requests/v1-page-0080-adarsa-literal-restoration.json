@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0061-0080",
+  "entries": [
+    {
+      "article_id": "isbe-ddb09bf20a5a80f47742",
+      "source_key": "ADARSA",
+      "source_markdown_sha256": "c7b16e7e20c61bb688d1d1729b3ffe43e400d4ac124f036fae2a39a45fd384e9",
+      "image_sha256": "bf3957132061344e3a2c212087e6c9d1fc6ac69d8a547f3e79e39c76da0cc14c",
+      "observation_id": "v1-p0080-visual-001",
+      "region_index": 10,
+      "page_label": "54",
+      "packet_job": 145759488576,
+      "packet_run": 47547530470,
+      "correction_id": "v1-ddb09bf20a5a80f47742-literal-001",
+      "edits": [
+        {
+          "before": "a-dar'-sa",
+          "after": "a-där′sa",
+          "french_before": "a-dar'-sa",
+          "french_after": "a-där′sa"
+        }
+      ],
+      "remaining": [
+        "Complete short redirect directly inspected; printed diaeresis and stress notation restored in the existing English and French slot. Printed visible target ADASA agrees; active destination and protected punctuation not independently assessed.",
+        "No complete documentary approval."
+      ]
+    }
+  ]
+}
