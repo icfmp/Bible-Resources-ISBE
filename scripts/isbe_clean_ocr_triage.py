@@ -30,6 +30,7 @@ from scripts.verify_isbe_correction_repository import verify_repository, revised
 from scripts.consolidate_isbe_locators import crosses_gap
 from scripts.extract_isbe_visual_packets import plan_packets, cache_key
 from scripts.validate_isbe_documentary_pages import summarize
+from scripts.stage_isbe_correction_revisions import parse_ledger
 
 OUTPUT=Path("witnesses/print/clean-ocr-triage.json")
 
@@ -201,6 +202,94 @@ def extract_region_text(page, bbox):
     return page.get_text("text",clip=clip*page.derotation_matrix,sort=True)
 
 
+def literal_tokens(text):
+    """Preserve case, punctuation, diacritics and script; ignore whitespace."""
+    return re.findall(r"\w+|[^\w\s]", unicodedata.normalize("NFC", text))
+
+
+def pattern_count(tokens, pattern):
+    return sum(tokens[i:i+len(pattern)]==pattern
+               for i in range(len(tokens)-len(pattern)+1)) if pattern else 0
+
+
+def literal_slot_controls(before, after, region_texts):
+    """Contrast local pre/post patterns, not unrelated article differences.
+
+    A grouped edit is not necessarily a single historical error. Exact OCR
+    matches are screening evidence only; never certify a printed reading.
+    """
+    old,new=literal_tokens(before),literal_tokens(after)
+    if old==new:
+        return [{"status":"normalized_equal"}]
+    if len(old)*len(new)>4_000_000:
+        return [{"status":"long_slot_review"}]
+    regions=[literal_tokens(text) for text in region_texts]
+    result=[]
+    for group in SequenceMatcher(None,old,new,autojunk=False).get_grouped_opcodes(3):
+        a,b=group[0][1],group[-1][2]
+        c,d=group[0][3],group[-1][4]
+        left,right=old[a:b],new[c:d]
+        row={"before_token_range":[a,b],"after_token_range":[c,d]}
+        if not left or not right or not any(tag=="equal" and j>i for tag,i,j,k,l in group):
+            row["status"]="insufficient_shared_context"
+        elif not regions or any(not r for r in regions):
+            row["status"]="empty_region_text"
+        else:
+            counts=[{"before":pattern_count(r,left),"after":pattern_count(r,right)}
+                    for r in regions]
+            x,y=sum(r["before"] for r in counts),sum(r["after"] for r in counts)
+            row["region_matches"]=counts
+            row["status"]=("both_patterns" if x and y else
+                           "ambiguous_repeat" if max(x,y)>1 else
+                           "corrected_pattern_only" if y else
+                           "old_pattern_only" if x else "neither_pattern")
+        result.append(row)
+    return result
+
+
+def literal_control_rows(ctx, volume, pdf):
+    # The repository verifier has already replayed the correction ledger
+    # and bound each evidence locator to its historical observation and witness.
+    observations={r["observation_id"]:r for r in ctx["observations"]}
+    events=[e["proposal"] for e in parse_ledger(ctx["ledger"])
+            if ctx["nav"]["articles"][e["proposal"]["article_id"]]["volume"]==volume]
+    if not events:
+        return []
+    results=[]
+    cache={}
+    with pymupdf.open(pdf) as doc:
+        for p in events:
+            base={"article_id":p["article_id"],"correction_id":p["correction_id"]}
+            if p.get("kind")=="structural":
+                for change in p["structural_changes"]:
+                    results.append({**base,"change_id":change["change_id"],
+                                    "status":"structural_not_assessed"})
+                continue
+            for change in p["changes"]:
+                key=(change["node"],change["part"])
+                evidence=[e for e in p["evidence"] if (e["node"],e["part"])==key]
+                refs=list(dict.fromkeys((e["observation_id"],e["region_index"]) for e in evidence))
+                require(bool(refs),"Missing literal control evidence")
+                texts=[]
+                for oid,index in refs:
+                    observation=observations[oid]
+                    require(observation["volume"]==volume,"Literal control witness mismatch")
+                    if (oid,index) not in cache:
+                        cache[oid,index]=extract_region_text(
+                            doc[observation["page"]-1],observation["regions"][index]["bbox"])
+                    texts.append(cache[oid,index])
+                for index,row in enumerate(literal_slot_controls(change["before"],change["after"],texts)):
+                    results.append({**base,"node":key[0],"part":key[1],
+                                    "group_index":index,
+                                    "regions":[{"observation_id":oid,"region_index":r} for oid,r in refs],
+                                    **row})
+    return results
+
+
+def literal_counts(rows):
+    return dict(Counter(r["status"] for r in rows))
+
+
 def observed_comparisons(pdf, plans, clean, baseline_texts):
     results={}
     if not plans:
@@ -306,7 +395,10 @@ def build(root,volume,output):
     summary.update(observed_summary(rows))
     summary["historical_control_counts"]=dict(Counter(
         r["historical_control"]["status"] for r in rows if r["historical_control"] is not None))
-    save(output,{**summary,"articles":rows})
+    controls=literal_control_rows(ctx,volume,pdf)
+    summary["literal_control_counts"]=literal_counts(controls)
+    summary["literal_control_groups"]=len(controls)
+    save(output,{**summary,"articles":rows,"literal_control_rows":controls})
     print(json.dumps(summary))
 
 def observed_summary(rows):
@@ -327,6 +419,7 @@ def merge(root,paths,output):
     ctx=verify_repository(root)
     clean=clean_context(root,ctx)
     rows,volumes={},{}
+    literal_by_volume={}
     for path in paths:
         d=json.loads(path.read_text())
         v=d["volume"]
@@ -335,6 +428,13 @@ def merge(root,paths,output):
                 d["navigation_sha256"]==sha256(root/NAV) and not d["publication_permitted"],
                 "Volume pin mismatch")
         plans=observed_plans(ctx,v)
+        pdf=root/"witnesses/print/original"/f"volume-{v}.pdf"
+        volume_witness(manifest,v,pdf)
+        controls=literal_control_rows(ctx,v,pdf)
+        require(d["literal_control_rows"]==controls and
+                d["literal_control_counts"]==literal_counts(controls) and
+                d["literal_control_groups"]==len(controls),"Literal control replay drift")
+        literal_by_volume[v]=controls
         for r in d["articles"]:
             i=r["article_id"]
             old=nav["articles"][i]
@@ -399,7 +499,7 @@ def merge(root,paths,output):
         require(d["historical_control_counts"]==dict(Counter(
             r["historical_control"]["status"] for r in d["articles"] if r["historical_control"] is not None)),
             "Volume historical control counts drift")
-        volumes[v]={k:x for k,x in d.items() if k!="articles"}
+        volumes[v]={k:x for k,x in d.items() if k not in ("articles","literal_control_rows")}
     require(set(volumes)==set("12345") and set(rows)==set(nav["articles"]),"Incomplete triage")
     ordered=[rows[i] for i in nav["articles"]]
     summary={"schema":2,"navigation_sha256":sha256(root/NAV),
@@ -413,7 +513,11 @@ def merge(root,paths,output):
     require(sum(summary["historical_control_counts"].values())==len(ctx["states"]),"Incomplete historical controls")
     summary.update(observed_summary(ordered))
     summary["observed_region_scope"]="Complete recorded regions, raw embedded OCR including printed headings; not documentary approval"
-    save(output,{**summary,"volumes":volumes,"articles":ordered})
+    controls=[r for v in sorted(literal_by_volume) for r in literal_by_volume[v]]
+    summary["literal_control_counts"]=literal_counts(controls)
+    summary["literal_control_groups"]=len(controls)
+    summary["literal_control_scope"]="Exact local before/after token patterns in historical evidence regions; grouped edits, not individual defect recall"
+    save(output,{**summary,"volumes":volumes,"articles":ordered,"literal_control_rows":controls})
     print(json.dumps(summary))
 
 def main():
