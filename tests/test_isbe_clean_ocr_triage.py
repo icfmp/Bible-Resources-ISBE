@@ -5,7 +5,8 @@ from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historica
 
 from scripts.isbe_reocr_qualification import paired_rows, summary as reocr_summary
 
-from scripts.isbe_clean_review_queue import sample_exact
+from scripts.isbe_clean_review_queue import sample_exact, review_batches
+from scripts.isbe_clean_ocr_triage import seal_volume, retained_volume, verify_volume_seal
 
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
@@ -158,3 +159,30 @@ class TriageTests(unittest.TestCase):
         for v in range(1,6):
             self.assertEqual(sum(r["volume"]==str(v) for r in a),5)
         self.assertNotIn("excluded",[r["article_id"] for r in a])
+
+    def test_retained_volume_requires_matching_input_and_seal(self):
+        article={"article_id":"a","volume":"1"}
+        control={"article_id":"a","status":"neither_pattern"}
+        report=seal_volume({"volume":"1","input_sha256":"pin","articles":[article],
+                            "literal_control_rows":[control]})
+        meta={k:v for k,v in report.items() if k not in ("articles","literal_control_rows")}
+        retained={"schema":3,"publication_permitted":False,"volumes":{"1":meta},
+                  "articles":[article,{"article_id":"b","volume":"2"}],
+                  "literal_control_rows":[control]}
+        self.assertEqual(retained_volume(retained,"1","pin"),report)
+        self.assertIsNone(retained_volume(retained,"1","other"))
+        self.assertIsNone(retained_volume({**retained,"schema":2},"1","pin"))
+        article["changed"]=True
+        with self.assertRaises(ValueError):
+            retained_volume(retained,"1","pin")
+
+    def test_review_batches_preserve_inventory_and_budget(self):
+        rows=[{"article_id":str(i),"volume":"1","research_pages":[i],
+               "source_latin_words":n,"reasons":["text_difference"],
+               "documentary_status":"unread"} for i,n in enumerate([8,8,25,0,1])]
+        rows.append({**rows[0],"article_id":"approved","documentary_status":"independently_validated"})
+        batches=review_batches(rows,10)
+        self.assertEqual([i for b in batches for i in b["article_ids"]],["0","1","2","3","4"])
+        self.assertEqual(sum(b["source_latin_words"] for b in batches),42)
+        self.assertEqual(sum(b["oversized_single_article"] for b in batches),1)
+        self.assertTrue(all(b["budget_units"]<=10 or len(b["article_ids"])==1 for b in batches))
