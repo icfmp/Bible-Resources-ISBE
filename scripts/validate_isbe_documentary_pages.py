@@ -123,11 +123,13 @@ def summarize(nav, records):
             "known_missing_printed_folios": gap, "publication_permitted": False}
 
 
-def load_ledger(root):
+def load_ledger(root, ledger_bytes=None):
     nav = build(root)
     data = (root / RECEIPT).read_bytes()
     blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
-    lines = (root / LEDGER).read_text(encoding="utf-8").splitlines()
+    if ledger_bytes is None:
+        ledger_bytes = (root / LEDGER).read_bytes()
+    lines = ledger_bytes.decode("utf-8").splitlines()
     require(bool(lines), "Missing ledger header")
     header, *records = [json.loads(line) for line in lines]
     expected = {"schema": 1, "kind": "visual_page_observations",
