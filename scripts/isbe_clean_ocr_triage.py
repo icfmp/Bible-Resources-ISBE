@@ -72,6 +72,55 @@ def script_counts(text):
         if unicodedata.name(char, "").startswith(script+" ")
     ))
 
+def script_sequences(text):
+    """Retain ordered script letters and following combining marks in memory."""
+    result=defaultdict(list)
+    active=None
+    for char in unicodedata.normalize("NFC",text):
+        if unicodedata.category(char).startswith("M") and active:
+            result[active].append(char)
+            continue
+        active=next((s for s in ("GREEK","HEBREW","ARABIC")
+                     if char.isalpha() and unicodedata.name(char,"").startswith(s+" ")),None)
+        if active:
+            result[active].append(char)
+    return {k:"".join(v) for k,v in result.items()}
+
+
+def orthographic_screen(source_text,print_text,latin_equal):
+    """Separate strict token screening from the deliberately lossy Latin score."""
+    old,new=literal_tokens(source_text),literal_tokens(print_text)
+    src,ocr=script_sequences(source_text),script_sequences(print_text)
+    script_changes=sorted(s for s in set(src)|set(ocr) if src.get(s)!=ocr.get(s))
+    result={"literal_token_equal":old==new,"script_sequence_differences":script_changes,
+            "literal_equivalence_status":None,"literal_difference_spans":[],
+            "historical_fidelity_certified":False}
+    if not latin_equal:
+        return {**result,"literal_equivalence_status":"latin_difference_already_detected"}
+    if old==new:
+        return {**result,"literal_equivalence_status":"literal_token_exact_candidate"}
+    stress=str.maketrans({"′":"'","’":"'","‘":"'"})
+    if [t.translate(stress) for t in old]==[t.translate(stress) for t in new]:
+        category="stress_sign_glyph_only"
+    elif [t.translate(stress).casefold() for t in old]==[t.translate(stress).casefold() for t in new]:
+        category="case_or_stress_sign_glyph_only"
+    else:
+        category="literal_difference_despite_latin_match"
+    if len(old)*len(new)<=4_000_000:
+        result["literal_difference_spans"]=[
+            {"operation":tag,"source_token_range":[i,j],"print_token_range":[k,l]}
+            for tag,i,j,k,l in SequenceMatcher(None,old,new,autojunk=False).get_opcodes()
+            if tag!="equal"]
+    return {**result,"literal_equivalence_status":category}
+
+
+def opening_stress_hyphen(text):
+    # A diagnostic legacy transcription pattern, not a pronunciation parser.
+    # No automatic edit: authorial hyphenation can legitimately look similar.
+    opening=re.split(r"[.:;(\n]",text.lstrip(),maxsplit=1)[0][:100]
+    return bool(re.search(r"[^\W\d_]['′’]-[^\W\d_]",opening))
+
+
 def bounded_difference(source_text, print_text):
     """Research-only bidirectional differences; no textual or structural approval."""
     source, printed = latin_tokens(source_text), latin_tokens(print_text)
@@ -80,6 +129,7 @@ def bounded_difference(source_text, print_text):
         "source_words": len(source), "print_words": len(printed),
         "source_scripts": src_scripts, "print_scripts": ocr_scripts,
         "script_count_difference": src_scripts != ocr_scripts,
+        "orthographic_screen":orthographic_screen(source_text,print_text,source==printed),
         "source_fourgram_recall": None, "print_fourgram_recall": None,
         "difference_counts": None, "difference_spans": [],
         "structure_assessed": False, "references_assessed": False,
@@ -444,7 +494,8 @@ def build(root,volume,output,*,reuse_retained=False):
         rows.append({"article_id":i,"source_key":r["source_key"],"volume":volume,
                      "source_markdown_sha256":sha256(root/"editions/en/classic"/(i+".md")),
                      "candidate_interval":pair,"candidate_method":r["candidate_method"],
-                     **metrics,"bounded_comparison":comparison,
+                     **metrics,"opening_stress_hyphen_candidate":opening_stress_hyphen(clean_text(a)),
+                     "bounded_comparison":comparison,
                      "historical_control":control,
                      "observed_region_comparison":observed.get(i),
                      "visual_boundary_verified_by_ocr":False,"documentary_clean_verified":False})
@@ -516,6 +567,8 @@ def merge(root,paths,output):
                     "Article pin mismatch")
             require(bool(r["candidate_interval"])==(r["status"]!="unlocated_or_partial_not_scored"),
                     "Scoring partial interval forbidden")
+            require(r["opening_stress_hyphen_candidate"]==opening_stress_hyphen(clean_text(clean[i])),
+                    "Opening pronunciation diagnostic drift")
             control=r["historical_control"]
             require((control is not None)==(i in ctx["states"]),"Historical control inventory mismatch")
             if control is not None:
