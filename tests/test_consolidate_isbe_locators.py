@@ -1,8 +1,20 @@
+import hashlib
 import unittest
-from scripts.consolidate_isbe_locators import select,crosses_gap,page_refs
+from scripts.consolidate_isbe_locators import select,crosses_gap,page_refs,pinned_ledger_prefix
 from scripts.isbe_pdf_witness import GAP
 
 class ConsolidatedLocatorTests(unittest.TestCase):
+    def test_pinned_ledger_prefix(self):
+        old=b'{"header":1}\n{"page":1}\n'
+        current=old+b'{"page":2}\n'
+        pin=hashlib.sha256(old).hexdigest()
+        self.assertEqual(pinned_ledger_prefix(current,pin),old)
+        self.assertEqual(pinned_ledger_prefix(old,pin),old)
+        with self.assertRaises(ValueError):
+            pinned_ledger_prefix(current.replace(b'"page":1',b'"page":3'),pin)
+        with self.assertRaises(ValueError):
+            pinned_ledger_prefix(current,hashlib.sha256(old[:-1]).hexdigest())
+
     def test_priority_and_guard(self):
         old={"extract":{"whole_article_candidate":False}}
         prose={"candidate":{"extract_sha256":"a"}}
