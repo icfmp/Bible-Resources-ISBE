@@ -3,6 +3,8 @@ import pymupdf
 from scripts.extend_isbe_navigation import apply_candidate
 from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historical_control, extract_region_text, observed_summary, literal_slot_controls
 
+from scripts.isbe_reocr_qualification import paired_rows, summary as reocr_summary
+
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
         self.assertEqual(measure("a b c d e".split(),"x a b c d e y".split())["fourgram_recall"],1)
@@ -126,3 +128,18 @@ class TriageTests(unittest.TestCase):
     def test_literal_controls_multiple_regions(self):
         self.assertEqual(literal_slot_controls("one old word","one new word",
                          ["one old word","one new word"])[0]["status"],"both_patterns")
+
+    def test_paired_reocr_controls_keep_all_outcomes(self):
+        old=[{"group_index":0,"status":"neither_pattern"},
+             {"group_index":1,"status":"structural_not_assessed"}]
+        new=[{"group_index":0,"status":"corrected_pattern_only",
+              "region_matches":[{"before":0,"after":1}]},
+             {"group_index":1,"status":"structural_not_assessed"}]
+        rows=paired_rows(old,new)
+        self.assertEqual(reocr_summary(rows)["controls"],2)
+        self.assertEqual(reocr_summary(rows)["status_counts"],
+                         {"corrected_pattern_only":1,"structural_not_assessed":1})
+        with self.assertRaises(ValueError):
+            paired_rows(old,new[:1])
+        with self.assertRaises(ValueError):
+            paired_rows(old,list(reversed(new)))
