@@ -40,6 +40,14 @@
   "observed_region_articles": 379,
   "observed_region_revised_articles": 69,
   "observed_region_scope": "Complete recorded regions, raw embedded OCR including printed headings; not documentary approval",
+  "literal_control_counts": {
+    "neither_pattern": 88,
+    "corrected_pattern_only": 10,
+    "old_pattern_only": 6,
+    "structural_not_assessed": 2
+  },
+  "literal_control_groups": 106,
+  "literal_control_scope": "Exact local before/after token patterns in historical evidence regions; grouped edits, not individual defect recall",
   "volumes": {
     "1": {
       "volume": "1",
@@ -79,7 +87,14 @@
         "baseline_article_flagged": 39,
         "revision_not_distinguishable_by_normalization": 3,
         "baseline_short_or_long_review": 2
-      }
+      },
+      "literal_control_counts": {
+        "neither_pattern": 88,
+        "corrected_pattern_only": 10,
+        "old_pattern_only": 6,
+        "structural_not_assessed": 2
+      },
+      "literal_control_groups": 106
     },
     "2": {
       "volume": "2",
@@ -105,7 +120,9 @@
       "observed_region_historical_control_counts": {},
       "observed_region_articles": 0,
       "observed_region_revised_articles": 0,
-      "historical_control_counts": {}
+      "historical_control_counts": {},
+      "literal_control_counts": {},
+      "literal_control_groups": 0
     },
     "3": {
       "volume": "3",
@@ -131,7 +148,9 @@
       "observed_region_historical_control_counts": {},
       "observed_region_articles": 0,
       "observed_region_revised_articles": 0,
-      "historical_control_counts": {}
+      "historical_control_counts": {},
+      "literal_control_counts": {},
+      "literal_control_groups": 0
     },
     "4": {
       "volume": "4",
@@ -157,7 +176,9 @@
       "observed_region_historical_control_counts": {},
       "observed_region_articles": 0,
       "observed_region_revised_articles": 0,
-      "historical_control_counts": {}
+      "historical_control_counts": {},
+      "literal_control_counts": {},
+      "literal_control_groups": 0
     },
     "5": {
       "volume": "5",
@@ -183,7 +204,9 @@
       "observed_region_historical_control_counts": {},
       "observed_region_articles": 0,
       "observed_region_revised_articles": 0,
-      "historical_control_counts": {}
+      "historical_control_counts": {},
+      "literal_control_counts": {},
+      "literal_control_groups": 0
     }
   },
   "articles": [
@@ -1418103,6 +1418126,2932 @@
       "observed_region_comparison": null,
       "visual_boundary_verified_by_ocr": false,
       "documentary_clean_verified": false
+    }
+  ],
+  "literal_control_rows": [
+    {
+      "article_id": "isbe-413b804d23ddfae4dfcf",
+      "correction_id": "v1-aalar-pronunciation-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0025-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-a2a963217d2cc7ad540d",
+      "correction_id": "v1-abadias-script-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        1,
+        14
+      ],
+      "after_token_range": [
+        1,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-60400ff7ff2c620eacfe",
+      "correction_id": "v1-60400ff7ff2c620eacfe-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0026-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        9
+      ],
+      "after_token_range": [
+        0,
+        8
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-60400ff7ff2c620eacfe",
+      "correction_id": "v1-60400ff7ff2c620eacfe-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0026-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        45,
+        52
+      ],
+      "after_token_range": [
+        44,
+        50
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-b1c53b9b5415e89e4a9a",
+      "correction_id": "v1-b1c53b9b5415e89e4a9a-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0026-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-d8fead532d3e97059017",
+      "correction_id": "v1-d8fead532d3e97059017-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-410d1c68e84d0d482bb3",
+      "correction_id": "v1-410d1c68e84d0d482bb3-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-b398f71af6865ec31e16",
+      "correction_id": "v1-b398f71af6865ec31e16-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        13
+      ],
+      "after_token_range": [
+        0,
+        19
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-b398f71af6865ec31e16",
+      "correction_id": "v1-b398f71af6865ec31e16-literal-001",
+      "node": 16,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        5
+      ],
+      "after_token_range": [
+        0,
+        8
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-c97aed5d52eeee31f31f",
+      "correction_id": "v1-c97aed5d52eeee31f31f-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c97aed5d52eeee31f31f",
+      "correction_id": "v1-c97aed5d52eeee31f31f-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        14,
+        21
+      ],
+      "after_token_range": [
+        13,
+        20
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-7f552f5b2b0b8ca9f6f2",
+      "correction_id": "v1-7f552f5b2b0b8ca9f6f2-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        6
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-4eb673f66c60da90714a",
+      "correction_id": "v1-4eb673f66c60da90714a-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        6
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-4eb673f66c60da90714a",
+      "correction_id": "v1-4eb673f66c60da90714a-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        11,
+        18
+      ],
+      "after_token_range": [
+        10,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-9ba7d529b5b2a5ba40f5",
+      "correction_id": "v1-9ba7d529b5b2a5ba40f5-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c775869ff84c9a71891f",
+      "correction_id": "v1-c775869ff84c9a71891f-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-6a6b8d18c8abc18684ac",
+      "correction_id": "v1-6a6b8d18c8abc18684ac-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 9
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-1507057dfe2f025260ba",
+      "correction_id": "v1-1507057dfe2f025260ba-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0029-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        10
+      ],
+      "after_token_range": [
+        0,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-3e99275cba93c66a1ab1",
+      "correction_id": "v1-3e99275cba93c66a1ab1-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0029-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        11
+      ],
+      "after_token_range": [
+        0,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-dc708e84d0d034f1cdb2",
+      "correction_id": "v1-dc708e84d0d034f1cdb2-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0030-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        0,
+        11
+      ],
+      "after_token_range": [
+        0,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-d91673462ca8cfedcde9",
+      "correction_id": "v1-d91673462ca8cfedcde9-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0030-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        12
+      ],
+      "after_token_range": [
+        0,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-8a59b807190e6c3ec799",
+      "correction_id": "v1-8a59b807190e6c3ec799-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0030-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-3c7befbf9c5954d20760",
+      "correction_id": "v1-3c7befbf9c5954d20760-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0030-visual-001",
+          "region_index": 8
+        }
+      ],
+      "before_token_range": [
+        0,
+        10
+      ],
+      "after_token_range": [
+        0,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-3c7befbf9c5954d20760",
+      "correction_id": "v1-3c7befbf9c5954d20760-literal-001",
+      "node": 3,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0030-visual-001",
+          "region_index": 8
+        }
+      ],
+      "before_token_range": [
+        8,
+        15
+      ],
+      "after_token_range": [
+        8,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-0ede60cd0bfd17a82a38",
+      "correction_id": "v1-0ede60cd0bfd17a82a38-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0031-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        15
+      ],
+      "after_token_range": [
+        0,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-af740cdee9dc024c5f45",
+      "correction_id": "v1-af740cdee9dc024c5f45-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0031-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        2,
+        17
+      ],
+      "after_token_range": [
+        2,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c35ab051f07a7ebca7ab",
+      "correction_id": "v1-c35ab051f07a7ebca7ab-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0031-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c35ab051f07a7ebca7ab",
+      "correction_id": "v1-c35ab051f07a7ebca7ab-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0031-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        10,
+        19
+      ],
+      "after_token_range": [
+        9,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-7f366eb0da85658d248c",
+      "correction_id": "v1-7f366eb0da85658d248c-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0033-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        10
+      ],
+      "after_token_range": [
+        0,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-4d4968d33185d8dd1aba",
+      "correction_id": "v1-4d4968d33185d8dd1aba-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0033-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-9fb737237239dea9ca13",
+      "correction_id": "v1-9fb737237239dea9ca13-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0033-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-5c7834aa6609650abd8e",
+      "correction_id": "v1-5c7834aa6609650abd8e-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0033-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-2eeb30876c688a9fb16d",
+      "correction_id": "v1-2eeb30876c688a9fb16d-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0033-visual-001",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        0,
+        20
+      ],
+      "after_token_range": [
+        0,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-cb2078ac98af04248057",
+      "correction_id": "v1-cb2078ac98af04248057-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0033-visual-001",
+          "region_index": 9
+        }
+      ],
+      "before_token_range": [
+        2,
+        20
+      ],
+      "after_token_range": [
+        2,
+        19
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-23b5473f57481a54b5be",
+      "correction_id": "v1-23b5473f57481a54b5be-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0034-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        9
+      ],
+      "after_token_range": [
+        0,
+        8
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-23b5473f57481a54b5be",
+      "correction_id": "v1-23b5473f57481a54b5be-literal-001",
+      "node": 3,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0034-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        8,
+        15
+      ],
+      "after_token_range": [
+        8,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-5a3f9a6fe49af73de535",
+      "correction_id": "v1-5a3f9a6fe49af73de535-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0034-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-1b5bc930269848a1a689",
+      "correction_id": "v1-1b5bc930269848a1a689-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0035-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-21f5f2ab02a986ac8a95",
+      "correction_id": "v1-21f5f2ab02a986ac8a95-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0035-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        16
+      ],
+      "after_token_range": [
+        0,
+        19
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-eb5a2e1299c895efc630",
+      "correction_id": "v1-eb5a2e1299c895efc630-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        10,
+        19
+      ],
+      "after_token_range": [
+        10,
+        18
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-462b4380b759d1d183b4",
+      "correction_id": "v1-462b4380b759d1d183b4-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        10
+      ],
+      "after_token_range": [
+        0,
+        11
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-6183f0ecd5c5b3a0617a",
+      "correction_id": "v1-6183f0ecd5c5b3a0617a-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        1,
+        10
+      ],
+      "after_token_range": [
+        1,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-77cdf8fa6b9a84cfa0fc",
+      "correction_id": "v1-77cdf8fa6b9a84cfa0fc-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-6da3e132868e45913a13",
+      "correction_id": "v1-6da3e132868e45913a13-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-413cc0807cda26de4368",
+      "correction_id": "v1-413cc0807cda26de4368-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        0,
+        10
+      ],
+      "after_token_range": [
+        0,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-9f4e22870309d9d5b961",
+      "correction_id": "v1-9f4e22870309d9d5b961-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        0,
+        16
+      ],
+      "after_token_range": [
+        0,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-ad21ae4fe7dea1baff45",
+      "correction_id": "v1-ad21ae4fe7dea1baff45-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 8
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-7c1e0389102f579adfd7",
+      "correction_id": "v1-7c1e0389102f579adfd7-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 9
+        }
+      ],
+      "before_token_range": [
+        0,
+        15
+      ],
+      "after_token_range": [
+        0,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-01a574a94b609a512807",
+      "correction_id": "v1-01a574a94b609a512807-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 10
+        }
+      ],
+      "before_token_range": [
+        0,
+        15
+      ],
+      "after_token_range": [
+        0,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-f53f2d8a5d9c33480ac4",
+      "correction_id": "v1-f53f2d8a5d9c33480ac4-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 11
+        }
+      ],
+      "before_token_range": [
+        0,
+        12
+      ],
+      "after_token_range": [
+        0,
+        12
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-06218a1830b4626e1637",
+      "correction_id": "v1-06218a1830b4626e1637-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 12
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-06218a1830b4626e1637",
+      "correction_id": "v1-06218a1830b4626e1637-literal-001",
+      "node": 3,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 12
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        12
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-dc6afcd3246a434da2b9",
+      "correction_id": "v1-dc6afcd3246a434da2b9-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 13
+        }
+      ],
+      "before_token_range": [
+        0,
+        14
+      ],
+      "after_token_range": [
+        0,
+        14
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-dc6afcd3246a434da2b9",
+      "correction_id": "v1-dc6afcd3246a434da2b9-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 13
+        }
+      ],
+      "before_token_range": [
+        27,
+        34
+      ],
+      "after_token_range": [
+        27,
+        33
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-dc6afcd3246a434da2b9",
+      "correction_id": "v1-dc6afcd3246a434da2b9-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 2,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 13
+        }
+      ],
+      "before_token_range": [
+        42,
+        49
+      ],
+      "after_token_range": [
+        41,
+        50
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-dc6afcd3246a434da2b9",
+      "correction_id": "v1-dc6afcd3246a434da2b9-literal-001",
+      "node": 4,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 13
+        }
+      ],
+      "before_token_range": [
+        16,
+        22
+      ],
+      "after_token_range": [
+        16,
+        23
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-bef1f984d96207ec04c1",
+      "correction_id": "v1-bef1f984d96207ec04c1-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0039-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        6
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-8602cd1841507bf72936",
+      "correction_id": "v1-8602cd1841507bf72936-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0026-visual-001",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-70c9092823bf995f5061",
+      "correction_id": "v1-70c9092823bf995f5061-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-1507057dfe2f025260ba",
+      "correction_id": "v1-1507057dfe2f025260ba-reference-002",
+      "change_id": "old:4",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-176c5550382963d1c62b",
+      "correction_id": "v1-176c5550382963d1c62b-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0052-visual-002",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        11
+      ],
+      "after_token_range": [
+        0,
+        12
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-588e06a282a685047299",
+      "correction_id": "v1-588e06a282a685047299-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0052-visual-002",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        15
+      ],
+      "after_token_range": [
+        0,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-d712272623a9a063e917",
+      "correction_id": "v1-d712272623a9a063e917-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0052-visual-002",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-d712272623a9a063e917",
+      "correction_id": "v1-d712272623a9a063e917-literal-001",
+      "node": 3,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0052-visual-002",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        6,
+        14
+      ],
+      "after_token_range": [
+        6,
+        20
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-d712272623a9a063e917",
+      "correction_id": "v1-d712272623a9a063e917-literal-001",
+      "node": 6,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0052-visual-002",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        6,
+        12
+      ],
+      "after_token_range": [
+        6,
+        14
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-d712272623a9a063e917",
+      "correction_id": "v1-d712272623a9a063e917-literal-001",
+      "node": 10,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0052-visual-002",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        5,
+        11
+      ],
+      "after_token_range": [
+        5,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-d712272623a9a063e917",
+      "correction_id": "v1-d712272623a9a063e917-renvoi-002",
+      "change_id": "old:11",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-72b70ae3032dfe31f357",
+      "correction_id": "v1-72b70ae3032dfe31f357-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0042-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-72b70ae3032dfe31f357",
+      "correction_id": "v1-72b70ae3032dfe31f357-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0042-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        37,
+        43
+      ],
+      "after_token_range": [
+        37,
+        45
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-e9cdbaa7dd5ead059fd8",
+      "correction_id": "v1-e9cdbaa7dd5ead059fd8-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0048-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        2,
+        11
+      ],
+      "after_token_range": [
+        2,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-fc6c36f27911b7091626",
+      "correction_id": "v1-fc6c36f27911b7091626-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0048-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        13
+      ],
+      "after_token_range": [
+        0,
+        21
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-fc6c36f27911b7091626",
+      "correction_id": "v1-fc6c36f27911b7091626-literal-001",
+      "node": 4,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0048-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        22,
+        29
+      ],
+      "after_token_range": [
+        22,
+        37
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-fc6c36f27911b7091626",
+      "correction_id": "v1-fc6c36f27911b7091626-literal-001",
+      "node": 4,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0048-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        52,
+        59
+      ],
+      "after_token_range": [
+        60,
+        76
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-ec42cf10e612b3e5f228",
+      "correction_id": "v1-ec42cf10e612b3e5f228-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0049-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-ec42cf10e612b3e5f228",
+      "correction_id": "v1-ec42cf10e612b3e5f228-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0049-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        10,
+        18
+      ],
+      "after_token_range": [
+        9,
+        27
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-9c853a9cd15126694f53",
+      "correction_id": "v1-9c853a9cd15126694f53-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0050-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        3,
+        9
+      ],
+      "after_token_range": [
+        3,
+        11
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-9c853a9cd15126694f53",
+      "correction_id": "v1-9c853a9cd15126694f53-literal-001",
+      "node": 4,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0050-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        18,
+        25
+      ],
+      "after_token_range": [
+        18,
+        25
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-59701fa202e10c79ba88",
+      "correction_id": "v1-59701fa202e10c79ba88-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        22
+      ],
+      "after_token_range": [
+        0,
+        24
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-0de438be76533c6bfcbc",
+      "correction_id": "v1-0de438be76533c6bfcbc-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        0,
+        10
+      ],
+      "after_token_range": [
+        0,
+        11
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-0de438be76533c6bfcbc",
+      "correction_id": "v1-0de438be76533c6bfcbc-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        29,
+        37
+      ],
+      "after_token_range": [
+        30,
+        46
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-80047ff28f34611918cc",
+      "correction_id": "v1-80047ff28f34611918cc-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 8
+        }
+      ],
+      "before_token_range": [
+        9,
+        15
+      ],
+      "after_token_range": [
+        9,
+        21
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        13
+      ],
+      "after_token_range": [
+        0,
+        12
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        14,
+        20
+      ],
+      "after_token_range": [
+        13,
+        24
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 3,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        4
+      ],
+      "after_token_range": [
+        0,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 5,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        1,
+        7
+      ],
+      "after_token_range": [
+        1,
+        14
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 5,
+      "part": "tail",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        20,
+        26
+      ],
+      "after_token_range": [
+        27,
+        35
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 10,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 10,
+      "part": "tail",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        12,
+        16
+      ],
+      "after_token_range": [
+        15,
+        20
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 11,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        5
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c77e5cf4f8e1c5b8be25",
+      "correction_id": "v1-c77e5cf4f8e1c5b8be25-literal-001",
+      "node": 14,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 3
+        }
+      ],
+      "before_token_range": [
+        0,
+        5
+      ],
+      "after_token_range": [
+        0,
+        7
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-07ce306d6268b957e312",
+      "correction_id": "v1-07ce306d6268b957e312-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-07ce306d6268b957e312",
+      "correction_id": "v1-07ce306d6268b957e312-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        43,
+        56
+      ],
+      "after_token_range": [
+        44,
+        65
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-e8f0b53de7e72f9f8b8c",
+      "correction_id": "v1-e8f0b53de7e72f9f8b8c-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0060-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-7b785f035889b84fbbed",
+      "correction_id": "v1-7b785f035889b84fbbed-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0048-visual-001",
+          "region_index": 4
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-3e7291583b4cfd8d7e6d",
+      "correction_id": "v1-3e7291583b4cfd8d7e6d-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0050-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        5
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-91b0827f296c31bc8d0a",
+      "correction_id": "v1-91b0827f296c31bc8d0a-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        13
+      ],
+      "after_token_range": [
+        0,
+        11
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-2d75b76b2dcf4656014a",
+      "correction_id": "v1-2d75b76b2dcf4656014a-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0059-visual-001",
+          "region_index": 5
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        6
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-6363ffa3d8cb463c82c9",
+      "correction_id": "v1-6363ffa3d8cb463c82c9-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 6
+        }
+      ],
+      "before_token_range": [
+        0,
+        17
+      ],
+      "after_token_range": [
+        0,
+        23
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-5e75953b172e64383bba",
+      "correction_id": "v1-5e75953b172e64383bba-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        0,
+        11
+      ],
+      "after_token_range": [
+        0,
+        18
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-5e75953b172e64383bba",
+      "correction_id": "v1-5e75953b172e64383bba-literal-001",
+      "node": 4,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        3,
+        8
+      ],
+      "after_token_range": [
+        3,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-5e75953b172e64383bba",
+      "correction_id": "v1-5e75953b172e64383bba-literal-001",
+      "node": 5,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        13,
+        19
+      ],
+      "after_token_range": [
+        13,
+        25
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-5e75953b172e64383bba",
+      "correction_id": "v1-5e75953b172e64383bba-literal-001",
+      "node": 6,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0027-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        24,
+        30
+      ],
+      "after_token_range": [
+        24,
+        32
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-540bfae61415237182e7",
+      "correction_id": "v1-540bfae61415237182e7-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        2,
+        8
+      ],
+      "after_token_range": [
+        2,
+        18
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-540bfae61415237182e7",
+      "correction_id": "v1-540bfae61415237182e7-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        10,
+        16
+      ],
+      "after_token_range": [
+        20,
+        28
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-540bfae61415237182e7",
+      "correction_id": "v1-540bfae61415237182e7-literal-001",
+      "node": 7,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 8
+        }
+      ],
+      "before_token_range": [
+        68,
+        75
+      ],
+      "after_token_range": [
+        68,
+        75
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-540bfae61415237182e7",
+      "correction_id": "v1-540bfae61415237182e7-literal-001",
+      "node": 15,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 8
+        }
+      ],
+      "before_token_range": [
+        15,
+        22
+      ],
+      "after_token_range": [
+        15,
+        22
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
     }
   ]
 }
