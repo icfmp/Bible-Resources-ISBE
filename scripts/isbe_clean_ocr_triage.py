@@ -115,7 +115,37 @@ def bounded_difference(source_text, print_text):
         status = "bounded_latin_exact_candidate"
     return {**result, "status": status}
 
-def bounded_rows(lines, entries, volume):
+def normalized_signature(text):
+    return latin_tokens(text), script_counts(text)
+
+
+def historical_control(baseline, current, printed=None):
+    """Article-level positive control on a known, verified revision.
+
+    Reuse current candidate boundaries to isolate comparator performance;
+    this is not end-to-end defect recall, and OCR is not ground truth.
+    """
+    changed = normalized_signature(baseline) != normalized_signature(current)
+    before = bounded_difference(baseline, printed) if printed is not None else None
+    after = bounded_difference(current, printed) if printed is not None else None
+    if not changed:
+        status = "revision_not_distinguishable_by_normalization"
+    elif before is None:
+        status = "baseline_extent_unresolved"
+    elif before["status"] == "bounded_differences_detected":
+        status = "baseline_article_flagged"
+    elif before["status"] == "bounded_latin_exact_candidate":
+        status = "baseline_article_not_flagged"
+    else:
+        status = "baseline_short_or_long_review"
+    return {"status": status, "normalized_source_changed": changed,
+            "baseline_comparison": before, "current_comparison_status":
+            after["status"] if after is not None else None,
+            "individual_defect_recall_assessed": False}
+
+
+def bounded_rows(lines, entries, volume, baseline_texts=None):
+    baseline_texts = baseline_texts or {}
     accepted, _ = unique_print_headings(lines, entries)
     reports, _ = assess(lines, entries, accepted)
     reports, _ = guard_interleaved_headings(lines, entries, accepted, reports)
@@ -141,10 +171,15 @@ def bounded_rows(lines, entries, volume):
             "next_heading_line": {k:lines[stop][k] for k in ("page","column","y")},
             **bounded_difference(entry["source_text"], print_text),
         }
+        ident = entry["article_xml_id"]
+        if ident in baseline_texts:
+            rows[ident]["historical_control"] = historical_control(
+                baseline_texts[ident], entry["source_text"], print_text)
     return rows
 
-def clean_context(root):
-    ctx=verify_repository(root)
+def clean_context(root, ctx=None):
+    if ctx is None:
+        ctx=verify_repository(root)
     body=revised_xml(ctx).find("./"+TEI+"text/"+TEI+"body")
     return {a.get(XML_ID):a for a in body}
 
@@ -158,7 +193,9 @@ def build(root,volume,output):
     _,manifest=pinned(root)
     pdf=root/"witnesses/print/original"/f"volume-{volume}.pdf"
     witness=volume_witness(manifest,volume,pdf)
-    clean=clean_context(root)
+    ctx=verify_repository(root)
+    clean=clean_context(root, ctx)
+    baseline_texts={i:clean_text(ctx["articles"][i]) for i in ctx["states"]}
     require(set(clean)==set(nav["articles"]),"Clean article inventory mismatch")
     with tempfile.TemporaryDirectory() as tmp:
         bbox=Path(tmp)/"pages.xhtml"
@@ -174,7 +211,7 @@ def build(root,volume,output):
         entries.append({"key":r["source_key"],"article_xml_id":i,
                         "source_text":raw,"source_latin_tokens":tokens,
                         "tei_latin_tokens":len(tokens),"opening_latin_tokens":tokens[:16]})
-    bounded=bounded_rows(lines,entries,volume)
+    bounded=bounded_rows(lines,entries,volume,baseline_texts)
     pages=defaultdict(list)
     for line in lines:
         pages[line["page"]].extend(latin_tokens(line["text"]))
@@ -194,22 +231,33 @@ def build(root,volume,output):
         else:
             metrics={"source_words":len(src),"ocr_context_words":None,"fourgram_recall":None,
                      "status":"unlocated_or_partial_not_scored"}
+        comparison=bounded.get(i,{"status":"bounded_extent_unresolved"})
+        control=comparison.pop("historical_control",None)
+        if i in baseline_texts:
+            if control is None:
+                control=historical_control(baseline_texts[i],clean_text(a))
+            control["baseline_markdown_sha256"]=ctx["inventory"][i]["source_markdown_sha256"]
         rows.append({"article_id":i,"source_key":r["source_key"],"volume":volume,
                      "source_markdown_sha256":sha256(root/"editions/en/classic"/(i+".md")),
                      "candidate_interval":pair,"candidate_method":r["candidate_method"],
-                     **metrics,"bounded_comparison":bounded.get(i,{"status":"bounded_extent_unresolved"}),
+                     **metrics,"bounded_comparison":comparison,
+                     "historical_control":control,
                      "visual_boundary_verified_by_ocr":False,"documentary_clean_verified":False})
     summary={"volume":volume,"source_pdf_sha256":witness["pdf_sha256"],
              "navigation_sha256":sha256(root/NAV),
              "article_count":len(rows),"status_counts":dict(Counter(r["status"] for r in rows)),
              "publication_permitted":False}
     summary["bounded_status_counts"]=dict(Counter(r["bounded_comparison"]["status"] for r in rows))
+    summary["historical_control_counts"]=dict(Counter(
+        r["historical_control"]["status"] for r in rows if r["historical_control"] is not None))
     save(output,{**summary,"articles":rows})
     print(json.dumps(summary))
 
 def merge(root,paths,output):
     nav=read_nav(root)
     _,manifest=pinned(root)
+    ctx=verify_repository(root)
+    clean=clean_context(root,ctx)
     rows,volumes={},{}
     for path in paths:
         d=json.loads(path.read_text())
@@ -229,14 +277,46 @@ def merge(root,paths,output):
                     "Article pin mismatch")
             require(bool(r["candidate_interval"])==(r["status"]!="unlocated_or_partial_not_scored"),
                     "Scoring partial interval forbidden")
+            control=r["historical_control"]
+            require((control is not None)==(i in ctx["states"]),"Historical control inventory mismatch")
+            if control is not None:
+                require(control["baseline_markdown_sha256"]==ctx["inventory"][i]["source_markdown_sha256"]
+                        and control["normalized_source_changed"]==(
+                            normalized_signature(clean_text(ctx["articles"][i]))!=
+                            normalized_signature(clean_text(clean[i])))
+                        and control["individual_defect_recall_assessed"] is False,
+                        "Historical control pin or scope mismatch")
+                before=control["baseline_comparison"]
+                if before is None:
+                    require(r["bounded_comparison"]["status"]=="bounded_extent_unresolved"
+                            and control["current_comparison_status"] is None,
+                            "Historical control extent mismatch")
+                else:
+                    require(control["current_comparison_status"]==r["bounded_comparison"]["status"],
+                            "Historical control current status drift")
+                expected=("revision_not_distinguishable_by_normalization"
+                          if not control["normalized_source_changed"] else
+                          "baseline_extent_unresolved" if before is None else
+                          "baseline_article_flagged" if before["status"]=="bounded_differences_detected" else
+                          "baseline_article_not_flagged" if before["status"]=="bounded_latin_exact_candidate" else
+                          "baseline_short_or_long_review")
+                require(control["status"]==expected,"Historical control classification drift")
             rows[i]=r
+        require(d["historical_control_counts"]==dict(Counter(
+            r["historical_control"]["status"] for r in d["articles"] if r["historical_control"] is not None)),
+            "Volume historical control counts drift")
         volumes[v]={k:x for k,x in d.items() if k!="articles"}
     require(set(volumes)==set("12345") and set(rows)==set(nav["articles"]),"Incomplete triage")
     ordered=[rows[i] for i in nav["articles"]]
     summary={"schema":2,"navigation_sha256":sha256(root/NAV),
              "article_count":len(ordered),"status_counts":dict(Counter(r["status"] for r in ordered)),
              "bounded_status_counts":dict(Counter(r["bounded_comparison"]["status"] for r in ordered)),
+             "historical_control_counts":dict(Counter(
+                 r["historical_control"]["status"] for r in ordered if r["historical_control"] is not None)),
+             "historical_control_articles":len(ctx["states"]),
+             "historical_control_scope":"Frozen pre-revision articles, current provisional boundaries, article-level flags only",
              "documentary_clean_approvals_claimed":0,"publication_permitted":False}
+    require(sum(summary["historical_control_counts"].values())==len(ctx["states"]),"Incomplete historical controls")
     save(output,{**summary,"volumes":volumes,"articles":ordered})
     print(json.dumps(summary))
 
