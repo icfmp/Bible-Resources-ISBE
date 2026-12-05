@@ -1,0 +1,29 @@
+name: ISBE exact-candidate research sample access
+on:
+  push:
+    branches: [work/isbe-markdown-first-migration]
+    paths:
+      - '.github/workflows/isbe-exact-sample-access.yml'
+      - 'scripts/isbe_exact_sample_access.py'
+      - 'tests/test_isbe_exact_sample_access.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sample:
+    if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        volume: ["1", "2", "3", "4", "5"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install 'PyMuPDF==1.26.5'
+      - run: python -m unittest tests.test_isbe_exact_sample_access -v
+      - name: Render pinned sample context using existing research-access protocol
+        env:
+          VOLUME: ${{ matrix.volume }}
+        run: python -m scripts.isbe_exact_sample_access --volume "$VOLUME"
