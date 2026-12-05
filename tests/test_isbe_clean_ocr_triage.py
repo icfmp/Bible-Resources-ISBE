@@ -5,6 +5,8 @@ from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historica
 
 from scripts.isbe_reocr_qualification import paired_rows, summary as reocr_summary
 
+from scripts.isbe_clean_review_queue import sample_exact
+
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
         self.assertEqual(measure("a b c d e".split(),"x a b c d e y".split())["fourgram_recall"],1)
@@ -143,3 +145,16 @@ class TriageTests(unittest.TestCase):
             paired_rows(old,new[:1])
         with self.assertRaises(ValueError):
             paired_rows(old,list(reversed(new)))
+
+    def test_exact_review_sample_stable_and_stratified(self):
+        rows=[{"article_id":str(v)+":"+str(i),"volume":str(v),
+               "bounded_comparison":{"status":"bounded_latin_exact_candidate"}}
+              for v in range(1,6) for i in range(9)]
+        rows.append({"article_id":"excluded","volume":"1",
+                     "bounded_comparison":{"status":"bounded_differences_detected"}})
+        a=sample_exact(rows)
+        self.assertEqual(len(a),25)
+        self.assertEqual(a,sample_exact(list(reversed(rows))))
+        for v in range(1,6):
+            self.assertEqual(sum(r["volume"]==str(v) for r in a),5)
+        self.assertNotIn("excluded",[r["article_id"] for r in a])
