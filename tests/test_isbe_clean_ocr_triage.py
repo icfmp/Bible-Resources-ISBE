@@ -5,7 +5,8 @@ from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historica
 
 from scripts.isbe_reocr_qualification import paired_rows, summary as reocr_summary
 
-from scripts.isbe_clean_review_queue import sample_exact, review_batches
+from scripts.isbe_clean_review_queue import sample_exact, review_batches, reference_inventory
+from scripts.isbe_clean_ocr_triage import orthographic_screen, opening_stress_hyphen
 from scripts.isbe_clean_ocr_triage import seal_volume, retained_volume, verify_volume_seal
 
 class TriageTests(unittest.TestCase):
@@ -186,3 +187,35 @@ class TriageTests(unittest.TestCase):
         self.assertEqual(sum(b["source_latin_words"] for b in batches),42)
         self.assertEqual(sum(b["oversized_single_article"] for b in batches),1)
         self.assertTrue(all(b["budget_units"]<=10 or len(b["article_ids"])==1 for b in batches))
+
+    def test_literal_screen_catches_lost_diacritic_and_hyphen(self):
+        r=bounded_difference("a-dar'-sa. See ADASA.","a-där′sa. See ADASA.")
+        self.assertEqual(r["status"],"bounded_latin_exact_candidate")
+        self.assertEqual(r["orthographic_screen"]["literal_equivalence_status"],
+                         "literal_difference_despite_latin_match")
+        self.assertTrue(r["orthographic_screen"]["literal_difference_spans"])
+
+    def test_script_sequences_detect_equal_count_substitution(self):
+        r=bounded_difference("one two three four λόγος","one two three four νόμος")
+        self.assertFalse(r["script_count_difference"])
+        self.assertEqual(r["orthographic_screen"]["script_sequence_differences"],["GREEK"])
+
+    def test_stress_glyph_only_and_opening_diagnostic(self):
+        self.assertEqual(orthographic_screen("dū'al-iz'm","dū′al-iz′m",True)
+                         ["literal_equivalence_status"],"stress_sign_glyph_only")
+        self.assertTrue(opening_stress_hyphen("sho'-bred. See SHEWBREAD."))
+        self.assertFalse(opening_stress_hyphen("shō′bred. See SHEWBREAD."))
+        self.assertFalse(opening_stress_hyphen("The article. Later foo'-bar."))
+
+    def test_reference_inventory_does_not_guess_destination(self):
+        import xml.etree.ElementTree as ET
+        xml=ET.fromstring("""<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body>
+        <div xml:id="a" n="A"><p><ref target="#b" xml:id="r1">B</ref>
+        <ref target="#b" xml:id="r2">C</ref><seg type="unlinked-source-reference"
+        n="ISBE:B" xml:id="r3">B</seg></p></div>
+        <div xml:id="b" n="B"><p/></div></body></text></TEI>""")
+        r=reference_inventory(xml,{"a"})
+        self.assertEqual(r["counts"],{"label_matches_destination_key":1,
+            "label_or_alias_requires_review":1,"unlinked_unique_visible_key_candidate":1})
+        self.assertEqual(len(r["sample_reference_inventory"]),3)
+        self.assertFalse(r["publication_permitted"])
