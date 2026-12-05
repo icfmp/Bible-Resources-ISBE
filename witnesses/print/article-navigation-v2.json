@@ -10,7 +10,7 @@
     "heading_local": "5cc364e85f34f49d220e56b7796e347e12e5d79cf21e02b80e9306bdf8ae09d0"
   },
   "page_receipt_sha256": "c521c1ce7e4832ac8a88f56dfddf42e9ad8b9ee13a57f0fdc744e287e1ff947b",
-  "visual_ledger_sha256": "71b632132a32a7587dad0995316bd944b12d2209f643ae229be979fa0ff55713",
+  "visual_ledger_sha256": "784ab39ed3e9a41bb5d234d87db84a57652fad02691ca9f5d90733b52dbb0a1c",
   "known_scan_gap": {
     "volume": "5",
     "before_pdf_page": 78,
@@ -36,9 +36,9 @@
     "unresolved_with_heading_hint": 567,
     "unresolved_without_heading_hint": 915,
     "physical_pages_without_complete_candidate": 637,
-    "observed_complete_articles": 85,
-    "observed_outside_candidate": 0,
-    "observed_non_article_units": 13,
+    "observed_complete_articles": 379,
+    "observed_outside_candidate": 1,
+    "observed_non_article_units": 24,
     "documentary_clean_approvals_claimed": 0
   },
   "articles": {
@@ -3057,9 +3057,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "incomplete_or_unresolved",
+      "observed_boundary_status": "complete_observed",
       "observed_pages": [
-        40
+        40,
+        41
       ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
@@ -3149,8 +3150,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        41,
+        42
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3190,8 +3194,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        42
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3267,8 +3273,14 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "incomplete_or_unresolved",
+      "observed_pages": [
+        42,
+        45,
+        46,
+        47,
+        48
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3308,8 +3320,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        48
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3327,8 +3341,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        48
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3356,8 +3372,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        48
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3385,8 +3403,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        48
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3420,8 +3440,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        48,
+        49
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3449,8 +3472,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        49
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3490,8 +3515,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        49
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3537,8 +3564,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        49,
+        50
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3578,8 +3608,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        50
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3607,8 +3639,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        50
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3636,8 +3670,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        50
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3689,8 +3725,12 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        50,
+        51,
+        52
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3708,8 +3748,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        52
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3727,8 +3769,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        52
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3756,8 +3800,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        52
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3791,8 +3837,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        52,
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3820,8 +3869,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3849,8 +3900,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3878,8 +3931,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3905,8 +3960,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3924,8 +3981,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -3965,8 +4024,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4006,8 +4067,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4035,8 +4098,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4070,8 +4135,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        53,
+        54
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4099,8 +4167,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        54
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4158,8 +4228,15 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4185,8 +4262,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        59
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4226,8 +4305,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        59
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4255,8 +4336,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        59
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4284,8 +4367,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        59
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4319,8 +4404,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        59,
+        60
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4348,8 +4436,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        60
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4383,8 +4473,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        60,
+        61
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4412,8 +4505,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        61
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4441,8 +4536,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        61
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4470,8 +4567,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        61
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4499,8 +4598,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        61
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4534,8 +4635,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        61,
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4563,8 +4667,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4592,8 +4698,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4621,8 +4729,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4650,8 +4760,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4679,8 +4791,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4708,8 +4822,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4737,8 +4853,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4766,8 +4884,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4795,8 +4915,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4824,8 +4946,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4859,8 +4983,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        62,
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4888,8 +5015,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4917,8 +5046,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4946,8 +5077,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -4975,8 +5108,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5004,8 +5139,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5033,8 +5170,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5062,8 +5201,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5091,8 +5232,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5132,8 +5275,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5173,8 +5318,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        63,
+        64
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5202,8 +5350,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        64
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5231,8 +5381,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        64
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5258,8 +5410,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        64
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5277,8 +5431,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        64
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5318,8 +5474,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        64
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5365,8 +5523,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        64,
+        65
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5394,8 +5555,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5421,8 +5584,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5504,9 +5669,20 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
-      "observed_outside_candidate": false,
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "observed_outside_candidate": true,
       "documentary_clean_verified": false
     },
     "isbe-9b7ecfe2025807f44e80": {
@@ -5523,8 +5699,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        65
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5552,8 +5730,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5581,8 +5761,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5610,8 +5792,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5639,8 +5823,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5668,8 +5854,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5697,8 +5885,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5726,8 +5916,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5753,8 +5945,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5806,8 +6000,12 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        78,
+        79,
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5865,8 +6063,13 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        75,
+        76,
+        77,
+        78
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5912,8 +6115,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        74,
+        75
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5941,8 +6147,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5970,8 +6178,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -5999,8 +6209,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6028,8 +6240,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6057,8 +6271,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6086,8 +6302,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6127,8 +6345,10 @@
         "structural_anchor": "provisional_structural_interval",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6168,8 +6388,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6187,8 +6409,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6216,8 +6440,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6245,8 +6471,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6274,8 +6502,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6303,8 +6533,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6338,8 +6570,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        80,
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6367,8 +6602,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6396,8 +6633,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6425,8 +6664,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6454,8 +6695,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6483,8 +6726,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6512,8 +6757,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6541,8 +6788,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6570,8 +6819,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6599,8 +6850,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6628,8 +6881,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6657,8 +6912,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6686,8 +6943,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6721,8 +6980,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        81
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6762,8 +7023,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6803,8 +7066,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6822,8 +7087,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6851,8 +7118,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6880,8 +7149,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6909,8 +7180,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6938,8 +7211,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -6967,8 +7242,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7008,8 +7285,10 @@
         "structural_anchor": "provisional_structural_interval",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7049,8 +7328,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7078,8 +7359,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7113,8 +7396,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        82,
+        83
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7142,8 +7428,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        83
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7171,8 +7459,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        83
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7198,8 +7488,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        83
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7239,8 +7531,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        84
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7268,8 +7562,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        83
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7303,8 +7599,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        83
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7332,8 +7630,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        84
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7361,8 +7661,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        84
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7388,8 +7690,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        84
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7441,8 +7745,12 @@
         "structural_anchor": "provisional_structural_interval",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        84,
+        85,
+        86
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7460,8 +7768,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        86
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7489,8 +7799,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        86
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7518,8 +7830,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        86
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7553,8 +7867,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        86,
+        87
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7582,8 +7899,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        87
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7623,8 +7942,10 @@
         "structural_anchor": "provisional_structural_interval",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        87
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7670,8 +7991,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        87,
+        88
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7699,8 +8023,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        88
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7728,8 +8054,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        88
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7757,8 +8085,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        88
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7786,8 +8116,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        88
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7821,8 +8153,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        88,
+        89
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7850,8 +8185,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        89
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7885,8 +8222,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        89,
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7914,8 +8254,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7943,8 +8285,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -7972,8 +8316,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8001,8 +8347,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8030,8 +8378,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8059,8 +8409,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8086,8 +8438,11 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        90,
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8105,8 +8460,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8134,8 +8491,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8163,8 +8522,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8192,8 +8553,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8221,8 +8584,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8250,8 +8615,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8279,8 +8646,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8308,8 +8677,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8337,8 +8708,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8372,8 +8745,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        91,
+        92
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8401,8 +8777,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        92
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8430,8 +8808,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        92
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8471,8 +8851,12 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        92,
+        93,
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8500,8 +8884,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8529,8 +8915,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8558,8 +8946,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8587,8 +8977,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8628,8 +9020,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8669,8 +9063,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8704,8 +9100,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        94,
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8733,8 +9132,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8762,8 +9163,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8791,8 +9194,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8820,8 +9225,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8849,8 +9256,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8878,8 +9287,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8907,8 +9318,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8936,8 +9349,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -8971,8 +9386,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        95,
+        96
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9000,8 +9418,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        96
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9029,8 +9449,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        96
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9058,8 +9480,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        96
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9093,8 +9517,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        96,
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9122,8 +9549,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9151,8 +9580,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9180,8 +9611,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9209,8 +9642,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9238,8 +9673,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9267,8 +9704,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9296,8 +9735,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9331,8 +9772,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        97,
+        98
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9372,8 +9816,12 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        98,
+        99,
+        100
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9407,8 +9855,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        100,
+        101
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9436,8 +9887,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        101
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9483,8 +9936,13 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        101,
+        102,
+        103,
+        104
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9512,8 +9970,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        104
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9541,8 +10001,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        104
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9582,8 +10044,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        104
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9623,8 +10087,10 @@
         "structural_anchor": "provisional_structural_interval",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        104
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9664,8 +10130,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        104
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9717,8 +10185,12 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        104,
+        105,
+        106
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9758,8 +10230,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        106
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9785,8 +10259,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        106
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9804,8 +10280,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        106
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9833,8 +10311,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        106
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9874,8 +10354,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        106
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9921,8 +10403,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        106,
+        107
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9950,8 +10435,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        107
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -9985,8 +10472,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        107,
+        108
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10014,8 +10504,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        108
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10049,8 +10541,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        108,
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10078,8 +10573,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10105,8 +10602,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10124,8 +10623,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10143,8 +10644,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10172,8 +10675,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10201,8 +10706,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10230,8 +10737,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10259,8 +10768,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10288,8 +10799,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10323,8 +10836,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        109,
+        110
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10364,8 +10880,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        110
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10405,8 +10923,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        110
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10434,8 +10954,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        110
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10469,8 +10991,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        110,
+        111
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10498,8 +11023,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        111
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10527,8 +11054,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        111
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10556,8 +11085,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        111
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10585,8 +11116,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        111
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10620,8 +11153,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        111,
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10649,8 +11185,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10678,8 +11216,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10707,8 +11247,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10736,8 +11278,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10765,8 +11309,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10794,8 +11340,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10823,8 +11371,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10850,8 +11400,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10897,8 +11449,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        112,
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10926,8 +11481,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10955,8 +11512,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -10984,8 +11543,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11013,8 +11574,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11042,8 +11605,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11071,8 +11636,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11100,8 +11667,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11127,8 +11696,10 @@
         "residual_anchor": "unresolved",
         "heading_local": "short_body_not_exact"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11168,8 +11739,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "provisional_residual_interval"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11187,8 +11760,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11206,8 +11781,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11247,8 +11824,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11276,8 +11855,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11311,8 +11892,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        113
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11340,8 +11923,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11369,8 +11954,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11398,8 +11985,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11427,8 +12016,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11456,8 +12047,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11485,8 +12078,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11514,8 +12109,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11555,8 +12152,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11574,8 +12173,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11615,8 +12216,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11644,8 +12247,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11673,8 +12278,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11702,8 +12309,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11743,8 +12352,10 @@
         "structural_anchor": "provisional_structural_interval",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11762,8 +12373,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11797,8 +12410,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        114
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11838,8 +12453,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11857,8 +12474,10 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11886,8 +12505,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11915,8 +12536,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11944,8 +12567,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -11985,8 +12610,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12033,8 +12660,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12062,8 +12691,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12091,8 +12722,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12120,8 +12753,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12149,8 +12784,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12178,8 +12815,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12207,8 +12846,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12236,8 +12877,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12271,8 +12914,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        115,
+        116
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12300,8 +12946,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        116
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12329,8 +12977,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        116
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12358,8 +13008,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        116
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12393,8 +13045,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        116,
+        117
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12422,8 +13077,10 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        117
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12463,8 +13120,12 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "complete_observed",
+      "observed_pages": [
+        117,
+        118,
+        119
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -12510,8 +13171,11 @@
         "structural_anchor": "already_located",
         "residual_anchor": "already_located"
       },
-      "observed_boundary_status": "not_observed",
-      "observed_pages": [],
+      "observed_boundary_status": "incomplete_or_unresolved",
+      "observed_pages": [
+        119,
+        120
+      ],
       "observed_outside_candidate": false,
       "documentary_clean_verified": false
     },
@@ -326544,7 +327208,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-176c5550382963d1c62b",
@@ -326558,7 +327222,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-588e06a282a685047299",
@@ -326572,7 +327236,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-59701fa202e10c79ba88",
@@ -326594,7 +327258,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-91b0827f296c31bc8d0a",
@@ -326608,7 +327272,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-c24f258953a1129ff9a3",
@@ -326630,7 +327294,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-8f9d4c5b1243ad587366",
@@ -326652,7 +327316,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-cc21c5d9418c7588340f",
@@ -326666,7 +327330,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-9175fb5a640d338e24e5",
@@ -326688,7 +327352,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-9b7ecfe2025807f44e80",
@@ -326702,7 +327366,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-0fe7f840d7dcd390924d",
@@ -326724,7 +327388,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-a942597d6b8f7bb32d3d",
@@ -326738,7 +327402,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-ff74ef87f4a53ebc4994",
@@ -326752,7 +327416,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-ab128cb6a98b6e08e259",
@@ -326774,7 +327438,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-a854f223272439fb3283",
@@ -326796,7 +327460,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-31cbd4ef1e086f095d05",
@@ -326810,7 +327474,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-4ad82c996facf11eef6a",
@@ -326832,7 +327496,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-ac3ff9187b4453d1c25c",
@@ -326846,7 +327510,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-c4236e489b95b9671450",
@@ -326868,7 +327532,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-4258bed1c552adb72515",
@@ -326882,7 +327546,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-2385534d768d681a2389",
@@ -326904,7 +327568,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-43c241f8ba448c1a7a5a",
@@ -326918,7 +327582,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-56991e2e9ca4d3b1151d",
@@ -326932,7 +327596,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-68b9fd666b6a2731c120",
@@ -326954,7 +327618,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "body_alignment_insufficient"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-61393e30b319df9c341e",
@@ -326976,7 +327640,7 @@
         "residual_anchor": "unresolved",
         "heading_local": "short_body_not_exact"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-7f62fa8f3e412d92f742",
@@ -326990,7 +327654,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-bc3bd51956a2cf6406dc",
@@ -327004,7 +327668,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-360d87b53c0483b5240e",
@@ -327018,7 +327682,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-b378124c661e06bbdd9b",
@@ -327032,7 +327696,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-8154728fdc0ea323b63b",
@@ -327046,7 +327710,7 @@
         "structural_anchor": "unresolved",
         "residual_anchor": "unresolved"
       },
-      "observed_boundary_status": "not_observed"
+      "observed_boundary_status": "complete_observed"
     },
     {
       "article_id": "isbe-e62a97ad321fd6c92c3c",
@@ -351975,6 +352639,149 @@
         [
           "1",
           23
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-abraham-well-plate": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          43
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-adder-hooded-snake": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          81
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-adummim-good-samaritan-inn": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          90
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-agriculture-implements": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          101
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-agriculture-primitive-plowing": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          102
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-agriculture-threshing-instrument": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          102
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-agriculture-threshing-oxen": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          103
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-ai-ascent": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          113
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-aijalon-valley": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          114
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-alexander-balas-tetradrachm": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          117
+        ]
+      ],
+      "start_observed": true,
+      "end_observed": true,
+      "crosses_known_scan_gap": false,
+      "boundary_status": "complete_observed"
+    },
+    "non_article:v1-alexandria-map": {
+      "kind": "non_article",
+      "pages": [
+        [
+          "1",
+          120
         ]
       ],
       "start_observed": true,
