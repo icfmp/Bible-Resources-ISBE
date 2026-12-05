@@ -21,6 +21,7 @@ from scripts.validate_translation_identity import sha256, TEI, XML_ID
 
 OUTPUT=Path("witnesses/print/clean-review-queue.json")
 SAMPLE_PER_VOLUME=5
+REVIEW_WORD_BUDGET=2500
 SAMPLE_SEED="isbe-1915-exact-candidate-pilot-v1"
 
 
@@ -66,6 +67,10 @@ def review_rows(triage, navigation, documentary):
             reasons.append("length_requires_review")
         if observed and observed["status"]=="observed_region_text_incomplete":
             reasons.append("observed_region_text_incomplete")
+        if observed and observed.get("comparison") and observed["comparison"].get("script_count_difference"):
+            reasons.append("observed_script_count_difference")
+        if b["status"]=="bounded_latin_exact_candidate" and ident not in sampled:
+            reasons.append("exact_candidate_unverified")
         if n["observed_outside_candidate"]: reasons.append("observed_locator_conflict")
         if status[ident]["status"] in ("stale","unresolved","partial"):
             reasons.append("documentary_followup")
@@ -79,11 +84,56 @@ def review_rows(triage, navigation, documentary):
             pages=sorted(set(pages)|set(range(first,last+1)))
         result.append({"article_id":ident,"source_key":r["source_key"],"volume":r["volume"],
                        "source_markdown_sha256":r["source_markdown_sha256"],
+                       "source_latin_words":r["source_words"],
                        "documentary_status":status[ident]["status"],
                        "bounded_status":b["status"],"reasons":reasons,
                        "research_pages":pages,"complete_observed_regions":observed is not None,
                        "publication_permitted":False})
     return result
+
+
+def review_priority(row):
+    reasons=set(row["reasons"])
+    if "exact_candidate_visual_sample" in reasons:
+        return 0
+    if "documentary_followup" in reasons or "observed_locator_conflict" in reasons:
+        return 1
+    if reasons & {"script_count_difference","observed_script_count_difference",
+                  "observed_region_text_incomplete"}:
+        return 2
+    if "unresolved_extent" in reasons:
+        return 3
+    if reasons & {"text_difference","length_requires_review"}:
+        return 4
+    return 5
+
+
+def review_batches(rows, budget=REVIEW_WORD_BUDGET):
+    """Bound workload without claiming comparison; isolate oversized articles."""
+    require(type(budget) is int and budget>0,"Invalid word budget")
+    pending=[r for r in rows if r["documentary_status"]!="independently_validated"]
+    ordered=sorted(pending,key=lambda r:(review_priority(r),r["volume"],
+                    r["research_pages"][0] if r["research_pages"] else 10**9,r["article_id"]))
+    batches=[]
+    for r in ordered:
+        words=r["source_latin_words"]
+        require(type(words) is int and words>=0,"Invalid Latin word count")
+        cost=max(1,words)
+        group=(review_priority(r),r["volume"])
+        if (not batches or batches[-1]["group"]!=list(group)
+                or batches[-1]["budget_units"]+cost>budget
+                or len(batches[-1]["article_ids"])>=50):
+            batches.append({"group":list(group),"article_ids":[],"source_latin_words":0,
+                            "budget_units":0,"oversized_single_article":cost>budget})
+        b=batches[-1]
+        b["article_ids"].append(r["article_id"])
+        b["source_latin_words"]+=words
+        b["budget_units"]+=cost
+    require(len(pending)==sum(len(b["article_ids"]) for b in batches),
+            "Review batch inventory differs")
+    for i,b in enumerate(batches,1):
+        b["batch_id"]=f"review-{i:04d}"
+    return batches
 
 
 def build(root,output):
@@ -111,17 +161,24 @@ def build(root,output):
     require(len(ids)==len(set(ids)),"Duplicate candidate XML identifiers")
     require(not structure["link_classes"].get("active_original_isbe_target",0),
             "Unresolved active source links")
-    report={"schema":1,"scope":"Prioritization only, no automatic editorial approval",
+    batches=review_batches(rows)
+    report={"schema":2,"scope":"Prioritization only, no automatic editorial approval",
             "screening_sha256":sha256(root/TRIAGE),"navigation_sha256":sha256(root/NAV),
             "sample_seed":SAMPLE_SEED,"sample_per_volume":SAMPLE_PER_VOLUME,
             "summary":{"articles":len(rows),
                        "reason_counts":dict(Counter(x for r in rows for x in r["reasons"])),
                        "documentary_status_counts":documentary["counts"],
                        "physical_page_queue":page_queue["summary"],
+                       "review_batches":len(batches),
+                       "pending_review_articles":sum(len(b["article_ids"]) for b in batches),
+                       "pending_source_latin_words":sum(b["source_latin_words"] for b in batches),
                        "candidate_entries":structure["entry_count"],
                        "candidate_profile_findings":structure["profile_rule_findings"],
                        "candidate_link_classes":structure["link_classes"]},
             "exact_candidate_sample":[r for r in rows if "exact_candidate_visual_sample" in r["reasons"]],
+            "review_word_budget":REVIEW_WORD_BUDGET,
+            "review_batches":batches,
+            "physical_page_cohorts":page_queue["cohorts"],
             "independent_units":page_queue["independent_units"],
             "known_missing_printed_folios":GAP,"articles":rows,
             "structure_inventory":structure,"publication_permitted":False}
