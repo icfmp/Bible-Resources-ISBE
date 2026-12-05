@@ -1,0 +1,60 @@
+name: Schedule ISBE migration screening
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Recompute all volumes rather than reuse pinned results
+        type: boolean
+        default: true
+  workflow_run:
+    workflows:
+      - Apply attested ISBE documentary text corrections
+      - Apply batched visual ISBE literal restorations
+      - Record verified ISBE visual page observations
+      - Verify attested ISBE reference correction and redirects
+    types: [completed]
+    branches: [work/isbe-markdown-first-migration]
+
+permissions:
+  contents: read
+
+# Keep the latest pending request. Never cancel a running report-retention job.
+concurrency:
+  group: isbe-screening-scheduler
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    if: >-
+      github.repository == 'icfmp/Bible-Resources-ISBE' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+        (github.event.workflow_run.conclusion == 'success' &&
+         github.event.workflow_run.head_branch == 'work/isbe-markdown-first-migration' &&
+         github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.ref.outputs.sha }}
+    steps:
+      - id: ref
+        name: Resolve current migration head without executing branch code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha=$(gh api repos/icfmp/Bible-Resources-ISBE/git/ref/heads/work/isbe-markdown-first-migration --jq '.object.sha')
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+  screen:
+    needs: plan
+    permissions:
+      contents: write
+      actions: read
+    uses: icfmp/Bible-Resources-ISBE/.github/workflows/isbe-clean-ocr-triage.yml@aa7d48e892de50b0d7733da0ddbf609743648f8e
+    with:
+      migration_sha: ${{ needs.plan.outputs.sha }}
+      full: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.full) }}
+      reocr: false
