@@ -18,6 +18,8 @@ on:
       - 'scripts/isbe_heading_local_review.py'
       - 'scripts/index_isbe_page_navigation.py'
       - 'scripts/isbe_pdf_witness.py'
+      - 'scripts/extract_isbe_visual_packets.py'
+      - 'scripts/extract_isbe_research_asset.py'
       - 'editions/en/classic/**'
       - 'editorial/corrections/revisions.jsonl'
       - 'editorial/documentary/pages.jsonl'
