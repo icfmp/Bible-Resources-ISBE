@@ -6,6 +6,7 @@ candidate interval is not a verified editorial boundary. Observed boundaries
 and OCR evidence are exposed separately, not silently merged into approvals.
 """
 import argparse
+import hashlib
 from collections import Counter
 import json
 from pathlib import Path
@@ -70,10 +71,28 @@ def receipts(report,v):
     require(len(result)==len(rows),"Duplicate extract receipt")
     return result
 
-def consolidate(root):
+def pinned_ledger_prefix(data, expected_sha256):
+    """Find the exact retained JSONL snapshot in the append-only ledger.
+
+    Hash original bytes, including line endings; reject rewrites and partial
+    records rather than silently accepting a newer observation state.
+    """
+    digest = hashlib.sha256()
+    offset = 0
+    for line in data.splitlines(keepends=True):
+        digest.update(line)
+        offset += len(line)
+        if digest.hexdigest() == expected_sha256:
+            return data[:offset]
+    raise ValueError("Retained visual ledger is not an exact prefix of current ledger")
+
+
+def consolidate(root, ledger_bytes=None):
     ids,manifest=pinned(root)
     nav=page_navigation(root)
-    obs=load_ledger(root)
+    if ledger_bytes is None:
+        ledger_bytes=(root/LEDGER).read_bytes()
+    obs=load_ledger(root, ledger_bytes)
     pins={m:sha256(root/p) for m,p in INPUTS.items()}
     reports={m:json.loads((root/p).read_text()) for m,p in INPUTS.items()}
     require(all(r["publication_permitted"] is False for r in reports.values()),
@@ -157,7 +176,7 @@ def consolidate(root):
     return {"schema":1,"scope":"Research locators, not documentary approval",
             "source_sha256":nav["source_sha256"],"input_sha256":pins,
             "page_receipt_sha256":nav["input_page_receipt_sha256"],
-            "visual_ledger_sha256":sha256(root/LEDGER),"known_scan_gap":GAP,
+            "visual_ledger_sha256":hashlib.sha256(ledger_bytes).hexdigest(),"known_scan_gap":GAP,
             "summary":summary,"articles":result,"page_candidates":reverse,
             "unresolved_worklist":worklist,
             "observed_non_article_units":{i:u for i,u in obs["units"].items() if u["kind"]!="article"},
