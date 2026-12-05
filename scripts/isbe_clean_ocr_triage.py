@@ -330,7 +330,59 @@ def read_nav(root):
     require(nav["schema"]==2 and nav["publication_permitted"] is False,"Invalid navigation")
     return nav
 
-def build(root,volume,output):
+def json_digest(value):
+    return hashlib.sha256(json.dumps(value,ensure_ascii=False,sort_keys=True,
+                                    separators=(",",":")).encode("utf-8")).hexdigest()
+
+
+def engine_identity(root):
+    # Include every Python dependency conservatively rather than relying on
+    # a hand-maintained import list. No interpreter cache or generated report.
+    import sys
+    p=subprocess.run(["pdftotext","-v"],capture_output=True,check=True,timeout=10)
+    return {"python":list(sys.version_info[:3]),"pymupdf":pymupdf.VersionBind,
+            "poppler":(p.stdout+p.stderr).decode("utf-8").splitlines()[0],
+            "scripts_sha256":json_digest([(str(f.relative_to(root)),sha256(f))
+                for f in sorted((root/"scripts").rglob("*.py"))])}
+
+
+def volume_input(root,nav,ctx,volume,witness,engine):
+    ids=[i for i,r in nav["articles"].items() if r["volume"]==volume]
+    wanted=set(ids)
+    return json_digest({
+        "engine":engine,"volume":volume,"witness":witness,
+        "source_sha256":nav["source_sha256"],
+        "navigation_sha256":sha256(root/NAV),
+        "manuscripts":[(i,sha256(root/"editions/en/classic"/(i+".md"))) for i in ids],
+        "corrections":[e for e in parse_ledger(ctx["ledger"])
+                       if e["proposal"]["article_id"] in wanted],
+        "observations":[r for r in ctx["observations"] if r["volume"]==volume]})
+
+
+def seal_volume(report):
+    return {**report,"payload_sha256":json_digest(report)}
+
+
+def verify_volume_seal(report):
+    raw={k:v for k,v in report.items() if k!="payload_sha256"}
+    require(report.get("payload_sha256")==json_digest(raw),"Volume payload digest mismatch")
+
+
+def retained_volume(retained,volume,input_sha256):
+    if retained.get("schema")!=3 or retained.get("publication_permitted") is not False:
+        return None
+    meta=retained.get("volumes",{}).get(volume,{})
+    if meta.get("input_sha256")!=input_sha256:
+        return None
+    articles=[r for r in retained["articles"] if r["volume"]==volume]
+    ids={r["article_id"] for r in articles}
+    controls=[r for r in retained["literal_control_rows"] if r["article_id"] in ids]
+    report={**meta,"articles":articles,"literal_control_rows":controls}
+    verify_volume_seal(report)
+    return report
+
+
+def build(root,volume,output,*,reuse_retained=False):
     nav=read_nav(root)
     _,manifest=pinned(root)
     pdf=root/"witnesses/print/original"/f"volume-{volume}.pdf"
@@ -339,6 +391,15 @@ def build(root,volume,output):
     clean=clean_context(root, ctx)
     baseline_texts={i:clean_text(ctx["articles"][i]) for i in ctx["states"]}
     require(set(clean)==set(nav["articles"]),"Clean article inventory mismatch")
+    input_sha=volume_input(root,nav,ctx,volume,witness,engine_identity(root))
+    if reuse_retained and (root/OUTPUT).is_file():
+        previous=json.loads((root/OUTPUT).read_text(encoding="utf-8"))
+        cached=retained_volume(previous,volume,input_sha)
+        if cached is not None:
+            save(output,cached)
+            print(json.dumps({"volume":volume,"screening_cache":"hit","input_sha256":input_sha}))
+            return
+    print(json.dumps({"volume":volume,"screening_cache":"miss","input_sha256":input_sha}))
     with tempfile.TemporaryDirectory() as tmp:
         bbox=Path(tmp)/"pages.xhtml"
         subprocess.run(["pdftotext","-bbox-layout",str(pdf),str(bbox)],check=True,timeout=300)
@@ -387,7 +448,7 @@ def build(root,volume,output):
                      "historical_control":control,
                      "observed_region_comparison":observed.get(i),
                      "visual_boundary_verified_by_ocr":False,"documentary_clean_verified":False})
-    summary={"volume":volume,"source_pdf_sha256":witness["pdf_sha256"],
+    summary={"volume":volume,"input_sha256":input_sha,"source_pdf_sha256":witness["pdf_sha256"],
              "navigation_sha256":sha256(root/NAV),
              "article_count":len(rows),"status_counts":dict(Counter(r["status"] for r in rows)),
              "publication_permitted":False}
@@ -398,7 +459,7 @@ def build(root,volume,output):
     controls=literal_control_rows(ctx,volume,pdf)
     summary["literal_control_counts"]=literal_counts(controls)
     summary["literal_control_groups"]=len(controls)
-    save(output,{**summary,"articles":rows,"literal_control_rows":controls})
+    save(output,seal_volume({**summary,"articles":rows,"literal_control_rows":controls}))
     print(json.dumps(summary))
 
 def observed_summary(rows):
@@ -420,10 +481,19 @@ def merge(root,paths,output):
     clean=clean_context(root,ctx)
     rows,volumes={},{}
     literal_by_volume={}
+    engine=engine_identity(root)
     for path in paths:
         d=json.loads(path.read_text())
         v=d["volume"]
+        verify_volume_seal(d)
         w,=[w for w in manifest["volumes"] if w["volume"]==v]
+        require(d["input_sha256"]==volume_input(root,nav,ctx,v,w,engine),
+                "Volume screening inputs differ")
+        require(d["article_count"]==len(d["articles"])
+                and d["status_counts"]==dict(Counter(r["status"] for r in d["articles"]))
+                and d["bounded_status_counts"]==dict(Counter(
+                    r["bounded_comparison"]["status"] for r in d["articles"])),
+                "Volume summary counts drift")
         require(v not in volumes and d["source_pdf_sha256"]==w["pdf_sha256"] and
                 d["navigation_sha256"]==sha256(root/NAV) and not d["publication_permitted"],
                 "Volume pin mismatch")
@@ -502,7 +572,8 @@ def merge(root,paths,output):
         volumes[v]={k:x for k,x in d.items() if k not in ("articles","literal_control_rows")}
     require(set(volumes)==set("12345") and set(rows)==set(nav["articles"]),"Incomplete triage")
     ordered=[rows[i] for i in nav["articles"]]
-    summary={"schema":2,"navigation_sha256":sha256(root/NAV),
+    summary={"schema":3,"navigation_sha256":sha256(root/NAV),
+             "screening_engine":engine,
              "article_count":len(ordered),"status_counts":dict(Counter(r["status"] for r in ordered)),
              "bounded_status_counts":dict(Counter(r["bounded_comparison"]["status"] for r in ordered)),
              "historical_control_counts":dict(Counter(
@@ -526,11 +597,12 @@ def main():
     b=sub.add_parser("volume")
     b.add_argument("--volume",choices=list("12345"),required=True)
     b.add_argument("--output",type=Path,required=True)
+    b.add_argument("--reuse-retained",action="store_true")
     m=sub.add_parser("merge")
     m.add_argument("--reports",type=Path,nargs=5,required=True)
     m.add_argument("--output",type=Path,default=OUTPUT)
     a=p.parse_args()
-    if a.command=="volume":build(Path("."),a.volume,a.output)
+    if a.command=="volume":build(Path("."),a.volume,a.output,reuse_retained=a.reuse_retained)
     else:merge(Path("."),a.reports,a.output)
 
 if __name__=="__main__":
