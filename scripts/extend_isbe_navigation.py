@@ -7,11 +7,13 @@ from pathlib import Path
 
 from scripts.consolidate_isbe_locators import (
     OUTPUT as BASE, consolidate, crosses_gap, materialize, page_refs, receipts,
+    pinned_ledger_prefix,
 )
 from scripts.index_isbe_page_navigation import build as physical, require
 from scripts.isbe_heading_local_review import OUTPUT as LOCAL, verify_navigation
 from scripts.isbe_pdf_witness import GAP, save
 from scripts.validate_translation_identity import sha256
+from scripts.validate_isbe_documentary_pages import LEDGER
 
 OUTPUT=Path("witnesses/print/article-navigation-v2.json")
 
@@ -31,8 +33,13 @@ def apply_candidate(row,c,nav,proof):
     row["observed_outside_candidate"]=any(not pair[0]<=p<=pair[1] for p in row["observed_pages"])
 
 def build(root):
-    idx=consolidate(root)
-    verify_navigation(idx,json.loads((root/BASE).read_text()))
+    retained=json.loads((root/BASE).read_text())
+    current_ledger=(root/LEDGER).read_bytes()
+    historical=pinned_ledger_prefix(current_ledger,retained["visual_ledger_sha256"])
+    # Replay the exact old index before adding current observations. The
+    # heading-local report remains pinned to the immutable retained index.
+    verify_navigation(consolidate(root,historical),retained)
+    idx=consolidate(root,current_ledger)
     nav=physical(root)
     report=json.loads((root/LOCAL).read_text())
     require(report["navigation_sha256"]==sha256(root/BASE) and
