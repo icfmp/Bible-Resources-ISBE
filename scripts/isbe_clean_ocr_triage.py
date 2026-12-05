@@ -16,6 +16,8 @@ from pathlib import Path
 import subprocess
 import tempfile
 
+import pymupdf
+
 from scripts.audit_1915_article_ocr_word_counts import (
     assess, bbox_lines, latin_tokens, unique_print_headings,
 )
@@ -26,6 +28,8 @@ from scripts.isbe_pdf_witness import GAP, pinned, save, volume_witness
 from scripts.validate_translation_identity import TEI, XML_ID, sha256
 from scripts.verify_isbe_correction_repository import verify_repository, revised_xml
 from scripts.consolidate_isbe_locators import crosses_gap
+from scripts.extract_isbe_visual_packets import plan_packets, cache_key
+from scripts.validate_isbe_documentary_pages import summarize
 
 OUTPUT=Path("witnesses/print/clean-ocr-triage.json")
 
@@ -177,6 +181,55 @@ def bounded_rows(lines, entries, volume, baseline_texts=None):
                 baseline_texts[ident], entry["source_text"], print_text)
     return rows
 
+def observed_plans(ctx, volume):
+    # Reuse the same validated active observations and ordered region plans
+    # used by the documentary packet renderer. No new boundary inference.
+    units=summarize(ctx["nav"],ctx["observations"])["units"]
+    ids=[i for i,u in units.items()
+         if u["kind"]=="article" and u["boundary_status"]=="complete_observed"
+         and u["pages"][0][0]==volume]
+    return {p["unit_id"]:p for p in plan_packets(
+        ctx["nav"],ctx["observations"],ids)} if ids else {}
+
+
+def extract_region_text(page, bbox):
+    rect=page.rect
+    clip=pymupdf.Rect(rect.x0+bbox[0]*rect.width,rect.y0+bbox[1]*rect.height,
+                      rect.x0+bbox[2]*rect.width,rect.y0+bbox[3]*rect.height)
+    # Text coordinates are unrotated, whereas the visual rectangle follows
+    # the displayed page. Match the renderer's normalized coordinate system.
+    return page.get_text("text",clip=clip*page.derotation_matrix,sort=True)
+
+
+def observed_comparisons(pdf, plans, clean, baseline_texts):
+    results={}
+    if not plans:
+        return results
+    with pymupdf.open(pdf) as doc:
+        for i,plan in plans.items():
+            fragments=[extract_region_text(doc[r["physical_page"]-1],r["bbox"])
+                       for r in plan["regions"]]
+            printed=" ".join(fragments)
+            # Do not silently drop uncertain printed headings or empty crops.
+            # Report this independent comparison alongside the original path.
+            missing=sum(not f.strip() for f in fragments)
+            result={"region_plan_sha256":cache_key(plan),
+                    "region_count":len(fragments),"empty_text_regions":missing,
+                    "heading_normalized":False,
+                    "documentary_clean_verified":False}
+            if missing:
+                result.update(status="observed_region_text_incomplete",
+                              comparison=None,historical_control=None)
+            else:
+                current=clean_text(clean[i])
+                comparison=bounded_difference(current,printed)
+                result.update(status=comparison["status"],comparison=comparison,
+                    historical_control=historical_control(baseline_texts[i],current,printed)
+                    if i in baseline_texts else None)
+            results[i]=result
+    return results
+
+
 def clean_context(root, ctx=None):
     if ctx is None:
         ctx=verify_repository(root)
@@ -212,6 +265,7 @@ def build(root,volume,output):
                         "source_text":raw,"source_latin_tokens":tokens,
                         "tei_latin_tokens":len(tokens),"opening_latin_tokens":tokens[:16]})
     bounded=bounded_rows(lines,entries,volume,baseline_texts)
+    observed=observed_comparisons(pdf,observed_plans(ctx,volume),clean,baseline_texts)
     pages=defaultdict(list)
     for line in lines:
         pages[line["page"]].extend(latin_tokens(line["text"]))
@@ -242,16 +296,30 @@ def build(root,volume,output):
                      "candidate_interval":pair,"candidate_method":r["candidate_method"],
                      **metrics,"bounded_comparison":comparison,
                      "historical_control":control,
+                     "observed_region_comparison":observed.get(i),
                      "visual_boundary_verified_by_ocr":False,"documentary_clean_verified":False})
     summary={"volume":volume,"source_pdf_sha256":witness["pdf_sha256"],
              "navigation_sha256":sha256(root/NAV),
              "article_count":len(rows),"status_counts":dict(Counter(r["status"] for r in rows)),
              "publication_permitted":False}
     summary["bounded_status_counts"]=dict(Counter(r["bounded_comparison"]["status"] for r in rows))
+    summary.update(observed_summary(rows))
     summary["historical_control_counts"]=dict(Counter(
         r["historical_control"]["status"] for r in rows if r["historical_control"] is not None))
     save(output,{**summary,"articles":rows})
     print(json.dumps(summary))
+
+def observed_summary(rows):
+    observed=[r["observed_region_comparison"] for r in rows
+              if r["observed_region_comparison"] is not None]
+    controls=[r["historical_control"] for r in observed if r["historical_control"] is not None]
+    return {"observed_region_counts":dict(Counter(r["status"] for r in observed)),
+            "observed_region_historical_control_counts":dict(Counter(r["status"] for r in controls)),
+            "observed_region_articles":len(observed),
+            "observed_region_revised_articles":sum(
+                r["historical_control"] is not None and r["observed_region_comparison"] is not None
+                for r in rows)}
+
 
 def merge(root,paths,output):
     nav=read_nav(root)
@@ -266,6 +334,7 @@ def merge(root,paths,output):
         require(v not in volumes and d["source_pdf_sha256"]==w["pdf_sha256"] and
                 d["navigation_sha256"]==sha256(root/NAV) and not d["publication_permitted"],
                 "Volume pin mismatch")
+        plans=observed_plans(ctx,v)
         for r in d["articles"]:
             i=r["article_id"]
             old=nav["articles"][i]
@@ -301,7 +370,32 @@ def merge(root,paths,output):
                           "baseline_article_not_flagged" if before["status"]=="bounded_latin_exact_candidate" else
                           "baseline_short_or_long_review")
                 require(control["status"]==expected,"Historical control classification drift")
+            region=r["observed_region_comparison"]
+            require((region is not None)==(i in plans),"Observed region inventory drift")
+            if region is not None:
+                require(region["region_plan_sha256"]==cache_key(plans[i])
+                        and region["region_count"]==len(plans[i]["regions"])
+                        and type(region["empty_text_regions"]) is int
+                        and 0<=region["empty_text_regions"]<=region["region_count"]
+                        and region["heading_normalized"] is False
+                        and region["documentary_clean_verified"] is False,
+                        "Observed region pin or scope mismatch")
+                if region["empty_text_regions"]:
+                    require(region["comparison"] is None and region["historical_control"] is None
+                            and region["status"]=="observed_region_text_incomplete",
+                            "Incomplete region cannot be scored")
+                else:
+                    require(region["status"]==region["comparison"]["status"]
+                            and (region["historical_control"] is not None)==(i in ctx["states"]),
+                            "Observed region comparison mismatch")
+                    if region["historical_control"] is not None:
+                        require(region["historical_control"]["individual_defect_recall_assessed"] is False
+                                and region["historical_control"]["current_comparison_status"]==region["status"]
+                                and region["historical_control"]["normalized_source_changed"]==control["normalized_source_changed"],
+                                "Observed region control mismatch")
             rows[i]=r
+        require(all(d[k]==x for k,x in observed_summary(d["articles"]).items()),
+                "Observed region summary drift")
         require(d["historical_control_counts"]==dict(Counter(
             r["historical_control"]["status"] for r in d["articles"] if r["historical_control"] is not None)),
             "Volume historical control counts drift")
@@ -317,6 +411,8 @@ def merge(root,paths,output):
              "historical_control_scope":"Frozen pre-revision articles, current provisional boundaries, article-level flags only",
              "documentary_clean_approvals_claimed":0,"publication_permitted":False}
     require(sum(summary["historical_control_counts"].values())==len(ctx["states"]),"Incomplete historical controls")
+    summary.update(observed_summary(ordered))
+    summary["observed_region_scope"]="Complete recorded regions, raw embedded OCR including printed headings; not documentary approval"
     save(output,{**summary,"volumes":volumes,"articles":ordered})
     print(json.dumps(summary))
 
