@@ -1,6 +1,6 @@
 import unittest
 from scripts.extend_isbe_navigation import apply_candidate
-from scripts.isbe_clean_ocr_triage import measure, bounded_difference
+from scripts.isbe_clean_ocr_triage import measure, bounded_difference, historical_control
 
 class TriageTests(unittest.TestCase):
     def test_exact_context(self):
@@ -54,3 +54,25 @@ class TriageTests(unittest.TestCase):
         r=bounded_difference("one "*2001,"two "*2001)
         self.assertEqual(r["status"],"bounded_long_span_review")
         self.assertIsNone(r["difference_counts"])
+
+    def test_historical_control_flags_baseline(self):
+        r=historical_control("one two three four five","one two missing three four five",
+                             "one two missing three four five")
+        self.assertEqual(r["status"],"baseline_article_flagged")
+        self.assertEqual(r["current_comparison_status"],"bounded_latin_exact_candidate")
+        self.assertFalse(r["individual_defect_recall_assessed"])
+
+    def test_historical_control_unflagged_baseline(self):
+        r=historical_control("one two three four five","one two missing three four five",
+                             "one two three four five")
+        self.assertEqual(r["status"],"baseline_article_not_flagged")
+
+    def test_historical_control_unresolved_and_normalization(self):
+        self.assertEqual(historical_control("one two","one two three")["status"],
+                         "baseline_extent_unresolved")
+        self.assertEqual(historical_control("one two","One two.")["status"],
+                         "revision_not_distinguishable_by_normalization")
+
+    def test_historical_control_short(self):
+        self.assertEqual(historical_control("one two","one three","one three")["status"],
+                         "baseline_short_or_long_review")
