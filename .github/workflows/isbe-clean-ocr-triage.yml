@@ -8,6 +8,12 @@ on:
       - 'scripts/extend_isbe_navigation.py'
       - 'scripts/isbe_clean_ocr_triage.py'
       - 'scripts/isbe_reocr_qualification.py'
+      - 'scripts/isbe_clean_review_queue.py'
+      - 'scripts/prepare_isbe_documentary_cohorts.py'
+      - 'scripts/record_isbe_documentary_comparisons.py'
+      - 'scripts/integrate_isbe_candidate.py'
+      - 'scripts/audit_tei_structure.py'
+      - 'editorial/documentary/comparisons.jsonl'
       - 'tests/test_isbe_clean_ocr_triage.py'
       - 'tests/test_consolidate_isbe_locators.py'
       - 'scripts/consolidate_isbe_locators.py'
@@ -32,6 +38,11 @@ on:
       - 'witnesses/print/page-supplement/RECEIPT.json'
       - 'workspace/witnesses/print/1915-volume-witnesses.json'
   workflow_dispatch:
+    inputs:
+      reocr:
+        description: Repeat independent raster OCR qualification
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -78,16 +89,21 @@ jobs:
       - run: python -m scripts.extend_isbe_navigation
       - run: python -m scripts.isbe_clean_ocr_triage merge --reports reports/volume-*.json
       - name: Install independent OCR engine and language data
+        if: github.event_name == 'workflow_dispatch' && inputs.reocr
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-grc tesseract-ocr-heb tesseract-ocr-ara
-      - run: python -m scripts.isbe_reocr_qualification
+      - run: python -m scripts.isbe_clean_review_queue
+      # Independent OCR is an optional research pilot, not the default gate.
+      - if: github.event_name == 'workflow_dispatch' && inputs.reocr
+        run: python -m scripts.isbe_reocr_qualification
       - uses: actions/upload-artifact@v4
         with:
           name: consolidated-navigation-and-clean-ocr-triage
           path: |
             witnesses/print/article-navigation-v2.json
             witnesses/print/clean-ocr-triage.json
+            witnesses/print/clean-review-queue.json
             witnesses/print/clean-reocr-qualification.json
           if-no-files-found: error
       - name: Retain verified reports with branch lease
@@ -97,7 +113,7 @@ jobs:
           test "$(git ls-remote origin "$branch" | cut -f1)" = "$GITHUB_SHA"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add witnesses/print/article-navigation-v2.json witnesses/print/clean-ocr-triage.json witnesses/print/clean-reocr-qualification.json
+          git add witnesses/print/article-navigation-v2.json witnesses/print/clean-ocr-triage.json witnesses/print/clean-review-queue.json witnesses/print/clean-reocr-qualification.json
           if ! git diff --cached --quiet; then
             git commit -m "Record extended navigation and corpus-wide clean OCR triage (#163)"
             git push origin HEAD:"$branch"
