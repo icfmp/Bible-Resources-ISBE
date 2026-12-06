@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-9ee4628d8cc9f7e85fc6", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "b2cd7f0e83553a59c75d47cd62743bc5592edebbdc81856da20f06737d9a0840", "source_key": "ABIJAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-9ee4628d8cc9f7e85fc6", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "4deaacf997467031116d98af41fb5823fe75916b57be85fc3e111a3709b19b2a", "source_key": "ABIJAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ABIJAH
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a-bi'-ja ('abhiyah or 'abhiyahu (⟦ISBE:KEEP:3:2Ch 13:20⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:21⟧), "my father is Yahweh," or "Yahweh is father"): The name of six or more men and two women in the Old Testament.
+a-bī′jä ('abhiyah or 'abhiyahu (⟦ISBE:KEEP:3:2Ch 13:20⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:21⟧), "my father is Yahweh," or "Yahweh is father"): The name of six or more men and two women in the Old Testament.
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:5 -->
@@ -29,7 +29,7 @@ a-bi'-ja ('abhiyah or 'abhiyahu (⟦ISBE:KEEP:3:2Ch 13:20⟧⟦ISBE:FIX:3:tail�
 <!-- ISBE-END:16 -->
 
 <!-- ISBE-BLOCK:24 -->
-The statements concerning Abijah's mother afford great opportunity for a person who is interested in finding discrepancies in the Bible narrative. She is said to have been Maacah the daughter of Absalom (⟦ISBE:KEEP:25:1Ki 15:2⟧⟦ISBE:FIX:25:tail⟧⟦ISBE:KEEP:26:2Ch 11:20⟧⟦ISBE:FIX:26:tail⟧⟦ISBE:KEEP:27:21⟧⟦ISBE:FIX:27:tail⟧⟦ISBE:KEEP:28:22⟧). As more than 50 years elapsed between the adolescence of Absalom and the accession of Rehoboam, the suggestion at once emerges that she may have been Absalom's daughter in the sense of being his granddaughter. But Maacha the daughter of Absalom was the mother of Asa, Abijam's son and successor (⟦ISBE:KEEP:29:1Ki 15:10⟧⟦ISBE:FIX:29:tail⟧⟦ISBE:KEEP:30:13⟧⟦ISBE:FIX:30:tail⟧⟦ISBE:KEEP:31:2Ch 15:16⟧). Further we are explicitly told that Absalom had three sons and one daughter (⟦ISBE:KEEP:32:2Sa 14:27⟧). It is inferred that the three sons died young, inasmuch as Absalom before his death built him a monument because he had no son (⟦ISBE:KEEP:33:2Sa 18:18⟧). The daughter was distinguished for her beauty, but her name was Tamar, not Maacah. Finally, the narrative tells us that the name of Abijah's mother was "Micaiah the daughter of Uriel of Gibeah" (⟦ISBE:KEEP:34:2Ch 13:2⟧⟦ISBE:FIX:34:tail⟧
+The statements concerning Abijah's mother afford great opportunity for a person who is interested in finding discrepancies in the Bible narrative. She is said to have been Maacah the daughter of Absalom (⟦ISBE:KEEP:25:1Ki 15:2⟧⟦ISBE:FIX:25:tail⟧⟦ISBE:KEEP:26:2Ch 11:20⟧⟦ISBE:FIX:26:tail⟧⟦ISBE:KEEP:27:21⟧⟦ISBE:FIX:27:tail⟧⟦ISBE:KEEP:28:22⟧). As more than 50 years elapsed between the adolescence of Absalom and the accession of Rehoboam, the suggestion at once emerges that she may have been Absalom's daughter in the sense of being his granddaughter. But Maacah the daughter of Absalom was the mother of Asa, Abijam's son and successor (⟦ISBE:KEEP:29:1Ki 15:10⟧⟦ISBE:FIX:29:tail⟧⟦ISBE:KEEP:30:13⟧⟦ISBE:FIX:30:tail⟧⟦ISBE:KEEP:31:2Ch 15:16⟧). Further we are explicitly told that Absalom had three sons and one daughter (⟦ISBE:KEEP:32:2Sa 14:27⟧). It is inferred that the three sons died young, inasmuch as Absalom before his death built him a monument because he had no son (⟦ISBE:KEEP:33:2Sa 18:18⟧). The daughter was distinguished for her beauty, but her name was Tamar, not Maacah. Finally, the narrative tells us that the name of Abijah's mother was "Micaiah the daughter of Uriel of Gibeah" (⟦ISBE:KEEP:34:2Ch 13:2⟧⟦ISBE:FIX:34:tail⟧
 <!-- ISBE-END:24 -->
 
 <!-- ISBE-BLOCK:35 -->

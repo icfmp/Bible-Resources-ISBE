@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-8df7aa95101cb976eff9", "language": "fr", "preserve": {"15:text": "Original author byline retained", "1:text": "Original canonical proper name retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "f96ede5427e4cbb6a3d019b9c0c6edaaea5a4160fe7e29b20a311f07ecbe56f3", "source_key": "ABIHAIL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-8df7aa95101cb976eff9", "language": "fr", "preserve": {"15:text": "Original author byline retained", "1:text": "Original canonical proper name retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "194980a9133eab004b8a2fb9e19c9d5171fb5908bd7e52199e802c3423b3d002", "source_key": "ABIHAIL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ABIHAIL
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ab'-i-hal ('abhichayil ; dans certains manuscrits, au féminin, 'abhihayil, mais la première forme est préférable : « père ou source de force ») : Cinq personnes de l'Ancien Testament portent ce nom :
+ab′i-hāl ('abhichayil ; dans certains manuscrits, au féminin, 'abhihayil, mais la première forme est préférable : « père ou source de force ») : Cinq personnes de l'Ancien Testament portent ce nom :
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->

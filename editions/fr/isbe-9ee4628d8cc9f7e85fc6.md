@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-9ee4628d8cc9f7e85fc6", "language": "fr", "preserve": {"1:text": "Canonical original proper name retained", "23:text": "Original source label retained", "51:text": "Original source label retained", "52:text": "Original historical author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "b2cd7f0e83553a59c75d47cd62743bc5592edebbdc81856da20f06737d9a0840", "source_key": "ABIJAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-9ee4628d8cc9f7e85fc6", "language": "fr", "preserve": {"1:text": "Canonical original proper name retained", "23:text": "Original source label retained", "51:text": "Original source label retained", "52:text": "Original historical author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "4deaacf997467031116d98af41fb5823fe75916b57be85fc3e111a3709b19b2a", "source_key": "ABIJAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ABIJAH
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a-bi'-ja ('abhiyah ou 'abhiyahu (⟦ISBE:KEEP:3:2Ch 13:20⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:21⟧), « mon père est Yahvé » ou « Yahvé est père ») : Nom d'au moins six hommes et deux femmes de l'Ancien Testament.
+a-bī′jä ('abhiyah ou 'abhiyahu (⟦ISBE:KEEP:3:2Ch 13:20⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:21⟧), « mon père est Yahvé » ou « Yahvé est père ») : Nom d'au moins six hommes et deux femmes de l'Ancien Testament.
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:5 -->
