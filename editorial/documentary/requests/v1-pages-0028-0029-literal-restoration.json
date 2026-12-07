@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-49a034f0665a3e126d10",
+      "source_key": "ABED-NEGO",
+      "source_markdown_sha256": "e450912915ad715092a6880d092a16b3620ad77a337310dabb6e603a844a9d1b",
+      "regions": [
+        {
+          "observation_id": "v1-p0028-visual-002",
+          "region_index": 10,
+          "page_label": "4",
+          "image_sha256": "1a8dd28f296bdfa836bf2124f0f086328d2591d4c62a3dfe794390079b33ed68"
+        },
+        {
+          "observation_id": "v1-p0029-visual-001",
+          "region_index": 0,
+          "page_label": "5",
+          "image_sha256": "2b150bef28da6c8cb9841fadbc47a5c635f82c8dc739cbf998a30482e946f9d5"
+        }
+      ],
+      "packet_job": 145093582553,
+      "packet_run": 47348244772,
+      "correction_id": "v1-49a034f0665a3e126d10-literal-001",
+      "edits": [
+        {
+          "before": "it seems ore probable",
+          "after": "it seems more probable",
+          "french_before": "il paraît toutefois plus probable",
+          "french_after": "il paraît toutefois plus probable",
+          "evidence_region": 0
+        },
+        {
+          "before": "which Nebuehadnezzar had set up",
+          "after": "which Nebuchadnezzar had set up",
+          "french_before": "statue dressée par Nebucadnetsar",
+          "french_after": "statue dressée par Nebucadnetsar",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Two unmistakable English transcription errors restored; the existing French already conveys both readings.",
+        "Historical Hebrew/Aramaic forms, vocalization and transliterations at the opening, other typography, and protected-reference semantics remain open; no full documentary approval."
+      ]
+    },
+    {
+      "article_id": "isbe-baff7fece6ec5e2bec0c",
+      "source_key": "ABEL (1)",
+      "source_markdown_sha256": "20fdfbcafbb4d2f0263c0608e4708c0107a5ff7840364b0e477b4cd17606beea",
+      "regions": [
+        {
+          "observation_id": "v1-p0029-visual-001",
+          "region_index": 1,
+          "page_label": "5",
+          "image_sha256": "26372011e8a715bdf1c96ca2eae83b42503cb0b27e7decf38ed5898c0a0b8ef4"
+        },
+        {
+          "observation_id": "v1-p0029-visual-001",
+          "region_index": 2,
+          "page_label": "5",
+          "image_sha256": "eac7471827a94d651c8a471f0eb9a66a0c90ff738c7af7cd3c041e36677df6e8"
+        }
+      ],
+      "packet_job": 145093582553,
+      "packet_run": 47348244772,
+      "correction_id": "v1-baff7fece6ec5e2bec0c-literal-001",
+      "edits": [
+        {
+          "before": "a'-bel (hebhel; Abel;",
+          "after": "ā′bel (הֶבֶל, hebhel; Ἄβελ, Abel;",
+          "french_before": "a'-bel (hebhel ; Abel ;",
+          "french_after": "ā′bel (הֶבֶל, hebhel ; Ἄβελ, Abel ;",
+          "evidence_region": 0
+        },
+        {
+          "before": "Some translation \"a breath,\"",
+          "after": "Some translate \"a breath,\"",
+          "french_before": "Certains traduisent ce nom par",
+          "french_after": "Certains traduisent ce nom par",
+          "evidence_region": 0
+        },
+        {
+          "before": "Jabal, yabhal,",
+          "after": "Jabal, yābhāl,",
+          "french_before": "Jabal, yabhal,",
+          "french_after": "Jabal, yābhāl,",
+          "evidence_region": 0
+        },
+        {
+          "before": "verb harah",
+          "after": "verb hārāh",
+          "french_before": "verbe harah",
+          "french_after": "verbe hārāh",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Opening pronunciation, visible Hebrew and Greek headword forms, two transliteration accents and erroneous expansion of the printed abbreviation tr restored; the French already translates the latter correctly.",
+        "Other script forms in the worshipper section, Greek transliteration accentuation, historical abbreviation expansions, Jehovah/Yahweh policy, brackets and protected references remain open. No full documentary approval."
+      ]
+    }
+  ]
+}
