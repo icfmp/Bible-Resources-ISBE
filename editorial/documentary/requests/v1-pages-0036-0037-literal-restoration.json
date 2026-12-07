@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-9b156bcf80f6e69733ff",
+      "source_key": "ABISHAG",
+      "source_markdown_sha256": "0e975ada3f3b677bb398b33ab84e19c731049ac10be4a8045f42b2433e6fe069",
+      "regions": [
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 6,
+          "page_label": "12",
+          "image_sha256": "8541b2a650cbc49894b2e5cbe75376b2c26ca13560df931447a3e3e10ee88e0d"
+        },
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 0,
+          "page_label": "13",
+          "image_sha256": "0ea3512d5cf8d8836a42ecb48c1ab8ef377f65696ddc43146b307b63f3d45e7a"
+        }
+      ],
+      "packet_job": 145093582618,
+      "packet_run": 47348244772,
+      "correction_id": "v1-9b156bcf80f6e69733ff-literal-001",
+      "edits": [
+        {
+          "before": "ab'-i-shag, a-bi'-shag ('abhishagh,",
+          "after": "ab′i-shag, a-bi′shag (אֲבִישַׁג, ’ăbhīshagh,",
+          "french_before": "ab'-i-shag, a-bi'-shag ('abhishagh,",
+          "french_after": "ab′i-shag, a-bi′shag (אֲבִישַׁג, ’ăbhīshagh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Complete article text compared with both historical crops; restore the opening pronunciation, Hebrew spelling and transliteration.",
+        "Printed reference 1 K 1 1–4.15; 2 17.21.22 differs from the protected source representation, requiring reference-aware review. Historical typography and French modality (would have been vs aurait pu constituer; supposably) remain open. No full documentary approval."
+      ]
+    },
+    {
+      "article_id": "isbe-c36db031d326747e50da",
+      "source_key": "ABISHAI",
+      "source_markdown_sha256": "82e7a70a5cd4e415421aa315f6833c56b1f26c48bc31e8e7b97f7846a098054b",
+      "regions": [
+        {
+          "observation_id": "v1-p0037-visual-001",
+          "region_index": 1,
+          "page_label": "13",
+          "image_sha256": "fe38f49094fd8c60820fd5d4e9b3c7874e6e65fcdc1daaa6c8b842903a15ac32"
+        }
+      ],
+      "packet_job": 145093582618,
+      "packet_run": 47348244772,
+      "correction_id": "v1-c36db031d326747e50da-literal-001",
+      "edits": [
+        {
+          "before": "ab'-i-shi, a-bi'-shi ('abhishai, in Ch 'abhshai;",
+          "after": "ab′i-shī, a-bi′shī (אֲבִישַׁי, ’ăbhīshai, in Ch אַבְשַׁי, ’abhshai;",
+          "french_before": "ab'-i-shi, a-bi'-shi ('abhishai, 'abhshai dans les Chroniques ;",
+          "french_after": "ab′i-shī, a-bi′shī (אֲבִישַׁי, ’ăbhīshai, אַבְשַׁי, ’abhshai dans les Chroniques ;",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Complete article compared with the historical crop; restore opening pronunciation, two Hebrew forms and transliteration.",
+        "Historical paragraph boundaries, abbreviation expansion and protected reference tails remain open. French omits that Joab was the leader and more famous; the conditional in the three hundred men passage weakens the source. These French-only changes require a separate editorial path (existing literal gate rejects English no-ops). No full documentary approval."
+      ]
+    }
+  ]
+}
