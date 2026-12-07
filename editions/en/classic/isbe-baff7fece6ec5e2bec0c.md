@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-baff7fece6ec5e2bec0c", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "67ca9dc547f3571f643ca0fa6aa3b49705c676e03a929af21bb5e9762306a88b", "source_key": "ABEL (1)", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-baff7fece6ec5e2bec0c", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "4eed11dfb799ba1aea6a76b2d12c799046dfa12f9c836e85075db260414e59ab", "source_key": "ABEL (1)", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ABEL (1)
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a'-bel (hebhel; Abel; Westcott and Hort, The New Testament in Greek Habel; etymology uncertain. Some translation "a breath," "vapor," "transitoriness," which are suggestive of his brief existence and tragic end; others take it to be a variant of Jabal, yabhal, "shepherd" or "herdman," ⟦ISBE:KEEP:3:Ge 4:20⟧. Compare Assyrian ablu and Babylonian abil, "son"): The second son of Adam and Eve. The absence of the verb harah (⟦ISBE:KEEP:4:Ge 4:2⟧; compare ⟦ISBE:KEEP:5:Ge 4:1⟧) has been taken to imply, perhaps truly, that Cain and Abel were twins.
+ā′bel (הֶבֶל, hebhel; Ἄβελ, Abel; Westcott and Hort, The New Testament in Greek Habel; etymology uncertain. Some translate "a breath," "vapor," "transitoriness," which are suggestive of his brief existence and tragic end; others take it to be a variant of Jabal, yābhāl, "shepherd" or "herdman," ⟦ISBE:KEEP:3:Ge 4:20⟧. Compare Assyrian ablu and Babylonian abil, "son"): The second son of Adam and Eve. The absence of the verb hārāh (⟦ISBE:KEEP:4:Ge 4:2⟧; compare ⟦ISBE:KEEP:5:Ge 4:1⟧) has been taken to imply, perhaps truly, that Cain and Abel were twins.
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:6 -->
