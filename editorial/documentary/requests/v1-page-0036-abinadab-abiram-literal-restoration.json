@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-c7de9086e938c670b6d8",
+      "source_key": "ABINADAB",
+      "source_markdown_sha256": "624b7331134fb20a3641de1f84fe6be970b873eaf27889897b3cda641dc1a2c0",
+      "regions": [
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 1,
+          "page_label": "12",
+          "image_sha256": "26b13e809a2d3cbe406db8d3f6b52d8d45b36fd3d7eab673e6ffcbf48bf49434"
+        }
+      ],
+      "packet_job": 145093582618,
+      "packet_run": 47348244772,
+      "correction_id": "v1-c7de9086e938c670b6d8-literal-001",
+      "edits": [
+        {
+          "before": "a-bin'-a-dab ('abhinadhabh,",
+          "after": "a-bin′a-dab (אֲבִינָדָב, ’ăbhīnādhābh,",
+          "french_before": "a-bin'-a-dab ('abhinadhabh,",
+          "french_after": "a-bin′a-dab (אֲבִינָדָב, ’ăbhīnādhābh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Complete crop compared: all four senses and byline present. Printed abbreviations and gibh`ah transliteration require separate review; the latter is visibly accented. The visible Gibeah has an elevated mark requiring investigation. Protected references, punctuation and French sentence boundaries remain open.",
+        "Opening pronunciation, Hebrew form and transliteration only; no full documentary approval."
+      ]
+    },
+    {
+      "article_id": "isbe-4a4b76502e4afd125aab",
+      "source_key": "ABIRAM",
+      "source_markdown_sha256": "4027fd2579968bc0ae94df053a6f765701759377f7486fabc9dc3a876ad10067",
+      "regions": [
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 3,
+          "page_label": "12",
+          "image_sha256": "c205e7a83da63cf3290ff2d7a40cac9335d945c9f67b0f64bb48c0351ac29d68"
+        }
+      ],
+      "packet_job": 145093582618,
+      "packet_run": 47348244772,
+      "correction_id": "v1-4a4b76502e4afd125aab-literal-001",
+      "edits": [
+        {
+          "before": "a-bi'-ram ('abhiram,",
+          "after": "a-bī′ram (אֲבִירָם, ’ăbhīrām,",
+          "french_before": "a-bi'-ram ('abhiram,",
+          "french_after": "a-bī′ram (אֲבִירָם, ’ăbhīrām,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Complete crop compared: both senses and byline present. Print Jehovah twice versus digital Yahweh; leave unresolved pending provenance policy. Print bracketed [who] versus digital (who), ellipsis typography and protected references remain open. French final conditional weakens the author's stated interpretation and needs separate target review.",
+        "Opening pronunciation, Hebrew form and transliteration only; no full documentary approval."
+      ]
+    }
+  ]
+}
