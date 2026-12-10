@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-4a4b76502e4afd125aab", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "a751571834256c1b8db52f49befdb7e40d38a6361a8463add364f0e1b37be01e", "source_key": "ABIRAM", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-4a4b76502e4afd125aab", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "8371f2859beeed9ef6830551136af09610c6dfb0652e7ea19c3f0ea7c58e9e6d", "source_key": "ABIRAM", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ABIRAM
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a-bi'-ram ('abhiram, "exalted father," or, "my father is an exalted one"):
+a-bī′ram (אֲבִירָם, ’ăbhīrām, "exalted father," or, "my father is an exalted one"):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->
