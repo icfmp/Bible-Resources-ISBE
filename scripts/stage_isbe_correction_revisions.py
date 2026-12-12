@@ -165,9 +165,9 @@ def paths(ident):
             "editorial/corrections/maps/" + ident + ".json")
 
 
-def verify_state_files(ident, state, read):
+def verify_state_files(ident, state, read, *, check_french=True):
     en, fr, mapping = paths(ident)
-    require(read(en) == state["clean"] and read(fr) == state["french"],
+    require(read(en) == state["clean"] and (not check_french or read(fr) == state["french"]),
             "Current manuscript bytes do not match replayed state")
     expected_map = json_line(state["map"]) + "\n" if state["previous"] is not None else None
     require(read(mapping) == expected_map, "Current revised source map differs")

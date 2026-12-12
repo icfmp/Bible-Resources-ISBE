@@ -10,15 +10,12 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-from collections import Counter
 
-from scripts.inventory_markdown_migration import FR, SOURCE, PILOT
 from scripts.migrate_isbe_manuscripts import record, reconstruct_english
 from scripts.markdown_translation_bridge import compile_loaded_draft
 from scripts.select_translation_pilot import SOURCE_COUNT, SOURCE_SHA256
-from scripts.validate_translation_identity import TEI, entries, read_body, sha256
+from scripts.validate_translation_identity import TEI, sha256
 
-RECEIPT = Path("migration/MANUSCRIPT_ROUNDTRIP.json")
 CLEAN = Path("editions/en/classic")
 TARGET = Path("editions/fr")
 PROGRESS = Path("editorial/progress.json")
@@ -45,23 +42,38 @@ def article_stats(article, row):
     }
 
 
+def active_context(root, proposed_french_ids=()):
+    # The revision replay uses article_stats to check stored progress.
+    from scripts.integrate_isbe_candidate import verify_complete_repository
+
+    context = verify_complete_repository(root, proposed_french_ids=proposed_french_ids)
+    if context["stale_article_corrections"]:
+        raise ValueError("Reassess superseded correction evidence before using the revised source")
+    return context
+
+
+def active_progress(context):
+    return [context["states"][ident]["progress"] if ident in context["states"] else progress
+            for ident, progress in context["inventory"].items()]
+
+
+def source_revision(progress):
+    identity = [(row["article_id"], row["source_markdown_sha256"]) for row in progress]
+    return hashlib.sha256(json.dumps(identity, separators=(",", ":")).encode()).hexdigest()
+
+
 def packets(root, destination, editorial, word_limit=60000):
     if word_limit < 1:
         raise ValueError("Positive word budget required")
-    if sha256(root / SOURCE) != SOURCE_SHA256:
-        raise ValueError("Pinned clean source changed")
-    receipt = load(root / RECEIPT)
-    if (receipt["clean_source_sha256"] != SOURCE_SHA256
-            or receipt["french_blockers"] or receipt["french_migrated"] != receipt["french_expected"]):
-        raise ValueError("Unverified manuscript migration")
-    _, body = read_body(root / SOURCE)
-    index = entries(body)
-    if len(index) != SOURCE_COUNT or len(receipt["articles"]) != len(index):
-        raise ValueError("Corpus inventory differs")
+    if editorial.resolve() == (root / PROGRESS.parent).resolve():
+        raise ValueError("Use a separate output directory for the active progress snapshot")
+    context = active_context(root)
+    progress = active_progress(context)
+    revision = source_revision(progress)
     if destination.exists() and any(destination.iterdir()):
         raise ValueError("Use an empty cache destination")
     destination.mkdir(parents=True, exist_ok=True)
-    locators, ledger, groups = {}, [], []
+    locators, groups = {}, []
     group, budget, total_words = [], 0, 0
 
     def flush():
@@ -81,47 +93,31 @@ def packets(root, destination, editorial, word_limit=60000):
                        "sha256": sha256(path)})
         group, budget = [], 0
 
-    for pos, ((ident, key), old) in enumerate(zip(index, receipt["articles"], strict=True)):
-        if (ident, key, pos) != (old["article_id"], old["source_key"], old["source_position"]):
-            raise ValueError("Migration receipt/source identity mismatch")
-        article = body[pos]
+    for current in progress:
+        ident = current["article_id"]
+        state = context["states"].get(ident)
+        article = state["article"] if state else context["articles"][ident]
         row = record(article)
-        path = root / CLEAN / (ident + ".md")
-        source_md = path.read_bytes()
+        source_md = (root / CLEAN / (ident + ".md")).read_bytes()
         source_hash = hashlib.sha256(source_md).hexdigest()
-        if source_hash != old["clean_markdown_sha256"]:
-            raise ValueError("Source manuscript drift: " + ident)
+        if source_hash != current["source_markdown_sha256"]:
+            raise ValueError("Source manuscript changed during packet generation: " + ident)
         reconstruct_english(article, row, source_md.decode("utf-8"))
         stats = article_stats(article, row)
         count = stats["source_words"]
         if group and budget + count > word_limit:
             flush()
-        packet = {**row, **stats, "source_position": pos, "markdown_sha256": source_hash,
-                  "markdown": source_md.decode("utf-8")}
+        packet = {**row, **stats, "source_position": current["source_position"],
+                  "markdown_sha256": source_hash, "markdown": source_md.decode("utf-8")}
         group.append(packet)
         budget += count
         total_words += count
-        target_path = root / TARGET / (ident + ".md")
-        target_hash = old.get("french_markdown_sha256")
-        if bool(target_hash) != target_path.exists():
-            raise ValueError("French migration presence mismatch: " + ident)
-        if target_hash and sha256(target_path) != target_hash:
-            raise ValueError("French migration manuscript changed: " + ident)
-        ledger.append({
-            "article_id": ident, "source_key": key, "source_position": pos,
-            "source_markdown_sha256": source_hash, **stats,
-            "target_markdown_sha256": target_hash,
-            "first_draft": "migrated" if target_hash else "not_started",
-            "structural_check": "migration_verified" if target_hash else "not_started",
-            "comparative_review": "legacy_evidence_not_reconciled" if target_hash else "not_started",
-            "independent_editorial_review": "pending" if target_hash else "not_started",
-            "migration_review_flags": old.get("migration_review_flags", []),
-        })
     flush()
     if len(locators) != SOURCE_COUNT:
         raise ValueError("Incomplete source cache")
     save(destination / "index.json", {
-        "source_sha256": SOURCE_SHA256, "source_articles": len(locators),
+        "source_sha256": SOURCE_SHA256, "source_revision_sha256": revision,
+        "source_articles": len(locators),
         "word_budget": word_limit, "source_words": total_words,
         "packets": groups, "articles": locators,
         "cache_is_disposable": True, "publication_permitted": False,
@@ -143,46 +139,20 @@ def packets(root, destination, editorial, word_limit=60000):
     if len(seen) != SOURCE_COUNT:
         raise ValueError("Cache readback incomplete")
 
-    # Preserve the full legacy review trail and copy explicit anomaly arrays
-    # without deduplication, paraphrase or inferred resolution.
-    flag_records, evidence_files = [], []
-    review_paths = sorted((root / FR / "cohorts").glob("*.json"))
-    review_paths += sorted((root / FR / "reviews").rglob("*"))
-    wave_paths = sorted((root / FR / "work-in-progress").glob("WAVE*.json"))
-    pilot_flags = root / PILOT.parent / "SOURCE_REVIEW_FLAGS.json"
-    for path in [*wave_paths, pilot_flags]:
-        data = load(path)
-        keys = ("source_flags", "source_witness_and_display_flags", "items")
-        for key in keys:
-            if key in data:
-                if not isinstance(data[key], list):
-                    raise ValueError("Unrecognized legacy anomaly schema: " + str(path))
-                for n, flag in enumerate(data[key]):
-                    flag_records.append({"legacy_path": str(path.relative_to(root)),
-                                         "legacy_field": key, "legacy_index": n, "record": flag})
-    for path in [*review_paths, *wave_paths, pilot_flags, root / RECEIPT]:
-        if path.is_file():
-            evidence_files.append({"path": str(path.relative_to(root)), "sha256": sha256(path)})
-    save(editorial / "anomalies.json", {
-        "source_sha256": SOURCE_SHA256,
-        "legacy_flags": flag_records,
-        "migration_flags": receipt["legacy_unchanged_review_flags"],
-        "legacy_evidence_files": evidence_files,
-        "resolution_inferred": False,
-    })
+    # Export an active view without overwriting the immutable migration inventory.
+    anomalies = load(root / ANOMALIES)
+    save(editorial / "anomalies.json", anomalies)
     save(editorial / "progress.json", {
-        "source_sha256": SOURCE_SHA256, "language": "fr",
-        "publication_permitted": False,
-        "legacy_evidence_preserved": True,
-        "legacy_independent_approvals_inferred": 0,
-        "articles": ledger,
+        **load(root / PROGRESS),
+        "source_revision_sha256": revision,
+        "articles": progress,
     })
     print(json.dumps({"articles": len(seen), "source_words": total_words,
-                      "packet_files": len(groups),
-                      "migrated_drafts": sum(bool(r["target_markdown_sha256"]) for r in ledger),
-                      "legacy_flag_records": len(flag_records),
-                      "legacy_evidence_files": len(evidence_files),
-                      "migration_flag_articles": len(receipt["legacy_unchanged_review_flags"])}))
+                      "source_revision_sha256": revision, "packet_files": len(groups),
+                      "migrated_drafts": context["summary"]["french_drafts"],
+                      "legacy_flag_records": len(anomalies["legacy_flags"]),
+                      "legacy_evidence_files": len(anomalies["legacy_evidence_files"]),
+                      "migration_flag_articles": len(anomalies["migration_flags"])}))
 
 
 def validate_article(article, row, clean_md, target_md, evidence):
@@ -213,29 +183,33 @@ def validate_article(article, row, clean_md, target_md, evidence):
             "publication_permitted": False}
 
 
-def validate_cohort(root, evidence_path, report):
-    if sha256(root / SOURCE) != SOURCE_SHA256:
-        raise ValueError("Pinned source changed")
+def validate_cohort(root, evidence_path, report, *, drafts=None):
     evidence = load(evidence_path)
     if evidence.get("source_sha256") != SOURCE_SHA256 or evidence.get("language") != "fr":
         raise ValueError("Wrong source or target language")
-    _, body = read_body(root / SOURCE)
-    by_id = {ident: body[pos] for pos, (ident, _) in enumerate(entries(body))}
-    seen, results = set(), []
-    for row in evidence["articles"]:
+    rows = evidence["articles"]
+    ids = {row["article_id"] for row in rows}
+    if not rows or len(ids) != len(rows):
+        raise ValueError("Empty cohort or duplicate cohort identity")
+    target = (root / TARGET).resolve()
+    drafts = drafts.resolve() if drafts is not None else target
+    context = active_context(root, ids if drafts == target else ())
+    if not ids <= context["articles"].keys():
+        raise ValueError("Unknown cohort article identity")
+    revision = source_revision(active_progress(context))
+    if evidence.get("source_revision_sha256") != revision:
+        raise ValueError("Missing or stale active source revision")
+    results = []
+    for row in rows:
         ident = row["article_id"]
-        if ident in seen or ident not in by_id:
-            raise ValueError("Duplicate or unknown cohort identity")
-        seen.add(ident)
-        article = by_id[ident]
+        state = context["states"].get(ident)
+        article = state["article"] if state else context["articles"][ident]
         results.append(validate_article(
             article, record(article), (root / CLEAN / (ident + ".md")).read_bytes(),
-            (root / TARGET / (ident + ".md")).read_bytes(), row))
-    if not results:
-        raise ValueError("Empty cohort")
+            (drafts / (ident + ".md")).read_bytes(), row))
     totals = {key: sum(r[key] for r in results) for key in
               ("source_words", "source_blocks", "references", "notes", "mutable_units")}
-    save(report, {"source_sha256": SOURCE_SHA256, "language": "fr",
+    save(report, {"source_sha256": SOURCE_SHA256, "source_revision_sha256": revision, "language": "fr",
                   "articles": results, "article_count": len(results), **totals,
                   "evidence_sha256": sha256(evidence_path),
                   "semantic_quality_certified_by_automation": False,
@@ -255,11 +229,13 @@ def main():
     validate.add_argument("--root", type=Path, default=Path("."))
     validate.add_argument("--evidence", type=Path, required=True)
     validate.add_argument("--report", type=Path, required=True)
+    validate.add_argument("--drafts", type=Path, help="Separate directory of candidate French Markdown")
     args = parser.parse_args()
     if args.action == "prepare":
         packets(args.root.resolve(), args.cache.resolve(), args.editorial.resolve(), args.word_limit)
     else:
-        validate_cohort(args.root.resolve(), args.evidence.resolve(), args.report.resolve())
+        validate_cohort(args.root.resolve(), args.evidence.resolve(), args.report.resolve(),
+                        drafts=args.drafts)
 
 
 if __name__ == "__main__":

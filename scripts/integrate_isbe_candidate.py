@@ -68,8 +68,8 @@ def stale_article_corrections(events, observations):
                           for e in event["proposal"]["evidence"])})
 
 
-def verify_complete_repository(root):
-    context = verify_repository(root)
+def verify_complete_repository(root, *, proposed_french_ids=()):
+    context = verify_repository(root, proposed_french_ids=proposed_french_ids)
     raw = read_text(context["root"], LEDGER)
     require(raw is not None, "Independent unit ledger missing")
     events = decode(raw)

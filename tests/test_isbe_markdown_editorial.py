@@ -1,10 +1,14 @@
 """Local checks reject absent, stale or structurally corrupted evidence."""
 import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.isbe_markdown_editorial import validate_article
+from scripts.isbe_markdown_editorial import (
+    SOURCE_SHA256, active_context, active_progress, source_revision,
+    validate_article, validate_cohort,
+)
 from scripts.isbe_translation_jsonl import render, slots
 from scripts.migrate_isbe_manuscripts import record, english_markdown
 from scripts.validate_translation_identity import read_body
@@ -52,6 +56,41 @@ class LocalEditorialTests(unittest.TestCase):
         self.evidence["target_markdown_sha256"] = hashlib.sha256(corrupt).hexdigest()
         with self.assertRaises(ValueError):
             validate_article(self.article, self.row, self.clean, corrupt, self.evidence)
+
+
+@unittest.skipUnless(Path("editorial/corrections/maps/isbe-413b804d23ddfae4dfcf.json").is_file(),
+                     "Retained AALAR revision is available only on the migration branch")
+class RevisedCohortTests(unittest.TestCase):
+    def test_corrected_manuscript_validates_and_frozen_source_hash_is_stale(self):
+        root = Path(".")
+        article_id = "isbe-413b804d23ddfae4dfcf"  # AALAR
+        context = active_context(root)
+        state = context["states"][article_id]
+        baseline_hash = context["inventory"][article_id]["source_markdown_sha256"]
+        self.assertNotEqual(state["progress"]["source_markdown_sha256"], baseline_hash)
+        source_pin = source_revision(active_progress(context))
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            (work / f"{article_id}.md").write_text(state["french"], encoding="utf-8")
+            article = {
+                "article_id": article_id,
+                "source_markdown_sha256": state["progress"]["source_markdown_sha256"],
+                "target_markdown_sha256": state["progress"]["target_markdown_sha256"],
+                "translation_pass_completed": True,
+                "comparison_pass_completed": True,
+                "comparison_notes": "Regression fixture for retained revisions.",
+            }
+            evidence = {"source_sha256": SOURCE_SHA256, "source_revision_sha256": source_pin,
+                        "language": "fr", "articles": [article]}
+            submitted = work / "evidence.json"
+            report = work / "report.json"
+            submitted.write_text(json.dumps(evidence), encoding="utf-8")
+            validate_cohort(root, submitted, report, drafts=work)
+            self.assertEqual(json.loads(report.read_text())["source_revision_sha256"], source_pin)
+            article["source_markdown_sha256"] = baseline_hash
+            submitted.write_text(json.dumps(evidence), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "stale two-pass evidence"):
+                validate_cohort(root, submitted, report, drafts=work)
 
 
 if __name__ == "__main__":

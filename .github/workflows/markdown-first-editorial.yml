@@ -1,15 +1,18 @@
-name: Prepare ISBE Markdown-first editorial infrastructure
+name: Validate ISBE Markdown-first editorial workflow
 on:
   push:
     branches:
       - work/isbe-markdown-first-migration
     paths:
       - 'scripts/isbe_markdown_editorial.py'
+      - 'scripts/integrate_isbe_candidate.py'
+      - 'scripts/stage_isbe_correction_revisions.py'
+      - 'scripts/verify_isbe_correction_repository.py'
       - 'tests/test_isbe_markdown_editorial.py'
       - '.github/workflows/markdown-first-editorial.yml'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   prepare:
     if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
@@ -17,50 +20,15 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - name: Test local validation and review-state guards
         run: python3 -m unittest tests.test_isbe_markdown_editorial tests.test_migrate_isbe_manuscripts -v
-      - name: Generate and verify all reusable source packets and editorial records
-        run: python3 -m scripts.isbe_markdown_editorial prepare --cache "$RUNNER_TEMP/isbe-cache/article-packets" --editorial editorial
-      - name: Retain immutable disposable source cache
+      - name: Generate and verify active source packets and progress
         run: |
-          set -euo pipefail
-          branch=cache/isbe-article-packets-5df8a6d1
-          stage="$RUNNER_TEMP/isbe-cache"
-          export GIT_INDEX_FILE="$RUNNER_TEMP/isbe-cache-index"
-          git --work-tree="$stage" add --all
-          tree=$(git write-tree)
-          existing=$(git ls-remote origin "refs/heads/$branch" | cut -f1)
-          if [ -n "$existing" ]; then
-            git fetch --no-tags origin "refs/heads/$branch"
-            test "$(git rev-parse FETCH_HEAD^{tree})" = "$tree"
-            commit="$existing"
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            commit=$(printf 'Verified disposable ISBE article packet cache\n' | git commit-tree "$tree")
-            git push origin "$commit:refs/heads/$branch"
-          fi
-          test "$(git ls-remote origin "refs/heads/$branch" | cut -f1)" = "$commit"
-          echo "$commit" > "$RUNNER_TEMP/isbe-cache-commit"
-          echo "CACHE_COMMIT=$commit"
-      - name: Commit verified editorial records without modifying source or drafts
-        run: |
-          set -euo pipefail
-          test "$(git ls-remote origin refs/heads/work/isbe-markdown-first-migration | cut -f1)" = "$GITHUB_SHA"
-          python3 - <<'PY'
-          import json, os
-          from pathlib import Path
-          base=Path(os.environ["RUNNER_TEMP"])
-          idx=json.loads((base/"isbe-cache/article-packets/index.json").read_text())
-          receipt={k:v for k,v in idx.items() if k!="articles"}
-          receipt.update(cache_branch="cache/isbe-article-packets-5df8a6d1",cache_commit=(base/"isbe-cache-commit").read_text().strip())
-          Path("migration/SOURCE_PACKET_RECEIPT.json").write_text(json.dumps(receipt,indent=2)+"\n")
-          PY
-          git add editorial/progress.json editorial/anomalies.json migration/SOURCE_PACKET_RECEIPT.json
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qm "Retain verified editorial records and source cache receipt (#163)"
-          git push origin HEAD:refs/heads/work/isbe-markdown-first-migration
-          echo "EDITORIAL_COMMIT=$(git rev-parse HEAD)"
+          python3 -m scripts.isbe_markdown_editorial prepare \
+            --cache "$RUNNER_TEMP/isbe-editorial/article-packets" \
+            --editorial "$RUNNER_TEMP/isbe-editorial/progress"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: isbe-active-source-packets
+          path: ${{ runner.temp }}/isbe-editorial
+          if-no-files-found: error

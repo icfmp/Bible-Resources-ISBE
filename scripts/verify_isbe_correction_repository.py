@@ -40,7 +40,8 @@ def blob_hash(raw):
     return hashlib.sha1(f"blob {len(raw)}\0".encode() + raw).hexdigest()
 
 
-def verify_repository(root):
+def verify_repository(root, *, proposed_french_ids=()):
+    """Verify the retained corpus, except French drafts being checked by the caller."""
     root = Path(root)
     require(sha256(root / SOURCE) == SOURCE_SHA256, "Frozen TEI source drift")
     frozen = {}
@@ -72,6 +73,10 @@ def verify_repository(root):
         articles[ident] = article
         inventory[ident] = p
 
+    proposed = set(proposed_french_ids)
+    require(proposed <= inventory.keys(), "Unknown proposed French article identity")
+    proposed_paths = {paths(ident)[1] for ident in proposed}
+
     nav = build(root)
     load_ledger(root)  # Verify observation ledger header, witness pins and all records.
     _, *observations = [json.loads(line) for line in (root / OBSERVATIONS).read_text(encoding="utf-8").splitlines()]
@@ -83,17 +88,19 @@ def verify_repository(root):
     for ident,p in inventory.items():
         en,fr,mapping = paths(ident)
         expected_en.add(en)
-        if p["target_markdown_sha256"] is not None:
+        if p["target_markdown_sha256"] is not None and ident not in proposed:
             expected_fr.add(fr)
         if ident in states:
-            verify_state_files(ident,states[ident],read)
+            verify_state_files(ident,states[ident],read,check_french=ident not in proposed)
             expected_maps.add(mapping)
             continue
-        clean, target = read(en),read(fr)
+        clean = read(en)
         require(clean is not None and digest(clean)==p["source_markdown_sha256"],
                 "Unregistered clean manuscript change: " + ident)
-        require((digest(target) if target is not None else None)==p["target_markdown_sha256"],
-                "Unregistered French manuscript change: " + ident)
+        if ident not in proposed:
+            target = read(fr)
+            require((digest(target) if target is not None else None)==p["target_markdown_sha256"],
+                    "Unregistered French manuscript change: " + ident)
         require(read(mapping) is None,"Unregistered revised map: " + ident)
     for folder,pattern,expected in (
         ("editions/en/classic","*.md",expected_en),
@@ -101,11 +108,14 @@ def verify_repository(root):
         ("editorial/corrections/maps","*.json",expected_maps),
     ):
         actual={str(p.relative_to(root)) for p in (root / folder).glob(pattern)}
+        if folder == "editions/fr":
+            actual -= proposed_paths
         require(actual==expected,"Unexpected manuscript/map inventory: " + folder)
-    require(len(expected_fr)==5436,"French draft count changed")
+    retained_french = sum(p["target_markdown_sha256"] is not None for p in inventory.values())
+    require(retained_french==5436,"French draft count changed")
     return {"root":root,"xml":xml,"body":body,"articles":articles,"inventory":inventory,
             "ledger":ledger,"nav":nav,"observations":observations,"states":states,
-            "summary":{"source_articles":len(articles),"french_drafts":len(expected_fr),
+            "summary":{"source_articles":len(articles),"french_drafts":retained_french,
                        "revised_articles":len(states),"correction_events":len(events),
                        "publication_permitted":False}}
 
