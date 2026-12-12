@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "scope": "Prioritization only, no automatic editorial approval",
-  "screening_sha256": "38cfe335fed5b9eab7ce1083cce6ed647b7b9383398f0740e50d8ea61969e810",
+  "screening_sha256": "04d9286eee01832b7ffa02f69025a527084250900087eef3026a9c224be77b4e",
   "navigation_sha256": "943ebd577447c188a43c9fe8784819d72f28edebc403910f61223c94c9831159",
   "sample_seed": "isbe-1915-exact-candidate-pilot-v1",
   "sample_per_volume": 5,
@@ -9,12 +9,12 @@
     "articles": 9380,
     "reason_counts": {
       "unresolved_extent": 4011,
-      "documentary_followup": 94,
+      "documentary_followup": 100,
       "text_difference": 4810,
-      "opening_stress_hyphen_candidate": 6690,
-      "observed_script_count_difference": 46,
-      "script_count_difference": 40,
-      "script_sequence_difference": 40,
+      "opening_stress_hyphen_candidate": 6683,
+      "observed_script_count_difference": 52,
+      "script_count_difference": 44,
+      "script_sequence_difference": 44,
       "length_requires_review": 335,
       "literal_difference_despite_latin_match": 203,
       "exact_candidate_unverified": 199,
@@ -23,8 +23,9 @@
       "exact_candidate_visual_sample": 25
     },
     "documentary_status_counts": {
-      "unresolved": 94,
-      "unread": 9286
+      "unresolved": 100,
+      "unread": 9275,
+      "compared": 5
     },
     "physical_page_queue": {
       "physical_pages": 3715,
@@ -45,7 +46,7 @@
     },
     "review_batches": 1356,
     "pending_review_articles": 9380,
-    "pending_source_latin_words": 4039419,
+    "pending_source_latin_words": 4039411,
     "candidate_entries": 9380,
     "candidate_profile_findings": {},
     "candidate_link_classes": {
@@ -780,24 +781,10 @@
       "article_ids": [
         "isbe-39052f399b914d82f21d",
         "isbe-bef1f984d96207ec04c1",
-        "isbe-24f90a3c6690663fd8b2",
-        "isbe-72b70ae3032dfe31f357",
-        "isbe-e9cdbaa7dd5ead059fd8",
-        "isbe-7b785f035889b84fbbed",
-        "isbe-ec42cf10e612b3e5f228",
-        "isbe-fc6c36f27911b7091626",
-        "isbe-9c853a9cd15126694f53",
-        "isbe-3e7291583b4cfd8d7e6d",
-        "isbe-0de438be76533c6bfcbc",
-        "isbe-176c5550382963d1c62b",
-        "isbe-588e06a282a685047299",
-        "isbe-d712272623a9a063e917",
-        "isbe-59701fa202e10c79ba88",
-        "isbe-80047ff28f34611918cc",
-        "isbe-91b0827f296c31bc8d0a"
+        "isbe-24f90a3c6690663fd8b2"
       ],
-      "source_latin_words": 2400,
-      "budget_units": 2400,
+      "source_latin_words": 1505,
+      "budget_units": 1505,
       "oversized_single_article": false,
       "batch_id": "review-0012"
     },
@@ -807,15 +794,71 @@
         "1"
       ],
       "article_ids": [
+        "isbe-34a2976d25bc7d0f3d37"
+      ],
+      "source_latin_words": 5796,
+      "budget_units": 5796,
+      "oversized_single_article": true,
+      "batch_id": "review-0013"
+    },
+    {
+      "group": [
+        1,
+        "1"
+      ],
+      "article_ids": [
+        "isbe-72b70ae3032dfe31f357",
+        "isbe-e9cdbaa7dd5ead059fd8",
+        "isbe-0f644d4bd7f975d6c8bd",
+        "isbe-5fdaf5529f833286fec7",
+        "isbe-ec42cf10e612b3e5f228",
+        "isbe-fc6c36f27911b7091626"
+      ],
+      "source_latin_words": 1955,
+      "budget_units": 1955,
+      "oversized_single_article": false,
+      "batch_id": "review-0014"
+    },
+    {
+      "group": [
+        1,
+        "1"
+      ],
+      "article_ids": [
+        "isbe-751a31f49dc324794057"
+      ],
+      "source_latin_words": 2870,
+      "budget_units": 2870,
+      "oversized_single_article": true,
+      "batch_id": "review-0015"
+    },
+    {
+      "group": [
+        1,
+        "1"
+      ],
+      "article_ids": [
+        "isbe-9c853a9cd15126694f53",
+        "isbe-35817e8f1e90e8a5e173",
+        "isbe-3e7291583b4cfd8d7e6d",
+        "isbe-0de438be76533c6bfcbc",
+        "isbe-6834e81e1ce33ca3fae4",
+        "isbe-d712272623a9a063e917",
+        "isbe-4546b63c90657a1e8862",
+        "isbe-59701fa202e10c79ba88",
+        "isbe-644bed9c60d6a16a5c1a",
+        "isbe-80047ff28f34611918cc",
+        "isbe-91b0827f296c31bc8d0a",
+        "isbe-d6f8b65768fb8893514b",
         "isbe-c77e5cf4f8e1c5b8be25",
         "isbe-07ce306d6268b957e312",
         "isbe-2d75b76b2dcf4656014a",
         "isbe-e8f0b53de7e72f9f8b8c"
       ],
-      "source_latin_words": 274,
-      "budget_units": 274,
+      "source_latin_words": 1432,
+      "budget_units": 1432,
       "oversized_single_article": false,
-      "batch_id": "review-0013"
+      "batch_id": "review-0016"
     },
     {
       "group": [
@@ -828,7 +871,7 @@
       "source_latin_words": 12444,
       "budget_units": 12444,
       "oversized_single_article": true,
-      "batch_id": "review-0014"
+      "batch_id": "review-0017"
     },
     {
       "group": [
@@ -841,7 +884,7 @@
       "source_latin_words": 4,
       "budget_units": 4,
       "oversized_single_article": false,
-      "batch_id": "review-0015"
+      "batch_id": "review-0018"
     },
     {
       "group": [
@@ -850,6 +893,7 @@
       ],
       "article_ids": [
         "isbe-a0d0790fca21ada422f4",
+        "isbe-176c5550382963d1c62b",
         "isbe-a278ef9549fe246f6aca",
         "isbe-03e27dd28cd0a0ea0f92",
         "isbe-e4d7a5881cdc826354ad",
@@ -897,13 +941,12 @@
         "isbe-b74c5f809e2196ef57da",
         "isbe-6ed3eeaa8b893ca7b49c",
         "isbe-bc5deedd6ec57647cada",
-        "isbe-7dd8edd5b6f642b86d4a",
-        "isbe-073cd7d8fbec9686e9b8"
+        "isbe-7dd8edd5b6f642b86d4a"
       ],
-      "source_latin_words": 1324,
-      "budget_units": 1324,
+      "source_latin_words": 1344,
+      "budget_units": 1344,
       "oversized_single_article": false,
-      "batch_id": "review-0016"
+      "batch_id": "review-0019"
     },
     {
       "group": [
@@ -911,6 +954,7 @@
         "1"
       ],
       "article_ids": [
+        "isbe-073cd7d8fbec9686e9b8",
         "isbe-67e3293dc6700f18212f",
         "isbe-e140505c7079c494699c",
         "isbe-1e605beb87ccee55502e",
@@ -919,10 +963,10 @@
         "isbe-cc61981b41ce107afdfa",
         "isbe-8d14378b67d80c1b2e87"
       ],
-      "source_latin_words": 30,
-      "budget_units": 30,
+      "source_latin_words": 34,
+      "budget_units": 34,
       "oversized_single_article": false,
-      "batch_id": "review-0017"
+      "batch_id": "review-0020"
     },
     {
       "group": [
@@ -975,7 +1019,7 @@
       "source_latin_words": 345,
       "budget_units": 345,
       "oversized_single_article": false,
-      "batch_id": "review-0018"
+      "batch_id": "review-0021"
     },
     {
       "group": [
@@ -1023,7 +1067,7 @@
       "source_latin_words": 193,
       "budget_units": 193,
       "oversized_single_article": false,
-      "batch_id": "review-0019"
+      "batch_id": "review-0022"
     },
     {
       "group": [
@@ -1077,7 +1121,7 @@
       "source_latin_words": 325,
       "budget_units": 325,
       "oversized_single_article": false,
-      "batch_id": "review-0020"
+      "batch_id": "review-0023"
     },
     {
       "group": [
@@ -1107,7 +1151,7 @@
       "source_latin_words": 88,
       "budget_units": 88,
       "oversized_single_article": false,
-      "batch_id": "review-0021"
+      "batch_id": "review-0024"
     },
     {
       "group": [
@@ -1121,7 +1165,7 @@
       "source_latin_words": 1608,
       "budget_units": 1608,
       "oversized_single_article": false,
-      "batch_id": "review-0022"
+      "batch_id": "review-0025"
     },
     {
       "group": [
@@ -1132,51 +1176,18 @@
         "isbe-7cddf258ed91e1a7c3a4",
         "isbe-c22832d437dd4e4d9451",
         "isbe-dc7ec48b350d93f0a939",
-        "isbe-d54332a4fcc702a97ddc"
+        "isbe-d54332a4fcc702a97ddc",
+        "isbe-b5b8bdb74c091364606c",
+        "isbe-e5fa0531e707d3eed02d",
+        "isbe-588e06a282a685047299",
+        "isbe-69699a8e8e61a4164e97",
+        "isbe-c24f258953a1129ff9a3",
+        "isbe-b608185220168a00d5c8",
+        "isbe-fb60c4a3fedc3d070070"
       ],
-      "source_latin_words": 1662,
-      "budget_units": 1662,
+      "source_latin_words": 2277,
+      "budget_units": 2277,
       "oversized_single_article": false,
-      "batch_id": "review-0023"
-    },
-    {
-      "group": [
-        3,
-        "1"
-      ],
-      "article_ids": [
-        "isbe-34a2976d25bc7d0f3d37"
-      ],
-      "source_latin_words": 5798,
-      "budget_units": 5798,
-      "oversized_single_article": true,
-      "batch_id": "review-0024"
-    },
-    {
-      "group": [
-        3,
-        "1"
-      ],
-      "article_ids": [
-        "isbe-5fdaf5529f833286fec7",
-        "isbe-b5b8bdb74c091364606c"
-      ],
-      "source_latin_words": 1350,
-      "budget_units": 1350,
-      "oversized_single_article": false,
-      "batch_id": "review-0025"
-    },
-    {
-      "group": [
-        3,
-        "1"
-      ],
-      "article_ids": [
-        "isbe-751a31f49dc324794057"
-      ],
-      "source_latin_words": 2871,
-      "budget_units": 2871,
-      "oversized_single_article": true,
       "batch_id": "review-0026"
     },
     {
@@ -1185,11 +1196,6 @@
         "1"
       ],
       "article_ids": [
-        "isbe-e5fa0531e707d3eed02d",
-        "isbe-69699a8e8e61a4164e97",
-        "isbe-c24f258953a1129ff9a3",
-        "isbe-b608185220168a00d5c8",
-        "isbe-fb60c4a3fedc3d070070",
         "isbe-2bc4015a07cc6d1806b3",
         "isbe-7ce3ef030021cb7c567b",
         "isbe-82b2253381fb8bea1a00",
@@ -1197,8 +1203,8 @@
         "isbe-cc21c5d9418c7588340f",
         "isbe-9b7ecfe2025807f44e80"
       ],
-      "source_latin_words": 2210,
-      "budget_units": 2210,
+      "source_latin_words": 1604,
+      "budget_units": 1604,
       "oversized_single_article": false,
       "batch_id": "review-0027"
     },
@@ -13412,16 +13418,11 @@
       ],
       "article_ids": [
         "isbe-6b13010b964d07c1ed60",
-        "isbe-0f644d4bd7f975d6c8bd",
-        "isbe-35817e8f1e90e8a5e173",
-        "isbe-6834e81e1ce33ca3fae4",
-        "isbe-4546b63c90657a1e8862",
-        "isbe-644bed9c60d6a16a5c1a",
-        "isbe-c01a38705dd65deec615",
-        "isbe-d6f8b65768fb8893514b"
+        "isbe-7b785f035889b84fbbed",
+        "isbe-c01a38705dd65deec615"
       ],
-      "source_latin_words": 1372,
-      "budget_units": 1372,
+      "source_latin_words": 466,
+      "budget_units": 466,
       "oversized_single_article": false,
       "batch_id": "review-0715"
     },
@@ -90915,13 +90916,14 @@
       "article_id": "isbe-34a2976d25bc7d0f3d37",
       "source_key": "ABRAHAM",
       "volume": "1",
-      "source_markdown_sha256": "3ac4c533f391d1a387846268116445354f50841bb8bc284d2564a037305a4c1f",
-      "source_latin_words": 5798,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "8a4c392a31a54eb9eda8300315659a3a8297c1143bc81e9be9a3f54237e467e4",
+      "source_latin_words": 5796,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "unresolved_extent"
+        "unresolved_extent",
+        "observed_script_count_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         41,
@@ -90965,7 +90967,7 @@
       "volume": "1",
       "source_markdown_sha256": "30956cbfbeea1b160b3a96b3a6280456bd56236ef1a4aa76f1d5e0b40a1d38e3",
       "source_latin_words": 3,
-      "documentary_status": "unread",
+      "documentary_status": "compared",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
         "unresolved_extent"
@@ -90982,11 +90984,10 @@
       "volume": "1",
       "source_markdown_sha256": "cf65135fa0afcebf3c84b3096fc0012e140bc0a0bf6e88250e3465bea09068f7",
       "source_latin_words": 3,
-      "documentary_status": "unresolved",
+      "documentary_status": "compared",
       "bounded_status": "bounded_short_span_review",
       "reasons": [
-        "length_requires_review",
-        "documentary_followup"
+        "length_requires_review"
       ],
       "research_pages": [
         48
@@ -91019,12 +91020,16 @@
       "article_id": "isbe-0f644d4bd7f975d6c8bd",
       "source_key": "ABROAD",
       "volume": "1",
-      "source_markdown_sha256": "bad785bbc1e0ffcf9dadedc3c69b62a3b0f536592e7854b715bedfdc041366d8",
+      "source_markdown_sha256": "f162865eac375ef4ee0d5ec4d4f8c5a50423ba371683b767b6c61ebc158d1c02",
       "source_latin_words": 120,
-      "documentary_status": "unread",
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_differences_detected",
       "reasons": [
-        "text_difference"
+        "script_count_difference",
+        "script_sequence_difference",
+        "text_difference",
+        "observed_script_count_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         48,
@@ -91039,7 +91044,7 @@
       "volume": "1",
       "source_markdown_sha256": "1196e538253c3fdf5d41b5cf73c70c82e87d2d2a6c3e7427255eb5cb2dc526f0",
       "source_latin_words": 2,
-      "documentary_status": "unread",
+      "documentary_status": "compared",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
         "unresolved_extent"
@@ -91075,13 +91080,14 @@
       "article_id": "isbe-5fdaf5529f833286fec7",
       "source_key": "ABSALOM (1)",
       "volume": "1",
-      "source_markdown_sha256": "83d51d475cf832ca9fb054aa758858aa3966451d1905d00d0c9806fba9e33a37",
-      "source_latin_words": 1347,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "1d7481b83f83f9e99abe6d80175838de08f5b0037e9dc23e85fe7b4911210375",
+      "source_latin_words": 1346,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "unresolved_extent"
+        "unresolved_extent",
+        "observed_script_count_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         48,
@@ -91135,13 +91141,16 @@
       "article_id": "isbe-35817e8f1e90e8a5e173",
       "source_key": "ABSOLUTION",
       "volume": "1",
-      "source_markdown_sha256": "3795906486f152d466b96e6fc0b5b7498a02e9661b1906c25dac0c0219fa160a",
-      "source_latin_words": 203,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "16f43e86817cc6cd7e092feddaf65d82a2d07a50380f2f4525b78a707fb9fa00",
+      "source_latin_words": 202,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_differences_detected",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "text_difference"
+        "script_count_difference",
+        "script_sequence_difference",
+        "text_difference",
+        "observed_script_count_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         50
@@ -91153,13 +91162,13 @@
       "article_id": "isbe-751a31f49dc324794057",
       "source_key": "ABSTINENCE",
       "volume": "1",
-      "source_markdown_sha256": "29bff4770a995ad7c563e59feb6bdeba68b6a86fc64d174eefff60b23a82ae9f",
-      "source_latin_words": 2871,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "7851631a1bc239cd338cd8a802b01a98117472bf691c89eebddb6e3eabf4fe57",
+      "source_latin_words": 2870,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "unresolved_extent"
+        "unresolved_extent",
+        "documentary_followup"
       ],
       "research_pages": [
         49,
@@ -91177,12 +91186,11 @@
       "volume": "1",
       "source_markdown_sha256": "a4273815ec53872cc90bff708088c5c67ce929c611c7eb0513bc1fc6666d4016",
       "source_latin_words": 24,
-      "documentary_status": "unresolved",
+      "documentary_status": "compared",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
         "unresolved_extent",
-        "observed_script_count_difference",
-        "documentary_followup"
+        "observed_script_count_difference"
       ],
       "research_pages": [
         52
@@ -91196,11 +91204,10 @@
       "volume": "1",
       "source_markdown_sha256": "8aab95adfa3d38ed457e28911fc0088ad7c786aaff51b6bebc12b02221512221",
       "source_latin_words": 6,
-      "documentary_status": "unresolved",
+      "documentary_status": "compared",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
-        "unresolved_extent",
-        "documentary_followup"
+        "unresolved_extent"
       ],
       "research_pages": [
         52
@@ -91233,12 +91240,16 @@
       "article_id": "isbe-6834e81e1ce33ca3fae4",
       "source_key": "ABYSS",
       "volume": "1",
-      "source_markdown_sha256": "dc23f4fcd3e91f4d759efe566dbe3e54bcbee63d8449d0fbb52191830e73c528",
-      "source_latin_words": 381,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "da4ceb3ad4b43143d9a5dcbddca63bfdb01a86bb3989ae8582f646310fe0837c",
+      "source_latin_words": 379,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_differences_detected",
       "reasons": [
-        "text_difference"
+        "script_count_difference",
+        "script_sequence_difference",
+        "text_difference",
+        "observed_script_count_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         52,
@@ -91251,13 +91262,13 @@
       "article_id": "isbe-644bed9c60d6a16a5c1a",
       "source_key": "ABYSSINIA",
       "volume": "1",
-      "source_markdown_sha256": "cb94c274fc1c64efd27cbce8f6e5fb922af23dbd74c5915d98becdba632906fb",
-      "source_latin_words": 7,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "2685e5480ddeef2984b0d30648a492db04e975c1aebb7b4993c4a35d7688b504",
+      "source_latin_words": 6,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_differences_detected",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "text_difference"
+        "text_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         53
@@ -91269,13 +91280,16 @@
       "article_id": "isbe-d6f8b65768fb8893514b",
       "source_key": "ACACIA",
       "volume": "1",
-      "source_markdown_sha256": "a8c2a806996cd84cbcc9bbde63102364538bf3d701dbc28c1cb60c714961be9e",
-      "source_latin_words": 192,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "9627f13c458b08d5d020455fc592398f212021bf7bc5c75c56e3f4d2ec76b576",
+      "source_latin_words": 193,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_differences_detected",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "text_difference"
+        "script_count_difference",
+        "script_sequence_difference",
+        "text_difference",
+        "observed_script_count_difference",
+        "documentary_followup"
       ],
       "research_pages": [
         53
@@ -91287,13 +91301,13 @@
       "article_id": "isbe-4546b63c90657a1e8862",
       "source_key": "ACATAN",
       "volume": "1",
-      "source_markdown_sha256": "093710eab91ca0c6c0ef92f5e41f5dc1de7a26b9a5a958953f11e1bd847f61b6",
-      "source_latin_words": 6,
-      "documentary_status": "unread",
+      "source_markdown_sha256": "c6d2d6833d0118a05dac16d34eb778e5f14ff1814596285d3c670782d7bf33b6",
+      "source_latin_words": 5,
+      "documentary_status": "unresolved",
       "bounded_status": "bounded_short_span_review",
       "reasons": [
-        "opening_stress_hyphen_candidate",
-        "length_requires_review"
+        "length_requires_review",
+        "documentary_followup"
       ],
       "research_pages": [
         53
@@ -261077,7 +261091,7 @@
     }
   ],
   "structure_inventory": {
-    "source_xml_sha256": "df4055e3415a47fa0a8f05347331443010f1848d68fd32987289e5b9a6e4895a",
+    "source_xml_sha256": "f101836d8a99d68d2bab73ad97b20da70308e6a2118506dd264831bccb1b28a7",
     "schema_validation": "NOT_PERFORMED",
     "entry_count": 9380,
     "unique_xml_ids": 185661,
@@ -273201,7 +273215,7 @@
     "publication_permitted": false
   },
   "scripture_reference_inventory": {
-    "input_sha256": "df4055e3415a47fa0a8f05347331443010f1848d68fd32987289e5b9a6e4895a",
+    "input_sha256": "f101836d8a99d68d2bab73ad97b20da70308e6a2118506dd264831bccb1b28a7",
     "method": "read_only_explicit_single_verse_consistency",
     "scope_limitation": "Digital metadata consistency only; no 1915 print collation or historical certification",
     "articles_scanned": 9380,
