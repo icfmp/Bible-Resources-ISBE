@@ -52,20 +52,20 @@
   "observed_region_revised_articles": 143,
   "observed_region_scope": "Complete recorded regions, raw embedded OCR including printed headings; not documentary approval",
   "literal_control_counts": {
-    "neither_pattern": 295,
-    "corrected_pattern_only": 93,
-    "old_pattern_only": 21,
+    "neither_pattern": 305,
+    "corrected_pattern_only": 107,
+    "old_pattern_only": 23,
     "structural_not_assessed": 4,
     "normalized_equal": 3,
     "insufficient_shared_context": 1,
     "ambiguous_repeat": 1
   },
-  "literal_control_groups": 418,
+  "literal_control_groups": 444,
   "literal_control_scope": "Exact local before/after token patterns in historical evidence regions; grouped edits, not individual defect recall",
   "volumes": {
     "1": {
       "volume": "1",
-      "input_sha256": "25632f397429b38f6802885369e0895ad91465e30a0c02014d13be38bd0487f5",
+      "input_sha256": "36c103a17771fade288b4a9fd26b43e1c399df3dc377e410c73eb81ceb43e832",
       "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
       "navigation_sha256": "943ebd577447c188a43c9fe8784819d72f28edebc403910f61223c94c9831159",
       "article_count": 2145,
@@ -105,16 +105,16 @@
         "baseline_short_or_long_review": 5
       },
       "literal_control_counts": {
-        "neither_pattern": 295,
-        "corrected_pattern_only": 93,
-        "old_pattern_only": 21,
+        "neither_pattern": 305,
+        "corrected_pattern_only": 107,
+        "old_pattern_only": 23,
         "structural_not_assessed": 4,
         "normalized_equal": 3,
         "insufficient_shared_context": 1,
         "ambiguous_repeat": 1
       },
-      "literal_control_groups": 418,
-      "payload_sha256": "993ae243b57284b491a02433b6d5bc3f97538d395095ec95a5225562ac068e64"
+      "literal_control_groups": 444,
+      "payload_sha256": "cee001fa8cbf26350c5ad13f4cec176f53adbb8c8e0aaacce498a266787b9d01"
     },
     "2": {
       "volume": "2",
@@ -104007,17 +104007,17 @@
       "article_id": "isbe-842678052c49639d1b03",
       "source_key": "ACTS OF THE APOSTLES",
       "volume": "1",
-      "source_markdown_sha256": "429e4670bce981575aeffa8e16dea3dd2cb86e14cfd38c7cd5991a7b6f6099a4",
+      "source_markdown_sha256": "0a737ea7383918ec98bc70f73a95c29aaf50e21b8dbcf568374bcbc7441d4998",
       "candidate_interval": [
         64,
         73
       ],
       "candidate_method": "prose_anchor",
-      "source_words": 12429,
+      "source_words": 12434,
       "ocr_context_words": 13403,
-      "source_fourgrams": 12426,
-      "matching_fourgrams": 7728,
-      "fourgram_recall": 0.6219,
+      "source_fourgrams": 12431,
+      "matching_fourgrams": 7780,
+      "fourgram_recall": 0.6259,
       "status": "low_context_overlap",
       "opening_stress_hyphen_candidate": false,
       "bounded_comparison": {
@@ -104039,7 +104039,7 @@
         "documentary_clean_verified": false,
         "status": "bounded_long_span_review",
         "comparison": {
-          "source_words": 12429,
+          "source_words": 12434,
           "print_words": 12302,
           "source_scripts": {
             "HEBREW": 1,
@@ -104057,8 +104057,8 @@
             "literal_difference_spans": [],
             "historical_fidelity_certified": false
           },
-          "source_fourgram_recall": 0.7456,
-          "print_fourgram_recall": 0.7533,
+          "source_fourgram_recall": 0.7506,
+          "print_fourgram_recall": 0.7587,
           "difference_counts": null,
           "difference_spans": [],
           "structure_assessed": false,
@@ -1520423,6 +1520423,782 @@
         }
       ],
       "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 294,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0070-visual-001",
+          "region_index": 1
+        },
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        28,
+        35
+      ],
+      "after_token_range": [
+        28,
+        35
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        },
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 294,
+      "part": "tail",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0070-visual-001",
+          "region_index": 1
+        },
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        61,
+        68
+      ],
+      "after_token_range": [
+        61,
+        68
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        },
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 294,
+      "part": "tail",
+      "group_index": 2,
+      "regions": [
+        {
+          "observation_id": "v1-p0070-visual-001",
+          "region_index": 1
+        },
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        223,
+        235
+      ],
+      "after_token_range": [
+        223,
+        235
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        },
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 295,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        13,
+        22
+      ],
+      "after_token_range": [
+        13,
+        24
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 296,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        2,
+        9
+      ],
+      "after_token_range": [
+        2,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 298,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        126,
+        133
+      ],
+      "after_token_range": [
+        126,
+        133
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 299,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        5,
+        10
+      ],
+      "after_token_range": [
+        5,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 304,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        11,
+        18
+      ],
+      "after_token_range": [
+        11,
+        18
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 311,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        33,
+        39
+      ],
+      "after_token_range": [
+        33,
+        41
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 316,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        22,
+        29
+      ],
+      "after_token_range": [
+        22,
+        29
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 318,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0071-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        107,
+        114
+      ],
+      "after_token_range": [
+        107,
+        113
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 323,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0072-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        41,
+        48
+      ],
+      "after_token_range": [
+        41,
+        48
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 324,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0072-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        62,
+        69
+      ],
+      "after_token_range": [
+        62,
+        69
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 137,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        8
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 144,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        0,
+        7
+      ],
+      "after_token_range": [
+        0,
+        8
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 170,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        2,
+        9
+      ],
+      "after_token_range": [
+        2,
+        9
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 179,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        14,
+        21
+      ],
+      "after_token_range": [
+        14,
+        21
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 203,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        46,
+        52
+      ],
+      "after_token_range": [
+        46,
+        54
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 206,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        105,
+        112
+      ],
+      "after_token_range": [
+        105,
+        112
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 208,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        91,
+        98
+      ],
+      "after_token_range": [
+        91,
+        98
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 208,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        117,
+        123
+      ],
+      "after_token_range": [
+        117,
+        124
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 210,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        },
+        {
+          "observation_id": "v1-p0074-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        38,
+        45
+      ],
+      "after_token_range": [
+        38,
+        45
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        },
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 210,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        },
+        {
+          "observation_id": "v1-p0074-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        302,
+        309
+      ],
+      "after_token_range": [
+        302,
+        309
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        },
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 210,
+      "part": "text",
+      "group_index": 2,
+      "regions": [
+        {
+          "observation_id": "v1-p0073-visual-001",
+          "region_index": 1
+        },
+        {
+          "observation_id": "v1-p0074-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        363,
+        370
+      ],
+      "after_token_range": [
+        363,
+        370
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        },
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 212,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0074-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        0,
+        8
+      ],
+      "after_token_range": [
+        0,
+        8
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-literal-003",
+      "node": 214,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0074-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        28,
+        35
+      ],
+      "after_token_range": [
+        28,
+        35
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
     }
   ]
 }
