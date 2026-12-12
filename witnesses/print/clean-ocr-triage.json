@@ -28,12 +28,12 @@
   },
   "historical_control_counts": {
     "baseline_article_not_flagged": 3,
-    "baseline_extent_unresolved": 36,
-    "baseline_article_flagged": 57,
+    "baseline_extent_unresolved": 37,
+    "baseline_article_flagged": 59,
     "revision_not_distinguishable_by_normalization": 3,
     "baseline_short_or_long_review": 3
   },
-  "historical_control_articles": 102,
+  "historical_control_articles": 105,
   "historical_control_scope": "Frozen pre-revision articles, current provisional boundaries, article-level flags only",
   "documentary_clean_approvals_claimed": 0,
   "publication_permitted": false,
@@ -44,26 +44,26 @@
     "observed_region_text_incomplete": 1
   },
   "observed_region_historical_control_counts": {
-    "baseline_article_flagged": 97,
+    "baseline_article_flagged": 100,
     "revision_not_distinguishable_by_normalization": 3,
     "baseline_short_or_long_review": 2
   },
   "observed_region_articles": 380,
-  "observed_region_revised_articles": 102,
+  "observed_region_revised_articles": 105,
   "observed_region_scope": "Complete recorded regions, raw embedded OCR including printed headings; not documentary approval",
   "literal_control_counts": {
-    "neither_pattern": 192,
-    "corrected_pattern_only": 33,
-    "old_pattern_only": 15,
-    "structural_not_assessed": 2,
+    "neither_pattern": 205,
+    "corrected_pattern_only": 41,
+    "old_pattern_only": 16,
+    "structural_not_assessed": 4,
     "normalized_equal": 2
   },
-  "literal_control_groups": 244,
+  "literal_control_groups": 268,
   "literal_control_scope": "Exact local before/after token patterns in historical evidence regions; grouped edits, not individual defect recall",
   "volumes": {
     "1": {
       "volume": "1",
-      "input_sha256": "65263231d529fb630f99932137d0cfb028359b302921f31c340b4bbecd286bd4",
+      "input_sha256": "2bd9f19812e967d5910867b66d47f2c4083d1d85ba6d4338db466133f77bb472",
       "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
       "navigation_sha256": "943ebd577447c188a43c9fe8784819d72f28edebc403910f61223c94c9831159",
       "article_count": 2145,
@@ -89,28 +89,28 @@
         "observed_region_text_incomplete": 1
       },
       "observed_region_historical_control_counts": {
-        "baseline_article_flagged": 97,
+        "baseline_article_flagged": 100,
         "revision_not_distinguishable_by_normalization": 3,
         "baseline_short_or_long_review": 2
       },
       "observed_region_articles": 380,
-      "observed_region_revised_articles": 102,
+      "observed_region_revised_articles": 105,
       "historical_control_counts": {
         "baseline_article_not_flagged": 3,
-        "baseline_extent_unresolved": 36,
-        "baseline_article_flagged": 57,
+        "baseline_extent_unresolved": 37,
+        "baseline_article_flagged": 59,
         "revision_not_distinguishable_by_normalization": 3,
         "baseline_short_or_long_review": 3
       },
       "literal_control_counts": {
-        "neither_pattern": 192,
-        "corrected_pattern_only": 33,
-        "old_pattern_only": 15,
-        "structural_not_assessed": 2,
+        "neither_pattern": 205,
+        "corrected_pattern_only": 41,
+        "old_pattern_only": 16,
+        "structural_not_assessed": 4,
         "normalized_equal": 2
       },
-      "literal_control_groups": 244,
-      "payload_sha256": "66aa20278ae3644d1aa355d43392be5f2b574efc553d1ec1a891054f156d0a73"
+      "literal_control_groups": 268,
+      "payload_sha256": "96225c847a62228392f9e0679ef165510712f398572cd1ea835d54e2a10a202c"
     },
     "2": {
       "volume": "2",
@@ -57766,17 +57766,17 @@
       "article_id": "isbe-34a2976d25bc7d0f3d37",
       "source_key": "ABRAHAM",
       "volume": "1",
-      "source_markdown_sha256": "8a4c392a31a54eb9eda8300315659a3a8297c1143bc81e9be9a3f54237e467e4",
+      "source_markdown_sha256": "699de83bffd733b4b197abf978c9d1a4937bfc0c7c153f701d900974ac964066",
       "candidate_interval": [
         41,
         49
       ],
       "candidate_method": "prose_anchor",
-      "source_words": 5796,
+      "source_words": 5797,
       "ocr_context_words": 8888,
-      "source_fourgrams": 5793,
+      "source_fourgrams": 5794,
       "matching_fourgrams": 3688,
-      "fourgram_recall": 0.6366,
+      "fourgram_recall": 0.6365,
       "status": "low_context_overlap",
       "opening_stress_hyphen_candidate": false,
       "bounded_comparison": {
@@ -57798,7 +57798,7 @@
         "documentary_clean_verified": false,
         "status": "bounded_long_span_review",
         "comparison": {
-          "source_words": 5796,
+          "source_words": 5797,
           "print_words": 5881,
           "source_scripts": {
             "HEBREW": 21
@@ -57814,7 +57814,7 @@
             "literal_difference_spans": [],
             "historical_fidelity_certified": false
           },
-          "source_fourgram_recall": 0.6739,
+          "source_fourgram_recall": 0.6738,
           "print_fourgram_recall": 0.6642,
           "difference_counts": null,
           "difference_spans": [],
@@ -64971,7 +64971,7 @@
       "article_id": "isbe-6834e81e1ce33ca3fae4",
       "source_key": "ABYSS",
       "volume": "1",
-      "source_markdown_sha256": "da4ceb3ad4b43143d9a5dcbddca63bfdb01a86bb3989ae8582f646310fe0837c",
+      "source_markdown_sha256": "fd2522a5699e4bd517b5de81c51ab4fedbfacc83105a793cfc00ec63f4090d80",
       "candidate_interval": [
         52,
         53
@@ -69793,23 +69793,30 @@
       "article_id": "isbe-69699a8e8e61a4164e97",
       "source_key": "ACCEPT; ACCEPTABLE; ACCEPTATION",
       "volume": "1",
-      "source_markdown_sha256": "02281127f23b82f430fb1f5ea0d438f04d7909d95a7da7152e6cf958d281ea90",
+      "source_markdown_sha256": "f537bc086598212cb982e30eaefabb32515b5cb9215d0c12563b67e350285e50",
       "candidate_interval": [
         52,
         54
       ],
       "candidate_method": "prose_anchor",
-      "source_words": 307,
+      "source_words": 305,
       "ocr_context_words": 3723,
-      "source_fourgrams": 304,
-      "matching_fourgrams": 133,
-      "fourgram_recall": 0.4375,
+      "source_fourgrams": 302,
+      "matching_fourgrams": 132,
+      "fourgram_recall": 0.4371,
       "status": "low_context_overlap",
       "opening_stress_hyphen_candidate": true,
       "bounded_comparison": {
         "status": "bounded_extent_unresolved"
       },
-      "historical_control": null,
+      "historical_control": {
+        "status": "baseline_extent_unresolved",
+        "normalized_source_changed": true,
+        "baseline_comparison": null,
+        "current_comparison_status": null,
+        "individual_defect_recall_assessed": false,
+        "baseline_markdown_sha256": "02281127f23b82f430fb1f5ea0d438f04d7909d95a7da7152e6cf958d281ea90"
+      },
       "observed_region_comparison": {
         "region_plan_sha256": "2092c84f12c87e538a051a6ee52c135005e5a4e9072225105377cc102c358a6d",
         "region_count": 1,
@@ -69818,26 +69825,32 @@
         "documentary_clean_verified": false,
         "status": "bounded_differences_detected",
         "comparison": {
-          "source_words": 307,
+          "source_words": 305,
           "print_words": 331,
-          "source_scripts": {},
+          "source_scripts": {
+            "HEBREW": 19,
+            "GREEK": 40
+          },
           "print_scripts": {},
-          "script_count_difference": false,
+          "script_count_difference": true,
           "orthographic_screen": {
             "literal_token_equal": false,
-            "script_sequence_differences": [],
+            "script_sequence_differences": [
+              "GREEK",
+              "HEBREW"
+            ],
             "literal_equivalence_status": "latin_difference_already_detected",
             "literal_difference_spans": [],
             "historical_fidelity_certified": false
           },
-          "source_fourgram_recall": 0.4737,
+          "source_fourgram_recall": 0.4768,
           "print_fourgram_recall": 0.439,
           "difference_counts": {
             "source_different_words": 54,
-            "print_different_words": 78,
-            "insert": 4,
-            "delete": 1,
-            "replace": 36
+            "print_different_words": 80,
+            "insert": 5,
+            "replace": 35,
+            "delete": 1
           },
           "difference_spans": [
             {
@@ -69863,21 +69876,21 @@
               ]
             },
             {
-              "operation": "insert",
+              "operation": "replace",
               "source_token_range": [
-                7,
-                7
+                3,
+                5
               ],
               "print_token_range": [
-                9,
+                5,
                 13
               ]
             },
             {
               "operation": "delete",
               "source_token_range": [
-                11,
-                14
+                9,
+                12
               ],
               "print_token_range": [
                 17,
@@ -69887,8 +69900,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                30,
-                31
+                28,
+                29
               ],
               "print_token_range": [
                 33,
@@ -69898,8 +69911,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                34,
-                35
+                32,
+                33
               ],
               "print_token_range": [
                 37,
@@ -69909,8 +69922,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                48,
-                50
+                46,
+                48
               ],
               "print_token_range": [
                 52,
@@ -69920,8 +69933,8 @@
             {
               "operation": "insert",
               "source_token_range": [
-                54,
-                54
+                52,
+                52
               ],
               "print_token_range": [
                 58,
@@ -69931,8 +69944,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                59,
-                60
+                57,
+                58
               ],
               "print_token_range": [
                 64,
@@ -69942,8 +69955,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                69,
-                70
+                67,
+                68
               ],
               "print_token_range": [
                 75,
@@ -69951,21 +69964,21 @@
               ]
             },
             {
-              "operation": "replace",
+              "operation": "insert",
               "source_token_range": [
-                72,
-                73
+                70,
+                70
               ],
               "print_token_range": [
                 78,
-                80
+                79
               ]
             },
             {
               "operation": "replace",
               "source_token_range": [
-                77,
-                79
+                75,
+                77
               ],
               "print_token_range": [
                 84,
@@ -69975,8 +69988,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                83,
-                84
+                81,
+                82
               ],
               "print_token_range": [
                 89,
@@ -69986,8 +69999,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                86,
-                89
+                84,
+                87
               ],
               "print_token_range": [
                 92,
@@ -69997,8 +70010,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                96,
-                97
+                94,
+                95
               ],
               "print_token_range": [
                 105,
@@ -70008,8 +70021,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                99,
-                100
+                97,
+                98
               ],
               "print_token_range": [
                 108,
@@ -70019,8 +70032,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                107,
-                108
+                105,
+                106
               ],
               "print_token_range": [
                 117,
@@ -70030,8 +70043,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                111,
-                112
+                109,
+                110
               ],
               "print_token_range": [
                 123,
@@ -70041,8 +70054,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                115,
-                117
+                113,
+                115
               ],
               "print_token_range": [
                 127,
@@ -70050,21 +70063,21 @@
               ]
             },
             {
-              "operation": "replace",
+              "operation": "insert",
               "source_token_range": [
-                124,
-                125
+                122,
+                122
               ],
               "print_token_range": [
                 137,
-                139
+                138
               ]
             },
             {
               "operation": "replace",
               "source_token_range": [
-                128,
-                129
+                126,
+                127
               ],
               "print_token_range": [
                 142,
@@ -70074,8 +70087,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                131,
-                132
+                129,
+                130
               ],
               "print_token_range": [
                 145,
@@ -70085,8 +70098,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                137,
-                139
+                135,
+                137
               ],
               "print_token_range": [
                 153,
@@ -70096,8 +70109,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                141,
-                142
+                139,
+                140
               ],
               "print_token_range": [
                 156,
@@ -70107,8 +70120,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                143,
-                144
+                141,
+                142
               ],
               "print_token_range": [
                 158,
@@ -70118,8 +70131,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                149,
-                150
+                147,
+                148
               ],
               "print_token_range": [
                 164,
@@ -70129,8 +70142,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                152,
-                153
+                150,
+                151
               ],
               "print_token_range": [
                 168,
@@ -70140,8 +70153,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                154,
-                155
+                152,
+                153
               ],
               "print_token_range": [
                 172,
@@ -70151,8 +70164,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                162,
-                166
+                160,
+                164
               ],
               "print_token_range": [
                 180,
@@ -70162,8 +70175,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                172,
-                173
+                170,
+                171
               ],
               "print_token_range": [
                 188,
@@ -70173,8 +70186,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                175,
-                176
+                173,
+                174
               ],
               "print_token_range": [
                 193,
@@ -70184,8 +70197,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                178,
-                179
+                176,
+                177
               ],
               "print_token_range": [
                 196,
@@ -70195,8 +70208,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                185,
-                186
+                183,
+                184
               ],
               "print_token_range": [
                 204,
@@ -70206,8 +70219,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                190,
-                191
+                188,
+                189
               ],
               "print_token_range": [
                 211,
@@ -70217,8 +70230,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                193,
-                194
+                191,
+                192
               ],
               "print_token_range": [
                 214,
@@ -70228,8 +70241,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                202,
-                203
+                200,
+                201
               ],
               "print_token_range": [
                 224,
@@ -70239,8 +70252,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                213,
-                216
+                211,
+                214
               ],
               "print_token_range": [
                 236,
@@ -70250,8 +70263,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                264,
-                265
+                262,
+                263
               ],
               "print_token_range": [
                 288,
@@ -70261,8 +70274,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                272,
-                273
+                270,
+                271
               ],
               "print_token_range": [
                 297,
@@ -70272,8 +70285,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                290,
-                291
+                288,
+                289
               ],
               "print_token_range": [
                 316,
@@ -70283,8 +70296,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                299,
-                304
+                297,
+                302
               ],
               "print_token_range": [
                 326,
@@ -70298,7 +70311,493 @@
           "punctuation_assessed": false,
           "status": "bounded_differences_detected"
         },
-        "historical_control": null
+        "historical_control": {
+          "status": "baseline_article_flagged",
+          "normalized_source_changed": true,
+          "baseline_comparison": {
+            "source_words": 307,
+            "print_words": 331,
+            "source_scripts": {},
+            "print_scripts": {},
+            "script_count_difference": false,
+            "orthographic_screen": {
+              "literal_token_equal": false,
+              "script_sequence_differences": [],
+              "literal_equivalence_status": "latin_difference_already_detected",
+              "literal_difference_spans": [],
+              "historical_fidelity_certified": false
+            },
+            "source_fourgram_recall": 0.4737,
+            "print_fourgram_recall": 0.439,
+            "difference_counts": {
+              "source_different_words": 54,
+              "print_different_words": 78,
+              "insert": 4,
+              "delete": 1,
+              "replace": 36
+            },
+            "difference_spans": [
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  0,
+                  0
+                ],
+                "print_token_range": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  2,
+                  2
+                ],
+                "print_token_range": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  7,
+                  7
+                ],
+                "print_token_range": [
+                  9,
+                  13
+                ]
+              },
+              {
+                "operation": "delete",
+                "source_token_range": [
+                  11,
+                  14
+                ],
+                "print_token_range": [
+                  17,
+                  17
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  30,
+                  31
+                ],
+                "print_token_range": [
+                  33,
+                  34
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  34,
+                  35
+                ],
+                "print_token_range": [
+                  37,
+                  39
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  48,
+                  50
+                ],
+                "print_token_range": [
+                  52,
+                  54
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  54,
+                  54
+                ],
+                "print_token_range": [
+                  58,
+                  59
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  59,
+                  60
+                ],
+                "print_token_range": [
+                  64,
+                  66
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  69,
+                  70
+                ],
+                "print_token_range": [
+                  75,
+                  76
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  72,
+                  73
+                ],
+                "print_token_range": [
+                  78,
+                  80
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  77,
+                  79
+                ],
+                "print_token_range": [
+                  84,
+                  85
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  83,
+                  84
+                ],
+                "print_token_range": [
+                  89,
+                  90
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  86,
+                  89
+                ],
+                "print_token_range": [
+                  92,
+                  98
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  96,
+                  97
+                ],
+                "print_token_range": [
+                  105,
+                  106
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  99,
+                  100
+                ],
+                "print_token_range": [
+                  108,
+                  110
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  107,
+                  108
+                ],
+                "print_token_range": [
+                  117,
+                  120
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  111,
+                  112
+                ],
+                "print_token_range": [
+                  123,
+                  124
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  115,
+                  117
+                ],
+                "print_token_range": [
+                  127,
+                  130
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  124,
+                  125
+                ],
+                "print_token_range": [
+                  137,
+                  139
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  128,
+                  129
+                ],
+                "print_token_range": [
+                  142,
+                  143
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  131,
+                  132
+                ],
+                "print_token_range": [
+                  145,
+                  148
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  137,
+                  139
+                ],
+                "print_token_range": [
+                  153,
+                  154
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  141,
+                  142
+                ],
+                "print_token_range": [
+                  156,
+                  157
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  143,
+                  144
+                ],
+                "print_token_range": [
+                  158,
+                  159
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  149,
+                  150
+                ],
+                "print_token_range": [
+                  164,
+                  166
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  152,
+                  153
+                ],
+                "print_token_range": [
+                  168,
+                  171
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  154,
+                  155
+                ],
+                "print_token_range": [
+                  172,
+                  173
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  162,
+                  166
+                ],
+                "print_token_range": [
+                  180,
+                  182
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  172,
+                  173
+                ],
+                "print_token_range": [
+                  188,
+                  191
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  175,
+                  176
+                ],
+                "print_token_range": [
+                  193,
+                  194
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  178,
+                  179
+                ],
+                "print_token_range": [
+                  196,
+                  198
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  185,
+                  186
+                ],
+                "print_token_range": [
+                  204,
+                  207
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  190,
+                  191
+                ],
+                "print_token_range": [
+                  211,
+                  212
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  193,
+                  194
+                ],
+                "print_token_range": [
+                  214,
+                  216
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  202,
+                  203
+                ],
+                "print_token_range": [
+                  224,
+                  226
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  213,
+                  216
+                ],
+                "print_token_range": [
+                  236,
+                  240
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  264,
+                  265
+                ],
+                "print_token_range": [
+                  288,
+                  290
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  272,
+                  273
+                ],
+                "print_token_range": [
+                  297,
+                  299
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  290,
+                  291
+                ],
+                "print_token_range": [
+                  316,
+                  318
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  299,
+                  304
+                ],
+                "print_token_range": [
+                  326,
+                  328
+                ]
+              }
+            ],
+            "structure_assessed": false,
+            "references_assessed": false,
+            "script_fidelity_assessed": false,
+            "punctuation_assessed": false,
+            "status": "bounded_differences_detected"
+          },
+          "current_comparison_status": "bounded_differences_detected",
+          "individual_defect_recall_assessed": false
+        }
       },
       "visual_boundary_verified_by_ocr": false,
       "documentary_clean_verified": false
@@ -70658,19 +71157,19 @@
       "article_id": "isbe-c01a38705dd65deec615",
       "source_key": "ACCESS",
       "volume": "1",
-      "source_markdown_sha256": "18975a239d2b7840ec93faf766f63c127c389393a665abf37ec298b520203036",
+      "source_markdown_sha256": "c25e66061bdd64edae07b3e9762a02cd917d0c1637ea157f1b75c7f7206d4366",
       "candidate_interval": [
         53,
         54
       ],
       "candidate_method": "heading_index",
-      "source_words": 190,
+      "source_words": 189,
       "ocr_context_words": 2395,
-      "source_fourgrams": 187,
+      "source_fourgrams": 186,
       "matching_fourgrams": 127,
-      "fourgram_recall": 0.6791,
+      "fourgram_recall": 0.6828,
       "status": "low_context_overlap",
-      "opening_stress_hyphen_candidate": true,
+      "opening_stress_hyphen_candidate": false,
       "bounded_comparison": {
         "first_line": {
           "page": 53,
@@ -70682,23 +71181,27 @@
           "column": "left",
           "y": 179.1
         },
-        "source_words": 190,
+        "source_words": 189,
         "print_words": 188,
-        "source_scripts": {},
+        "source_scripts": {
+          "GREEK": 9
+        },
         "print_scripts": {},
-        "script_count_difference": false,
+        "script_count_difference": true,
         "orthographic_screen": {
           "literal_token_equal": false,
-          "script_sequence_differences": [],
+          "script_sequence_differences": [
+            "GREEK"
+          ],
           "literal_equivalence_status": "latin_difference_already_detected",
           "literal_difference_spans": [],
           "historical_fidelity_certified": false
         },
-        "source_fourgram_recall": 0.6791,
+        "source_fourgram_recall": 0.6828,
         "print_fourgram_recall": 0.6865,
         "difference_counts": {
-          "source_different_words": 23,
-          "print_different_words": 21,
+          "source_different_words": 24,
+          "print_different_words": 23,
           "replace": 9,
           "delete": 4,
           "insert": 2
@@ -70707,19 +71210,19 @@
           {
             "operation": "replace",
             "source_token_range": [
-              2,
-              3
+              0,
+              2
             ],
             "print_token_range": [
-              2,
+              0,
               6
             ]
           },
           {
             "operation": "replace",
             "source_token_range": [
-              4,
-              5
+              3,
+              4
             ],
             "print_token_range": [
               7,
@@ -70729,8 +71232,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              12,
-              15
+              11,
+              14
             ],
             "print_token_range": [
               16,
@@ -70740,8 +71243,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              21,
-              22
+              20,
+              21
             ],
             "print_token_range": [
               22,
@@ -70751,8 +71254,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              36,
-              37
+              35,
+              36
             ],
             "print_token_range": [
               40,
@@ -70762,8 +71265,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              41,
-              42
+              40,
+              41
             ],
             "print_token_range": [
               45,
@@ -70773,8 +71276,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              47,
-              48
+              46,
+              47
             ],
             "print_token_range": [
               50,
@@ -70784,8 +71287,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              51,
-              51
+              50,
+              50
             ],
             "print_token_range": [
               54,
@@ -70795,8 +71298,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              55,
-              56
+              54,
+              55
             ],
             "print_token_range": [
               59,
@@ -70806,8 +71309,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              61,
-              66
+              60,
+              65
             ],
             "print_token_range": [
               65,
@@ -70817,8 +71320,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              67,
-              69
+              66,
+              68
             ],
             "print_token_range": [
               66,
@@ -70828,8 +71331,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              72,
-              73
+              71,
+              72
             ],
             "print_token_range": [
               69,
@@ -70839,8 +71342,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              82,
-              86
+              81,
+              85
             ],
             "print_token_range": [
               79,
@@ -70850,8 +71353,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              90,
-              91
+              89,
+              90
             ],
             "print_token_range": [
               84,
@@ -70861,8 +71364,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              190,
-              190
+              189,
+              189
             ],
             "print_token_range": [
               184,
@@ -70876,17 +71379,12 @@
         "punctuation_assessed": false,
         "status": "bounded_differences_detected"
       },
-      "historical_control": null,
-      "observed_region_comparison": {
-        "region_plan_sha256": "75057f442eeb46a2b3507c9b3bd7ba9592824d49b4b8b79534b79d9ff7234e1f",
-        "region_count": 2,
-        "empty_text_regions": 0,
-        "heading_normalized": false,
-        "documentary_clean_verified": false,
-        "status": "bounded_differences_detected",
-        "comparison": {
+      "historical_control": {
+        "status": "baseline_article_flagged",
+        "normalized_source_changed": true,
+        "baseline_comparison": {
           "source_words": 190,
-          "print_words": 192,
+          "print_words": 188,
           "source_scripts": {},
           "print_scripts": {},
           "script_count_difference": false,
@@ -70897,26 +71395,16 @@
             "literal_difference_spans": [],
             "historical_fidelity_certified": false
           },
-          "source_fourgram_recall": 0.7594,
-          "print_fourgram_recall": 0.7513,
+          "source_fourgram_recall": 0.6791,
+          "print_fourgram_recall": 0.6865,
           "difference_counts": {
-            "source_different_words": 15,
-            "print_different_words": 17,
-            "insert": 1,
-            "replace": 11
+            "source_different_words": 23,
+            "print_different_words": 21,
+            "replace": 9,
+            "delete": 4,
+            "insert": 2
           },
           "difference_spans": [
-            {
-              "operation": "insert",
-              "source_token_range": [
-                0,
-                0
-              ],
-              "print_token_range": [
-                0,
-                1
-              ]
-            },
             {
               "operation": "replace",
               "source_token_range": [
@@ -70924,8 +71412,8 @@
                 3
               ],
               "print_token_range": [
-                3,
-                7
+                2,
+                6
               ]
             },
             {
@@ -70935,19 +71423,19 @@
                 5
               ],
               "print_token_range": [
-                8,
-                10
+                7,
+                9
               ]
             },
             {
-              "operation": "replace",
+              "operation": "delete",
               "source_token_range": [
-                13,
+                12,
                 15
               ],
               "print_token_range": [
-                18,
-                19
+                16,
+                16
               ]
             },
             {
@@ -70957,8 +71445,8 @@
                 22
               ],
               "print_token_range": [
-                25,
-                27
+                22,
+                26
               ]
             },
             {
@@ -70968,8 +71456,19 @@
                 37
               ],
               "print_token_range": [
+                40,
+                41
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
                 41,
                 42
+              ],
+              "print_token_range": [
+                45,
+                45
               ]
             },
             {
@@ -70979,8 +71478,19 @@
                 48
               ],
               "print_token_range": [
-                52,
-                53
+                50,
+                51
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                51,
+                51
+              ],
+              "print_token_range": [
+                54,
+                55
               ]
             },
             {
@@ -70990,19 +71500,30 @@
                 56
               ],
               "print_token_range": [
-                60,
-                61
+                59,
+                60
               ]
             },
             {
-              "operation": "replace",
+              "operation": "delete",
               "source_token_range": [
-                64,
-                65
+                61,
+                66
               ],
               "print_token_range": [
-                69,
-                70
+                65,
+                65
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                67,
+                69
+              ],
+              "print_token_range": [
+                66,
+                66
               ]
             },
             {
@@ -71012,8 +71533,8 @@
                 73
               ],
               "print_token_range": [
-                77,
-                78
+                69,
+                70
               ]
             },
             {
@@ -71023,8 +71544,8 @@
                 86
               ],
               "print_token_range": [
-                87,
-                88
+                79,
+                80
               ]
             },
             {
@@ -71032,6 +71553,181 @@
               "source_token_range": [
                 90,
                 91
+              ],
+              "print_token_range": [
+                84,
+                85
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                190,
+                190
+              ],
+              "print_token_range": [
+                184,
+                188
+              ]
+            }
+          ],
+          "structure_assessed": false,
+          "references_assessed": false,
+          "script_fidelity_assessed": false,
+          "punctuation_assessed": false,
+          "status": "bounded_differences_detected"
+        },
+        "current_comparison_status": "bounded_differences_detected",
+        "individual_defect_recall_assessed": false,
+        "baseline_markdown_sha256": "18975a239d2b7840ec93faf766f63c127c389393a665abf37ec298b520203036"
+      },
+      "observed_region_comparison": {
+        "region_plan_sha256": "75057f442eeb46a2b3507c9b3bd7ba9592824d49b4b8b79534b79d9ff7234e1f",
+        "region_count": 2,
+        "empty_text_regions": 0,
+        "heading_normalized": false,
+        "documentary_clean_verified": false,
+        "status": "bounded_differences_detected",
+        "comparison": {
+          "source_words": 189,
+          "print_words": 192,
+          "source_scripts": {
+            "GREEK": 9
+          },
+          "print_scripts": {},
+          "script_count_difference": true,
+          "orthographic_screen": {
+            "literal_token_equal": false,
+            "script_sequence_differences": [
+              "GREEK"
+            ],
+            "literal_equivalence_status": "latin_difference_already_detected",
+            "literal_difference_spans": [],
+            "historical_fidelity_certified": false
+          },
+          "source_fourgram_recall": 0.7634,
+          "print_fourgram_recall": 0.7513,
+          "difference_counts": {
+            "source_different_words": 16,
+            "print_different_words": 19,
+            "replace": 11
+          },
+          "difference_spans": [
+            {
+              "operation": "replace",
+              "source_token_range": [
+                0,
+                2
+              ],
+              "print_token_range": [
+                0,
+                7
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                3,
+                4
+              ],
+              "print_token_range": [
+                8,
+                10
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                12,
+                14
+              ],
+              "print_token_range": [
+                18,
+                19
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                20,
+                21
+              ],
+              "print_token_range": [
+                25,
+                27
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                35,
+                36
+              ],
+              "print_token_range": [
+                41,
+                42
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                46,
+                47
+              ],
+              "print_token_range": [
+                52,
+                53
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                54,
+                55
+              ],
+              "print_token_range": [
+                60,
+                61
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                63,
+                64
+              ],
+              "print_token_range": [
+                69,
+                70
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                71,
+                72
+              ],
+              "print_token_range": [
+                77,
+                78
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                81,
+                85
+              ],
+              "print_token_range": [
+                87,
+                88
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                89,
+                90
               ],
               "print_token_range": [
                 92,
@@ -71045,7 +71741,173 @@
           "punctuation_assessed": false,
           "status": "bounded_differences_detected"
         },
-        "historical_control": null
+        "historical_control": {
+          "status": "baseline_article_flagged",
+          "normalized_source_changed": true,
+          "baseline_comparison": {
+            "source_words": 190,
+            "print_words": 192,
+            "source_scripts": {},
+            "print_scripts": {},
+            "script_count_difference": false,
+            "orthographic_screen": {
+              "literal_token_equal": false,
+              "script_sequence_differences": [],
+              "literal_equivalence_status": "latin_difference_already_detected",
+              "literal_difference_spans": [],
+              "historical_fidelity_certified": false
+            },
+            "source_fourgram_recall": 0.7594,
+            "print_fourgram_recall": 0.7513,
+            "difference_counts": {
+              "source_different_words": 15,
+              "print_different_words": 17,
+              "insert": 1,
+              "replace": 11
+            },
+            "difference_spans": [
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  0,
+                  0
+                ],
+                "print_token_range": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  2,
+                  3
+                ],
+                "print_token_range": [
+                  3,
+                  7
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  4,
+                  5
+                ],
+                "print_token_range": [
+                  8,
+                  10
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  13,
+                  15
+                ],
+                "print_token_range": [
+                  18,
+                  19
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  21,
+                  22
+                ],
+                "print_token_range": [
+                  25,
+                  27
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  36,
+                  37
+                ],
+                "print_token_range": [
+                  41,
+                  42
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  47,
+                  48
+                ],
+                "print_token_range": [
+                  52,
+                  53
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  55,
+                  56
+                ],
+                "print_token_range": [
+                  60,
+                  61
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  64,
+                  65
+                ],
+                "print_token_range": [
+                  69,
+                  70
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  72,
+                  73
+                ],
+                "print_token_range": [
+                  77,
+                  78
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  82,
+                  86
+                ],
+                "print_token_range": [
+                  87,
+                  88
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  90,
+                  91
+                ],
+                "print_token_range": [
+                  92,
+                  93
+                ]
+              }
+            ],
+            "structure_assessed": false,
+            "references_assessed": false,
+            "script_fidelity_assessed": false,
+            "punctuation_assessed": false,
+            "status": "bounded_differences_detected"
+          },
+          "current_comparison_status": "bounded_differences_detected",
+          "individual_defect_recall_assessed": false
+        }
       },
       "visual_boundary_verified_by_ocr": false,
       "documentary_clean_verified": false
@@ -71054,19 +71916,19 @@
       "article_id": "isbe-f4ab50d016b442e6355f",
       "source_key": "ACCO",
       "volume": "1",
-      "source_markdown_sha256": "17d49ea893cb5233e9502f971730eba8551d6569f3438815677d410f502c269c",
+      "source_markdown_sha256": "21901b038f139aab7d49adfbccfa66069becd805f6b89a9d408bcc43e5eab6d8",
       "candidate_interval": [
         54,
         54
       ],
       "candidate_method": "heading_index",
-      "source_words": 1169,
+      "source_words": 1173,
       "ocr_context_words": 1318,
-      "source_fourgrams": 1166,
-      "matching_fourgrams": 898,
-      "fourgram_recall": 0.7702,
+      "source_fourgrams": 1170,
+      "matching_fourgrams": 925,
+      "fourgram_recall": 0.7906,
       "status": "intermediate_context_overlap",
-      "opening_stress_hyphen_candidate": true,
+      "opening_stress_hyphen_candidate": false,
       "bounded_comparison": {
         "first_line": {
           "page": 54,
@@ -71078,44 +71940,50 @@
           "column": "right",
           "y": 631.9
         },
-        "source_words": 1169,
+        "source_words": 1173,
         "print_words": 1174,
-        "source_scripts": {},
+        "source_scripts": {
+          "HEBREW": 3,
+          "GREEK": 16
+        },
         "print_scripts": {},
-        "script_count_difference": false,
+        "script_count_difference": true,
         "orthographic_screen": {
           "literal_token_equal": false,
-          "script_sequence_differences": [],
+          "script_sequence_differences": [
+            "GREEK",
+            "HEBREW"
+          ],
           "literal_equivalence_status": "latin_difference_already_detected",
           "literal_difference_spans": [],
           "historical_fidelity_certified": false
         },
-        "source_fourgram_recall": 0.7702,
-        "print_fourgram_recall": 0.7669,
+        "source_fourgram_recall": 0.7906,
+        "print_fourgram_recall": 0.7899,
         "difference_counts": {
-          "source_different_words": 89,
-          "print_different_words": 94,
-          "replace": 46,
-          "insert": 13,
+          "source_different_words": 88,
+          "print_different_words": 89,
+          "replace": 44,
+          "insert": 8,
           "delete": 8
         },
         "difference_spans": [
           {
             "operation": "replace",
             "source_token_range": [
-              2,
-              4
+              0,
+              3
             ],
             "print_token_range": [
-              2,
+              0,
               6
             ]
           },
           {
             "operation": "replace",
             "source_token_range": [
-              5,
-              6
+              4,
+              5
             ],
             "print_token_range": [
               7,
@@ -71125,8 +71993,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              7,
-              8
+              6,
+              7
             ],
             "print_token_range": [
               9,
@@ -71136,8 +72004,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              9,
-              16
+              8,
+              15
             ],
             "print_token_range": [
               11,
@@ -71147,8 +72015,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              21,
-              21
+              20,
+              20
             ],
             "print_token_range": [
               17,
@@ -71156,17 +72024,6 @@
             ]
           },
           {
-            "operation": "insert",
-            "source_token_range": [
-              66,
-              66
-            ],
-            "print_token_range": [
-              65,
-              66
-            ]
-          },
-          {
             "operation": "replace",
             "source_token_range": [
               68,
@@ -71175,17 +72032,6 @@
             "print_token_range": [
               68,
               69
-            ]
-          },
-          {
-            "operation": "replace",
-            "source_token_range": [
-              87,
-              88
-            ],
-            "print_token_range": [
-              87,
-              88
             ]
           },
           {
@@ -71233,21 +72079,10 @@
             ]
           },
           {
-            "operation": "insert",
-            "source_token_range": [
-              177,
-              177
-            ],
-            "print_token_range": [
-              177,
-              178
-            ]
-          },
-          {
             "operation": "replace",
             "source_token_range": [
-              181,
-              182
+              182,
+              183
             ],
             "print_token_range": [
               182,
@@ -71257,8 +72092,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              205,
-              205
+              206,
+              206
             ],
             "print_token_range": [
               206,
@@ -71268,8 +72103,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              214,
-              218
+              215,
+              219
             ],
             "print_token_range": [
               216,
@@ -71279,8 +72114,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              223,
-              224
+              224,
+              225
             ],
             "print_token_range": [
               222,
@@ -71290,8 +72125,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              226,
-              227
+              227,
+              228
             ],
             "print_token_range": [
               225,
@@ -71301,8 +72136,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              240,
-              241
+              241,
+              242
             ],
             "print_token_range": [
               240,
@@ -71312,8 +72147,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              247,
-              248
+              248,
+              249
             ],
             "print_token_range": [
               247,
@@ -71323,8 +72158,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              254,
-              255
+              255,
+              256
             ],
             "print_token_range": [
               254,
@@ -71334,8 +72169,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              267,
-              268
+              268,
+              269
             ],
             "print_token_range": [
               267,
@@ -71345,8 +72180,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              272,
-              279
+              273,
+              280
             ],
             "print_token_range": [
               277,
@@ -71356,8 +72191,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              301,
-              302
+              302,
+              303
             ],
             "print_token_range": [
               299,
@@ -71367,8 +72202,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              324,
-              325
+              325,
+              326
             ],
             "print_token_range": [
               322,
@@ -71378,8 +72213,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              332,
-              333
+              333,
+              334
             ],
             "print_token_range": [
               330,
@@ -71389,19 +72224,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              338,
-              339
-            ],
-            "print_token_range": [
-              336,
-              337
-            ]
-          },
-          {
-            "operation": "replace",
-            "source_token_range": [
-              358,
-              359
+              359,
+              360
             ],
             "print_token_range": [
               356,
@@ -71411,8 +72235,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              374,
-              374
+              375,
+              375
             ],
             "print_token_range": [
               373,
@@ -71422,8 +72246,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              376,
-              377
+              377,
+              378
             ],
             "print_token_range": [
               377,
@@ -71433,8 +72257,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              379,
-              381
+              380,
+              382
             ],
             "print_token_range": [
               382,
@@ -71444,8 +72268,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              399,
-              400
+              400,
+              401
             ],
             "print_token_range": [
               400,
@@ -71455,8 +72279,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              405,
-              406
+              406,
+              407
             ],
             "print_token_range": [
               406,
@@ -71466,8 +72290,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              495,
-              496
+              496,
+              497
             ],
             "print_token_range": [
               496,
@@ -71477,8 +72301,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              497,
-              498
+              498,
+              499
             ],
             "print_token_range": [
               498,
@@ -71488,8 +72312,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              507,
-              508
+              508,
+              509
             ],
             "print_token_range": [
               508,
@@ -71499,8 +72323,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              509,
-              510
+              510,
+              511
             ],
             "print_token_range": [
               510,
@@ -71510,8 +72334,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              511,
-              511
+              512,
+              512
             ],
             "print_token_range": [
               512,
@@ -71521,8 +72345,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              513,
-              514
+              514,
+              515
             ],
             "print_token_range": [
               520,
@@ -71532,8 +72356,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              518,
-              525
+              519,
+              526
             ],
             "print_token_range": [
               525,
@@ -71543,8 +72367,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              528,
-              529
+              529,
+              530
             ],
             "print_token_range": [
               528,
@@ -71554,8 +72378,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              535,
-              536
+              536,
+              537
             ],
             "print_token_range": [
               535,
@@ -71565,8 +72389,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              543,
-              550
+              544,
+              551
             ],
             "print_token_range": [
               544,
@@ -71576,8 +72400,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              560,
-              560
+              561,
+              561
             ],
             "print_token_range": [
               554,
@@ -71587,8 +72411,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              568,
-              570
+              569,
+              571
             ],
             "print_token_range": [
               564,
@@ -71598,8 +72422,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              601,
-              602
+              602,
+              603
             ],
             "print_token_range": [
               595,
@@ -71609,8 +72433,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              639,
-              639
+              640,
+              640
             ],
             "print_token_range": [
               633,
@@ -71620,8 +72444,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              641,
-              642
+              642,
+              643
             ],
             "print_token_range": [
               636,
@@ -71631,8 +72455,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              646,
-              647
+              647,
+              648
             ],
             "print_token_range": [
               641,
@@ -71642,8 +72466,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              665,
-              666
+              666,
+              667
             ],
             "print_token_range": [
               659,
@@ -71653,8 +72477,8 @@
           {
             "operation": "delete",
             "source_token_range": [
-              673,
-              677
+              674,
+              678
             ],
             "print_token_range": [
               668,
@@ -71664,8 +72488,8 @@
           {
             "operation": "insert",
             "source_token_range": [
-              682,
-              682
+              683,
+              683
             ],
             "print_token_range": [
               673,
@@ -71673,21 +72497,10 @@
             ]
           },
           {
-            "operation": "insert",
-            "source_token_range": [
-              691,
-              691
-            ],
-            "print_token_range": [
-              686,
-              687
-            ]
-          },
-          {
             "operation": "replace",
             "source_token_range": [
-              707,
-              708
+              709,
+              710
             ],
             "print_token_range": [
               703,
@@ -71697,8 +72510,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              722,
-              723
+              724,
+              725
             ],
             "print_token_range": [
               719,
@@ -71708,8 +72521,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              748,
-              749
+              750,
+              751
             ],
             "print_token_range": [
               746,
@@ -71719,8 +72532,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              836,
-              837
+              838,
+              839
             ],
             "print_token_range": [
               835,
@@ -71728,32 +72541,10 @@
             ]
           },
           {
-            "operation": "insert",
-            "source_token_range": [
-              845,
-              845
-            ],
-            "print_token_range": [
-              845,
-              846
-            ]
-          },
-          {
-            "operation": "insert",
-            "source_token_range": [
-              859,
-              859
-            ],
-            "print_token_range": [
-              860,
-              861
-            ]
-          },
-          {
             "operation": "replace",
             "source_token_range": [
-              880,
-              881
+              884,
+              885
             ],
             "print_token_range": [
               882,
@@ -71763,8 +72554,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              899,
-              900
+              903,
+              904
             ],
             "print_token_range": [
               901,
@@ -71774,8 +72565,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              906,
-              907
+              910,
+              911
             ],
             "print_token_range": [
               909,
@@ -71785,8 +72576,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              991,
-              992
+              995,
+              996
             ],
             "print_token_range": [
               994,
@@ -71796,8 +72587,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              1000,
-              1001
+              1004,
+              1005
             ],
             "print_token_range": [
               1004,
@@ -71807,8 +72598,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              1050,
-              1051
+              1054,
+              1055
             ],
             "print_token_range": [
               1054,
@@ -71818,8 +72609,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              1089,
-              1090
+              1093,
+              1094
             ],
             "print_token_range": [
               1093,
@@ -71829,8 +72620,8 @@
           {
             "operation": "replace",
             "source_token_range": [
-              1091,
-              1092
+              1095,
+              1096
             ],
             "print_token_range": [
               1095,
@@ -71844,17 +72635,12 @@
         "punctuation_assessed": false,
         "status": "bounded_differences_detected"
       },
-      "historical_control": null,
-      "observed_region_comparison": {
-        "region_plan_sha256": "3bb2a8fc8fc2bd46d494bfd39564fb558e9b6d00092a5e3e22bab859cdb1a3bb",
-        "region_count": 2,
-        "empty_text_regions": 0,
-        "heading_normalized": false,
-        "documentary_clean_verified": false,
-        "status": "bounded_differences_detected",
-        "comparison": {
+      "historical_control": {
+        "status": "baseline_article_flagged",
+        "normalized_source_changed": true,
+        "baseline_comparison": {
           "source_words": 1169,
-          "print_words": 1186,
+          "print_words": 1174,
           "source_scripts": {},
           "print_scripts": {},
           "script_count_difference": false,
@@ -71865,57 +72651,25 @@
             "literal_difference_spans": [],
             "historical_fidelity_certified": false
           },
-          "source_fourgram_recall": 0.819,
-          "print_fourgram_recall": 0.8073,
+          "source_fourgram_recall": 0.7702,
+          "print_fourgram_recall": 0.7669,
           "difference_counts": {
-            "source_different_words": 60,
-            "print_different_words": 77,
-            "insert": 9,
-            "replace": 50
+            "source_different_words": 89,
+            "print_different_words": 94,
+            "replace": 46,
+            "insert": 13,
+            "delete": 8
           },
           "difference_spans": [
             {
-              "operation": "insert",
-              "source_token_range": [
-                0,
-                0
-              ],
-              "print_token_range": [
-                0,
-                1
-              ]
-            },
-            {
-              "operation": "insert",
+              "operation": "replace",
               "source_token_range": [
                 2,
-                2
-              ],
-              "print_token_range": [
-                3,
                 4
-              ]
-            },
-            {
-              "operation": "insert",
-              "source_token_range": [
-                3,
-                3
               ],
               "print_token_range": [
-                5,
+                2,
                 6
-              ]
-            },
-            {
-              "operation": "insert",
-              "source_token_range": [
-                4,
-                4
-              ],
-              "print_token_range": [
-                7,
-                11
               ]
             },
             {
@@ -71925,8 +72679,8 @@
                 6
               ],
               "print_token_range": [
-                12,
-                13
+                7,
+                8
               ]
             },
             {
@@ -71936,30 +72690,30 @@
                 8
               ],
               "print_token_range": [
-                14,
-                15
+                9,
+                10
               ]
             },
             {
               "operation": "replace",
               "source_token_range": [
                 9,
-                10
+                16
               ],
               "print_token_range": [
-                16,
-                17
+                11,
+                12
               ]
             },
             {
-              "operation": "replace",
+              "operation": "insert",
               "source_token_range": [
-                11,
-                15
+                21,
+                21
               ],
               "print_token_range": [
-                18,
-                19
+                17,
+                20
               ]
             },
             {
@@ -71969,8 +72723,802 @@
                 66
               ],
               "print_token_range": [
-                70,
-                71
+                65,
+                66
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                68,
+                69
+              ],
+              "print_token_range": [
+                68,
+                69
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                87,
+                88
+              ],
+              "print_token_range": [
+                87,
+                88
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                120,
+                123
+              ],
+              "print_token_range": [
+                120,
+                120
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                128,
+                128
+              ],
+              "print_token_range": [
+                125,
+                128
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                146,
+                147
+              ],
+              "print_token_range": [
+                146,
+                147
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                150,
+                151
+              ],
+              "print_token_range": [
+                150,
+                151
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                177,
+                177
+              ],
+              "print_token_range": [
+                177,
+                178
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                181,
+                182
+              ],
+              "print_token_range": [
+                182,
+                183
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                205,
+                205
+              ],
+              "print_token_range": [
+                206,
+                207
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                214,
+                218
+              ],
+              "print_token_range": [
+                216,
+                217
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                223,
+                224
+              ],
+              "print_token_range": [
+                222,
+                223
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                226,
+                227
+              ],
+              "print_token_range": [
+                225,
+                227
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                240,
+                241
+              ],
+              "print_token_range": [
+                240,
+                241
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                247,
+                248
+              ],
+              "print_token_range": [
+                247,
+                248
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                254,
+                255
+              ],
+              "print_token_range": [
+                254,
+                255
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                267,
+                268
+              ],
+              "print_token_range": [
+                267,
+                273
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                272,
+                279
+              ],
+              "print_token_range": [
+                277,
+                277
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                301,
+                302
+              ],
+              "print_token_range": [
+                299,
+                300
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                324,
+                325
+              ],
+              "print_token_range": [
+                322,
+                323
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                332,
+                333
+              ],
+              "print_token_range": [
+                330,
+                331
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                338,
+                339
+              ],
+              "print_token_range": [
+                336,
+                337
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                358,
+                359
+              ],
+              "print_token_range": [
+                356,
+                358
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                374,
+                374
+              ],
+              "print_token_range": [
+                373,
+                375
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                376,
+                377
+              ],
+              "print_token_range": [
+                377,
+                380
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                379,
+                381
+              ],
+              "print_token_range": [
+                382,
+                382
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                399,
+                400
+              ],
+              "print_token_range": [
+                400,
+                401
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                405,
+                406
+              ],
+              "print_token_range": [
+                406,
+                407
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                495,
+                496
+              ],
+              "print_token_range": [
+                496,
+                497
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                497,
+                498
+              ],
+              "print_token_range": [
+                498,
+                499
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                507,
+                508
+              ],
+              "print_token_range": [
+                508,
+                509
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                509,
+                510
+              ],
+              "print_token_range": [
+                510,
+                511
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                511,
+                511
+              ],
+              "print_token_range": [
+                512,
+                518
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                513,
+                514
+              ],
+              "print_token_range": [
+                520,
+                521
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                518,
+                525
+              ],
+              "print_token_range": [
+                525,
+                525
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                528,
+                529
+              ],
+              "print_token_range": [
+                528,
+                529
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                535,
+                536
+              ],
+              "print_token_range": [
+                535,
+                537
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                543,
+                550
+              ],
+              "print_token_range": [
+                544,
+                544
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                560,
+                560
+              ],
+              "print_token_range": [
+                554,
+                556
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                568,
+                570
+              ],
+              "print_token_range": [
+                564,
+                564
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                601,
+                602
+              ],
+              "print_token_range": [
+                595,
+                596
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                639,
+                639
+              ],
+              "print_token_range": [
+                633,
+                634
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                641,
+                642
+              ],
+              "print_token_range": [
+                636,
+                637
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                646,
+                647
+              ],
+              "print_token_range": [
+                641,
+                641
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                665,
+                666
+              ],
+              "print_token_range": [
+                659,
+                661
+              ]
+            },
+            {
+              "operation": "delete",
+              "source_token_range": [
+                673,
+                677
+              ],
+              "print_token_range": [
+                668,
+                668
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                682,
+                682
+              ],
+              "print_token_range": [
+                673,
+                677
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                691,
+                691
+              ],
+              "print_token_range": [
+                686,
+                687
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                707,
+                708
+              ],
+              "print_token_range": [
+                703,
+                705
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                722,
+                723
+              ],
+              "print_token_range": [
+                719,
+                721
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                748,
+                749
+              ],
+              "print_token_range": [
+                746,
+                748
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                836,
+                837
+              ],
+              "print_token_range": [
+                835,
+                837
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                845,
+                845
+              ],
+              "print_token_range": [
+                845,
+                846
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                859,
+                859
+              ],
+              "print_token_range": [
+                860,
+                861
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                880,
+                881
+              ],
+              "print_token_range": [
+                882,
+                883
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                899,
+                900
+              ],
+              "print_token_range": [
+                901,
+                903
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                906,
+                907
+              ],
+              "print_token_range": [
+                909,
+                910
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                991,
+                992
+              ],
+              "print_token_range": [
+                994,
+                996
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                1000,
+                1001
+              ],
+              "print_token_range": [
+                1004,
+                1005
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                1050,
+                1051
+              ],
+              "print_token_range": [
+                1054,
+                1055
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                1089,
+                1090
+              ],
+              "print_token_range": [
+                1093,
+                1094
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                1091,
+                1092
+              ],
+              "print_token_range": [
+                1095,
+                1097
+              ]
+            }
+          ],
+          "structure_assessed": false,
+          "references_assessed": false,
+          "script_fidelity_assessed": false,
+          "punctuation_assessed": false,
+          "status": "bounded_differences_detected"
+        },
+        "current_comparison_status": "bounded_differences_detected",
+        "individual_defect_recall_assessed": false,
+        "baseline_markdown_sha256": "17d49ea893cb5233e9502f971730eba8551d6569f3438815677d410f502c269c"
+      },
+      "observed_region_comparison": {
+        "region_plan_sha256": "3bb2a8fc8fc2bd46d494bfd39564fb558e9b6d00092a5e3e22bab859cdb1a3bb",
+        "region_count": 2,
+        "empty_text_regions": 0,
+        "heading_normalized": false,
+        "documentary_clean_verified": false,
+        "status": "bounded_differences_detected",
+        "comparison": {
+          "source_words": 1173,
+          "print_words": 1186,
+          "source_scripts": {
+            "HEBREW": 3,
+            "GREEK": 16
+          },
+          "print_scripts": {},
+          "script_count_difference": true,
+          "orthographic_screen": {
+            "literal_token_equal": false,
+            "script_sequence_differences": [
+              "GREEK",
+              "HEBREW"
+            ],
+            "literal_equivalence_status": "latin_difference_already_detected",
+            "literal_difference_spans": [],
+            "historical_fidelity_certified": false
+          },
+          "source_fourgram_recall": 0.8393,
+          "print_fourgram_recall": 0.8301,
+          "difference_counts": {
+            "source_different_words": 59,
+            "print_different_words": 72,
+            "replace": 49,
+            "insert": 2
+          },
+          "difference_spans": [
+            {
+              "operation": "replace",
+              "source_token_range": [
+                0,
+                1
+              ],
+              "print_token_range": [
+                0,
+                4
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                2,
+                2
+              ],
+              "print_token_range": [
+                5,
+                6
+              ]
+            },
+            {
+              "operation": "insert",
+              "source_token_range": [
+                3,
+                3
+              ],
+              "print_token_range": [
+                7,
+                11
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                4,
+                5
+              ],
+              "print_token_range": [
+                12,
+                13
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                6,
+                7
+              ],
+              "print_token_range": [
+                14,
+                15
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                8,
+                9
+              ],
+              "print_token_range": [
+                16,
+                17
+              ]
+            },
+            {
+              "operation": "replace",
+              "source_token_range": [
+                10,
+                14
+              ],
+              "print_token_range": [
+                18,
+                19
               ]
             },
             {
@@ -71982,17 +73530,6 @@
               "print_token_range": [
                 73,
                 74
-              ]
-            },
-            {
-              "operation": "replace",
-              "source_token_range": [
-                87,
-                88
-              ],
-              "print_token_range": [
-                92,
-                93
               ]
             },
             {
@@ -72018,21 +73555,10 @@
               ]
             },
             {
-              "operation": "insert",
-              "source_token_range": [
-                177,
-                177
-              ],
-              "print_token_range": [
-                182,
-                183
-              ]
-            },
-            {
               "operation": "replace",
               "source_token_range": [
-                181,
-                182
+                182,
+                183
               ],
               "print_token_range": [
                 187,
@@ -72042,8 +73568,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                214,
-                218
+                215,
+                219
               ],
               "print_token_range": [
                 220,
@@ -72053,8 +73579,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                223,
-                224
+                224,
+                225
               ],
               "print_token_range": [
                 227,
@@ -72064,8 +73590,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                226,
-                227
+                227,
+                228
               ],
               "print_token_range": [
                 230,
@@ -72075,8 +73601,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                240,
-                241
+                241,
+                242
               ],
               "print_token_range": [
                 245,
@@ -72086,8 +73612,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                247,
-                248
+                248,
+                249
               ],
               "print_token_range": [
                 252,
@@ -72097,8 +73623,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                254,
-                255
+                255,
+                256
               ],
               "print_token_range": [
                 259,
@@ -72108,8 +73634,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                267,
-                268
+                268,
+                269
               ],
               "print_token_range": [
                 272,
@@ -72119,8 +73645,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                272,
-                276
+                273,
+                277
               ],
               "print_token_range": [
                 277,
@@ -72130,8 +73656,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                301,
-                302
+                302,
+                303
               ],
               "print_token_range": [
                 304,
@@ -72141,8 +73667,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                324,
-                325
+                325,
+                326
               ],
               "print_token_range": [
                 327,
@@ -72152,8 +73678,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                332,
-                333
+                333,
+                334
               ],
               "print_token_range": [
                 335,
@@ -72163,19 +73689,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                338,
-                339
-              ],
-              "print_token_range": [
-                341,
-                342
-              ]
-            },
-            {
-              "operation": "replace",
-              "source_token_range": [
-                358,
-                359
+                359,
+                360
               ],
               "print_token_range": [
                 361,
@@ -72185,8 +73700,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                376,
-                377
+                377,
+                378
               ],
               "print_token_range": [
                 380,
@@ -72196,8 +73711,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                399,
-                400
+                400,
+                401
               ],
               "print_token_range": [
                 405,
@@ -72207,8 +73722,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                405,
-                406
+                406,
+                407
               ],
               "print_token_range": [
                 411,
@@ -72218,8 +73733,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                488,
-                489
+                489,
+                490
               ],
               "print_token_range": [
                 494,
@@ -72229,8 +73744,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                495,
-                496
+                496,
+                497
               ],
               "print_token_range": [
                 501,
@@ -72240,8 +73755,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                497,
-                498
+                498,
+                499
               ],
               "print_token_range": [
                 503,
@@ -72251,8 +73766,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                507,
-                508
+                508,
+                509
               ],
               "print_token_range": [
                 513,
@@ -72262,8 +73777,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                509,
-                510
+                510,
+                511
               ],
               "print_token_range": [
                 515,
@@ -72273,8 +73788,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                513,
-                514
+                514,
+                515
               ],
               "print_token_range": [
                 519,
@@ -72284,8 +73799,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                518,
-                520
+                519,
+                521
               ],
               "print_token_range": [
                 524,
@@ -72295,8 +73810,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                521,
-                522
+                522,
+                523
               ],
               "print_token_range": [
                 526,
@@ -72306,8 +73821,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                528,
-                529
+                529,
+                530
               ],
               "print_token_range": [
                 533,
@@ -72317,8 +73832,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                535,
-                536
+                536,
+                537
               ],
               "print_token_range": [
                 540,
@@ -72328,8 +73843,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                601,
-                602
+                602,
+                603
               ],
               "print_token_range": [
                 607,
@@ -72339,8 +73854,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                641,
-                642
+                642,
+                643
               ],
               "print_token_range": [
                 647,
@@ -72350,8 +73865,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                665,
-                666
+                666,
+                667
               ],
               "print_token_range": [
                 671,
@@ -72359,21 +73874,10 @@
               ]
             },
             {
-              "operation": "insert",
-              "source_token_range": [
-                691,
-                691
-              ],
-              "print_token_range": [
-                698,
-                699
-              ]
-            },
-            {
               "operation": "replace",
               "source_token_range": [
-                707,
-                708
+                709,
+                710
               ],
               "print_token_range": [
                 715,
@@ -72383,8 +73887,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                722,
-                723
+                724,
+                725
               ],
               "print_token_range": [
                 731,
@@ -72394,8 +73898,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                748,
-                749
+                750,
+                751
               ],
               "print_token_range": [
                 758,
@@ -72405,8 +73909,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                836,
-                837
+                838,
+                839
               ],
               "print_token_range": [
                 847,
@@ -72414,32 +73918,10 @@
               ]
             },
             {
-              "operation": "insert",
-              "source_token_range": [
-                845,
-                845
-              ],
-              "print_token_range": [
-                857,
-                858
-              ]
-            },
-            {
-              "operation": "insert",
-              "source_token_range": [
-                859,
-                859
-              ],
-              "print_token_range": [
-                872,
-                873
-              ]
-            },
-            {
               "operation": "replace",
               "source_token_range": [
-                880,
-                881
+                884,
+                885
               ],
               "print_token_range": [
                 894,
@@ -72449,8 +73931,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                899,
-                900
+                903,
+                904
               ],
               "print_token_range": [
                 913,
@@ -72460,8 +73942,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                906,
-                907
+                910,
+                911
               ],
               "print_token_range": [
                 921,
@@ -72471,8 +73953,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                991,
-                992
+                995,
+                996
               ],
               "print_token_range": [
                 1006,
@@ -72482,8 +73964,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                1000,
-                1001
+                1004,
+                1005
               ],
               "print_token_range": [
                 1016,
@@ -72493,8 +73975,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                1050,
-                1051
+                1054,
+                1055
               ],
               "print_token_range": [
                 1066,
@@ -72504,8 +73986,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                1089,
-                1090
+                1093,
+                1094
               ],
               "print_token_range": [
                 1105,
@@ -72515,8 +73997,8 @@
             {
               "operation": "replace",
               "source_token_range": [
-                1091,
-                1092
+                1095,
+                1096
               ],
               "print_token_range": [
                 1107,
@@ -72530,7 +74012,690 @@
           "punctuation_assessed": false,
           "status": "bounded_differences_detected"
         },
-        "historical_control": null
+        "historical_control": {
+          "status": "baseline_article_flagged",
+          "normalized_source_changed": true,
+          "baseline_comparison": {
+            "source_words": 1169,
+            "print_words": 1186,
+            "source_scripts": {},
+            "print_scripts": {},
+            "script_count_difference": false,
+            "orthographic_screen": {
+              "literal_token_equal": false,
+              "script_sequence_differences": [],
+              "literal_equivalence_status": "latin_difference_already_detected",
+              "literal_difference_spans": [],
+              "historical_fidelity_certified": false
+            },
+            "source_fourgram_recall": 0.819,
+            "print_fourgram_recall": 0.8073,
+            "difference_counts": {
+              "source_different_words": 60,
+              "print_different_words": 77,
+              "insert": 9,
+              "replace": 50
+            },
+            "difference_spans": [
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  0,
+                  0
+                ],
+                "print_token_range": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  2,
+                  2
+                ],
+                "print_token_range": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  3,
+                  3
+                ],
+                "print_token_range": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  4,
+                  4
+                ],
+                "print_token_range": [
+                  7,
+                  11
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  5,
+                  6
+                ],
+                "print_token_range": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  7,
+                  8
+                ],
+                "print_token_range": [
+                  14,
+                  15
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  9,
+                  10
+                ],
+                "print_token_range": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  11,
+                  15
+                ],
+                "print_token_range": [
+                  18,
+                  19
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  66,
+                  66
+                ],
+                "print_token_range": [
+                  70,
+                  71
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  68,
+                  69
+                ],
+                "print_token_range": [
+                  73,
+                  74
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  87,
+                  88
+                ],
+                "print_token_range": [
+                  92,
+                  93
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  146,
+                  147
+                ],
+                "print_token_range": [
+                  151,
+                  152
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  150,
+                  151
+                ],
+                "print_token_range": [
+                  155,
+                  156
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  177,
+                  177
+                ],
+                "print_token_range": [
+                  182,
+                  183
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  181,
+                  182
+                ],
+                "print_token_range": [
+                  187,
+                  188
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  214,
+                  218
+                ],
+                "print_token_range": [
+                  220,
+                  222
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  223,
+                  224
+                ],
+                "print_token_range": [
+                  227,
+                  228
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  226,
+                  227
+                ],
+                "print_token_range": [
+                  230,
+                  232
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  240,
+                  241
+                ],
+                "print_token_range": [
+                  245,
+                  246
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  247,
+                  248
+                ],
+                "print_token_range": [
+                  252,
+                  253
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  254,
+                  255
+                ],
+                "print_token_range": [
+                  259,
+                  260
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  267,
+                  268
+                ],
+                "print_token_range": [
+                  272,
+                  273
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  272,
+                  276
+                ],
+                "print_token_range": [
+                  277,
+                  279
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  301,
+                  302
+                ],
+                "print_token_range": [
+                  304,
+                  305
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  324,
+                  325
+                ],
+                "print_token_range": [
+                  327,
+                  328
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  332,
+                  333
+                ],
+                "print_token_range": [
+                  335,
+                  336
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  338,
+                  339
+                ],
+                "print_token_range": [
+                  341,
+                  342
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  358,
+                  359
+                ],
+                "print_token_range": [
+                  361,
+                  363
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  376,
+                  377
+                ],
+                "print_token_range": [
+                  380,
+                  383
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  399,
+                  400
+                ],
+                "print_token_range": [
+                  405,
+                  406
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  405,
+                  406
+                ],
+                "print_token_range": [
+                  411,
+                  412
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  488,
+                  489
+                ],
+                "print_token_range": [
+                  494,
+                  495
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  495,
+                  496
+                ],
+                "print_token_range": [
+                  501,
+                  502
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  497,
+                  498
+                ],
+                "print_token_range": [
+                  503,
+                  504
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  507,
+                  508
+                ],
+                "print_token_range": [
+                  513,
+                  514
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  509,
+                  510
+                ],
+                "print_token_range": [
+                  515,
+                  516
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  513,
+                  514
+                ],
+                "print_token_range": [
+                  519,
+                  520
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  518,
+                  520
+                ],
+                "print_token_range": [
+                  524,
+                  525
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  521,
+                  522
+                ],
+                "print_token_range": [
+                  526,
+                  527
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  528,
+                  529
+                ],
+                "print_token_range": [
+                  533,
+                  534
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  535,
+                  536
+                ],
+                "print_token_range": [
+                  540,
+                  542
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  601,
+                  602
+                ],
+                "print_token_range": [
+                  607,
+                  608
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  641,
+                  642
+                ],
+                "print_token_range": [
+                  647,
+                  648
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  665,
+                  666
+                ],
+                "print_token_range": [
+                  671,
+                  673
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  691,
+                  691
+                ],
+                "print_token_range": [
+                  698,
+                  699
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  707,
+                  708
+                ],
+                "print_token_range": [
+                  715,
+                  717
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  722,
+                  723
+                ],
+                "print_token_range": [
+                  731,
+                  733
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  748,
+                  749
+                ],
+                "print_token_range": [
+                  758,
+                  760
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  836,
+                  837
+                ],
+                "print_token_range": [
+                  847,
+                  849
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  845,
+                  845
+                ],
+                "print_token_range": [
+                  857,
+                  858
+                ]
+              },
+              {
+                "operation": "insert",
+                "source_token_range": [
+                  859,
+                  859
+                ],
+                "print_token_range": [
+                  872,
+                  873
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  880,
+                  881
+                ],
+                "print_token_range": [
+                  894,
+                  895
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  899,
+                  900
+                ],
+                "print_token_range": [
+                  913,
+                  915
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  906,
+                  907
+                ],
+                "print_token_range": [
+                  921,
+                  922
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  991,
+                  992
+                ],
+                "print_token_range": [
+                  1006,
+                  1008
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  1000,
+                  1001
+                ],
+                "print_token_range": [
+                  1016,
+                  1017
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  1050,
+                  1051
+                ],
+                "print_token_range": [
+                  1066,
+                  1067
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  1089,
+                  1090
+                ],
+                "print_token_range": [
+                  1105,
+                  1106
+                ]
+              },
+              {
+                "operation": "replace",
+                "source_token_range": [
+                  1091,
+                  1092
+                ],
+                "print_token_range": [
+                  1107,
+                  1109
+                ]
+              }
+            ],
+            "structure_assessed": false,
+            "references_assessed": false,
+            "script_fidelity_assessed": false,
+            "punctuation_assessed": false,
+            "status": "bounded_differences_detected"
+          },
+          "current_comparison_status": "bounded_differences_detected",
+          "individual_defect_recall_assessed": false
+        }
       },
       "visual_boundary_verified_by_ocr": false,
       "documentary_clean_verified": false
@@ -1500132,6 +1502297,634 @@
         }
       ],
       "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-34a2976d25bc7d0f3d37",
+      "correction_id": "v1-34a2976d25bc7d0f3d37-literal-001-reference",
+      "change_id": "old:127",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-6834e81e1ce33ca3fae4",
+      "correction_id": "v1-6834e81e1ce33ca3fae4-literal-001-reference",
+      "change_id": "old:24",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        0,
+        26
+      ],
+      "after_token_range": [
+        0,
+        24
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 4,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        11,
+        18
+      ],
+      "after_token_range": [
+        11,
+        26
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 7,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        0,
+        6
+      ],
+      "after_token_range": [
+        0,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "status": "old_pattern_only"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 9,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        0,
+        4
+      ],
+      "after_token_range": [
+        0,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 11,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        15,
+        20
+      ],
+      "after_token_range": [
+        15,
+        22
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 15,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        6,
+        13
+      ],
+      "after_token_range": [
+        6,
+        15
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 18,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        3,
+        10
+      ],
+      "after_token_range": [
+        3,
+        17
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 20,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        3,
+        10
+      ],
+      "after_token_range": [
+        3,
+        16
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 22,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        3,
+        10
+      ],
+      "after_token_range": [
+        3,
+        16
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 22,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        13,
+        20
+      ],
+      "after_token_range": [
+        19,
+        28
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 25,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        4,
+        11
+      ],
+      "after_token_range": [
+        4,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-69699a8e8e61a4164e97",
+      "correction_id": "v1-69699a8e8e61a4164e97-literal-001",
+      "node": 27,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 7
+        }
+      ],
+      "before_token_range": [
+        4,
+        11
+      ],
+      "after_token_range": [
+        4,
+        13
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c01a38705dd65deec615",
+      "correction_id": "v1-c01a38705dd65deec615-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0053-visual-001",
+          "region_index": 9
+        }
+      ],
+      "before_token_range": [
+        0,
+        9
+      ],
+      "after_token_range": [
+        0,
+        10
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-c01a38705dd65deec615",
+      "correction_id": "v1-c01a38705dd65deec615-literal-001",
+      "node": 10,
+      "part": "tail",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 0
+        }
+      ],
+      "before_token_range": [
+        25,
+        31
+      ],
+      "after_token_range": [
+        25,
+        32
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        0,
+        18
+      ],
+      "after_token_range": [
+        0,
+        26
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 0
+        }
+      ],
+      "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        80,
+        86
+      ],
+      "after_token_range": [
+        88,
+        96
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 2,
+      "part": "text",
+      "group_index": 2,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        104,
+        111
+      ],
+      "after_token_range": [
+        114,
+        121
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 5,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        24,
+        30
+      ],
+      "after_token_range": [
+        24,
+        31
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 5,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 1
+        }
+      ],
+      "before_token_range": [
+        205,
+        212
+      ],
+      "after_token_range": [
+        206,
+        213
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 10,
+      "part": "text",
+      "group_index": 0,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        12,
+        18
+      ],
+      "after_token_range": [
+        12,
+        19
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 10,
+      "part": "text",
+      "group_index": 1,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        180,
+        186
+      ],
+      "after_token_range": [
+        181,
+        189
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
+    },
+    {
+      "article_id": "isbe-f4ab50d016b442e6355f",
+      "correction_id": "v1-f4ab50d016b442e6355f-literal-001",
+      "node": 10,
+      "part": "text",
+      "group_index": 2,
+      "regions": [
+        {
+          "observation_id": "v1-p0054-visual-001",
+          "region_index": 2
+        }
+      ],
+      "before_token_range": [
+        195,
+        201
+      ],
+      "after_token_range": [
+        198,
+        206
+      ],
+      "region_matches": [
+        {
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "status": "corrected_pattern_only"
     }
   ]
 }
