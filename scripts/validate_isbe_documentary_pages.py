@@ -88,6 +88,10 @@ def summarize(nav, records):
             require(ident not in kinds or kinds[ident] == region["kind"], "Conflicting unit kinds")
             kinds[ident] = region["kind"]
             units[ident].append((v, p, pos, region))
+    non_article_pages = {key for key, row in latest.items()
+                         if row["review_extent"] == "whole_page"
+                         and (row.get("blank_page") or (row["regions"] and
+                              all(r["kind"] == "non_article" for r in row["regions"])))}
     boundaries = {}
     gap = nav["known_missing_printed_folios"]
     for ident, fragments in units.items():
@@ -98,7 +102,8 @@ def summarize(nav, records):
         pages = sorted({(f[0], f[1]) for f in fragments})
         v, first = pages[0]
         last_v, last = pages[-1]
-        contiguous = v == last_v and pages == [(v,p) for p in range(first,last+1)]
+        covered_span = set(pages) | non_article_pages
+        contiguous = v == last_v and all((v,p) in covered_span for p in range(first,last+1))
         reviewed = all(latest[p]["review_extent"] == "whole_page" for p in pages)
         unresolved = any(any(r["kind"] == "unresolved" for r in latest[p]["regions"]) for p in pages)
         crosses = bool(gap and v == last_v == gap["volume"] and

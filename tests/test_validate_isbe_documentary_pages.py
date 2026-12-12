@@ -56,6 +56,19 @@ class DocumentaryLedgerTests(unittest.TestCase):
         self.assertTrue(summarize(nav,[a,b])["units"]["id-a"]["crosses_known_scan_gap"])
         self.assertEqual(summarize(nav,[a,b])["article_boundaries_complete_observed"], 0)
 
+    def test_article_continues_across_observed_plate_or_blank_page(self):
+        nav = navigation()
+        first = observation(nav, 1, "one", region(ends=False))
+        last = observation(nav, 3, "three", region(starts=False))
+        plate = observation(nav, 2, "two", region("non_article", "non_article:plate"))
+        blank = {**plate, "regions": [], "blank_page": True}
+        incomplete = {**plate, "review_extent": "partial"}
+        unmapped = {**plate, "regions": [region("printed_only", "printed_only:title")]}
+        for page, complete in [(plate, 1), (blank, 1), (incomplete, 0), (unmapped, 0)]:
+            with self.subTest(page=page):
+                result = summarize(nav, [first, page, last])
+                self.assertEqual(result["article_boundaries_complete_observed"], complete)
+
     def test_classifications_are_distinct(self):
         nav = navigation()
         row = observation(nav, 1, "one", region("non_article","non_article:preface"))
