@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5d79b49e5fcdf4ed5cf2", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "39259fa3719a74912a294e27c42ef37775130e4afb8843b970191b9d2edc73f2", "source_key": "ACHBOR", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5d79b49e5fcdf4ed5cf2", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ab433da5262686e0e9c5e910dbc2443cae3cc7a3a6db9a355aa52f9aa48a3106", "source_key": "ACHBOR", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ACHBOR
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ak'-bor (`akhbor, "mouse"):
+ak′bor (עַכְבּוֹר, ‘akhbōr, "mouse"):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->

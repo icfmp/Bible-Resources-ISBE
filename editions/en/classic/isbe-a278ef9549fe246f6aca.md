@@ -1,10 +1,10 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-a278ef9549fe246f6aca", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "477e278a279728354d977f75ef4185cbe3345a37ab1c102b9180ed627dfc033a", "source_key": "ACELDAMA", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-a278ef9549fe246f6aca", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "68f58335b9483fa98f1eba27425a1ac7620cc1da1ee14dc9423c8875add4181f", "source_key": "ACELDAMA", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ACELDAMA
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a-sel'-da-ma. See ⟦ISBE:OPEN:3⟧AKELDAMA⟦ISBE:CLOSE:3⟧⟦ISBE:FIX:3:tail⟧
+a-sel′da-ma. See ⟦ISBE:OPEN:3⟧AKELDAMA⟦ISBE:CLOSE:3⟧⟦ISBE:FIX:3:tail⟧
 <!-- ISBE-END:2 -->
 
