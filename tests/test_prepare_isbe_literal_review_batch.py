@@ -47,6 +47,11 @@ class LiteralReviewTests(unittest.TestCase):
                 group_edits(row,old,[{**edits[0],"evidence_region":bad}],{},item,bindings)
         with self.assertRaises(ValueError):
             group_edits(row,old,[{k:v for k,v in edits[0].items() if k!="evidence_region"}],{},item,bindings)
+        with self.assertRaisesRegex(ValueError, "fragment that was reviewed"):
+            group_edits(row,old,edits,{},dict(item, reviewed_fragments=[0]),bindings)
+        for indices in ([], [0, 0], [1, 0], [True], [2]):
+            with self.assertRaisesRegex(ValueError, "ordered packet indices"):
+                group_edits(row,old,edits,{},dict(item, reviewed_fragments=indices),bindings)
         for bad_pins in (pins[:1],pins[::-1],[pins[0],{**pins[1],"image_sha256":"wrong"}],[pins[0],pins[0]]):
             with self.assertRaises(ValueError):
                 bind_regions(receipt,refs,{**item,"regions":bad_pins})

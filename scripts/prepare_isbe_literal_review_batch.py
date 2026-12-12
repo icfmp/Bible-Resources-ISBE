@@ -65,11 +65,21 @@ def packet_provenance(item):
     return fields
 
 
+def reviewed_fragments(item, count):
+    indices = item.get("reviewed_fragments", list(range(count)))
+    require(isinstance(indices, list) and bool(indices)
+            and all(type(index) is int and 0 <= index < count for index in indices)
+            and indices == sorted(set(indices)),
+            "Reviewed fragments must be distinct, ordered packet indices")
+    return indices
+
+
 def group_edits(row,old_units,edits,ref,item,bindings=None):
     originals={(n,p):s for n,p,s in slots(row)}
     changes={}
     targets={}
     evidence=[]
+    inspected = reviewed_fragments(item, len(bindings)) if bindings is not None else []
     require(bool(edits),"No declared edits")
     for edit in edits:
         b,a=edit["before"],edit["after"]
@@ -85,8 +95,8 @@ def group_edits(row,old_units,edits,ref,item,bindings=None):
         selected_ref,selected_item=ref,item
         if bindings is not None:
             pos=edit.get("evidence_region",0 if len(bindings)==1 else None)
-            require(type(pos) is int and 0<=pos<len(bindings),
-                    "Every edit must select an exact pinned evidence region")
+            require(type(pos) is int and pos in inspected,
+                    "Every edit must select an exact pinned fragment that was reviewed")
             selected_ref,selected_item=bindings[pos]
         evidence.append({**selected_ref,"page_label":selected_item["page_label"],"node":n,"part":p,
                          "reading":a,"image_sha256":selected_item["image_sha256"],
@@ -106,14 +116,17 @@ def group_edits(row,old_units,edits,ref,item,bindings=None):
 
 def prepare_one(root,ctx,item,packet,refs):
     i=item["article_id"]
-    require(i not in ctx["states"],"Expected unrevised source")
-    article=ctx["articles"][i]
-    row=record(article)
-    require(row["source_key"]==item["source_key"],"Source identity mismatch")
     en=read_text(root,"editions/en/classic/"+i+".md")
     fr=read_text(root,"editions/fr/"+i+".md")
+    state = ctx["states"].get(i)
+    if state is None:
+        state = baseline_state(ctx["articles"][i], ctx["inventory"][i], fr)
+    require(item.get("previous_correction_id") == state["previous"], "Stale correction base")
+    article=state["article"]
+    row=record(article)
+    require(row["source_key"]==item["source_key"],"Source identity mismatch")
     require(digest(en)==item["source_markdown_sha256"] and fr is not None
-            and digest(fr)==ctx["inventory"][i]["target_markdown_sha256"],"Manuscript pin mismatch")
+            and en == state["clean"] and fr == state["french"],"Manuscript pin mismatch")
     receipt=json.loads(Path(packet["receipt"]).read_text())
     provenance = packet_provenance(item)
     if "packet_renderer" in provenance:
@@ -124,15 +137,14 @@ def prepare_one(root,ctx,item,packet,refs):
     old_units={(u["node"],u["part"]):u for u in patch["articles"][0]["units"]}
     changes,sync,evidence=group_edits(row,old_units,item["edits"],{},item,bindings)
     proposal={"article_id":i,"correction_id":item["correction_id"],
-              "previous_correction_id":None,"kind":"text",
+              "previous_correction_id":state["previous"],"kind":"text",
               "source_article_sha256_before":row["source_article_sha256"],
               "source_markdown_sha256_before":digest(en),"french_draft_exists":True,
               "french_markdown_sha256_before":digest(fr),
-              "rationale":"Targeted literal restoration from the directly inspected complete historical crops; remaining checks explicitly open. "+item["remaining"][0],
+              "rationale":"Targeted literal restoration from directly inspected historical crops. "+item["remaining"][0],
               "evidence":evidence,"changes":changes,"french_sync":sync}
     # Reuse the production revision planner, including source/target scripts,
     # exact structural slot preservation and evidence binding, before accepting.
-    state=baseline_state(article,ctx["inventory"][i],fr)
     make_revision(state,proposal,ctx["nav"],ctx["observations"],active_only=True)
     return proposal
 
@@ -167,10 +179,12 @@ def prepare(root,request):
         i=item["article_id"]
         old=active.get(i)
         checks={k:{"status":"not_checked","notes":"Targeted literal review only; complete check remains open."} for k in CHECKS}
-        checks["boundaries"]={"status":"matches","notes":"All recorded article regions and surrounding context inspected."}
         checks["prose"]={"status":"unresolved","notes":"Declared literal corrections checked against image. Remaining whole-article collation is open."}
         pins=item.get("regions",[{"image_sha256":item.get("image_sha256")}])
-        image_hashes=", ".join(p["image_sha256"] for p in pins)
+        inspected = reviewed_fragments(item, len(pins))
+        if len(inspected) == len(pins):
+            checks["boundaries"]={"status":"matches","notes":"All recorded article regions and surrounding context inspected."}
+        image_hashes=", ".join(pins[index]["image_sha256"] for index in inspected)
         if "packet_renderer" in item:
             origin = f'local render with {item["packet_renderer"]} from the pinned witness'
         else:
@@ -180,7 +194,7 @@ def prepare(root,request):
            "version":known[i][item["correction_id"]],"outcome":"unresolved",
            "checks":checks,"unresolved":item["remaining"],
            "reviewer":"ChatGPT GPT-6.2 documentary comparison",
-           "notes":f'Directly inspected complete 300 dpi crops, {origin}, image SHA-256 {image_hashes}; literal before/after readings retained in correction event. Re-rendered exact bytes verified. Existing French draft synchronized; no complete or independent approval.',
+           "notes":f'{item["remaining"][0]} Directly inspected {len(inspected)} of {len(pins)} 300 dpi crops, {origin}, image SHA-256 {image_hashes}. Existing French draft synchronized.',
            "evidence":refs[i],"observation_count":len(ctx["observations"]),
            "observation_prefix_sha256":digest("".join(json_line(x)+"\n" for x in ctx["observations"]))}
         comparisons.append(e)
