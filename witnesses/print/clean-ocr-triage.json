@@ -55,17 +55,17 @@
     "neither_pattern": 305,
     "corrected_pattern_only": 107,
     "old_pattern_only": 23,
-    "structural_not_assessed": 4,
+    "structural_not_assessed": 247,
     "normalized_equal": 3,
     "insufficient_shared_context": 1,
     "ambiguous_repeat": 1
   },
-  "literal_control_groups": 444,
+  "literal_control_groups": 687,
   "literal_control_scope": "Exact local before/after token patterns in historical evidence regions; grouped edits, not individual defect recall",
   "volumes": {
     "1": {
       "volume": "1",
-      "input_sha256": "36c103a17771fade288b4a9fd26b43e1c399df3dc377e410c73eb81ceb43e832",
+      "input_sha256": "a9da43168a4c0cd0f8d8d357d8308fb38133458eece30951ccd70f08d35ee611",
       "source_pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
       "navigation_sha256": "943ebd577447c188a43c9fe8784819d72f28edebc403910f61223c94c9831159",
       "article_count": 2145,
@@ -108,13 +108,13 @@
         "neither_pattern": 305,
         "corrected_pattern_only": 107,
         "old_pattern_only": 23,
-        "structural_not_assessed": 4,
+        "structural_not_assessed": 247,
         "normalized_equal": 3,
         "insufficient_shared_context": 1,
         "ambiguous_repeat": 1
       },
-      "literal_control_groups": 444,
-      "payload_sha256": "cee001fa8cbf26350c5ad13f4cec176f53adbb8c8e0aaacce498a266787b9d01"
+      "literal_control_groups": 687,
+      "payload_sha256": "2dce011276a97e57ed3aa1cfee39addd947b4e2de58cc1de8e1d6614593a6418"
     },
     "2": {
       "volume": "2",
@@ -104007,17 +104007,17 @@
       "article_id": "isbe-842678052c49639d1b03",
       "source_key": "ACTS OF THE APOSTLES",
       "volume": "1",
-      "source_markdown_sha256": "0a737ea7383918ec98bc70f73a95c29aaf50e21b8dbcf568374bcbc7441d4998",
+      "source_markdown_sha256": "dba1e706998311c40218e3a58548092e1c2b3c7ebaa83c27edde12893260de8b",
       "candidate_interval": [
         64,
         73
       ],
       "candidate_method": "prose_anchor",
-      "source_words": 12434,
+      "source_words": 12435,
       "ocr_context_words": 13403,
-      "source_fourgrams": 12431,
-      "matching_fourgrams": 7780,
-      "fourgram_recall": 0.6259,
+      "source_fourgrams": 12432,
+      "matching_fourgrams": 7786,
+      "fourgram_recall": 0.6263,
       "status": "low_context_overlap",
       "opening_stress_hyphen_candidate": false,
       "bounded_comparison": {
@@ -104039,7 +104039,7 @@
         "documentary_clean_verified": false,
         "status": "bounded_long_span_review",
         "comparison": {
-          "source_words": 12434,
+          "source_words": 12435,
           "print_words": 12302,
           "source_scripts": {
             "HEBREW": 1,
@@ -104057,8 +104057,8 @@
             "literal_difference_spans": [],
             "historical_fidelity_certified": false
           },
-          "source_fourgram_recall": 0.7506,
-          "print_fourgram_recall": 0.7587,
+          "source_fourgram_recall": 0.751,
+          "print_fourgram_recall": 0.7592,
           "difference_counts": null,
           "difference_spans": [],
           "structure_assessed": false,
@@ -1521199,6 +1521199,1464 @@
         }
       ],
       "status": "neither_pattern"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:38",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:95",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:96",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:97",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:98",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:99",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:100",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:101",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:102",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:103",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:104",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:105",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:106",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:107",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:108",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:109",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:110",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:111",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:112",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:113",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:114",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:115",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:116",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:117",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:118",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:119",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:120",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:121",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:122",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:123",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:124",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:125",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:126",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:127",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:128",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:129",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:130",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:131",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:132",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:133",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:134",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:135",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:136",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:137",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:138",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:139",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:140",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:141",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:142",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:143",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:144",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:145",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:146",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:147",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:148",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:149",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:150",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:151",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:152",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:153",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:154",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:155",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:156",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:157",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:158",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:159",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:160",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:161",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:162",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:163",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:164",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:165",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:166",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:167",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:168",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:169",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:170",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:171",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:172",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:173",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:174",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:175",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:176",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:177",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:178",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:179",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:180",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:181",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:182",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:183",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:184",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:185",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:186",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:187",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:188",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:189",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:190",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:191",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:192",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:193",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:194",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:195",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:196",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:197",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:198",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:199",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:200",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:201",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:202",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:203",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:204",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:205",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:206",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:207",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:208",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:209",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:210",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:211",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:212",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:213",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:214",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "old:215",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:220",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:221",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:222",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:223",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:224",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:225",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:226",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:227",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:228",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:229",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:230",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:231",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:232",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:233",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:234",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:235",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:236",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:237",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:238",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:239",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:240",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:241",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:242",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:243",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:244",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:245",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:246",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:247",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:248",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:249",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:250",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:251",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:252",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:253",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:254",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:255",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:256",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:257",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:258",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:259",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:260",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:261",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:262",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:263",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:264",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:265",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:266",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:267",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:268",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:269",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:270",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:271",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:272",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:273",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:274",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:275",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:276",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:277",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:278",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:279",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:280",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:281",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:282",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:283",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:284",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:285",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:286",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:287",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:288",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:289",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:290",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:291",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:292",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:293",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:294",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:295",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:296",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:297",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:298",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:299",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:300",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:301",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:302",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:303",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:304",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:305",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:306",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:307",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:308",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:309",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:310",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:311",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:312",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:313",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:314",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:315",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:316",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:317",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:318",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:319",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:320",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:321",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:322",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:323",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:324",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:325",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:326",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:327",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:328",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:329",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:330",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:331",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:332",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:333",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:334",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:335",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:336",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:337",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:338",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:339",
+      "status": "structural_not_assessed"
+    },
+    {
+      "article_id": "isbe-842678052c49639d1b03",
+      "correction_id": "v1-842678052c49639d1b03-order-and-references-001",
+      "change_id": "new:340",
+      "status": "structural_not_assessed"
     }
   ]
 }
