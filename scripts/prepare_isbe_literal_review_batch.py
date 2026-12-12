@@ -53,6 +53,18 @@ def bind_regions(receipt, refs, item):
         bindings.append((ref,{**item,**pin}))
     return bindings
 
+def packet_provenance(item):
+    fields = {key: item[key] for key in ("packet_run", "packet_job", "packet_renderer") if key in item}
+    if set(fields) == {"packet_renderer"}:
+        require(isinstance(fields["packet_renderer"], str) and bool(fields["packet_renderer"]),
+                "Local evidence requires a renderer version")
+    else:
+        require(set(fields) == {"packet_run", "packet_job"} and
+                all(type(value) is int and value > 0 for value in fields.values()),
+                "Provide both Actions IDs or the exact local renderer")
+    return fields
+
+
 def group_edits(row,old_units,edits,ref,item,bindings=None):
     originals={(n,p):s for n,p,s in slots(row)}
     changes={}
@@ -78,7 +90,7 @@ def group_edits(row,old_units,edits,ref,item,bindings=None):
             selected_ref,selected_item=bindings[pos]
         evidence.append({**selected_ref,"page_label":selected_item["page_label"],"node":n,"part":p,
                          "reading":a,"image_sha256":selected_item["image_sha256"],
-                         "packet_run":selected_item["packet_run"],"packet_job":selected_item["packet_job"]})
+                         **packet_provenance(selected_item)})
     en=[]
     fr=[]
     for (n,p),value in changes.items():
@@ -103,6 +115,10 @@ def prepare_one(root,ctx,item,packet,refs):
     require(digest(en)==item["source_markdown_sha256"] and fr is not None
             and digest(fr)==ctx["inventory"][i]["target_markdown_sha256"],"Manuscript pin mismatch")
     receipt=json.loads(Path(packet["receipt"]).read_text())
+    provenance = packet_provenance(item)
+    if "packet_renderer" in provenance:
+        require(provenance["packet_renderer"] == receipt["spec"]["renderer"],
+                "Local packet renderer does not match the verified render")
     bindings=bind_regions(receipt,refs,item)
     patch,_=compile_loaded_draft(row,article,fr)
     old_units={(u["node"],u["part"]):u for u in patch["articles"][0]["units"]}
@@ -155,12 +171,16 @@ def prepare(root,request):
         checks["prose"]={"status":"unresolved","notes":"Declared literal corrections checked against image. Remaining whole-article collation is open."}
         pins=item.get("regions",[{"image_sha256":item.get("image_sha256")}])
         image_hashes=", ".join(p["image_sha256"] for p in pins)
+        if "packet_renderer" in item:
+            origin = f'local render with {item["packet_renderer"]} from the pinned witness'
+        else:
+            origin = f'run {item["packet_run"]}, job {item["packet_job"]}'
         e={"article_id":i,"event_id":item["correction_id"]+"-comparison",
            "supersedes":old["event_id"] if old else None,"correction_id":item["correction_id"],
            "version":known[i][item["correction_id"]],"outcome":"unresolved",
            "checks":checks,"unresolved":item["remaining"],
            "reviewer":"ChatGPT GPT-6.2 documentary comparison",
-           "notes":f'Directly inspected complete 300 dpi crops, run {item["packet_run"]}, job {item["packet_job"]}, image SHA-256 {image_hashes}; literal before/after readings retained in correction event. Re-rendered exact bytes verified. Existing French draft synchronized; no complete or independent approval.',
+           "notes":f'Directly inspected complete 300 dpi crops, {origin}, image SHA-256 {image_hashes}; literal before/after readings retained in correction event. Re-rendered exact bytes verified. Existing French draft synchronized; no complete or independent approval.',
            "evidence":refs[i],"observation_count":len(ctx["observations"]),
            "observation_prefix_sha256":digest("".join(json_line(x)+"\n" for x in ctx["observations"]))}
         comparisons.append(e)

@@ -4,11 +4,6 @@ on:
     branches: [work/isbe-markdown-first-migration]
     paths:
       - 'editorial/documentary/requests/v1-pages-0037-0039-literal-restoration.json'
-      - 'scripts/prepare_isbe_literal_review_batch.py'
-      - 'scripts/validate_official_tei_p5.py'
-      - 'tests/test_validate_official_tei_p5.py'
-      - '.github/workflows/isbe-literal-restoration-batch.yml'
-      - 'tests/test_prepare_isbe_literal_review_batch.py'
 permissions:
   contents: write
 jobs:

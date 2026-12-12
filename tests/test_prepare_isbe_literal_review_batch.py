@@ -1,5 +1,5 @@
 import unittest
-from scripts.prepare_isbe_literal_review_batch import bind_regions,group_edits,replace_once
+from scripts.prepare_isbe_literal_review_batch import bind_regions,group_edits,packet_provenance,replace_once
 
 class LiteralReviewTests(unittest.TestCase):
     def test_exact(self):
@@ -14,6 +14,13 @@ class LiteralReviewTests(unittest.TestCase):
         self.assertEqual(en[0]["after"],"A new")
         self.assertEqual(fr[0]["after"],"A correct")
         self.assertEqual(len(evidence),2)
+    def test_local_renderer_and_remote_job_are_alternative_evidence(self):
+        local = {"packet_renderer": "PyMuPDF 1.26.5"}
+        self.assertEqual(packet_provenance(local), local)
+        for invalid in ({}, {"packet_run": 42}, {**local, "packet_run": 42, "packet_job": 43}):
+            with self.assertRaises(ValueError):
+                packet_provenance(invalid)
+
     def test_missing_french_fails(self):
         row={"blocks":[[1,"",[[2,"text","a"]]]]}
         with self.assertRaises(ValueError):
