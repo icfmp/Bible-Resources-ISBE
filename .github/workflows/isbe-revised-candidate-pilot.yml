@@ -1,4 +1,4 @@
-name: ISBE synthetic revised-corpus native pilot
+name: Verify 1915 ISBE retained revisions and native readback
 on:
   push:
     branches: [work/isbe-markdown-first-migration]
@@ -17,7 +17,7 @@ on:
 permissions:
   contents: read
 jobs:
-  synthetic-native:
+  retained-native:
     if: github.ref == 'refs/heads/work/isbe-markdown-first-migration'
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -27,12 +27,8 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq libsword-utils diatheke jing
-      - name: Prepare isolated synthetic candidate from actual manuscript corpus
-        run: |
-          set -euo pipefail
-          git config user.name "Synthetic CI pilot"
-          git config user.email "fixture@example.invalid"
-          python3 -m scripts.pilot_isbe_revised_candidate --output "$RUNNER_TEMP/isbe-revised-pilot"
+      - name: Assemble the retained clean candidate
+        run: python3 -m scripts.pilot_isbe_revised_candidate --retained --output "$RUNNER_TEMP/isbe-revised-pilot"
       - name: Check revised TEI profile and prepare native adapter
         run: |
           set -euo pipefail
@@ -60,21 +56,21 @@ jobs:
           Encoding=UTF-8
           Lang=en
           Version=0.0.0
-          Description=SYNTHETIC TEST ONLY - NOT FOR PUBLICATION
+          Description=Research candidate - not for publication
           CONF
           tei2mod "$d/native/modules/lexdict/zld/brisbetest" "$d/import.xml" -z z -N > "$d/tei2mod.log" 2>&1
           export SWORD_PATH="$d/native"
           mod2imp BRISBETEST > "$d/native.imp"
           python3 scripts/validate_sword_dictionary_roundtrip.py --input-tei "$d/import.xml" --native-imp "$d/native.imp" --report "$d/native.json"
-          diatheke -b BRISBETEST -f plain -k "ZZZ SYNTHETIC PILOT ONLY" > "$d/readback.txt"
-          grep -q 'Synthetic test content' "$d/readback.txt"
+          diatheke -b BRISBETEST -f plain -k AALAR > "$d/readback.txt"
+          grep -qi 'allar' "$d/readback.txt"
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test -z "$(git status --porcelain --untracked-files=normal)"
       - name: Retain technical diagnostics only
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: isbe-synthetic-native-pilot-reports
+          name: isbe-retained-native-reports
           path: |
             ${{ runner.temp }}/isbe-revised-pilot/pilot.json
             ${{ runner.temp }}/isbe-revised-pilot/profile.json
@@ -82,4 +78,4 @@ jobs:
             ${{ runner.temp }}/isbe-revised-pilot/official-schema.json
           if-no-files-found: warn
           retention-days: 14
-      # Never upload candidate XML, native files, or synthetic manuscripts.
+      # Never upload candidate XML, native files, or manuscripts.

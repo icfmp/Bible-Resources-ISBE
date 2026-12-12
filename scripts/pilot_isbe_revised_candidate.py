@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only synthetic end-to-end pilot on the real migrated ISBE corpus.
+"""Build a read-only retained or synthetic revised ISBE verification candidate.
 
 All fictitious observations and revisions stay in an isolated CI commit
 object and temporary build directory. Never push or publish these bytes.
@@ -12,7 +12,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from scripts.export_tei_markdown_corpus import original_nodes
-from scripts.integrate_isbe_candidate import verify_complete_repository
+from scripts.integrate_isbe_candidate import assemble_complete, verify_complete_repository
 from scripts.stage_isbe_documentary_cohort import prepare_cohort
 from scripts.record_isbe_documentary_comparisons import CHECKS, evidence_snapshot
 from scripts.record_isbe_unit_comparisons import version as unit_version
@@ -159,12 +159,37 @@ def pilot(root,out):
     return report
 
 
+def retained_candidate(root, out):
+    """Export the actual reviewed revisions for technical validation only."""
+    context = verify_complete_repository(root)
+    xml = assemble_complete(context)
+    body = xml.find(f"./{TEI}text/{TEI}body")
+    out.mkdir(parents=True, exist_ok=False)
+    target = out / "candidate.xml"
+    ET.register_namespace("", TEI[1:-1])
+    ET.ElementTree(xml).write(target, encoding="utf-8", xml_declaration=True)
+    report = {
+        "scope": "Retained documentary revisions for technical validation",
+        "baseline_articles": context["summary"]["source_articles"],
+        "candidate_articles": len(entries(body)),
+        "existing_french_drafts": context["summary"]["french_drafts"],
+        "correction_events": context["summary"]["correction_events"],
+        "candidate_sha256": sha256(target),
+        "editorial_approval": False,
+        "publication_permitted": False,
+    }
+    (out / "pilot.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(report, indent=2))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",type=Path,default=Path("."))
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--retained", action="store_true", help="Verify actual retained revisions")
     args=parser.parse_args()
-    pilot(args.root.resolve(),args.output.resolve())
+    build = retained_candidate if args.retained else pilot
+    build(args.root.resolve(), args.output.resolve())
 
 
 if __name__=="__main__":

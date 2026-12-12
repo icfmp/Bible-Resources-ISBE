@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bind a synthetic revised TEI profile to the existing pinned official schemas."""
+"""Bind a revised TEI profile to the existing pinned official schemas."""
 import argparse
 import json
 from pathlib import Path
