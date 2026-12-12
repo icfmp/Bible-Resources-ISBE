@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "scope": "Prioritization only, no automatic editorial approval",
-  "screening_sha256": "98ad6a54a9bd3e7ea261370c40560318d986b549a6fa703c288b6726a4e578be",
+  "screening_sha256": "4884be73d9bd99aa09c566432b13ad91365c3f770b98950fa223d4142fc61862",
   "navigation_sha256": "943ebd577447c188a43c9fe8784819d72f28edebc403910f61223c94c9831159",
   "sample_seed": "isbe-1915-exact-candidate-pilot-v1",
   "sample_per_volume": 5,
@@ -46,7 +46,7 @@
     },
     "review_batches": 1355,
     "pending_review_articles": 9380,
-    "pending_source_latin_words": 4039352,
+    "pending_source_latin_words": 4039357,
     "candidate_entries": 9380,
     "candidate_profile_findings": {},
     "candidate_link_classes": {
@@ -963,8 +963,8 @@
       "article_ids": [
         "isbe-842678052c49639d1b03"
       ],
-      "source_latin_words": 12424,
-      "budget_units": 12424,
+      "source_latin_words": 12429,
+      "budget_units": 12429,
       "oversized_single_article": true,
       "batch_id": "review-0022"
     },
@@ -92287,8 +92287,8 @@
       "article_id": "isbe-842678052c49639d1b03",
       "source_key": "ACTS OF THE APOSTLES",
       "volume": "1",
-      "source_markdown_sha256": "24b12023482b8ff8cb8f5edec5317ff8eb3f191c6b30f7d7c5d176c24e56cdd6",
-      "source_latin_words": 12424,
+      "source_markdown_sha256": "429e4670bce981575aeffa8e16dea3dd2cb86e14cfd38c7cd5991a7b6f6099a4",
+      "source_latin_words": 12429,
       "documentary_status": "unresolved",
       "bounded_status": "bounded_extent_unresolved",
       "reasons": [
@@ -261138,7 +261138,7 @@
     }
   ],
   "structure_inventory": {
-    "source_xml_sha256": "fd7cde3fcf626d8cc5eeee013faa74db2056285e77be22f71bab433023576bdd",
+    "source_xml_sha256": "7331e657cc1c172f52524db3c33c3f1bb4939ade861b8b9b07fd7b258577ec26",
     "schema_validation": "NOT_PERFORMED",
     "entry_count": 9380,
     "unique_xml_ids": 185661,
@@ -273262,7 +273262,7 @@
     "publication_permitted": false
   },
   "scripture_reference_inventory": {
-    "input_sha256": "fd7cde3fcf626d8cc5eeee013faa74db2056285e77be22f71bab433023576bdd",
+    "input_sha256": "7331e657cc1c172f52524db3c33c3f1bb4939ade861b8b9b07fd7b258577ec26",
     "method": "read_only_explicit_single_verse_consistency",
     "scope_limitation": "Digital metadata consistency only; no 1915 print collation or historical certification",
     "articles_scanned": 9380,
