@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-p0021-0040",
+  "entries": [
+    {
+      "article_id": "isbe-71ad601f5674567e4340",
+      "source_key": "ABIMELECH",
+      "source_markdown_sha256": "50616e0fd5a9523750d301e53ea9d99efc3ca3c0c388e87b5a71f8cd454358c3",
+      "regions": [
+        {
+          "observation_id": "v1-p0035-visual-001",
+          "region_index": 6,
+          "page_label": "11",
+          "image_sha256": "bf71f3486dd4680966e0969505936cecd832b90fdcada49d9336ea1ee0e1024f"
+        },
+        {
+          "observation_id": "v1-p0036-visual-001",
+          "region_index": 0,
+          "page_label": "12",
+          "image_sha256": "a75894d77b93b62449ce7f7463737ceceb9055f44d137a9f697b2705ed2c92f3"
+        }
+      ],
+      "packet_job": 145093582618,
+      "packet_run": 47348244772,
+      "correction_id": "v1-71ad601f5674567e4340-literal-001",
+      "edits": [
+        {
+          "before": "a-bim'-e-lek ('abhimelekh,",
+          "after": "a-bim′e-lek (אֲבִימֶלֶךְ, ’ăbhīmelekh,",
+          "french_before": "a-bim'-e-lek ('abhimelekh,",
+          "french_after": "a-bim′e-lek (אֲבִימֶלֶךְ, ’ăbhīmelekh,",
+          "evidence_region": 0
+        },
+        {
+          "before": "the wells digged (dug) by his father",
+          "after": "the wells digged by his father",
+          "french_before": "les puits creusés par son père",
+          "french_after": "les puits creusés par son père",
+          "evidence_region": 0
+        },
+        {
+          "before": "just ,as had been made",
+          "after": "just as had been made",
+          "french_before": "tout comme Abraham et le premier Abimélec l'avaient fait",
+          "french_after": "tout comme Abraham et le premier Abimélec l'avaient fait",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Both complete crops compared. All five numbered senses and the Edward Mack byline are present. Restore the opening pronunciation, Hebrew form and transliteration; remove the unattested English gloss after digged and the stray comma in just as. The corresponding French prose already agrees at the last two locations.",
+        "Printed abbreviated references (including contextual ver/vs labels) and typography need a separate comparison against the protected display slots and active targets. Leave those markers untouched during this literal restoration.",
+        "French block 23 requires a separate comparative correction: fit assassiner changes the agency of he then murdered, and leur ville obscures that the preceding capture refers to Thebez. Review attribution wording in blocks 23 and 35 against the English authorial statements."
+      ]
+    }
+  ]
+}
