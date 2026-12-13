@@ -5,3 +5,7 @@ __pycache__/
 workspace/tmp/
 workspace/cache/
 workspace/candidates/
+
+# Recomputable OCR diagnostics must not be committed.
+witnesses/print/clean-ocr-triage.json
+witnesses/print/clean-review-queue.json

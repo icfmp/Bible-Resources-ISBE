@@ -2,6 +2,28 @@
 
 Tracking: #163. No production cutover until all migration gates pass.
 
+## Routine source review - decision of 2026-12-13
+
+Work in print order on a small page batch. Open the facsimile and its current
+English Markdown; use CrossWire only as a comparison witness when rebuilding
+a transcription. Keep existing article identities and French drafts.
+
+1. Produce a short, temporary list of actionable discrepancies for the current
+   batch: article/block, printed page, current text, proposed correction.
+   An OCR discrepancy is a suggestion to inspect, not an established error.
+2. Check each suggestion against the image, apply confirmed changes to English
+   and the corresponding existing French passage, and run targeted controls.
+3. Commit corrected manuscripts together with the existing correction evidence.
+   Retain only unresolved editorial questions and a compact next-page checkpoint.
+4. Discard resolved diagnostic lists and continue. Report progress to the owner
+   every 100 newly read pages, distinguishing first reading from final approval.
+
+Do not regenerate corpus-wide OCR triage or a global review queue after each
+correction. Do not retain diagnostic dumps or thousands of speculative future
+batches in Git. Original witnesses, actual corrections, their provenance and
+unresolved readings remain durable.
+
+
 - The original digital witness is preserved unchanged; `sources/markdown-original/` contains reading Markdown and paired exact source maps.
 - The baseline English TEI is pinned at SHA-256 `5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c`. Read and compare against `editions/en/classic/<article-id>.md`. The packet generator and validator replay the correction ledger, verify the manuscripts and maps, and require current documentary evidence for retained corrections.
 - Edit candidate Markdown as `<article-id>.md` in the French working directory. Preserve all original block/inline anchors and the original source ID. Use a separate draft directory for checkpoints during migration to keep the retained `editions/fr/` manuscripts available for documentary replay.

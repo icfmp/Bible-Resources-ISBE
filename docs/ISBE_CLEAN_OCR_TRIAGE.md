@@ -1,36 +1,31 @@
-# Clean English OCR triage and navigation v2 (#163)
+# Optional OCR diagnostics (#163)
 
-The heading-local retry succeeded (47143528783), adding 10 candidate
-ranges for 7,898 total; 567 hinted and 915 unhinted remain. There are
-468 partial context groups. Keep article-navigation.json frozen, since
-the heading-local report binds its exact digest. The v2 index incorporates
-only receipt-verified new ranges and preserves partial contexts.
+The routine editorial process is defined in [TRANSLATION_WORKFLOW.md](TRANSLATION_WORKFLOW.md).
+As of 2026-12-13, corpus-wide diagnostics are research tools only. They are
+not a prerequisite for correcting a page and must not run on manuscript pushes.
 
-The five-volume triage reconstructs current English from the verified
-Markdown/revision repository (not the original CrossWire text), compares
-normalized Latin fourgram multiplicity against the whole candidate page
-context, and binds every result to the clean Markdown hash and witness
-digest. This is a risk ranking only. Neighboring material can inflate
-recall; OCR errors and tokenization can depress it. Unlocated or partial
-articles are explicitly not scored, and short/empty bodies need visual
-review. Greek/Hebrew, punctuation, formatting, images, omissions in the
-digital text and printed-only material require actual visual collation.
-No source correction or approval is inferred. No publication.
+The former 37.5 MB triage and 8.4 MB review queue are removed from the current
+tree; previous versions remain in Git history. Their scripts now default to
+the ignored `workspace/tmp/ocr-triage/` directory. Generated results may be
+discarded after use. Actual EN/FR corrections, source evidence and unresolved
+editorial questions remain in their existing ledgers.
 
-## Bidirectional difference pilot (schema 2)
+The optional `isbe-clean-ocr-triage.yml` workflow is manual only, has read-only
+repository permissions, and never commits reports or navigation updates. Its
+intermediate volume artifacts expire after one day; the completed job exposes
+a compact summary rather than archiving the consolidated dumps. Detailed
+diagnostics can be reproduced locally in the temporary directory if needed.
 
-Reuse the same embedded OCR extraction and guarded consecutive-heading
-alignment from the historical word-count audit. For spans with literal OCR
-headings, no intervening detected article and no known folio gap, compare
-ordered Latin tokens in both directions. Report insertion/deletion/replacement
-token offsets, multiplicity, both fourgram recalls and Greek/Hebrew/Arabic
-letter-count differences, with bounded alignment cost. Preserve the existing
-whole-page context score for unresolved boundaries; it is not an omission
-detector. No OCR prose is retained in the report.
+The old exact-candidate image-access workflow is retired. Its research script
+and tests remain available for local use after generating temporary triage
+and queue data. Routine review opens the actual facsimile instead.
 
-An exact Latin candidate is NOT a clean approval: the OCR can omit material,
-normalize punctuation or misread scripts; counts do not verify script
-identity, and layout, references and non-article material remain separate.
-The pilot must be qualified against attested pre-correction cases and an
-independent sample before any change to documentary approval gates. The
-existing comparison ledger and atomic EN/FR correction pipeline are unchanged.
+## Interpretation
+
+The diagnostic compares current reconstructed English Markdown against the
+embedded OCR of the five historical scans. It can suggest lexical differences
+and candidate article boundaries. OCR noise, neighboring text and incomplete
+boundaries can distort its scores. Greek/Hebrew, punctuation, formatting,
+references, illustrations and printed-only material still require inspection
+of the image. No score, exact Latin candidate or generated queue constitutes
+documentary approval.

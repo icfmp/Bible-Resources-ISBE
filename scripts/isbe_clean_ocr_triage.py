@@ -32,7 +32,8 @@ from scripts.extract_isbe_visual_packets import plan_packets, cache_key
 from scripts.validate_isbe_documentary_pages import summarize
 from scripts.stage_isbe_correction_revisions import parse_ledger
 
-OUTPUT=Path("witnesses/print/clean-ocr-triage.json")
+# Recomputable diagnostics are temporary; never retain them with manuscripts.
+OUTPUT=Path("workspace/tmp/ocr-triage/clean-ocr-triage.json")
 
 def grams(tokens,n):
     return Counter(tuple(tokens[i:i+n]) for i in range(len(tokens)-n+1))

@@ -1,45 +1,6 @@
-name: Extend ISBE navigation and triage clean OCR concordance
+name: Optional ISBE OCR diagnostics
+# Research only: routine manuscript pushes must not generate global reports.
 on:
-  push:
-    branches:
-      - work/isbe-markdown-first-migration
-    paths:
-      - '.github/workflows/isbe-clean-ocr-triage.yml'
-      - 'scripts/extend_isbe_navigation.py'
-      - 'scripts/isbe_clean_ocr_triage.py'
-      - 'scripts/isbe_reocr_qualification.py'
-      - 'scripts/isbe_clean_review_queue.py'
-      - 'scripts/prepare_isbe_documentary_cohorts.py'
-      - 'scripts/record_isbe_documentary_comparisons.py'
-      - 'scripts/integrate_isbe_candidate.py'
-      - 'scripts/audit_tei_structure.py'
-      - 'scripts/audit_scripture_ref_display.py'
-      - 'scripts/audit_link_contexts.py'
-      - 'workspace/reviews/1915-exact-candidate-visual-pilot-v1.json'
-      - 'editorial/documentary/comparisons.jsonl'
-      - 'tests/test_isbe_clean_ocr_triage.py'
-      - 'tests/test_consolidate_isbe_locators.py'
-      - 'scripts/consolidate_isbe_locators.py'
-      - 'scripts/validate_isbe_documentary_pages.py'
-      - 'scripts/verify_isbe_correction_repository.py'
-      - 'scripts/stage_isbe_correction_revisions.py'
-      - 'scripts/audit_1915_article_ocr_word_counts.py'
-      - 'scripts/guard_1915_print_headword_interleaving.py'
-      - 'scripts/isbe_heading_local_review.py'
-      - 'scripts/index_isbe_page_navigation.py'
-      - 'scripts/isbe_pdf_witness.py'
-      - 'scripts/extract_isbe_visual_packets.py'
-      - 'scripts/extract_isbe_research_asset.py'
-      - 'editions/en/classic/**'
-      - 'editorial/corrections/revisions.jsonl'
-      - 'editorial/documentary/pages.jsonl'
-      - 'witnesses/print/original/**'
-      - 'witnesses/print/index.json'
-      - 'witnesses/print/article-navigation.json'
-      - 'witnesses/print/*-anchor-candidates.json'
-      - 'witnesses/print/heading-local-review.json'
-      - 'witnesses/print/page-supplement/RECEIPT.json'
-      - 'workspace/witnesses/print/1915-volume-witnesses.json'
   workflow_dispatch:
     inputs:
       full:
@@ -50,18 +11,6 @@ on:
         description: Repeat independent raster OCR qualification
         type: boolean
         default: false
-  workflow_call:
-    inputs:
-      migration_sha:
-        description: Exact current migration branch commit
-        required: true
-        type: string
-      full:
-        type: boolean
-        default: false
-      reocr:
-        type: boolean
-        default: false
 permissions:
   contents: read
 concurrency:
@@ -69,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   volume:
-    if: github.repository == 'icfmp/Bible-Resources-ISBE' && (github.ref == 'refs/heads/work/isbe-markdown-first-migration' || (github.ref == 'refs/heads/main' && inputs.migration_sha != ''))
+    if: github.repository == 'icfmp/Bible-Resources-ISBE' && github.ref == 'refs/heads/work/isbe-markdown-first-migration'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
@@ -80,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.migration_sha || github.sha }}
+          ref: ${{ github.sha }}
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils
@@ -100,17 +49,16 @@ jobs:
         with:
           name: clean-ocr-v${{ matrix.volume }}
           path: ${{ runner.temp }}/volume-${{ matrix.volume }}.json
+          retention-days: 1
           if-no-files-found: error
   merge:
     needs: volume
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.migration_sha || github.sha }}
+          ref: ${{ github.sha }}
       - uses: actions/download-artifact@v4
         with:
           pattern: clean-ocr-v*
@@ -142,39 +90,27 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng tesseract-ocr-grc tesseract-ocr-heb tesseract-ocr-ara
       - run: python -m scripts.isbe_clean_review_queue
-      - name: Explicitly distinguish archived from current raster OCR qualification
-        run: |
-          python - <<'PY'
-          import json
-          from scripts.isbe_clean_ocr_triage import OUTPUT
-          from scripts.isbe_reocr_qualification import OUTPUT as OCR
-          from scripts.validate_translation_identity import sha256
-          report=json.loads(OCR.read_text())
-          current=report["embedded_report_sha256"]==sha256(OUTPUT)
-          print("Independent raster qualification:", "current input" if current else "archived input; not a current result")
-          PY
       # Independent OCR is an optional research pilot, not the default gate.
       - if: inputs.reocr
         run: python -m scripts.isbe_reocr_qualification
-      - uses: actions/upload-artifact@v4
-        with:
-          name: consolidated-navigation-and-clean-ocr-triage
-          path: |
-            witnesses/print/article-navigation-v2.json
-            witnesses/print/clean-ocr-triage.json
-            witnesses/print/clean-review-queue.json
-            witnesses/print/clean-reocr-qualification.json
-          if-no-files-found: error
-      - name: Retain verified reports with branch lease
+      - name: Show a compact diagnostic summary
         run: |
-          set -euo pipefail
-          branch=refs/heads/work/isbe-markdown-first-migration
-          head="$(git rev-parse HEAD)"
-          test "$(git ls-remote origin "$branch" | cut -f1)" = "$head"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add witnesses/print/article-navigation-v2.json witnesses/print/clean-ocr-triage.json witnesses/print/clean-review-queue.json witnesses/print/clean-reocr-qualification.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Record extended navigation and corpus-wide clean OCR triage (#163)"
-            git push origin HEAD:"$branch"
-          fi
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from scripts.isbe_clean_review_queue import OUTPUT
+          summary = json.loads(OUTPUT.read_text(encoding="utf-8"))["summary"]
+          coverage = summary["physical_page_queue"]
+          lines = [
+              "## Optional OCR diagnostics",
+              "Flags are suggestions to inspect, not confirmed errors or approvals.",
+              f"- Articles: {summary['articles']}",
+              f"- Compared: {summary['documentary_status_counts'].get('compared', 0)}",
+              f"- Open documentary cases: {summary['documentary_status_counts'].get('unresolved', 0)}",
+              f"- Pages observed: {coverage['pages_observed']}/{coverage['physical_pages']}",
+              "Routine work: inspect a small page batch, correct EN/FR, retain changes and unresolved cases, then continue.",
+              "Full diagnostics are temporary and are not committed.",
+          ]
+          with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf-8") as out:
+              out.write("\n".join(lines) + "\n")
+          PY

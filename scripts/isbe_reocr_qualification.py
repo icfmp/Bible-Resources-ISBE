@@ -20,7 +20,8 @@ from scripts.isbe_pdf_witness import pinned, save, volume_witness
 from scripts.validate_translation_identity import sha256
 from scripts.verify_isbe_correction_repository import verify_repository
 
-OUTPUT=Path("witnesses/print/clean-reocr-qualification.json")
+# Recomputable diagnostics are temporary; never retain them with manuscripts.
+OUTPUT=Path("workspace/tmp/ocr-triage/clean-reocr-qualification.json")
 LANGUAGES=("eng","eng+grc+heb+ara")
 DPI=300
 PSM=6

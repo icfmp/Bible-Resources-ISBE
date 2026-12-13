@@ -22,7 +22,8 @@ from scripts.verify_isbe_correction_repository import read_text
 from scripts.validate_translation_identity import sha256, TEI, XML_ID
 from scripts.isbe_clean_ocr_triage import json_digest
 
-OUTPUT=Path("witnesses/print/clean-review-queue.json")
+# Recomputable diagnostics are temporary; never retain them with manuscripts.
+OUTPUT=Path("workspace/tmp/ocr-triage/clean-review-queue.json")
 SAMPLE_PER_VOLUME=5
 REVIEW_WORD_BUDGET=2500
 SAMPLE_SEED="isbe-1915-exact-candidate-pilot-v1"
