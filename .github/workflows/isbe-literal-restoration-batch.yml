@@ -3,7 +3,7 @@ on:
   push:
     branches: [work/isbe-markdown-first-migration]
     paths:
-      - 'editorial/documentary/requests/v1-folio-0048-literal-restoration.json'
+      - 'editorial/documentary/requests/v1-folios-0048-0055-literal-restoration.json'
 permissions:
   contents: write
 jobs:
@@ -30,7 +30,7 @@ jobs:
           from scripts.integrate_isbe_candidate import verify_complete_repository
           from scripts.validate_translation_identity import sha256
 
-          request = json.loads(Path("editorial/documentary/requests/v1-folio-0048-literal-restoration.json").read_text())
+          request = json.loads(Path("editorial/documentary/requests/v1-folios-0048-0055-literal-restoration.json").read_text())
           root = Path(".")
           tmp = Path(os.environ["RUNNER_TEMP"])
           assert sha256(root / "witnesses/print/original/volume-1.pdf") == request.pop("pdf_sha256")
@@ -38,7 +38,7 @@ jobs:
           packets = materialize_packets(
               root, context["nav"], context["observations"],
               [entry["article_id"] for entry in request["entries"]],
-              tmp / "folio-0048-packets", dpi=300, context_padding=(0.02, 0.06),
+              tmp / "folios-0048-0055-packets", dpi=300, context_padding=(0.02, 0.06),
           )
           receipts = {packet["unit_id"]: json.loads(Path(packet["receipt"]).read_text())
                       for packet in packets}
@@ -55,9 +55,9 @@ jobs:
                       region["observation_id"], region["region_index"], region["printed_folio"]["label"]
                   )
                   entry["regions"].append({**locator, "image_sha256": fragment["render"]["png_sha256"]})
-          (tmp / "folio-0048-attested-request.json").write_text(json.dumps(request, ensure_ascii=False))
+          (tmp / "folios-0048-0055-attested-request.json").write_text(json.dumps(request, ensure_ascii=False))
           PY
-          python -m scripts.prepare_isbe_literal_review_batch --request "$RUNNER_TEMP/folio-0048-attested-request.json" --output "$RUNNER_TEMP/attested-batch.json" --report "$RUNNER_TEMP/literal-preflight.json"
+          python -m scripts.prepare_isbe_literal_review_batch --request "$RUNNER_TEMP/folios-0048-0055-attested-request.json" --output "$RUNNER_TEMP/attested-batch.json" --report "$RUNNER_TEMP/literal-preflight.json"
           python -m scripts.stage_isbe_documentary_cohort --batch "$RUNNER_TEMP/attested-batch.json" --expected-head "$GITHUB_SHA" --output "$RUNNER_TEMP/attested-candidate"
       - name: Verify the reconstructed candidate against pinned RELAX NG
         run: |
@@ -93,7 +93,7 @@ jobs:
         with:
           name: attested-candidate-receipts
           path: |
-            ${{ runner.temp }}/folio-0048-attested-request.json
+            ${{ runner.temp }}/folios-0048-0055-attested-request.json
             ${{ runner.temp }}/literal-preflight.json
             ${{ runner.temp }}/attested-candidate/cohort.json
             ${{ runner.temp }}/replayed-comparisons.json
