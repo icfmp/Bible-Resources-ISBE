@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0c23497dafb031fc7aa0", "language": "fr", "preserve": {"1:text": "Original proper-name headword retained", "8:text": "Original author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ea6c8bc58a4d1e201b9d313757ecc597ae3f8f9997c71f8bd8183863895abc96", "source_key": "ADAMI-NEKEB", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0c23497dafb031fc7aa0", "language": "fr", "preserve": {"1:text": "Original proper-name headword retained", "8:text": "Original author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "230e09adfa8f62616643336f50b195353149ae5495f490b25b63637d26ca5dfe", "source_key": "ADAMI-NEKEB", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADAMI-NEKEB
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ad'-a-mi ne'-keb ('adhami ha-neqebh, « terre du passage étroit », c'est-à-dire du col ou défilé) : Lieu mentionné dans la description de la frontière de Nephtali (⟦ISBE:KEEP:3:Jos 19:33⟧). Dans la King James Version, Adami et Nékeb sont deux noms distincts ; il reste à déterminer quelle lecture est correcte. La plupart des textes grecs donnent deux noms. La Vulgate écrit « Adami quae est Neceb ». Le Talmud de Jérusalem donne deux noms, mais remplace Hannekeb ou Nékeb par Siyadathah (Meg 1,1 ; Neubauer, Géographie du Talmud, p. 225). Une liste des lieux conquis par Thoutmosis III d'Égypte contient le nom NQBU (Tomkins, Records of the Past, nouvelle série, V, p. 47), apparemment identique à Nékeb.
+ad′a-mī nē′keb (אֲדָמִי הַנֶּקֶב, ʾădhāmī ha-neḳebh, « terrain de la percée », c'est-à-dire du col ou du défilé) : Lieu mentionné dans la description de la frontière de Nephtali (⟦ISBE:KEEP:3:Jos 19:33⟧). Dans la King James Version, Adami et Nékeb sont deux noms distincts ; il reste à déterminer quelle lecture est correcte. La plupart des textes grecs donnent deux noms. La Vulgate écrit « Adami quae est Neceb ». Le Talmud de Jérusalem donne deux noms, mais remplace Hannekeb ou Nékeb par Siyadathah (Meg 1,1 ; Neubauer, Géographie du Talmud, p. 225). Une liste des lieux conquis par Thoutmosis III d'Égypte contient le nom NḲBU (Tomkins, Records of the Past, nouvelle série, V, p. 47), apparemment identique à Nékeb.
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:4 -->

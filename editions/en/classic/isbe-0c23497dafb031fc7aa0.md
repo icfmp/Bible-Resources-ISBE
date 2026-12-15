@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0c23497dafb031fc7aa0", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ea6c8bc58a4d1e201b9d313757ecc597ae3f8f9997c71f8bd8183863895abc96", "source_key": "ADAMI-NEKEB", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-0c23497dafb031fc7aa0", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "230e09adfa8f62616643336f50b195353149ae5495f490b25b63637d26ca5dfe", "source_key": "ADAMI-NEKEB", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADAMI-NEKEB
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ad'-a-mi ne'-keb 'adhami ha-neqebh, "the ground of the piercing," (that is of the pass, or defile): A place mentioned in indicating the border of Naphtali (⟦ISBE:KEEP:3:Jos 19:33⟧). In the King James Version, Adami and Nekeb are given as separate names, and it is an open question which view of the matter is correct. Most of the Greek texts give the names as two. The Vulgate has "Adami quae est Neceb." The Jerusalem Talmud gives two names, though instead of Hannekeb or Nekeb it has Siyadathah (Meg 1 1, or Neubauer's Geog du Talmud, 225). In the list of places conquered by Thothmes III of Egypt occurs the name NQBU (Tomkins, Rec of Past, new series, V, 47), which seems to be the same with Neqeb.
+ad′a-mī nē′keb (אֲדָמִי הַנֶּקֶב, ʾădhāmī ha-neḳebh, "the ground of the piercing," that is of the pass, or defile): A place mentioned in indicating the border of Naphtali (⟦ISBE:KEEP:3:Jos 19:33⟧). In the King James Version, Adami and Nekeb are given as separate names, and it is an open question which view of the matter is correct. Most of the Greek texts give the names as two. The Vulgate has "Adami quae est Neceb." The Jerusalem Talmud gives two names, though instead of Hannekeb or Nekeb it has Siyadathah (Meg 1 1, or Neubauer's Geog du Talmud, 225). In the list of places conquered by Thothmes III of Egypt occurs the name NḲBU (Tomkins, Rec of Past, new series, V, 47), which seems to be the same with Neqeb.
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:4 -->
