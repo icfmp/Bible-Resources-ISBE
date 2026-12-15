@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c47eef26a3a823a8af78", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "f3586591dc19839cb1924168dbcc66c73bf33cbc6c43409cc87e3873c2920fe8", "source_key": "ADAIAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c47eef26a3a823a8af78", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "5b33746ab7a5646db96fd6b6b2799d5611c352731d21fd0a02beae6131a125f3", "source_key": "ADAIAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADAIAH
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a-da'-ya, a-di'-a (`adhayah, "Yahweh hath adorned"):
+a-dā′ya, a-dī′a (עֲדָיָה, ʿădhāyāh, "Yahweh hath adorned"):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->
