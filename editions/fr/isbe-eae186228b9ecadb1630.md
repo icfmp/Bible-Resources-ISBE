@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-eae186228b9ecadb1630", "language": "fr", "preserve": {"29:text": "Original historical author attribution retained verbatim"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "40b5decc04dc960fafc3eedda9a83189c2f93eef6ca327b3d5f5f6f13ea81851", "source_key": "ADONIJAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-eae186228b9ecadb1630", "language": "fr", "preserve": {"29:text": "Original historical author attribution retained verbatim"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "248c98750e37630d12fe597b12bc8b08dcd111408b2ad83f0400c644867d5034", "source_key": "ADONIJAH", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADONIJA
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ad-o-ni'-ja ('adhoniyahu ou 'adhoniyah, « mon Seigneur est Yahvé ») :
+ad-o-ni'-ja (אֲדֹנִיָּהוּ ou אֲדֹנִיָּה, ʾădhōnīyāhū ou ʾădhōnīyāh, « mon Seigneur est Yahvé ») :
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->

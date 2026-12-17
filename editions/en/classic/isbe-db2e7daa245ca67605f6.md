@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-db2e7daa245ca67605f6", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "8a3734fa239aa60a11274b03d9c97b29e0ffe76d972717c926379fe5bab8b88a", "source_key": "ADIEL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-db2e7daa245ca67605f6", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "8d7da3fb743b4ec75909e281637ac9604ac0f76923d1fcebbc12597eb4d06472", "source_key": "ADIEL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADIEL
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ad'-i-el (`adhi'el, "ornament of God"):
+ad'-i-el (עֲדִיאֵל, ʿădhīʾēl, "ornament of God"):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->

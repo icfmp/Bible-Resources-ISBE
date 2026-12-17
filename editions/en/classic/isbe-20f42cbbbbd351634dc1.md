@@ -1,15 +1,15 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-20f42cbbbbd351634dc1", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "acb8f340486375e6a64405cd3d5b839c78d6f077884c22be9b0dd00e79740c01", "source_key": "AGONY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-20f42cbbbbd351634dc1", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "5b426fb5c0170a5b26ec10988d34703491bdf4b3af9ab10ff9b78a6361ac9ee1", "source_key": "AGONY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AGONY
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ag'-o-ni (agonia; Vulgate agonia):
+ag'-o-ni (ἀγωνία, agōnía; Vulgate agonia):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->
-A word occurring only once in the New Testament (⟦ISBE:KEEP:4:Lu 22:44⟧), and used to describe the climax of the mysterious soul-conflict and unspeakable suffering of our Lord in the garden at Gethsemane. The term is derived from the Greek agon "contest" and this in turn from the Greek ago "to drive or lead," as in a chariot race. Its root idea is the struggle and pain of the severest athletic contest or conflict. The wrestling of the athlete has its counterpart in the wrestling of the suffering soul of the Saviour in the garden. At the beginning of this struggle He speaks of His soul being exceeding sorrowful even unto death, and this tumult of emotion culminated in the agony. All that can be suggested by the exhausting struggles and sufferings of charioteers, runners, wrestlers and gladiators, in Grecian and Roman amphitheaters, is summed up in the pain and death-struggle of this solitary word "agony." The word was rendered by Wyclif (1382) "maad in agonye" Tyndale (1534) and following translators use an agony." The record of Jesus' suffering in Gethsemane, in the Synoptic Gospels (⟦ISBE:KEEP:5:Mt 26:36-46⟧⟦ISBE:FIX:5:tail⟧⟦ISBE:KEEP:6:Mr 14:32-42⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:Lu 22:39-46⟧, and also in ⟦ISBE:KEEP:8:He 5:7⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:8⟧) indicates that it was threefold:
+A word occurring only once in the New Testament (⟦ISBE:KEEP:4:Lu 22:44⟧), and used to describe the climax of the mysterious soul-conflict and unspeakable suffering of our Lord in the garden at Gethsemane. The term is derived from the Greek agôn "contest" and this in turn from the Greek ágō "to drive or lead," as in a chariot race. Its root idea is the struggle and pain of the severest athletic contest or conflict. The wrestling of the athlete has its counterpart in the wrestling of the suffering soul of the Saviour in the garden. At the beginning of this struggle He speaks of His soul being exceeding sorrowful even unto death, and this tumult of emotion culminated in the agony. All that can be suggested by the exhausting struggles and sufferings of charioteers, runners, wrestlers and gladiators, in Grecian and Roman amphitheaters, is summed up in the pain and death-struggle of this solitary word "agony." The word was rendered by Wyclif (1382) "maad in agonye" Tyndale (1534) and following translators use an agony." The record of Jesus' suffering in Gethsemane, in the Synoptic Gospels (⟦ISBE:KEEP:5:Mt 26:36-46⟧⟦ISBE:FIX:5:tail⟧⟦ISBE:KEEP:6:Mr 14:32-42⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:Lu 22:39-46⟧, and also in ⟦ISBE:KEEP:8:He 5:7⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:8⟧) indicates that it was threefold:
 <!-- ISBE-END:3 -->
 
 <!-- ISBE-BLOCK:10 -->

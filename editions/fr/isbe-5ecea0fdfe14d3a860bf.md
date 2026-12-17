@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5ecea0fdfe14d3a860bf", "language": "fr", "preserve": {"41:text": "Keep the original author attribution verbatim"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "83c7cff9b4e036967382dc9a214fb3d49acc7941babede12cd08a959472f7379", "source_key": "AGAPE", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5ecea0fdfe14d3a860bf", "language": "fr", "preserve": {"2:text": "Historical reading retained", "41:text": "Keep the original author attribution verbatim"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "e792076a1ece0ce8b37b77cb83430efb54ed999625944a66c0ad7dc46c61493e", "source_key": "AGAPE", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AGAPÈ
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ag'-a-pe (agapè).
+ag'-a-pē (ἀγάπη, agápē).
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->
@@ -21,7 +21,7 @@ Le nom d'agapè, ou « repas d'amour », désigne les repas fraternels pris en c
 <!-- ISBE-END:16 -->
 
 <!-- ISBE-BLOCK:18 -->
-Dans la communauté de Jérusalem, le repas commun semble être né de la koinônia, ou communion fraternelle, qui caractérisait les premiers jours de l'Église chrétienne (comparer ⟦ISBE:KEEP:19:Ac 1:14⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:2:1⟧, etc.). Les repas religieux familiers aux Juifs, dont la Pâque constituait le grand modèle, rendaient naturel, à Jérusalem, d'exprimer le sentiment de fraternité par la communion de table. De même, la mise en commun des biens pratiquée par l'Église naissante (⟦ISBE:KEEP:21:Ac 2:44⟧⟦ISBE:FIX:21:tail⟧⟦ISBE:KEEP:22:4:32⟧) pouvait aisément prendre la forme d'une table commune, où l'abondance des riches répondait aux besoins des pauvres (⟦ISBE:KEEP:23:Ac 6:1⟧ et suiv.). La présence de l'agapè dans l'Église grecque de Corinthe résultait sans doute, selon l'auteur, de l'initiative de Paul, qui aurait transmis les pratiques associées à la Cène telles qu'il les avait reçues des premiers disciples. Toutefois, la participation à un repas fraternel devait aussi séduire spontanément des hommes familiarisés avec les repas communs qui faisaient régulièrement partie des réunions des cercles et associations religieux, si nombreux alors dans le monde gréco-romain.
+Dans la communauté de Jérusalem, le repas commun semble être né de la koinōnía, ou communion fraternelle, qui caractérisait les premiers jours de l'Église chrétienne (comparer ⟦ISBE:KEEP:19:Ac 1:14⟧⟦ISBE:FIX:19:tail⟧⟦ISBE:KEEP:20:2:1⟧, etc.). Les repas religieux familiers aux Juifs, dont la Pâque constituait le grand modèle, rendaient naturel, à Jérusalem, d'exprimer le sentiment de fraternité par la communion de table. De même, la mise en commun des biens pratiquée par l'Église naissante (⟦ISBE:KEEP:21:Ac 2:44⟧⟦ISBE:FIX:21:tail⟧⟦ISBE:KEEP:22:4:32⟧) pouvait aisément prendre la forme d'une table commune, où l'abondance des riches répondait aux besoins des pauvres (⟦ISBE:KEEP:23:Ac 6:1⟧ et suiv.). La présence de l'agapè dans l'Église grecque de Corinthe résultait sans doute, selon l'auteur, de l'initiative de Paul, qui aurait transmis les pratiques associées à la Cène telles qu'il les avait reçues des premiers disciples. Toutefois, la participation à un repas fraternel devait aussi séduire spontanément des hommes familiarisés avec les repas communs qui faisaient régulièrement partie des réunions des cercles et associations religieux, si nombreux alors dans le monde gréco-romain.
 <!-- ISBE-END:18 -->
 
 <!-- ISBE-BLOCK:24 -->
@@ -53,7 +53,7 @@ Plusieurs influences semblent avoir concouru à cette évolution. L'application 
 <!-- ISBE-END:38 -->
 
 <!-- ISBE-BLOCK:40 -->
-Zahn, article « Agapen », dans Hauck-Herzog, Realencyklopadie ; Keating, Agape and Eucharist ; Schaff, The Oldest Church Manual, chap. XVIII ; Lambert, Sacraments in the New Testament, conférence VIII ; Weizsäcker, The Apostolic Age, etc., I, p. 52 et suiv.
+Zahn, article « Agapen », dans Hauck-Herzog, Realencyklopädie ; Keating, Agape and Eucharist ; Schaff, The Oldest Church Manual, chap. XVIII ; Lambert, Sacraments in the New Testament, conférence VIII ; Weizsäcker, The Apostolic Age, etc., I, p. 52 et suiv.
 <!-- ISBE-END:40 -->
 
 <!-- ISBE-BLOCK:41 -->
