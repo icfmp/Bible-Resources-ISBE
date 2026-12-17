@@ -8,7 +8,7 @@ from scripts.prepare_isbe_clean_correction import digest, require
 from scripts.prepare_isbe_literal_review_batch import prepare
 from scripts.record_isbe_documentary_comparisons import prepare_comparison_delta
 from scripts.stage_isbe_correction_revisions import LEDGER, parse_ledger
-from scripts.validate_isbe_translation_identity import sha256
+from scripts.validate_translation_identity import sha256
 from scripts.verify_isbe_correction_repository import candidate_commit, prepare_repository_delta, read_text
 
 root = Path(".")
