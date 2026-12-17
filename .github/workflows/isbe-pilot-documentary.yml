@@ -35,10 +35,9 @@ jobs:
           git checkout --detach "$candidate"
           python -m scripts.record_isbe_documentary_comparisons --output "$RUNNER_TEMP/isbe-pilot-replay.json"
           test "$(git rev-parse HEAD^)" = "$ISBE_PILOT_BASE"
-      - name: Retain the checked commit
+      - name: Save the checked candidate
         run: |
           set -euo pipefail
-          branch=refs/heads/work/isbe-markdown-first-migration
-          test "$(git ls-remote origin "$branch" | cut -f1)" = "$ISBE_PILOT_BASE"
+          branch=refs/heads/work/isbe-pilot-folios-0055-0078-verified
           git push origin HEAD:"$branch"
-          echo "PILOT_RETAINED=$(git rev-parse HEAD)"
+          echo "PILOT_VERIFIED=$(git rev-parse HEAD)"

@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort_id": "v1-folios-0055-0078",
   "pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
-  "summary": "Compare the 24-page pilot in print order from Addar, folio 55. Complete the Ahab continuation through the top of folio 80. Record 203 witnessed English corrections in 97 articles and synchronize the existing French drafts. The next article is Ahab and Zedekiah on folio 80.",
+  "summary": "Compare the 24-page pilot in print order from Addar, folio 55. Complete the Ahab continuation through the top of folio 80. Record 218 witnessed English corrections in 99 articles and synchronize the existing French drafts. The next article is Ahab and Zedekiah on folio 80.",
   "entries": [
     {
       "article_id": "isbe-9835ca9bd02a5cf6f1b1",
@@ -3301,17 +3301,55 @@
         {
           "before": "forty and tone years",
           "after": "forty and nine years",
-          "french_before": "quarante-neuf ans",
-          "french_after": "quarante-neuf ans",
+          "french_before": "soit quarante-neuf ans",
+          "french_after": "soit quarante-neuf ans",
           "evidence_region": 1
+        },
+        {
+          "before": "the next of kin the first instance",
+          "after": "the next of kin in the first instance",
+          "french_before": "en premier lieu, un droit de préemption reconnu au parent le plus proche",
+          "french_after": "en premier lieu, un droit de préemption reconnu au parent le plus proche",
+          "evidence_region": 1
+        },
+        {
+          "before": "that this of the covenant was regarded",
+          "after": "that this covenant was regarded",
+          "french_before": "cette dimension de l'alliance était considérée",
+          "french_after": "cette alliance était considérée",
+          "evidence_region": 2
         }
       ],
       "remaining": [
-        "Corrected the printed count of forty-nine years. The printed internal reference Lev 25:20 ff has an unrelated protected target in the digital witness.",
-        "Protected reference and structure review remains open."
+        "Compared both sides of printed folios 74–75. Restored the Jubilee's forty-nine years, first-instance pre-emption and referent of the covenant. The digital Genesis 47:20 anchor in section 5 points outside the printed Lev 25 context and needs structural verification."
       ],
       "source_markdown_sha256": "f46a02bcd1c45e22facf6f6d319125ffe6cc0a63541f2a65490f2affef3c34af",
       "correction_id": "v1-a0dedd4bb649464f1792-folios-0055-0078-literal-001"
+    },
+    {
+      "article_id": "isbe-04b7bc89ad244127a277",
+      "source_key": "AGREE",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0101-visual-001",
+          "region_index": 2,
+          "page_label": "75"
+        }
+      ],
+      "edits": [
+        {
+          "before": "a-gre' (sumphoneo,",
+          "after": "a-grē′ (συμφωνέω, sumphōnéō,",
+          "french_before": "a-gre' (sumphoneo,",
+          "french_after": "a-grē′ (συμφωνέω, sumphōnéō,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Compared the complete article on folio 75. Restored the printed Greek verb. The closing biblical links are the numbers printed in this witness."
+      ],
+      "source_markdown_sha256": "8a379243c08f61157b601d44093b1ddfc2da777210252de4f591893cd9ce614e",
+      "correction_id": "v1-04b7bc89ad244127a277-folios-0055-0078-literal-001"
     },
     {
       "article_id": "isbe-41c4220f9eeabccf9928",
@@ -3375,16 +3413,50 @@
       ],
       "edits": [
         {
-          "before": "for theft sustenance",
-          "after": "for their sustenance",
-          "french_before": "pour leur subsistance",
-          "french_after": "pour leur subsistance",
+          "before": "neighbors for theft sustenance",
+          "after": "neighbors for their sustenance",
+          "french_before": "des cultivateurs voisins pour leur subsistance",
+          "french_after": "des cultivateurs voisins pour leur subsistance",
           "evidence_region": 2
+        },
+        {
+          "before": "whereas the mountainous regions and high interior plains",
+          "after": "whereas in the mountainous regions and high interior plains",
+          "french_before": "tandis que dans les régions montagneuses et sur les hauts plateaux de l'intérieur",
+          "french_after": "tandis que dans les régions montagneuses et sur les hauts plateaux de l'intérieur",
+          "evidence_region": 2
+        },
+        {
+          "before": "few inches above ground",
+          "after": "few inches above the ground",
+          "french_before": "quelques centimètres au-dessus du sol",
+          "french_after": "quelques centimètres au-dessus du sol",
+          "evidence_region": 6
+        },
+        {
+          "before": "The grain is now poled in heaps",
+          "after": "The grain is now piled in heaps",
+          "french_before": "Les grains sont alors rassemblés en tas",
+          "french_after": "Les grains sont alors rassemblés en tas",
+          "evidence_region": 9
+        },
+        {
+          "before": "the government offers to keep account",
+          "after": "the government officials to keep account",
+          "french_before": "aux agents de l'administration de contrôler les dîmes",
+          "french_after": "aux agents de l'administration de contrôler les dîmes",
+          "evidence_region": 9
+        },
+        {
+          "before": "sleeps by the pries",
+          "after": "sleeps by the piles",
+          "french_before": "dort près des tas sur l'aire de battage",
+          "french_after": "dort près des tas sur l'aire de battage",
+          "evidence_region": 9
         }
       ],
       "remaining": [
-        "Corrected an OCR error in the description of dependence upon farmers. Four agricultural illustrations are registered as separate units and require a placement review.",
-        "Protected reference and structure review remains open."
+        "Compared prose across folios 75–78. Fixes address clear transcription errors in the description of agriculture. The four accompanying illustrations and captions are recorded in the page inventory but are not incorporated in the Markdown."
       ],
       "source_markdown_sha256": "e33f7d8a31748f53a7b7dd1bbaa510b92d6bf340b29ef80b12bc11dc4c17be45",
       "correction_id": "v1-41c4220f9eeabccf9928-folios-0055-0078-literal-001"
@@ -3401,16 +3473,15 @@
       ],
       "edits": [
         {
-          "before": "a-grip'-a",
-          "after": "a-grip′a",
-          "french_before": "a-grip'-a",
-          "french_after": "a-grip′a",
+          "before": "a-grip'-a.",
+          "after": "a-grip′a.",
+          "french_before": "a-grip'-a.",
+          "french_after": "a-grip′a.",
           "evidence_region": 0
         }
       ],
       "remaining": [
-        "Restored the witnessed stress notation.",
-        "Protected punctuation and reference review remains open."
+        "Verified the short redirect and witness pronunciation on folio 78."
       ],
       "source_markdown_sha256": "2eaada88f534830a34c091cc7d8bb7f4a8867c045b41612813857c55e8a9544c",
       "correction_id": "v1-556568fa71af5492b444-folios-0055-0078-literal-001"
@@ -3442,8 +3513,7 @@
         }
       ],
       "remaining": [
-        "Restored the printed Hebrew and Greek forms.",
-        "Protected punctuation and reference review remains open."
+        "Compared the complete article on folio 78. Restored the witness headword and Greek term where the Markdown had only transliterations."
       ],
       "source_markdown_sha256": "a7ed2e75a24b089b7e2ee0b4f97b185a86123ae7cf9f1bf62662e2a9802e99da",
       "correction_id": "v1-424e67accc5adc276c68-folios-0055-0078-literal-001"
@@ -3468,11 +3538,40 @@
         }
       ],
       "remaining": [
-        "Restored the printed Hebrew form and pronunciation.",
-        "Protected punctuation and reference review remains open."
+        "Compared the complete article on folio 78. Restored the Hebrew headword and accented transliteration."
       ],
       "source_markdown_sha256": "69bfeca39550c9b20fe49a19d39263b27ed92de1167d049e4dfa372d7cef7f30",
       "correction_id": "v1-3f5e8fca922d0e6ba568-folios-0055-0078-literal-001"
+    },
+    {
+      "article_id": "isbe-2662154c51ba6d78fcb6",
+      "source_key": "AH; AHA",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0104-visual-001",
+          "region_index": 4,
+          "page_label": "78"
+        },
+        {
+          "observation_id": "v1-p0104-visual-001",
+          "region_index": 5,
+          "page_label": "78"
+        }
+      ],
+      "edits": [
+        {
+          "before": "Greek oua,",
+          "after": "Greek οὐά, ouá,",
+          "french_before": "Le grec oua,",
+          "french_after": "Le grec οὐά, ouá,",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Compared both columns of folio 78. Restored the Greek interjection as printed. The divine-name abbreviation is an editorial consistency question."
+      ],
+      "source_markdown_sha256": "6563f7514196f4c35a3c83c8152d73726b278818f979b6feed35ac8b4e7d45df",
+      "correction_id": "v1-2662154c51ba6d78fcb6-folios-0055-0078-literal-001"
     },
     {
       "article_id": "isbe-029b12b304baada6771b",
@@ -3503,39 +3602,79 @@
         {
           "before": "Ahab received into kindly",
           "after": "Ahab received him kindly",
-          "french_before": "Achab le reçut avec bienveillance",
-          "french_after": "Achab le reçut avec bienveillance",
+          "french_before": "Achab le reçut avec bienveillance comme son frère",
+          "french_after": "Achab le reçut avec bienveillance comme son frère",
           "evidence_region": 1
         },
         {
-          "before": "built in Samara a temple",
-          "after": "built in Samaria a temple",
+          "before": "he built in Samara a temple",
+          "after": "he built in Samaria a temple",
           "french_before": "Il construisit donc à Samarie un temple",
           "french_after": "Il construisit donc à Samarie un temple",
           "evidence_region": 1
         },
         {
-          "before": "Elijah calmly reforms him",
-          "after": "Elijah calmly informs him",
-          "french_before": "Élie lui répliqua calmement",
-          "french_after": "Élie lui répliqua calmement",
+          "before": "a pole to Asherab",
+          "after": "a pole to Asherah",
+          "french_before": "un poteau cultuel dédié à Ashéra",
+          "french_after": "un poteau cultuel dédié à Ashéra",
+          "evidence_region": 1
+        },
+        {
+          "before": "the devotees of Asherab",
+          "after": "the devotees of Asherah",
+          "french_before": "les adeptes d'Ashéra",
+          "french_after": "les adeptes d'Ashéra",
+          "evidence_region": 1
+        },
+        {
+          "before": "should sell it to into or exchange it",
+          "after": "should sell it to him or exchange it",
+          "french_before": "de le lui vendre ou de l'échanger",
+          "french_after": "de le lui vendre ou de l'échanger",
+          "evidence_region": 1
+        },
+        {
+          "before": "Ahab greets into as the troubler",
+          "after": "Ahab greets him as the troubler",
+          "french_before": "Achab l'accueillit comme celui qui troublait Israël",
+          "french_after": "Achab l'accueillit comme celui qui troublait Israël",
           "evidence_region": 2
         },
         {
-          "before": "would be has last fight",
-          "after": "would be his last fight",
+          "before": "Elijah calmly reforms him",
+          "after": "Elijah calmly informs him",
+          "french_before": "Élie lui répliqua calmement",
+          "french_after": "Élie l'informa calmement",
+          "evidence_region": 2
+        },
+        {
+          "before": "this would be has last fight",
+          "after": "this would be his last fight",
           "french_before": "ce combat serait le dernier",
           "french_after": "ce combat serait le dernier",
+          "evidence_region": 3
+        },
+        {
+          "before": "visited upon has posterity",
+          "after": "visited upon his posterity",
+          "french_before": "ses péchés retombèrent sur sa descendance",
+          "french_after": "ses péchés retombèrent sur sa descendance",
+          "evidence_region": 3
+        },
+        {
+          "before": "with the Syriac wars",
+          "after": "with the Syrian wars",
+          "french_before": "occupé par les guerres syriennes",
+          "french_after": "occupé par les guerres syriennes",
           "evidence_region": 3
         }
       ],
       "remaining": [
-        "Corrigenda confirmed through the end of the Ahab entry on folio 80.",
-        "Protected reference and structure review remains open."
+        "Compared AHAB from folio 78 through its signature on folio 80, including the whole of folio 79. Clear OCR errors are corrected. The printed divine-name forms and the digital substitutions are an editorial consistency question."
       ],
       "source_markdown_sha256": "ecf450c2ea41d69c76fd37ec083e8d191c4beb710d135a7643ceafc409a6300b",
       "correction_id": "v1-029b12b304baada6771b-folios-0055-0078-literal-001"
     }
   ]
 }
-
