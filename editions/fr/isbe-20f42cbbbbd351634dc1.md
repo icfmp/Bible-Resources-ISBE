@@ -1,15 +1,15 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-20f42cbbbbd351634dc1", "language": "fr", "preserve": {"27:text": "Original author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "acb8f340486375e6a64405cd3d5b839c78d6f077884c22be9b0dd00e79740c01", "source_key": "AGONY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-20f42cbbbbd351634dc1", "language": "fr", "preserve": {"27:text": "Original author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "5b426fb5c0170a5b26ec10988d34703491bdf4b3af9ab10ff9b78a6361ac9ee1", "source_key": "AGONY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AGONIE
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-ag'-o-ni (agonia ; Vulgate : agonia) :
+ag'-o-ni (ἀγωνία, agōnía ; Vulgate : agonia) :
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->
-Mot qui ne se trouve qu'une fois dans le Nouveau Testament (⟦ISBE:KEEP:4:Lu 22:44⟧) pour décrire le point culminant du combat mystérieux de l'âme et de l'indicible souffrance de notre Seigneur dans le jardin de Gethsémané. Le terme vient du grec agon, « combat », lui-même dérivé d'ago, « conduire », comme dans une course de chars. Son idée première est la lutte et la douleur du plus intense affrontement athlétique. Le combat du lutteur correspond à la lutte intérieure de l'âme souffrante du Sauveur au jardin. Au début, il dit que son âme est profondément triste jusqu'à la mort ; ce tumulte d'émotions culmine dans l'agonie. Les luttes épuisantes et les souffrances des conducteurs de chars, coureurs, lutteurs et gladiateurs des amphithéâtres grecs et romains se résument dans la douleur et le combat mortel que désigne ce seul mot : « agonie ». Wyclif (1382) traduisait « maad in agonye » ; Tyndale (1534) et ses successeurs emploient « an agony ». Le récit de la souffrance de Jésus à Gethsémané dans les Évangiles synoptiques (⟦ISBE:KEEP:5:Mt 26:36-46⟧⟦ISBE:FIX:5:tail⟧⟦ISBE:KEEP:6:Mr 14:32-42⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:Lu 22:39-46⟧ et aussi en ⟦ISBE:KEEP:8:He 5:7⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:8⟧) présente trois dimensions :
+Mot qui ne se trouve qu'une fois dans le Nouveau Testament (⟦ISBE:KEEP:4:Lu 22:44⟧) pour décrire le point culminant du combat mystérieux de l'âme et de l'indicible souffrance de notre Seigneur dans le jardin de Gethsémané. Le terme vient du grec agôn, « combat », lui-même dérivé d'ágō, « conduire », comme dans une course de chars. Son idée première est la lutte et la douleur du plus intense affrontement athlétique. Le combat du lutteur correspond à la lutte intérieure de l'âme souffrante du Sauveur au jardin. Au début, il dit que son âme est profondément triste jusqu'à la mort ; ce tumulte d'émotions culmine dans l'agonie. Les luttes épuisantes et les souffrances des conducteurs de chars, coureurs, lutteurs et gladiateurs des amphithéâtres grecs et romains se résument dans la douleur et le combat mortel que désigne ce seul mot : « agonie ». Wyclif (1382) traduisait « maad in agonye » ; Tyndale (1534) et ses successeurs emploient « an agony ». Le récit de la souffrance de Jésus à Gethsémané dans les Évangiles synoptiques (⟦ISBE:KEEP:5:Mt 26:36-46⟧⟦ISBE:FIX:5:tail⟧⟦ISBE:KEEP:6:Mr 14:32-42⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:Lu 22:39-46⟧ et aussi en ⟦ISBE:KEEP:8:He 5:7⟧⟦ISBE:FIX:8:tail⟧⟦ISBE:KEEP:9:8⟧) présente trois dimensions :
 <!-- ISBE-END:3 -->
 
 <!-- ISBE-BLOCK:10 -->

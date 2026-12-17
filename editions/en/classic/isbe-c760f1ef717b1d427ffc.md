@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c760f1ef717b1d427ffc", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "5d6db7934aad83de529ef63e75c79a1fa8bfb5e55461c5c948a10d18f8f7596f", "source_key": "ADORN", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-c760f1ef717b1d427ffc", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "51e37f0a5a9a6d5904788cae8a76bc8ffa0fd10335812a92e5cac8085ba329e0", "source_key": "ADORN", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADORN
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a-dorn' (kosmeo): Has as its primary meaning "to arrange," "to put In order," "to decorate." It is used with reference to the manner in which Christian women were urged to dress. This was a vital question in the early church, and both Paul and Peter give advice on the subject (⟦ISBE:KEEP:3:1Ti 2:9⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:1Pe 3:3⟧⟦ISBE:FIX:4:tail⟧
+a-dorn' (κοσμέω, kosméō): Has as its primary meaning "to arrange," "to put in order," "to decorate." It is used with reference to the manner in which Christian women were urged to dress. This was a vital question in the early church, and both Paul and Peter give advice on the subject (⟦ISBE:KEEP:3:1Ti 2:9⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:1Pe 3:3⟧⟦ISBE:FIX:4:tail⟧
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:5 -->

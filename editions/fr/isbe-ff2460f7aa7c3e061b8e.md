@@ -1,4 +1,4 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-ff2460f7aa7c3e061b8e", "language": "fr", "preserve": {"47:text": "Historical original author attribution retained verbatim"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "568de8439baba3334a3e7b8aecfb2ec8d15960ae6d71988a8803f181cdbebb4d", "source_key": "ADULTERY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-ff2460f7aa7c3e061b8e", "language": "fr", "preserve": {"47:text": "Historical original author attribution retained verbatim"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "688067af5722615590fd6949e8d3d796beb0bf57782353bacad584f580a887ff", "source_key": "ADULTERY", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ADULTÈRE
