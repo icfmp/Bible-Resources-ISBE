@@ -1,0 +1,2395 @@
+{
+  "schema": 1,
+  "cohort_id": "v1-folios-0080-0096",
+  "pdf_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+  "summary": "First-pass comparison of 91 articles from Ahab and Zedekiah through Alexandrians. Read all of printed folios 80–95, following Alexandria into folio 96. Retain 122 witnessed changes across 63 English articles and their existing French drafts. Record new page observations for folios 95–96. Resume at Algum on folio 96.",
+  "entries": [
+    {
+      "article_id": "isbe-bd17555f0074cff6288f",
+      "source_key": "AHAB AND ZEDEKIAH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0106-visual-001",
+          "region_index": 1,
+          "page_label": "80"
+        },
+        {
+          "observation_id": "v1-p0106-visual-001",
+          "region_index": 2,
+          "page_label": "80"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('ach'abh,",
+          "after": "(אַחְאָב, 'ach'abh,",
+          "french_before": "('ach'abh,",
+          "french_after": "(אַחְאָב, 'ach'abh,",
+          "evidence_region": 0
+        },
+        {
+          "before": "tsidhqiyahu,",
+          "after": "צִדְקִיָּהוּ, tsidhqiyahu,",
+          "french_before": "tsidhqiyahu,",
+          "french_after": "צִדְקִיָּהוּ, tsidhqiyahu,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the two Hebrew headwords visible at the foot of the left column. The print abbreviation Jeh versus the editorial expansion Yahweh remains open.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "381dcd8fed7fb0866a238f2755c7ff80ad47bd242773eb49e43109bc961dbdbe",
+      "correction_id": "v1-bd17555f0074cff6288f-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-c4236e489b95b9671450",
+      "source_key": "AHARAH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0106-visual-001",
+          "region_index": 3,
+          "page_label": "80"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achrach; A, Aara; B, Iaphael",
+          "after": "(אַחְרַח, 'achrach; A, Ἀαρά, Aara; B, Ἰαφαήλ, Iaphael",
+          "french_before": "('achrach ; A : Aara ; B : Iaphael",
+          "french_after": "(אַחְרַח, 'achrach ; A : Ἀαρά, Aara ; B : Ἰαφαήλ, Iaphael",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword and its two labelled Greek forms.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "3918b02ef983778654d1e2f30360226065b6d69448acbdca17aafd892484a23e",
+      "correction_id": "v1-c4236e489b95b9671450-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-4258bed1c552adb72515",
+      "source_key": "AHARAHEL",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0106-visual-001",
+          "region_index": 4,
+          "page_label": "80"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('acharchel,",
+          "after": "(אֲחַרְחֵל, 'acharchel,",
+          "french_before": "('acharchel,",
+          "french_after": "(אֲחַרְחֵל, 'acharchel,",
+          "evidence_region": 0
+        },
+        {
+          "before": "Septuagint adelphou Rechab",
+          "after": "Septuagint ἀδελφοῦ Ρηχάβ, adelphou Rechab",
+          "french_before": "Septante : adelphou Rechab",
+          "french_after": "Septante : ἀδελφοῦ Ρηχάβ, adelphou Rechab",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the Hebrew and Greek forms. The printed display title AHARHEL differs from the canonical digital key AHARAHEL, which remains open as a heading matter.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "2a452e9e9916c9507bf0c4ad7c53dc1e9707e44458a0686b209fd283e30bc41c",
+      "correction_id": "v1-4258bed1c552adb72515-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-f0ab4088f055b86b2cb1",
+      "source_key": "AHASBAI",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0106-visual-001",
+          "region_index": 6,
+          "page_label": "80"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achacbay,",
+          "after": "(אַחַסְבָּי, 'achacbay,",
+          "french_before": "('achacbay,",
+          "french_after": "(אַחַסְבָּי, 'achacbay,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "9baa70d5cfc475d871f42cad28c072ec5f83aebf75b1a678b2ca865f769c2726",
+      "correction_id": "v1-f0ab4088f055b86b2cb1-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-4c62d6377e63d5618b22",
+      "source_key": "AHASUERUS; ASSEURUS",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0106-visual-001",
+          "region_index": 7,
+          "page_label": "80"
+        },
+        {
+          "observation_id": "v1-p0107-visual-001",
+          "region_index": 0,
+          "page_label": "81"
+        }
+      ],
+      "edits": [
+        {
+          "before": "a-haz-u-e'-rus, (Septuagint Assoueros",
+          "after": "a-haz-u-e'-rus (Septuagint Ἀσσούηρος, Assoueros",
+          "french_before": "a-haz-u-e'-rus (Septante : Assoueros",
+          "french_after": "a-haz-u-e'-rus (Septante : Ἀσσούηρος, Assoueros",
+          "evidence_region": 0
+        },
+        {
+          "before": "Hebrew 'achashwerosh, a name",
+          "after": "Hebrew אֲחַשְׁוֵרוֹשׁ, 'achashwerosh, a name",
+          "french_before": "l'hébreu 'achashwerosh, mieux",
+          "french_after": "l'hébreu אֲחַשְׁוֵרוֹשׁ, 'achashwerosh, mieux",
+          "evidence_region": 0
+        },
+        {
+          "before": "Ahasuerus of Es with",
+          "after": "Ahasuerus of Esther with",
+          "french_before": "l'Assuérus du livre d'Esther au",
+          "french_after": "l'Assuérus du livre d'Esther au",
+          "evidence_region": 0
+        },
+        {
+          "before": "If Es be taken as equivalent",
+          "after": "If Esther be taken as equivalent",
+          "french_before": "Si le nom Esther équivaut",
+          "french_after": "Si le nom Esther équivaut",
+          "evidence_region": 0
+        },
+        {
+          "before": "Shamash-ammanu-(shallim)",
+          "after": "Shamash-ammanu-[shallim]",
+          "french_before": "Shamash-ammanu-(shallim)",
+          "french_after": "Shamash-ammanu-[shallim]",
+          "evidence_region": 0
+        },
+        {
+          "before": "and has ward Esther, were advanced and confirmed in their Positions at the court, of Xerxes.",
+          "after": "and his ward Esther, were advanced and confirmed in their positions at the court of Xerxes.",
+          "french_before": "et sa pupille Esther furent élevés et affermis dans leurs fonctions à la cour de Xerxès.",
+          "french_after": "et sa pupille Esther furent élevés et affermis dans leurs fonctions à la cour de Xerxès.",
+          "evidence_region": 0
+        },
+        {
+          "before": "the Pets Khshayarsha",
+          "after": "the Persian Khshayarsha",
+          "french_before": "le perse Khshayarsha",
+          "french_after": "le perse Khshayarsha",
+          "evidence_region": 0
+        },
+        {
+          "before": "and in Herod Cyaxares.",
+          "after": "and in Herodotus Cyaxares.",
+          "french_before": "et Cyaxare chez Hérodote.",
+          "french_after": "et Cyaxare chez Hérodote.",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Restores original-language forms, the Persian identification, Herodotus and the text about Mordecai and his ward Esther. The shortened Est and Herod in print are expanded in the manuscript’s existing style.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "dcaa38282ba08aa875385e751bfde896a7fee47c72975262e894c0ca76bb369f",
+      "correction_id": "v1-4c62d6377e63d5618b22-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-8812e6627511cbb07177",
+      "source_key": "AHAVA",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0107-visual-001",
+          "region_index": 1,
+          "page_label": "81"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('ahawa'):",
+          "after": "(אַהֲוָא, 'ahawa'):",
+          "french_before": "('ahawa) :",
+          "french_after": "(אַהֲוָא, 'ahawa') :",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "fe2c4d1a629fbf3f658d88b20c8710f2e1f8d286da9b0dcb4a9a0137a09d9091",
+      "correction_id": "v1-8812e6627511cbb07177-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-fbc0766090ae2ce54f8e",
+      "source_key": "AHAZ",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0107-visual-001",
+          "region_index": 2,
+          "page_label": "81"
+        },
+        {
+          "observation_id": "v1-p0107-visual-001",
+          "region_index": 3,
+          "page_label": "81"
+        },
+        {
+          "observation_id": "v1-p0108-visual-001",
+          "region_index": 0,
+          "page_label": "82"
+        },
+        {
+          "observation_id": "v1-p0108-visual-001",
+          "region_index": 1,
+          "page_label": "82"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achaz,",
+          "after": "(אָחָז, 'achaz,",
+          "french_before": "('achaz,",
+          "french_after": "(אָחָז, 'achaz,",
+          "evidence_region": 0
+        },
+        {
+          "before": "the ten layers of Solomon",
+          "after": "the ten lavers of Solomon",
+          "french_before": "puis d'enlever la mer de fonte de Salomon",
+          "french_after": "puis d'enlever la mer de fonte de Salomon",
+          "evidence_region": 2
+        },
+        {
+          "before": "to transfer the layers to the backs of the bulls.",
+          "after": "to transfer the lavers to the backs of the bulls.",
+          "french_before": "à transférer les bassins sur le dos des bœufs.",
+          "french_after": "à transférer les bassins sur le dos des bœufs.",
+          "evidence_region": 2
+        },
+        {
+          "before": "whose subject Ahaz, now was",
+          "after": "whose subject Ahaz now was",
+          "french_before": "dont il était désormais le sujet",
+          "french_after": "dont il était désormais le sujet",
+          "evidence_region": 3
+        }
+      ],
+      "remaining": [
+        "Restores the Hebrew headword, the two readings lavers and punctuation. Existing expansion of Jeh remains open as an editorial consistency matter.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "8ca03b9f00e4df318850e649e39254a790c7bf5fef757a35b063378c6415f546",
+      "correction_id": "v1-fbc0766090ae2ce54f8e-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-9d10d47900e33ab7a279",
+      "source_key": "AHAZIAH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0108-visual-001",
+          "region_index": 3,
+          "page_label": "82"
+        },
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 0,
+          "page_label": "83"
+        },
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 1,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achazyah and 'achazyahu,",
+          "after": "(אֲחַזְיָה, 'achazyah, and אֲחַזְיָהוּ, 'achazyahu,",
+          "french_before": "('achazyah et 'achazyahu,",
+          "french_after": "(אֲחַזְיָה, 'achazyah, et אֲחַזְיָהוּ, 'achazyahu,",
+          "evidence_region": 0
+        },
+        {
+          "before": "There is, here an incongruity",
+          "after": "There is here an incongruity",
+          "french_before": "Il existe ici une discordance",
+          "french_after": "Il existe ici une discordance",
+          "evidence_region": 0
+        },
+        {
+          "before": "in harmony wrath a method",
+          "after": "in harmony with a method",
+          "french_before": "s'accordent avec une méthode",
+          "french_after": "s'accordent avec une méthode",
+          "evidence_region": 0
+        },
+        {
+          "before": "Israel, Just as his father",
+          "after": "Israel, just as his father",
+          "french_before": "comme son père l'avait fait avant lui",
+          "french_after": "comme son père l'avait fait avant lui",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores both Hebrew name forms and the visibly attested reading in harmony with. Existing divine-name normalization remains open.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "7ef5ef31acfac9d1eb4c38a3be968d161123e29ccf763a5ecf7775e5e6ab22a0",
+      "correction_id": "v1-9d10d47900e33ab7a279-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-965d1f59234b4dc9d19a",
+      "source_key": "AHBAN",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 2,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achban, \"brother of an intelligent one\"(?) Achbar)",
+          "after": "(אַחְבָּן, 'achban, \"brother of an intelligent one\" [?]; Ἀχαβάρ, Achabar)",
+          "french_before": "('achban, « frère d'un homme intelligent » (?) ; Achbar)",
+          "french_after": "(אַחְבָּן, 'achban, « frère d'un homme intelligent » [?] ; Ἀχαβάρ, Achabar)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the Hebrew and Greek headwords and the full form Achabar, which is not the shortened digital Achbar.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "d425a8afc5b61c50212a5a47414e8eb4ab546a175e881caecc02dc1a03e48f0e",
+      "correction_id": "v1-965d1f59234b4dc9d19a-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-2385534d768d681a2389",
+      "source_key": "AHER",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 3,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('acher, \"another\"; Aer)",
+          "after": "(אַחֵר, 'acher, \"another\"; Ἀέρ, Aer)",
+          "french_before": "('acher, « autre » ; Aer)",
+          "french_after": "(אַחֵר, 'acher, « autre » ; Ἀέρ, Aer)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew and Greek variants.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "5c4f771e84abe24986a6932d4e9884c63fbd613e83b6f94fb6cd07bcfde8e40f",
+      "correction_id": "v1-2385534d768d681a2389-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-56991e2e9ca4d3b1151d",
+      "source_key": "AHI; AH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 4,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achi or 'ach \"brother\")",
+          "after": "(אֲחִי, 'achi, or אַח, 'ach, \"brother\")",
+          "french_before": "('achi ou 'ach, « frère »)",
+          "french_after": "(אֲחִי, 'achi, ou אַח, 'ach, « frère »)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores both printed Hebrew forms.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "ddd7eb4c351538049e077c40701fbefdde9262fdbff123edbf52dc0db7fee231",
+      "correction_id": "v1-56991e2e9ca4d3b1151d-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-43c241f8ba448c1a7a5a",
+      "source_key": "AHI",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 5,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achi,",
+          "after": "(אֲחִי, 'achi,",
+          "french_before": "('achi,",
+          "french_after": "(אֲחִי, 'achi,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "0d8b6e009d52d375feaf26468c7fe50045b5c55b5d052c7200187e7aa9bfeb41",
+      "correction_id": "v1-43c241f8ba448c1a7a5a-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-9c403368d1f393d9d5c6",
+      "source_key": "AHIAM",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 7,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achi'am,",
+          "after": "(אֲחִיאָם, 'achi'am,",
+          "french_before": "('achi'am,",
+          "french_after": "(אֲחִיאָם, 'achi'am,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "7111a5d3e6236cf08fa073c7bd6eb6cdd96529d79a8f7f10a4063608de8c2089",
+      "correction_id": "v1-9c403368d1f393d9d5c6-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-138e3a62bcf0361dd75d",
+      "source_key": "AHIAN",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 8,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achyan,",
+          "after": "(אַחְיָן, 'achyan,",
+          "french_before": "('achyan,",
+          "french_after": "(אַחְיָן, 'achyan,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "2d9d81fbdfa6a1ed73ab42985bca298f8e677293510360e6317527ff0559b80a",
+      "correction_id": "v1-138e3a62bcf0361dd75d-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-3cbed130667788c71f95",
+      "source_key": "AHIEZER",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 9,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achi`ezer,",
+          "after": "(אֲחִיעֶזֶר, 'achi`ezer,",
+          "french_before": "('achi`ezer,",
+          "french_after": "(אֲחִיעֶזֶר, 'achi`ezer,",
+          "evidence_region": 0
+        },
+        {
+          "before": "when a furtive before Saul",
+          "after": "when a fugitive before Saul",
+          "french_before": "alors qu'il fuyait Saül",
+          "french_after": "alors qu'il fuyait Saül",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew name and fugitive, the correct reading about David fleeing Saul.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "f83319de5f9a3e54251345548bed376443edbd66b589dc7993569caf7f635833",
+      "correction_id": "v1-3cbed130667788c71f95-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-b351e471097c8f4118ed",
+      "source_key": "AHIHUD",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 10,
+          "page_label": "83"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achihudh,",
+          "after": "(אֲחִיהוּד, 'achihudh,",
+          "french_before": "('achihudh,",
+          "french_after": "(אֲחִיהוּד, 'achihudh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restores the printed Hebrew headword.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "7ba41686be5dd5eb8a69962d60d363db93677ebfb67c16c275ae32724f674527",
+      "correction_id": "v1-b351e471097c8f4118ed-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-7e1c568fe5b3650478d3",
+      "source_key": "AHIJAH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0109-visual-001",
+          "region_index": 11,
+          "page_label": "83"
+        },
+        {
+          "observation_id": "v1-p0110-visual-001",
+          "region_index": 0,
+          "page_label": "84"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achiyah or 'achiyahu,",
+          "after": "(אֲחִיָּה, 'achiyah, or אֲחִיָּהוּ, 'achiyahu,",
+          "french_before": "('achiyah ou 'achiyahu,",
+          "french_after": "(אֲחִיָּה, 'achiyah, ou אֲחִיָּהוּ, 'achiyahu,",
+          "evidence_region": 0
+        },
+        {
+          "before": "Son of Sinsha and brother",
+          "after": "Son of Shisha and brother",
+          "french_before": "Fils de Shinsha et frère",
+          "french_after": "Fils de Shisha et frère",
+          "evidence_region": 1
+        },
+        {
+          "before": "Sinsha is probably the same with Shavsha",
+          "after": "Shisha is probably the same with Shavsha",
+          "french_before": "Shinsha est probablement identique à Shavsha",
+          "french_after": "Shisha est probablement identique à Shavsha",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Restores the two Hebrew name forms and corrects both occurrences of Shisha in the account of Solomon’s scribes. Divine-name expansion remains open.",
+        "Protected references, displayed headings and finer typographic normalization remain open."
+      ],
+      "source_markdown_sha256": "d82c1c9991dd9595410086bbb834c1e40b3ff17254fb650d9a3bbb27dcb6c006",
+      "correction_id": "v1-7e1c568fe5b3650478d3-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-44bbda7ca93e0b1a67b6",
+      "source_key": "AHIKAM",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0110-visual-001",
+          "region_index": 1,
+          "page_label": "84"
+        },
+        {
+          "observation_id": "v1-p0110-visual-001",
+          "region_index": 2,
+          "page_label": "84"
+        }
+      ],
+      "edits": [
+        {
+          "before": "the tang of Babylon",
+          "after": "the king of Babylon",
+          "french_before": "au roi de Babylone",
+          "french_after": "au roi de Babylone",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Folio 84, second column: the manuscript's “tang” is a transcription error for “king”. The French is already faithful.",
+        "Any remaining protected-reference differences require structural review."
+      ],
+      "source_markdown_sha256": "ecc8646725b487eb54d95ee698a09bd9c795340df35584a576375bb2fb938053",
+      "correction_id": "v1-44bbda7ca93e0b1a67b6-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-ece030e519bd414c63ba",
+      "source_key": "AHIMAAZ",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0110-visual-001",
+          "region_index": 4,
+          "page_label": "84"
+        }
+      ],
+      "edits": [
+        {
+          "before": "carried information to Dared",
+          "after": "carried information to David",
+          "french_before": "à David lorsqu'il fuyait Absalom [le témoin anglais écrit « Dared »]",
+          "french_after": "à David lorsqu'il fuyait Absalom",
+          "evidence_region": 0
+        },
+        {
+          "before": "not Justified by the record",
+          "after": "not justified by the record",
+          "french_before": "ne sont pas justifiées par le récit",
+          "french_after": "ne sont pas justifiées par le récit",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Folio 84 explicitly names David, so the French warning about the corrupted English reading can go. The edition also prints lower-case “justified”.",
+        "Any remaining protected-reference differences require structural review."
+      ],
+      "source_markdown_sha256": "245125bb4d302ded54156130fbb16167ec9df630cda06410dc526399c3b2c5aa",
+      "correction_id": "v1-ece030e519bd414c63ba-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-7a7ca2c2de067f7964a2",
+      "source_key": "AHIMELECH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0111-visual-001",
+          "region_index": 1,
+          "page_label": "85"
+        },
+        {
+          "observation_id": "v1-p0111-visual-001",
+          "region_index": 2,
+          "page_label": "85"
+        }
+      ],
+      "edits": [
+        {
+          "before": "A distraction was made between the common and the holy",
+          "after": "A distinction was made between the common and the holy",
+          "french_before": "Une distinction était établie entre choses profanes et saintes",
+          "french_after": "Une distinction était établie entre choses profanes et saintes",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Folio 85, first column: restore “distinction” in the statement about the common and the holy. The print has “13 7 ff” in the Gilgal reference sequence, which needs a protected-anchor review. The detailed discussion and notice of the Hittite are present in print.",
+        "Any remaining protected-reference differences require structural review."
+      ],
+      "source_markdown_sha256": "03f74d70ce3a4f6ef7b2094280b115c7822a3bc412a3ab38da107ac9b28fc845",
+      "correction_id": "v1-7a7ca2c2de067f7964a2-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-19f66b09becc6d4c4b3d",
+      "source_key": "AHINADAB",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0111-visual-001",
+          "region_index": 4,
+          "page_label": "85"
+        }
+      ],
+      "edits": [
+        {
+          "before": "liberality or nobleness One of Solomon's",
+          "after": "liberality or nobleness. One of Solomon's",
+          "french_before": "la générosité ou la noblesse. Il était l'un des douze intendants de Salomon",
+          "french_after": "la générosité ou la noblesse. Il était l'un des douze intendants de Salomon",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Folio 85 has a sentence break after the discussion of the stem's meaning, before the identification of the official.",
+        "Any remaining protected-reference differences require structural review."
+      ],
+      "source_markdown_sha256": "0b6c87299cd0f09271b45906536e10e6450837fd48fcec9bcb108af366f4e07f",
+      "correction_id": "v1-19f66b09becc6d4c4b3d-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-f205725d6cc7c128843b",
+      "source_key": "AHITHOPHEL",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0112-visual-001",
+          "region_index": 7,
+          "page_label": "86"
+        },
+        {
+          "observation_id": "v1-p0112-visual-001",
+          "region_index": 8,
+          "page_label": "86"
+        }
+      ],
+      "edits": [
+        {
+          "before": "the king's counselor",
+          "after": "the king's counsellor",
+          "french_before": "conseiller du roi",
+          "french_after": "conseiller du roi",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Folio 86 prints the quoted phrase “the king’s counsellor”. The two-column argument about Ahithophel, Eliam and Bathsheba is complete.",
+        "Any remaining protected-reference differences require structural review."
+      ],
+      "source_markdown_sha256": "6f787c93b2bddb5788410f3058daeefd9cffdc15883de11c74e561051ce55055",
+      "correction_id": "v1-f205725d6cc7c128843b-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-347b145d9062bfaa6275",
+      "source_key": "AHITUB",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0112-visual-001",
+          "region_index": 10,
+          "page_label": "86"
+        },
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 0,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "distract historical value",
+          "after": "distinct historical value",
+          "french_before": "une réelle valeur historique",
+          "french_after": "une réelle valeur historique",
+          "evidence_region": 1
+        },
+        {
+          "before": ", etc.. The line is paralleled",
+          "after": ", etc. The line is paralleled",
+          "french_before": " et autres passages. Une partie",
+          "french_after": " et autres passages. Une partie",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Folio 87 prints “distinct historical value”. The print also supplies alternate chapter–verse numbering after 1 Chronicles 6:1–15 and 6:11, which belongs to protected reference work.",
+        "Any remaining protected-reference differences require structural review."
+      ],
+      "source_markdown_sha256": "33e46ef5472c9950e90facfb2641629a596884ce1bbf5558b6530645d8a08471",
+      "correction_id": "v1-347b145d9062bfaa6275-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-bb2f9c2082161f132cb6",
+      "source_key": "AHLAB",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 1,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achlabh,",
+          "after": "(אַחְלָב, ʾaḥlābh,",
+          "french_before": "('achlabh,",
+          "french_after": "(אַחְלָב, ʾaḥlābh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword printed on folio 87.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "29538e48099b9b9e3dfd51c98c24f70eee689b6fb5ba734abac83d4f59fc2317",
+      "correction_id": "v1-bb2f9c2082161f132cb6-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-15dbbf76d422a6696c4f",
+      "source_key": "AHLAI",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 2,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achlay \"O would that!\"",
+          "after": "(אַחְלַי, ʾaḥlay, \"O would that!\"",
+          "french_before": "('achlay, « ô si seulement ! »",
+          "french_after": "(אַחְלַי, ʾaḥlay, « ô si seulement ! »",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword printed on folio 87.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "658f36344faf5a796032714242be1427095c8641469464e54d97edb0a9ba493f",
+      "correction_id": "v1-15dbbf76d422a6696c4f-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-4da8fa8f1a1ba52c5164",
+      "source_key": "AHOAH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 3,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achoah,",
+          "after": "(אַחוֹחַ, ʾaḥōaḥ,",
+          "french_before": "('achoah,",
+          "french_after": "(אַחוֹחַ, ʾaḥōaḥ,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword printed on folio 87.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "db88f1f161c885e877ab6c5f100a4642f2e077728afdb70be86c661942af02b6",
+      "correction_id": "v1-4da8fa8f1a1ba52c5164-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-fdb7abf502771850dc40",
+      "source_key": "AHOHITE",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 4,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "such as Doda (",
+          "after": "such as Dodai (",
+          "french_before": "comme Doda (",
+          "french_after": "comme Dodaï (",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "The facsimile names Dodai before 2 Samuel 23:9.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "0b5889fff7e2c94eab5f12589e1679c55cdb3d377383f1a3edaa2aa985e2415d",
+      "correction_id": "v1-fdb7abf502771850dc40-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-7f62fa8f3e412d92f742",
+      "source_key": "AHUMAI",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 10,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achumay,",
+          "after": "(אֲחוּמַי, ʾăḥūmay,",
+          "french_before": "('achumay,",
+          "french_after": "(אֲחוּמַי, ʾăḥūmay,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword printed on folio 87.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "15add3c36b79816da65845f169bd65206928e9953724345dae09bc9c8f4d4b3d",
+      "correction_id": "v1-7f62fa8f3e412d92f742-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-bc3bd51956a2cf6406dc",
+      "source_key": "AHUZZAM; AHUZAM",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 11,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achuzzam,",
+          "after": "(אֲחֻזָּם, ʾăḥuzzām,",
+          "french_before": "('achuzzam,",
+          "french_after": "(אֲחֻזָּם, ʾăḥuzzām,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword printed on folio 87.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "1e4f8f0856c064e0a29a920e2053c439cf746443444eb587619fa7889673b2da",
+      "correction_id": "v1-bc3bd51956a2cf6406dc-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-9f0a9730fe3ab9d98cdd",
+      "source_key": "AHUZZATH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 12,
+          "page_label": "87"
+        },
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 13,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achuzzath,",
+          "after": "(אֲחֻזַּת, ʾăḥuzzath,",
+          "french_before": "('achuzzath,",
+          "french_after": "(אֲחֻזַּת, ʾăḥuzzath,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword printed on folio 87.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "399fec5018017ec3189e3029cc6796f1ec26aa5873fddb39b15c7d96c39641c4",
+      "correction_id": "v1-9f0a9730fe3ab9d98cdd-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-3ecbb8c2c9d0bc4030e9",
+      "source_key": "AHZAI",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 14,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('achzay,",
+          "after": "(אַחְזַי, ʾaḥzay,",
+          "french_before": "('achzay,",
+          "french_after": "(אַחְזַי, ʾaḥzay,",
+          "evidence_region": 0
+        },
+        {
+          "before": "The the King James Version",
+          "after": "The King James Version",
+          "french_before": "La King James Version",
+          "french_after": "La King James Version",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Hebrew headword and removed a duplicated article preceding the version name.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "91efaf365742f8ba6bee7b602ba03532cda26c7de06690998a3d657ae400cd6d",
+      "correction_id": "v1-3ecbb8c2c9d0bc4030e9-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-11fb682be0a0233d5fb8",
+      "source_key": "AI",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 15,
+          "page_label": "87"
+        },
+        {
+          "observation_id": "v1-p0113-visual-001",
+          "region_index": 17,
+          "page_label": "87"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`ay, written always with the definite article, ha-`ay, probably meaning \"the ruin,\" kindred root, `awah)",
+          "after": "(עַי, ʿay, written always with the definite article, הָעַי, hā-ʿay, probably meaning \"the ruin,\" kindred root, עָוָה, ʿāwāh)",
+          "french_before": "(`ay, toujours écrit avec l'article défini ha-`ay, « la ruine », probablement apparenté à `awah)",
+          "french_after": "(עַי, ʿay, toujours écrit avec l'article défini הָעַי, hā-ʿay, signifiant probablement « la ruine », apparenté à עָוָה, ʿāwāh)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored Hebrew forms from the first region and corrected the scope of probability in French.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "57ae88a8c4f4d55b73b861f16e9c57f18f6a0d77b7bc6681cf2f5f1920679a6c",
+      "correction_id": "v1-11fb682be0a0233d5fb8-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-033f9ce8c4c24df1e206",
+      "source_key": "AIAH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 0,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('ayyah,",
+          "after": "(אַיָּה, ʾayyāh,",
+          "french_before": "('ayyah,",
+          "french_after": "(אַיָּה, ʾayyāh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the original Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "e589e811fe23cb6cd065bd8c29840ccbb242cc9adc611fac53b7f4f2f2c37076",
+      "correction_id": "v1-033f9ce8c4c24df1e206-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-0907d633ec49da2ff19c",
+      "source_key": "AIATH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 1,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`ayyath)",
+          "after": "(עַיָּת, ʿayyāth)",
+          "french_before": "(`ayyath)",
+          "french_after": "(עַיָּת, ʿayyāth)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the original Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "4c859b8df71cbbf27d546c6d49a7720feaeaafeed5420c23cbfc04d97876dca3",
+      "correction_id": "v1-0907d633ec49da2ff19c-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-86a0b1186a5723aca1cd",
+      "source_key": "AID",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 2,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(chazaq,",
+          "after": "(חָזַק, ḥāzaḳ,",
+          "french_before": "(chazaq,",
+          "french_after": "(חָזַק, ḥāzaḳ,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the original Hebrew form omitted in transcription.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "797eeeab0035a202a81b14bc77e5d319f347e6c0e55214f6ee75c04883262669",
+      "correction_id": "v1-86a0b1186a5723aca1cd-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-69103de14bc0a5ca41f1",
+      "source_key": "AIJA",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 3,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`ayya')",
+          "after": "(עַיָּא, ʿayyāʾ)",
+          "french_before": "(`ayya')",
+          "french_after": "(עַיָּא, ʿayyāʾ)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the original Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "c5d1d73c28e7d898f50f1f8fcac8b01b7ee5af360ae31d77fa0b88d952ad32eb",
+      "correction_id": "v1-69103de14bc0a5ca41f1-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-95d22ebae1bb098b6d0f",
+      "source_key": "AIJALON",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 4,
+          "page_label": "88"
+        },
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 6,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('ayyalon,",
+          "after": "(אַיָּלוֹן, ʾayyālōn,",
+          "french_before": "('ayyalon,",
+          "french_after": "(אַיָּלוֹן, ʾayyālōn,",
+          "evidence_region": 0
+        },
+        {
+          "before": "tribe of Da (",
+          "after": "tribe of Dan (",
+          "french_before": "tribu de Dan (",
+          "french_after": "tribu de Dan (",
+          "evidence_region": 0
+        },
+        {
+          "before": "It Is situated",
+          "after": "It is situated",
+          "french_before": "Elle se trouve",
+          "french_after": "Elle se trouve",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Restored Dan and Hebrew from the upper fragment and corrected a capitalization error in the lower fragment.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "6826db5105c1b6656c84e32de17365e0b5fd1be73a8d2ad7095fcb93b068ea01",
+      "correction_id": "v1-95d22ebae1bb098b6d0f-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-f4caf7286f8a4186668e",
+      "source_key": "AIL",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 8,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "As a verb translation, is",
+          "after": "As a transitive verb, it is",
+          "french_before": "Comme verbe transitif,",
+          "french_after": "Comme verbe transitif,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "The printed abbreviation trans. qualifies the verb, paired with intrans. The French draft already has this reading.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "acffb4fab39f455d1f701d6630c4e6b3574f7103e30f8990a7a9a41c42fcafaa",
+      "correction_id": "v1-f4caf7286f8a4186668e-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-6d80381c5b38add22a1c",
+      "source_key": "AIM",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 9,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "Greek stochasasthai",
+          "after": "Greek στοχάσασθαι, stochásasthai",
+          "french_before": "du grec stochasasthai",
+          "french_after": "du grec στοχάσασθαι, stochásasthai",
+          "evidence_region": 0
+        },
+        {
+          "before": "This is Interpreted",
+          "after": "This is interpreted",
+          "french_before": "l'interprète par",
+          "french_after": "l'interprète par",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Greek infinitive and corrected capitalization.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "16f1727a7a7c305f7be4f92c01bc2151b8318307ef0307f544b0ea0598fff311",
+      "correction_id": "v1-6d80381c5b38add22a1c-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-5eebadfa0fce3a9756f4",
+      "source_key": "AIN (2)",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 11,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`ayin,",
+          "after": "(עַיִן, ʿayin,",
+          "french_before": "(`ayin,",
+          "french_after": "(עַיִן, ʿayin,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword visible in print.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "562fa5c334ba9fed87635357a003e56622990afa7978054debceb590397d3333",
+      "correction_id": "v1-5eebadfa0fce3a9756f4-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-9e0d5d5acc31833bf0a2",
+      "source_key": "AIR",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 12,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "ar (aer)",
+          "after": "ar (ἀήρ, aḗr)",
+          "french_before": "ar (aer)",
+          "french_after": "ar (ἀήρ, aḗr)",
+          "evidence_region": 0
+        },
+        {
+          "before": "renders ruach,",
+          "after": "renders רוח, rûaḥ,",
+          "french_before": "traduit ruach,",
+          "french_after": "traduit רוח, rûaḥ,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Greek and Hebrew forms.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "f529c172ad924304e8e0cbe7043b7b00a3edd75921630b426d7fee94d47d7bf5",
+      "correction_id": "v1-9e0d5d5acc31833bf0a2-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-9c3ac1e2d397dcad2e87",
+      "source_key": "AIRUS",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 13,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Iairos)",
+          "after": "(Ἰαῖρος, Iaîros)",
+          "french_before": "(Iairos)",
+          "french_after": "(Ἰαῖρος, Iaîros)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Greek headword omitted from Markdown.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "13259c4e21edacc710b4acd4cee2a80ca625b682fa1587698f2c72cb315ee964",
+      "correction_id": "v1-9c3ac1e2d397dcad2e87-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-b378124c661e06bbdd9b",
+      "source_key": "AKAN",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 16,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`aqan,",
+          "after": "(עֲקָן, ʿăḳān,",
+          "french_before": "(`aqan,",
+          "french_after": "(עֲקָן, ʿăḳān,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "73fd8909f65e2b83d1c6b3b03381dc9e131bdd638d12324ac140fa8a90726ed7",
+      "correction_id": "v1-b378124c661e06bbdd9b-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-341d91c7405ea92ed973",
+      "source_key": "AKATAN",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0114-visual-001",
+          "region_index": 17,
+          "page_label": "88"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Akatan;",
+          "after": "(Ἀκατάν, Akatán;",
+          "french_before": "(Akatan ;",
+          "french_after": "(Ἀκατάν, Akatán ;",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Greek headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "beb95a28b7953fd5135ef3d855cf1b06c2fbdfe71e04027c5b316cb10e87e584",
+      "correction_id": "v1-341d91c7405ea92ed973-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-bb42a2b7828ab187e421",
+      "source_key": "AKELDAMA",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 0,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Akeldama, or, in many manuscripts, Akeldamach",
+          "after": "(Ἀκελδαμά, Akeldamá, or, in many manuscripts, Ἀκελδαμάχ, Akeldamách",
+          "french_before": "(Akeldama, ou Akeldamach dans plusieurs manuscrits",
+          "french_after": "(Ἀκελδαμά, Akeldamá, ou Ἀκελδαμάχ, Akeldamách, dans plusieurs manuscrits",
+          "evidence_region": 0
+        },
+        {
+          "before": "Aramaic h-q-l-d-m-' (Dalman)",
+          "after": "Aramaic חקלדמא (Dalman)",
+          "french_before": "l'araméen h-q-l-d-m-' (Dalman)",
+          "french_after": "l'araméen חקלדמא (Dalman)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the alternate Greek forms and the Aramaic form in the printed etymological explanation.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "1451d87dc84e6cb124660c09e8574a06ef985827d67ef2c00920e199179e0222",
+      "correction_id": "v1-bb42a2b7828ab187e421-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-01e972ba66aaf92215b2",
+      "source_key": "AKKOS",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 2,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Akbos in 1 Esdras",
+          "after": "(Ἀκβώς, Akbṓs in 1 Esdras",
+          "french_before": "(Akbos en 1 Esdras",
+          "french_after": "(Ἀκβώς, Akbṓs en 1 Esdras",
+          "evidence_region": 0
+        },
+        {
+          "before": "(haqqots)",
+          "after": "(הַקּוֹץ, haḳḳōṣ)",
+          "french_before": "(haqqots)",
+          "french_after": "(הַקּוֹץ, haḳḳōṣ)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Greek form and its Hebrew equivalent.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "3771486c45bac8462701dc664f1b1f2c155815e42e5e5511741d11bb382a1e26",
+      "correction_id": "v1-01e972ba66aaf92215b2-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-f80496fd2a4b3a9362af",
+      "source_key": "AKKUB",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 3,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`aqqubh,",
+          "after": "(עַקּוּב, ʿaḳḳūbh,",
+          "french_before": "(`aqqubh,",
+          "french_after": "(עַקּוּב, ʿaḳḳūbh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "ab8939ce971340962c02f1fb7cfa20d65a2f99c943c6dd0efc865ab8754e00ed",
+      "correction_id": "v1-f80496fd2a4b3a9362af-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-faef0ebd458d1db6fd15",
+      "source_key": "AKRABATTINE",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 4,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Akrabattine;",
+          "after": "(Ἀκραβαττίνη, Akrabattínē;",
+          "french_before": "(Akrabattine ;",
+          "french_after": "(Ἀκραβαττίνη, Akrabattínē ;",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Greek headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "10e8c5bf7c7dc91a96a55704b4904eeebcafdff144c5efdf29c8022f087b321a",
+      "correction_id": "v1-faef0ebd458d1db6fd15-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-39864fda48f7fa43ccdd",
+      "source_key": "AKRABBIM",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 5,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "`aqrabbim,",
+          "after": "עַקְרַבִּים, ʿaḳrabbīm,",
+          "french_before": "`aqrabbim,",
+          "french_after": "עַקְרַבִּים, ʿaḳrabbīm,",
+          "evidence_region": 0
+        },
+        {
+          "before": "ma`aleh,",
+          "after": "מַעֲלֶה, maʿăleh,",
+          "french_before": "ma`aleh,",
+          "french_after": "מַעֲלֶה, maʿăleh,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored both printed Hebrew terms.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "1ab06fb6ded414d3b21646e71367d206c9fdc0991e061b337f389a6527f1b44d",
+      "correction_id": "v1-39864fda48f7fa43ccdd-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-0a19b53260e66d3bccab",
+      "source_key": "ALABASTER",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 6,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(alabastron (",
+          "after": "(ἀλάβαστρον, alábastron (",
+          "french_before": "(alabastron (",
+          "french_after": "(ἀλάβαστρον, alábastron (",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Greek lemma preceding the protected Gospel references.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "78c4a376d7fd6ef565f6cf3874071989dfe2b0029353d18aa0bf7549755a2322",
+      "correction_id": "v1-0a19b53260e66d3bccab-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-f35570c9c899442b1291",
+      "source_key": "ALAMETH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 7,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`alameth,",
+          "after": "(עָלָמֶת, ʿālāmeth,",
+          "french_before": "(`alameth,",
+          "french_after": "(עָלָמֶת, ʿālāmeth,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "52658d0eeb3133a53e2111e0ebddb2d20ac0caf697fbffc24014b781ee540740",
+      "correction_id": "v1-f35570c9c899442b1291-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-30c6969b91875ea28d18",
+      "source_key": "ALARM",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 10,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(teru`ah)",
+          "after": "(תְּרוּעָה, tᵉrūʿāh)",
+          "french_before": "(teru`ah)",
+          "french_after": "(תְּרוּעָה, tᵉrūʿāh)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Hebrew headword from print.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "f15826c4a5ac8c560c84f7a0f0ef14901a37ffeedb79adf4fa5312265b77a378",
+      "correction_id": "v1-30c6969b91875ea28d18-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-9cbb2c0a8a3a8f92b3b9",
+      "source_key": "ALBEIT",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 11,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(hina me; literally,",
+          "after": "(ἵνα μή, hína mḗ; literally,",
+          "french_before": "(hina me, littéralement",
+          "french_after": "(ἵνα μή, hína mḗ, littéralement",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the Greek phrase printed before its gloss.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "c94260ca3c2e8374ea131e87f4e7cc757297cf43d94afc7f71e364ee87b9a912",
+      "correction_id": "v1-9cbb2c0a8a3a8f92b3b9-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-bc7b4afabecc80a86040",
+      "source_key": "ALCIMUS",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 12,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "('elyaqum,",
+          "after": "(אֶלְיָקוּם, ʾelyāḳūm,",
+          "french_before": "('elyaqum,",
+          "french_after": "(אֶלְיָקוּם, ʾelyāḳūm,",
+          "evidence_region": 0
+        },
+        {
+          "before": "Alkimos,",
+          "after": "Ἄλκιμος, Álkimos,",
+          "french_before": "Alkimos,",
+          "french_after": "Ἄλκιμος, Álkimos,",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Hebrew and Greek headwords. Retained the witness’s naming of Simon.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "3b92d34202a3a15f5901bc84b833dce048219f882f51a40be2044f0ef8b186b6",
+      "correction_id": "v1-bc7b4afabecc80a86040-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-af82cb6f70d66f76bb17",
+      "source_key": "ALCOVE",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 13,
+          "page_label": "89"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(qubbah",
+          "after": "(קֻבָּה, ḳubbāh",
+          "french_before": "(qubbah",
+          "french_after": "(קֻבָּה, ḳubbāh",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the printed Hebrew headword.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "f6add773f2b080aa62ef61d18580ad99760d62918d73ec23c2dfa1d25137630b",
+      "correction_id": "v1-af82cb6f70d66f76bb17-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-ca06aaae0ff9fb1449cf",
+      "source_key": "ALEMA",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0115-visual-001",
+          "region_index": 14,
+          "page_label": "89"
+        },
+        {
+          "observation_id": "v1-p0116-visual-001",
+          "region_index": 0,
+          "page_label": "90"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Alemois)",
+          "after": "(Ἀλέμοις, Alémois)",
+          "french_before": "(Alemois)",
+          "french_after": "(Ἀλέμοις, Alémois)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Compared folio 89 and the continuation on folio 90. Restored the Greek form on folio 89.",
+        "Protected punctuation, reference encoding and typography remain open."
+      ],
+      "source_markdown_sha256": "8e58edeb627cd441bdff1ed37f1e3dfb666b3a0d980c8fddf4a4b287d227b67d",
+      "correction_id": "v1-ca06aaae0ff9fb1449cf-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-c548e8ea957631866908",
+      "source_key": "ALEMETH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0116-visual-001",
+          "region_index": 1,
+          "page_label": "90"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(`alemeth, \"concealment\")",
+          "after": "(עָלֶמֶת, ʿālemeth, \"concealment\")",
+          "french_before": "(`alemeth, « dissimulation »)",
+          "french_after": "(עָלֶמֶת, ʿālemeth, « dissimulation »)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "The Hebrew headword is legible on folio 90 and had dropped from the digital transcription.",
+        "Structural and protected-reference comparison remains open."
+      ],
+      "source_markdown_sha256": "c6b840201ecb64833ce5695c484953ce8c5342bf6f05d68b3433e6f62c3c6268",
+      "correction_id": "v1-c548e8ea957631866908-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-52fb6c182914a4628ab9",
+      "source_key": "ALEPH",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0116-visual-001",
+          "region_index": 2,
+          "page_label": "90"
+        }
+      ],
+      "edits": [
+        {
+          "before": "a'-lef (')",
+          "after": "a'-lef (א, ')",
+          "french_before": "a'-lef (')",
+          "french_after": "a'-lef (א, ')",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Restored the visibly printed Hebrew letter identifying the headword.",
+        "Structural and protected-reference comparison remains open."
+      ],
+      "source_markdown_sha256": "c74f6863b86bba60f64d61643384720ad85b20e6054573b2d9e9535b71a0eeba",
+      "correction_id": "v1-52fb6c182914a4628ab9-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-b240d0379c91f07b3329",
+      "source_key": "ALEXANDER",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0116-visual-001",
+          "region_index": 4,
+          "page_label": "90"
+        },
+        {
+          "observation_id": "v1-p0116-visual-001",
+          "region_index": 5,
+          "page_label": "90"
+        },
+        {
+          "observation_id": "v1-p0117-visual-001",
+          "region_index": 0,
+          "page_label": "91"
+        }
+      ],
+      "edits": [
+        {
+          "before": "al-eg-zan'-der Alexandros, literal meaning",
+          "after": "al-eg-zan'-der Ἀλέξανδρος, Aléxandros, literal meaning",
+          "french_before": "al-eg-zan'-der, Alexandros, littéralement",
+          "french_after": "al-eg-zan'-der, Ἀλέξανδρος, Aléxandros, littéralement",
+          "evidence_region": 0
+        },
+        {
+          "before": "that Mr wrote especially for the Romans",
+          "after": "that Mark wrote especially for the Romans",
+          "french_before": "selon laquelle Marc aurait écrit particulièrement à l'intention des Romains",
+          "french_after": "selon laquelle Marc aurait écrit particulièrement à l'intention des Romains",
+          "evidence_region": 0
+        },
+        {
+          "before": "identifying the Rufus of Paul with the Rufus of Mark",
+          "after": "identifying the Rufus of St. Paul with the Rufus of St. Mark",
+          "french_before": "d'identifier le Rufus de Paul avec celui de Marc",
+          "french_after": "d'identifier le Rufus de saint Paul avec celui de saint Marc",
+          "evidence_region": 1
+        },
+        {
+          "before": "would have made defense unto the people",
+          "after": "would have made a defence unto the people",
+          "french_before": "voulut présenter sa défense devant le peuple",
+          "french_after": "voulut présenter sa défense devant le peuple",
+          "evidence_region": 1
+        },
+        {
+          "before": "Alexander's retention was to turn",
+          "after": "Alexander's intention was to turn",
+          "french_before": "l'intention d'Alexandre était probablement de détourner",
+          "french_after": "l'intention d'Alexandre était probablement de détourner",
+          "evidence_region": 1
+        },
+        {
+          "before": "(Ramsay, Paul the Traveler, etc., 279)",
+          "after": "(Ramsay, St. Paul the Traveller, etc., 279)",
+          "french_before": "(Ramsay, Paul the Traveler, etc., p. 279)",
+          "french_after": "(Ramsay, St. Paul the Traveller, etc., p. 279)",
+          "evidence_region": 1
+        },
+        {
+          "before": "the other being Hymeneus:",
+          "after": "the other being Hymenaeus:",
+          "french_before": "l'autre étant Hyménée",
+          "french_after": "l'autre étant Hyménée",
+          "evidence_region": 1
+        },
+        {
+          "before": "The teaching of Hymeneus and Alexander",
+          "after": "The teaching of Hymenaeus and Alexander",
+          "french_before": "Hyménée et Alexandre enseignaient",
+          "french_after": "Hyménée et Alexandre enseignaient",
+          "evidence_region": 1
+        },
+        {
+          "before": "Hymeneus is associated with Philetus",
+          "after": "Hymenaeus is associated with Philetus",
+          "french_before": "Hyménée est associé à Philète",
+          "french_after": "Hyménée est associé à Philète",
+          "evidence_region": 2
+        },
+        {
+          "before": "teachers, Hymeneus, Alexander and Philetus",
+          "after": "teachers, Hymenaeus, Alexander and Philetus",
+          "french_before": "hérétiques, Hyménée, Alexandre et Philète",
+          "french_after": "hérétiques, Hyménée, Alexandre et Philète",
+          "evidence_region": 2
+        },
+        {
+          "before": "the dental of the bodily resurrection",
+          "after": "the denial of the bodily resurrection",
+          "french_before": "de nier la résurrection corporelle",
+          "french_after": "de nier la résurrection corporelle",
+          "evidence_region": 2
+        },
+        {
+          "before": "he delivered Hymeneus and Alexander",
+          "after": "he delivered Hymenaeus and Alexander",
+          "french_before": "il livra Hyménée et Alexandre",
+          "french_after": "il livra Hyménée et Alexandre",
+          "evidence_region": 2
+        },
+        {
+          "before": "what is stud of this last Alexander",
+          "after": "what is said of this last Alexander",
+          "french_before": "ce qui est rapporté au sujet du dernier Alexandre",
+          "french_after": "ce qui est rapporté au sujet du dernier Alexandre",
+          "evidence_region": 2
+        }
+      ],
+      "remaining": [
+        "Restored the Greek name and corrected unmistakable OCR in names, quotations and prose on folios 90–91.",
+        "Structural and protected-reference comparison remains open."
+      ],
+      "source_markdown_sha256": "f0b006801cce4a2890ca80f5350f54be2a947eb72b28ef987e1ff09578b378e7",
+      "correction_id": "v1-b240d0379c91f07b3329-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-ac1b9761032d47833acf",
+      "source_key": "ALEXANDER BALAS",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0117-visual-001",
+          "region_index": 1,
+          "page_label": "91"
+        },
+        {
+          "observation_id": "v1-p0117-visual-001",
+          "region_index": 2,
+          "page_label": "91"
+        },
+        {
+          "observation_id": "v1-p0117-visual-001",
+          "region_index": 4,
+          "page_label": "91"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Alexandros ho Balas legomenos)",
+          "after": "(Ἀλέξανδρος ὁ Βάλας λεγόμενος, Aléxandros ho Bálas legómenos)",
+          "french_before": "(Alexandros ho Balas legomenos)",
+          "french_after": "(Ἀλέξανδρος ὁ Βάλας λεγόμενος, Aléxandros ho Bálas legómenos)",
+          "evidence_region": 0
+        },
+        {
+          "before": "Demetrius was defeated by Alexander II took up the cause of his father",
+          "after": "Demetrius was defeated by Alexander in 150 BC and was killed in battle. Demetrius II took up the cause of his father",
+          "french_before": "Démétrios fut vaincu par Alexandre. [À cet endroit, la source enchaîne abruptement avec « II took up the cause of his father » sans préciser clairement le personnage.]",
+          "french_after": "Démétrios fut vaincu par Alexandre en 150 av. J.-C. et fut tué au combat. Démétrios II reprit la cause de son père.",
+          "evidence_region": 1
+        }
+      ],
+      "remaining": [
+        "Restored the complete printed Demetrius chronology and Greek headword on folio 91. The printed tetradrachm and caption remain a distinct illustration unit.",
+        "Structural and protected-reference comparison remains open."
+      ],
+      "source_markdown_sha256": "244938743aaf9d08536da79c63d6eccf61c48fad2a9196e881d8276f985941ee",
+      "correction_id": "v1-ac1b9761032d47833acf-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-f0f916832cf62e62fa1e",
+      "source_key": "ALEXANDER, THE GREAT",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0117-visual-001",
+          "region_index": 5,
+          "page_label": "91"
+        },
+        {
+          "observation_id": "v1-p0118-visual-001",
+          "region_index": 0,
+          "page_label": "92"
+        },
+        {
+          "observation_id": "v1-p0118-visual-001",
+          "region_index": 1,
+          "page_label": "92"
+        },
+        {
+          "observation_id": "v1-p0119-visual-001",
+          "region_index": 0,
+          "page_label": "93"
+        }
+      ],
+      "edits": [
+        {
+          "before": "(Alexandros).",
+          "after": "(Ἀλέξανδρος, Aléxandros).",
+          "french_before": "(Alexandros).",
+          "french_after": "(Ἀλέξανδρος, Aléxandros).",
+          "evidence_region": 0
+        },
+        {
+          "before": "than was Preparation his father",
+          "after": "than was his father",
+          "french_before": "que ne l'était son père",
+          "french_after": "que ne l'était son père",
+          "evidence_region": 1
+        },
+        {
+          "before": "had stirred, up",
+          "after": "had stirred up",
+          "french_before": "avait soulevé",
+          "french_after": "avait soulevé",
+          "evidence_region": 1
+        },
+        {
+          "before": "to the oracle or Jupiter Ammon",
+          "after": "to the oracle of Jupiter Ammon",
+          "french_before": "à l'oracle de Jupiter Ammon",
+          "french_after": "à l'oracle de Jupiter Ammon",
+          "evidence_region": 2
+        }
+      ],
+      "remaining": [
+        "Restored the printed Greek name, removed the stray heading word from the prose, and corrected the oracle phrase.",
+        "Structural and protected-reference comparison remains open."
+      ],
+      "source_markdown_sha256": "ab023cb9eb29eb1351adf904ee260344249bbd1a63b95e20169a9e0866f87941",
+      "correction_id": "v1-f0f916832cf62e62fa1e-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-ac21ce20bce955cbb5af",
+      "source_key": "ALEXANDRIA",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0119-visual-001",
+          "region_index": 1,
+          "page_label": "93"
+        },
+        {
+          "observation_id": "v1-p0119-visual-001",
+          "region_index": 2,
+          "page_label": "93"
+        },
+        {
+          "observation_id": "v1-p0120-visual-001",
+          "region_index": 0,
+          "page_label": "94"
+        },
+        {
+          "observation_id": "v1-p0120-visual-001",
+          "region_index": 2,
+          "page_label": "94"
+        },
+        {
+          "observation_id": "v1-p0120-visual-001",
+          "region_index": 3,
+          "page_label": "94"
+        },
+        {
+          "observation_id": "v1-p0120-visual-001",
+          "region_index": 4,
+          "page_label": "94"
+        },
+        {
+          "observation_id": "v1-p0121-visual-001",
+          "region_index": 0,
+          "page_label": "95"
+        },
+        {
+          "observation_id": "v1-p0121-visual-001",
+          "region_index": 1,
+          "page_label": "95"
+        },
+        {
+          "observation_id": "v1-p0122-visual-001",
+          "region_index": 0,
+          "page_label": "96"
+        },
+        {
+          "observation_id": "v1-p0122-visual-001",
+          "region_index": 1,
+          "page_label": "96"
+        }
+      ],
+      "edits": [
+        {
+          "before": "al-eg-zan'-dri-a (he Alexandreia).",
+          "after": "al-eg-zan′dri-a (ἡ Ἀλεξάνδρεια, hē Alexándreia):",
+          "french_before": "al-eg-zan'-dri-a (he Alexandreia).",
+          "french_after": "al-eg-zan′dri-a (ἡ Ἀλεξάνδρεια, hē Alexándreia) :",
+          "evidence_region": 0
+        },
+        {
+          "before": "close of the 18th century. it",
+          "after": "close of the 18th century it",
+          "french_before": "À la fin du XVIIIe siècle, elle",
+          "french_after": "À la fin du XVIIIe siècle, elle",
+          "evidence_region": 1
+        },
+        {
+          "before": "a more Influential position",
+          "after": "a more influential position",
+          "french_before": "une position plus influente",
+          "french_after": "une position plus influente",
+          "evidence_region": 2
+        },
+        {
+          "before": "the chazan signaled",
+          "after": "the hazan signaled",
+          "french_before": "le chazan signalait",
+          "french_after": "le hazan signalait",
+          "evidence_region": 3
+        },
+        {
+          "before": "30,000 Jewish soldiers, in his army",
+          "after": "30,000 Jewish soldiers in his army",
+          "french_before": "30 000 soldats juifs",
+          "french_after": "30 000 soldats juifs",
+          "evidence_region": 3
+        },
+        {
+          "before": "the Coptics of Egypt",
+          "after": "the Copts of Egypt",
+          "french_before": "les coptes d'Égypte",
+          "french_after": "les coptes d'Égypte",
+          "evidence_region": 3
+        },
+        {
+          "before": "the Ptolomies of Alexandria",
+          "after": "the Ptolemies of Alexandria",
+          "french_before": "les Ptolémées d'Alexandrie",
+          "french_after": "les Ptolémées d'Alexandrie",
+          "evidence_region": 4
+        },
+        {
+          "before": "(Max Muller)",
+          "after": "(Max Müller)",
+          "french_before": "(Max Müller)",
+          "french_after": "(Max Müller)",
+          "evidence_region": 6
+        },
+        {
+          "before": "botanical and Zoological gardens",
+          "after": "botanical and zoölogical gardens",
+          "french_before": "jardins botaniques et zoologiques",
+          "french_after": "jardins botaniques et zoologiques",
+          "evidence_region": 6
+        },
+        {
+          "before": "(Alexandria Weber)",
+          "after": "(A. Weber)",
+          "french_before": "(Alexandria, Weber)",
+          "french_after": "(A. Weber)",
+          "evidence_region": 6
+        },
+        {
+          "before": "earliest \"love storms\"",
+          "after": "earliest \"love stories\"",
+          "french_before": "premières « tempêtes d'amour »",
+          "french_after": "premiers « récits d’amour »",
+          "evidence_region": 6
+        },
+        {
+          "before": "purest elements Of a spiritual religion",
+          "after": "purest elements of a spiritual religion",
+          "french_before": "les plus purs d'une religion spirituelle",
+          "french_after": "les plus purs d'une religion spirituelle",
+          "evidence_region": 7
+        },
+        {
+          "before": "during the 5th and 6th centuries. Egypt",
+          "after": "during the 5th and 6th centuries Egypt",
+          "french_before": "pendant les Ve et VIe siècles l'Égypte",
+          "french_after": "pendant les Ve et VIe siècles l'Égypte",
+          "evidence_region": 8
+        },
+        {
+          "before": "and Jews and Coptics received",
+          "after": "and Jews and Copts received",
+          "french_before": "et Juifs et Coptes reçurent",
+          "french_after": "et Juifs et Coptes reçurent",
+          "evidence_region": 8
+        },
+        {
+          "before": "containing Coptics, Romans",
+          "after": "containing Copts, Romans",
+          "french_before": "accueillant coptes, catholiques romains",
+          "french_after": "accueillant coptes, catholiques romains",
+          "evidence_region": 8
+        }
+      ],
+      "remaining": [
+        "Compared the article through its bibliography and author signature on folio 96. Restored the Greek headword, the Ptolemies spelling, A. Weber’s attribution and the printed love stories.",
+        "Map placement, protected references, and the original bibliography typography remain open."
+      ],
+      "source_markdown_sha256": "373147bfd3b6a4c9c66e5ea388dede987a49b618dc2deb702805f7bcdd54b9e0",
+      "correction_id": "v1-ac21ce20bce955cbb5af-folios-0080-0096-literal-001"
+    },
+    {
+      "article_id": "isbe-4aca383f633407ada162",
+      "source_key": "ALEXANDRIANS",
+      "reviewed_regions": [
+        {
+          "observation_id": "v1-p0122-visual-001",
+          "region_index": 2,
+          "page_label": "96"
+        }
+      ],
+      "edits": [
+        {
+          "before": "al-eg-zan'-dri-ans (Alexandreis)",
+          "after": "al-eg-zan′dri-ans (Ἀλεξανδρεῖς, Alexandreis)",
+          "french_before": "al-eg-zan'-dri-ans (Alexandreis)",
+          "french_after": "al-eg-zan′dri-ans (Ἀλεξανδρεῖς, Alexandreis)",
+          "evidence_region": 0
+        }
+      ],
+      "remaining": [
+        "Read the whole entry on folio 96. Restored the printed Greek form. The Acts 6:9 label agrees.",
+        "Verify remaining protected display punctuation separately."
+      ],
+      "source_markdown_sha256": "82865efda3ef615cea9e11615980885317ae0a6b275a8b11251a204f31451077",
+      "correction_id": "v1-4aca383f633407ada162-folios-0080-0096-literal-001"
+    }
+  ],
+  "observations": [
+    {
+      "coverage_notes": "Both columns, printed folio, article continuations, endings, and the intervening figure were checked.",
+      "inspection_notes": "Inspected the complete page rendered at 210 dpi from the verified Cornell volume I facsimile.",
+      "locator": {
+        "file": "witnesses/print/extracts/v1/p0119-0122.pdf",
+        "local_page": 3,
+        "origin": "existing"
+      },
+      "observation_id": "v1-p0121-visual-001",
+      "observer": "ChatGPT GPT-6.2 visual inspection",
+      "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "page": 121,
+      "printed_folio": {
+        "label": "95",
+        "status": "observed",
+        "notes": "Printed page number directly visible."
+      },
+      "regions": [
+        {
+          "bbox": [
+            0.077,
+            0.074,
+            0.498,
+            0.914
+          ],
+          "kind": "article",
+          "unit_id": "isbe-ac21ce20bce955cbb5af",
+          "label": "ALEXANDRIA",
+          "starts": false,
+          "ends": false,
+          "notes": "Directly inspected on the printed page."
+        },
+        {
+          "bbox": [
+            0.51,
+            0.074,
+            0.936,
+            0.914
+          ],
+          "kind": "article",
+          "unit_id": "isbe-ac21ce20bce955cbb5af",
+          "label": "ALEXANDRIA",
+          "starts": false,
+          "ends": false,
+          "notes": "Directly inspected on the printed page."
+        }
+      ],
+      "render_evidence": {
+        "dpi": 210,
+        "format": "png",
+        "height": 2121,
+        "width": 1392,
+        "sha256": "a4a556bdf79c84992f4e6bc9a40fbf27ab353cfc7152fa462ac2883f55efae3e",
+        "renderer": "Poppler pdftoppm"
+      },
+      "review_extent": "whole_page",
+      "supersedes": null,
+      "volume": "1"
+    },
+    {
+      "coverage_notes": "Both columns, printed folio, article continuations, endings, and the intervening figure were checked.",
+      "inspection_notes": "Inspected the complete page rendered at 210 dpi from the verified Cornell volume I facsimile.",
+      "locator": {
+        "file": "witnesses/print/extracts/v1/p0119-0122.pdf",
+        "local_page": 4,
+        "origin": "existing"
+      },
+      "observation_id": "v1-p0122-visual-001",
+      "observer": "ChatGPT GPT-6.2 visual inspection",
+      "original_sha256": "f1232371fec1df1382692b2f1be8993fb1d594eda46170aaccd6337ce98a29f5",
+      "page": 122,
+      "printed_folio": {
+        "label": "96",
+        "status": "observed",
+        "notes": "Printed page number directly visible."
+      },
+      "regions": [
+        {
+          "bbox": [
+            0.077,
+            0.074,
+            0.498,
+            0.914
+          ],
+          "kind": "article",
+          "unit_id": "isbe-ac21ce20bce955cbb5af",
+          "label": "ALEXANDRIA",
+          "starts": false,
+          "ends": false,
+          "notes": "Directly inspected on the printed page."
+        },
+        {
+          "bbox": [
+            0.51,
+            0.074,
+            0.936,
+            0.489
+          ],
+          "kind": "article",
+          "unit_id": "isbe-ac21ce20bce955cbb5af",
+          "label": "ALEXANDRIA",
+          "starts": false,
+          "ends": true,
+          "notes": "Directly inspected on the printed page."
+        },
+        {
+          "bbox": [
+            0.512,
+            0.489,
+            0.932,
+            0.547
+          ],
+          "kind": "article",
+          "unit_id": "isbe-4aca383f633407ada162",
+          "label": "ALEXANDRIANS",
+          "starts": true,
+          "ends": true,
+          "notes": "Directly inspected on the printed page."
+        },
+        {
+          "bbox": [
+            0.512,
+            0.551,
+            0.932,
+            0.594
+          ],
+          "kind": "article",
+          "unit_id": "isbe-df85746323f9b04a791d",
+          "label": "ALMUG; ALGUM",
+          "starts": true,
+          "ends": false,
+          "notes": "Directly inspected on the printed page."
+        },
+        {
+          "bbox": [
+            0.533,
+            0.603,
+            0.897,
+            0.86
+          ],
+          "kind": "non_article",
+          "unit_id": "non_article:v1-algum-tree",
+          "label": "Algum Tree—Santalum album.",
+          "starts": true,
+          "ends": true,
+          "notes": "Directly inspected on the printed page."
+        },
+        {
+          "bbox": [
+            0.512,
+            0.863,
+            0.932,
+            0.914
+          ],
+          "kind": "article",
+          "unit_id": "isbe-df85746323f9b04a791d",
+          "label": "ALMUG; ALGUM",
+          "starts": false,
+          "ends": false,
+          "notes": "Directly inspected on the printed page."
+        }
+      ],
+      "render_evidence": {
+        "dpi": 210,
+        "format": "png",
+        "height": 2121,
+        "width": 1392,
+        "sha256": "edb6704da96f0008243b6a65dd9392c4d89e6ec5f2d4923e24235f0fedea495c",
+        "renderer": "Poppler pdftoppm"
+      },
+      "review_extent": "whole_page",
+      "supersedes": null,
+      "volume": "1"
+    }
+  ]
+}

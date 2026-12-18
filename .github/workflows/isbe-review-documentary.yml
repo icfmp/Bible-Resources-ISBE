@@ -1,0 +1,43 @@
+name: Check the ISBE folios 80–95 review
+on:
+  push:
+    branches: [work/isbe-review-folios-0080-0092]
+    paths: ['editorial/documentary/requests/isbe-review-0080-0096.json']
+permissions:
+  contents: write
+jobs:
+  verify-and-retain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      ISBE_PILOT_BASE: ed01914c53f874aac70e425856ac97fca1fd348e
+      PYTHONPATH: .
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: python -m pip install 'PyMuPDF==1.26.5'
+      - name: Validate reviewed corrections and prepare one commit
+        run: |
+          set -euo pipefail
+          git show "$GITHUB_SHA:editorial/documentary/requests/isbe-review-0080-0096.json" > "$RUNNER_TEMP/isbe-pilot-request.json"
+          git show "$GITHUB_SHA:editorial/documentary/requests/isbe-review-runner.py" > "$RUNNER_TEMP/isbe-pilot-runner.py"
+          git cat-file -e "$ISBE_PILOT_BASE^{commit}" || git fetch --depth 1 origin "$ISBE_PILOT_BASE"
+          git checkout --detach "$ISBE_PILOT_BASE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m unittest tests.test_prepare_isbe_literal_review_batch -v
+          python "$RUNNER_TEMP/isbe-pilot-runner.py"
+      - name: Replay the actual candidate
+        run: |
+          set -euo pipefail
+          candidate=$(python -c 'import json,os; print(json.load(open(os.environ["RUNNER_TEMP"]+"/isbe-pilot-candidate.json"))["candidate_commit"])')
+          git checkout --detach "$candidate"
+          python -m scripts.record_isbe_documentary_comparisons --output "$RUNNER_TEMP/isbe-pilot-replay.json"
+          test "$(git rev-parse HEAD^)" = "$ISBE_PILOT_BASE"
+      - name: Save the checked candidate
+        run: |
+          set -euo pipefail
+          branch=refs/heads/work/isbe-review-folios-0080-0092-verified
+          git push origin HEAD:"$branch"
+          echo "PILOT_VERIFIED=$(git rev-parse HEAD)"
