@@ -4,9 +4,12 @@ Tracking: #163. No production cutover until all migration gates pass.
 
 ## Routine source review - decision of 2026-12-13
 
-Work in print order on a small page batch. Open the facsimile and its current
-English Markdown; use CrossWire only as a comparison witness when rebuilding
-a transcription. Keep existing article identities and French drafts.
+Work in print order on a small page batch. Start with the existing local PDF
+text layer and the current English Markdown. Use the facsimile to confirm each
+correction and to check Hebrew, Greek, and unclear structure. Reuse an existing
+render and open a cropped region when extra detail is needed. When registering
+a new page, use its exact locator from the canonical extraction receipt. Keep
+existing article identities and French drafts.
 
 1. Produce a short, temporary list of actionable discrepancies for the current
    batch: article/block, printed page, current text, proposed correction.

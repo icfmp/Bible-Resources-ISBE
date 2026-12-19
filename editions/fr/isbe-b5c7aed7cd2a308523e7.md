@@ -1,4 +1,4 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-b5c7aed7cd2a308523e7", "language": "fr", "preserve": {"21:text": "Original author byline"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ccf23c761bce8e9f000ba1b8be4d2c0f2977f454259acde271195d7635e8cd4f", "source_key": "ALL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-b5c7aed7cd2a308523e7", "language": "fr", "preserve": {"21:text": "Original author byline"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "54258f4109ed7586d504c1a5d2ac7c8f12796d3b13ee0220b95615c468d2f2b2", "source_key": "ALL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # TOUT
@@ -13,7 +13,7 @@ ol : Ce mot anglais apparaît dans diverses combinaisons et plusieurs sens.
 <!-- ISBE-END:3 -->
 
 <!-- ISBE-BLOCK:5 -->
-(2) All in all (« tout en tous ») : « Afin que Dieu soit tout en tous » (⟦ISBE:KEEP:6:1Co 15:28⟧ ; grec panta en pasin, « toutes choses en toutes les personnes et toutes choses »). « L'univers, avec tout ce qu'il renferme, répondra entièrement à la volonté de Dieu et reflétera sa pensée » (Dummelow).
+(2) All in all (« tout en tous ») : « Afin que Dieu soit tout en tous » (⟦ISBE:KEEP:6:1Co 15:28⟧ ; grec pánta en pásin, « toutes choses en tous [les êtres et les choses] »). « L'univers, avec tout ce qu'il renferme, répondra entièrement à la volonté de Dieu et reflétera sa pensée » (Dummelow).
 <!-- ISBE-END:5 -->
 
 <!-- ISBE-BLOCK:7 -->

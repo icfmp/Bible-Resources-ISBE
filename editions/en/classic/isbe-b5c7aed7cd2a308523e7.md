@@ -1,4 +1,4 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-b5c7aed7cd2a308523e7", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "ccf23c761bce8e9f000ba1b8be4d2c0f2977f454259acde271195d7635e8cd4f", "source_key": "ALL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-b5c7aed7cd2a308523e7", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "54258f4109ed7586d504c1a5d2ac7c8f12796d3b13ee0220b95615c468d2f2b2", "source_key": "ALL", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # ALL
@@ -13,7 +13,7 @@ ol: Used in various combinations, and with different meanings.
 <!-- ISBE-END:3 -->
 
 <!-- ISBE-BLOCK:5 -->
-(2) All in all, "That God may be all in all" (⟦ISBE:KEEP:6:1Co 15:28⟧, Greek: panta en pasin, "all things in all (persons and) things"). "The universe, with all it comprises, will wholly answer to God's will and reflect His mind" (Dummelow).
+(2) All in all, "That God may be all in all" (⟦ISBE:KEEP:6:1Co 15:28⟧, Greek: pánta en pásin, "all things in all [persons and] things"). "The universe, with all it comprises, will wholly answer to God's will and reflect His mind" (Dummelow).
 <!-- ISBE-END:5 -->
 
 <!-- ISBE-BLOCK:7 -->
