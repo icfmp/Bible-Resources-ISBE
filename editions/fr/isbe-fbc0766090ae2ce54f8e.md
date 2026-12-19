@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-fbc0766090ae2ce54f8e", "language": "fr", "preserve": {"1:text": "Retain canonical biblical proper name as article heading", "78:text": "Retain original author attribution"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "1ae88ac7a8ab1944b713a287764e5e7ff47000812d0e01fdaedf7f469e060695", "source_key": "AHAZ", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-fbc0766090ae2ce54f8e", "language": "fr", "preserve": {"1:text": "Retain canonical biblical proper name as article heading", "78:text": "Retain original author attribution"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "3e1f537d654d9183746ba745ab6a21758c61b77d7120694b44a94d08460b7670", "source_key": "AHAZ", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AHAZ
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a'-haz ('achaz, « il a saisi » ; ⟦ISBE:KEEP:3:2Ki 16⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:2Ch 28⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Isa 7:10⟧ et suiv. ; Achaz).
+a'-haz (אָחָז, 'achaz, « il a saisi » ; ⟦ISBE:KEEP:3:2Ki 16⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:2Ch 28⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Isa 7:10⟧ et suiv. ; Achaz).
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:6 -->

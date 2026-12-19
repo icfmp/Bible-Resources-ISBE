@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-fbc0766090ae2ce54f8e", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "1ae88ac7a8ab1944b713a287764e5e7ff47000812d0e01fdaedf7f469e060695", "source_key": "AHAZ", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-fbc0766090ae2ce54f8e", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "3e1f537d654d9183746ba745ab6a21758c61b77d7120694b44a94d08460b7670", "source_key": "AHAZ", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AHAZ
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a'-haz ('achaz, "he has grasped," ⟦ISBE:KEEP:3:2Ki 16⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:2Ch 28⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Isa 7:10⟧ ff; Achaz).
+a'-haz (אָחָז, 'achaz, "he has grasped," ⟦ISBE:KEEP:3:2Ki 16⟧⟦ISBE:FIX:3:tail⟧⟦ISBE:KEEP:4:2Ch 28⟧⟦ISBE:FIX:4:tail⟧⟦ISBE:KEEP:5:Isa 7:10⟧ ff; Achaz).
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:6 -->
@@ -77,7 +77,7 @@ The political storm having blown over for the present, with the final loss of th
 <!-- ISBE-END:50 -->
 
 <!-- ISBE-BLOCK:51 -->
-Another act of the king was to remove from the elaborate ornamental bases on which they had stood (compare ⟦ISBE:KEEP:52:1Ki 7:27-39⟧), the ten layers of Solomon, and also to remove Solomon's molten sea from the 12 brazen bulls which supported it (compare ⟦ISBE:KEEP:53:1Ki 7:23-26⟧), the sea being placed upon a raised platform or pavement (⟦ISBE:KEEP:54:2Ki 16:17⟧). From ⟦ISBE:KEEP:55:Jer 52:20⟧, where the prophet sees "the 12 brazen bulls that were under the bases," it has been conjectured that the object of the change may have been to transfer the layers to the backs of the bulls.
+Another act of the king was to remove from the elaborate ornamental bases on which they had stood (compare ⟦ISBE:KEEP:52:1Ki 7:27-39⟧), the ten lavers of Solomon, and also to remove Solomon's molten sea from the 12 brazen bulls which supported it (compare ⟦ISBE:KEEP:53:1Ki 7:23-26⟧), the sea being placed upon a raised platform or pavement (⟦ISBE:KEEP:54:2Ki 16:17⟧). From ⟦ISBE:KEEP:55:Jer 52:20⟧, where the prophet sees "the 12 brazen bulls that were under the bases," it has been conjectured that the object of the change may have been to transfer the lavers to the backs of the bulls.
 <!-- ISBE-END:51 -->
 
 <!-- ISBE-BLOCK:56 -->
@@ -101,7 +101,7 @@ Even this did not exhaust the royal innovations. We learn from a later notice th
 <!-- ISBE-END:65 -->
 
 <!-- ISBE-BLOCK:66 -->
-In the later years of his unhappy reign there was a recurrence of hostilities with the inhabitants of Philistia and Edom, this time with disaster to Judah (see the list of places lost in ⟦ISBE:KEEP:67:2Ch 28:18⟧⟦ISBE:FIX:67:tail⟧⟦ISBE:KEEP:68:19⟧). New appeal was made to Tiglath-pileser, whose subject Ahaz, now was, and costly presents were sent from the temple, the royal palace, and even the houses of the princes of Judah, but without avail (⟦ISBE:KEEP:69:2Ch 28:19-21⟧). The Assyrian `distressed' Ahaz, but rendered no assistance. In his trouble the wicked king only "trespassed yet more" (⟦ISBE:KEEP:70:2Ch 28:22⟧⟦ISBE:FIX:70:tail⟧
+In the later years of his unhappy reign there was a recurrence of hostilities with the inhabitants of Philistia and Edom, this time with disaster to Judah (see the list of places lost in ⟦ISBE:KEEP:67:2Ch 28:18⟧⟦ISBE:FIX:67:tail⟧⟦ISBE:KEEP:68:19⟧). New appeal was made to Tiglath-pileser, whose subject Ahaz now was, and costly presents were sent from the temple, the royal palace, and even the houses of the princes of Judah, but without avail (⟦ISBE:KEEP:69:2Ch 28:19-21⟧). The Assyrian `distressed' Ahaz, but rendered no assistance. In his trouble the wicked king only "trespassed yet more" (⟦ISBE:KEEP:70:2Ch 28:22⟧⟦ISBE:FIX:70:tail⟧
 <!-- ISBE-END:66 -->
 
 <!-- ISBE-BLOCK:71 -->

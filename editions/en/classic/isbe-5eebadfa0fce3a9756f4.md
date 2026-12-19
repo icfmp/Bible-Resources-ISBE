@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5eebadfa0fce3a9756f4", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "c812773ae067af79784efc6dc034745312350720d32795e214205cd107cc328d", "source_key": "AIN (2)", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-5eebadfa0fce3a9756f4", "language": "en", "preserve": {}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "b96f8f7081b96cf86b524c93ddd6eebe199b9922e97202251f2277f659ab8326", "source_key": "AIN (2)", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "clean_reference"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AIN (2)
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a'-in (`ayin, "eye or spring (of water)"):
+a'-in (עַיִן, ʿayin, "eye or spring (of water)"):
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:3 -->

@@ -1,11 +1,11 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-95d22ebae1bb098b6d0f", "language": "fr", "preserve": {"16:text": "Source author byline", "1:text": "Original proper name retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "fea38cb44c9e4d68a051820a690a6221c9fef2bd3771bceae7ce30195e6c0fdb", "source_key": "AIJALON", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-95d22ebae1bb098b6d0f", "language": "fr", "preserve": {"16:text": "Source author byline", "1:text": "Original proper name retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "3309f23fe073e2acd78d1f9d7727ad28913672f0ee008047a49b72b605829acc", "source_key": "AIJALON", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AIJALON
 <!-- ISBE-END:1 -->
 
 <!-- ISBE-BLOCK:2 -->
-a'-ja-lon ('ayyalon, « lieu des cerfs » ; Ajalon dans la King James Version en ⟦ISBE:KEEP:3:Jos 10:12⟧⟦ISBE:FIX:3:tail⟧
+a'-ja-lon (אַיָּלוֹן, ʾayyālōn, « lieu des cerfs » ; Ajalon dans la King James Version en ⟦ISBE:KEEP:3:Jos 10:12⟧⟦ISBE:FIX:3:tail⟧
 <!-- ISBE-END:2 -->
 
 <!-- ISBE-BLOCK:4 -->

@@ -1,4 +1,4 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-44bbda7ca93e0b1a67b6", "language": "fr", "preserve": {"12:text": "Historical source author byline retained", "1:text": "Original canonical proper name retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "68cfeca6991d67ff3cc74611ffb810fa632c74ae6c735d885b9214350fffb880", "source_key": "AHIKAM", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-44bbda7ca93e0b1a67b6", "language": "fr", "preserve": {"12:text": "Historical source author byline retained", "1:text": "Original canonical proper name retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "c95f12fcc9fcdb8ea1bca051da26bb07ef9cf11218136165a26029c1e1cbff06", "source_key": "AHIKAM", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AHIKAM

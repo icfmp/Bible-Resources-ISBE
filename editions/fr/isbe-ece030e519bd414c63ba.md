@@ -1,4 +1,4 @@
-<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-ece030e519bd414c63ba", "language": "fr", "preserve": {"1:text": "Canonical original proper-name retained", "20:text": "Original author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "74eadc6eeb04e5dd556037792f62c9f74d80eb4c94b055de8afecf762fa47c14", "source_key": "AHIMAAZ", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
+<!-- ISBE-TRANSLATION-V1 {"article_id": "isbe-ece030e519bd414c63ba", "language": "fr", "preserve": {"1:text": "Canonical original proper-name retained", "20:text": "Original author byline retained"}, "publication_permitted": false, "schema_version": 1, "source_article_sha256": "041127138709cc57d851c603153b9e8c8afd9c9b588ad7d33665371fbd87600f", "source_key": "AHIMAAZ", "source_sha256": "5df8a6d1311e3f5a83a6d961c6e09c27e042b0c68b4a9da54cb98821cb878d2c", "status": "unreviewed_drafts"} -->
 
 <!-- ISBE-BLOCK:1 -->
 # AHIMAAZ
@@ -13,7 +13,7 @@ a-hi-ma'-az, a-him'-a-az ('achima`ats, peut-être « mon frère est fureur » ou
 <!-- ISBE-END:3 -->
 
 <!-- ISBE-BLOCK:5 -->
-(2) Fils de Tsadok, le grand prêtre (⟦ISBE:KEEP:6:1Ch 6:8⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:9⟧⟦ISBE:FIX:7:tail⟧⟦ISBE:KEEP:8:53⟧). Avec son père, il resta fidèle à David lors des révoltes d'Absalom et d'Adonija. Avec Jonathan, fils d'Abiathar, il communiqua des renseignements à David lorsqu'il fuyait Absalom [le témoin anglais écrit « Dared »] (⟦ISBE:KEEP:9:2Sa 15:27⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:36⟧⟦ISBE:FIX:10:tail⟧⟦ISBE:KEEP:11:17:17⟧⟦ISBE:FIX:11:tail⟧⟦ISBE:KEEP:12:20⟧). À sa demande insistante, il porta à David les nouvelles après la mort d'Absalom (⟦ISBE:KEEP:13:2Sa 18:19⟧ et suiv.). Il annonça la victoire au roi et, par sa réticence à parler, lui fit aussi comprendre la mort d'Absalom. Par son hésitation et sa sympathie, il atténua quelque peu la nouvelle, que le Cushite répéta bientôt plus rudement.
+(2) Fils de Tsadok, le grand prêtre (⟦ISBE:KEEP:6:1Ch 6:8⟧⟦ISBE:FIX:6:tail⟧⟦ISBE:KEEP:7:9⟧⟦ISBE:FIX:7:tail⟧⟦ISBE:KEEP:8:53⟧). Avec son père, il resta fidèle à David lors des révoltes d'Absalom et d'Adonija. Avec Jonathan, fils d'Abiathar, il communiqua des renseignements à David lorsqu'il fuyait Absalom (⟦ISBE:KEEP:9:2Sa 15:27⟧⟦ISBE:FIX:9:tail⟧⟦ISBE:KEEP:10:36⟧⟦ISBE:FIX:10:tail⟧⟦ISBE:KEEP:11:17:17⟧⟦ISBE:FIX:11:tail⟧⟦ISBE:KEEP:12:20⟧). À sa demande insistante, il porta à David les nouvelles après la mort d'Absalom (⟦ISBE:KEEP:13:2Sa 18:19⟧ et suiv.). Il annonça la victoire au roi et, par sa réticence à parler, lui fit aussi comprendre la mort d'Absalom. Par son hésitation et sa sympathie, il atténua quelque peu la nouvelle, que le Cushite répéta bientôt plus rudement.
 <!-- ISBE-END:5 -->
 
 <!-- ISBE-BLOCK:14 -->
